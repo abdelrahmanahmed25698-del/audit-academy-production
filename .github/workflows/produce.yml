@@ -90,8 +90,19 @@ jobs:
           test -n "$BIN"
           TARGET=~/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64
           mkdir -p "$TARGET"
-          ln -sf "$BIN" "$TARGET/chrome-headless-shell"
-          "$TARGET/chrome-headless-shell" --version || true
+          DEST="$TARGET/chrome-headless-shell"
+          # Guard: when Playwright ships revision 1255 itself, $DEST IS
+          # $BIN and ln -sf fails with "are the same file" — only create
+          # the link when the destination does not already resolve to
+          # the binary.
+          DEST_REAL=""
+          if [ -e "$DEST" ]; then DEST_REAL=$(realpath "$DEST" 2>/dev/null || true); fi
+          if [ "$(realpath "$BIN")" != "$DEST_REAL" ]; then
+            ln -sf "$BIN" "$DEST"
+          else
+            echo "chromium binary already in place at $DEST; skipping symlink"
+          fi
+          "$DEST" --version || true
 
       - name: Build video (scene pipeline — duration gate + production QA inside)
         env:
