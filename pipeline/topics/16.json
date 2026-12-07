@@ -1,0 +1,225 @@
+{
+ "num": 16,
+ "slug": "group-audits-isa600",
+ "file": "16-مراجعة المجموعات- التخطيط والتوجيه وتجميع الأدلة.mp4",
+ "code_full": "ISA 600 (Revised)",
+ "chip": "ISA 600",
+ "ar": {
+  "title": "مراجعة المجموعات — التخطيط والتوجيه وتجميع الأدلة",
+  "take_text": "رأي المجموعة مسؤوليتك انت — حدد المكونات الجوهرية، ووجّه شغلها بأهمية أقل من أهمية مجموعتك، واجمع الأدلة قبل ما توقع",
+  "scenes": [
+   {
+    "head": "فين قرارك انت كمراجع مجموعة؟",
+    "bullets": [
+     [
+      "✓",
+      "مسؤول عن رأي المجموعة بالكامل"
+     ],
+     [
+      "✓",
+      "بتعتمد على شغل مكونات، من غير ما تتنازل عن الحكم"
+     ]
+    ]
+   },
+   {
+    "head": "حدد المكونات الجوهرية",
+    "bullets": [
+     [
+      "١",
+      "جوهرية ماليًا للمجموعة"
+     ],
+     [
+      "٢",
+      "أو فيها مخاطر جوهرية مخصوصة"
+     ],
+     [
+      "٣",
+      "الباقي: إجراءات تحليلية على مستوى المجموعة"
+     ]
+    ]
+   },
+   {
+    "head": "وجّه شغل المكونات",
+    "bullets": [
+     [
+      "١",
+      "أهمية مكون أقل من أهمية المجموعة"
+     ],
+     [
+      "٢",
+      "تعليمات واضحة: نطاق وأخلاقيات واستقلالية"
+     ],
+     [
+      "٣",
+      "تواصل رايح جاي، مش إرسال ورق"
+     ],
+     [
+      "٤",
+      "راجع ملفات المكونات الجوهرية بنفسك"
+     ]
+    ]
+   },
+   {
+    "head": "قيّم الناتج واجمع الأدلة",
+    "bullets": [
+     [
+      "١",
+      "قيّم كفاية شغل مراجع المكون"
+     ],
+     [
+      "٢",
+      "اجمع التحريفات غير المصححة على مستوى المجموعة"
+     ],
+     [
+      "٣",
+      "أحداث لاحقة وقيود موحدة برضه على مستوى المجموعة"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "شركة صغيرة فيها قرض داخلي كبير"
+     ],
+     [
+      "٢",
+      "صعّد النطاق على القرض والمقاصة وراجع بنفسك"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Group Audits — Planning, Direction and Gathering Evidence",
+  "take_text": "The group opinion is your responsibility — identify the significant components, direct their work at a materiality below group materiality, and gather the evidence before you sign",
+  "scenes": [
+   {
+    "head": "Where Is Your Judgement as Group Auditor?",
+    "bullets": [
+     [
+      "✓",
+      "Responsible for the group opinion in full"
+     ],
+     [
+      "✓",
+      "You use component work without surrendering judgement"
+     ]
+    ]
+   },
+   {
+    "head": "Identify the Significant Components",
+    "bullets": [
+     [
+      "1",
+      "Financially significant to the group"
+     ],
+     [
+      "2",
+      "Or carrying specific significant risks"
+     ],
+     [
+      "3",
+      "The rest: group-level analytical procedures"
+     ]
+    ]
+   },
+   {
+    "head": "Direct the Components' Work",
+    "bullets": [
+     [
+      "1",
+      "Component materiality below group materiality"
+     ],
+     [
+      "2",
+      "Clear instructions: scope, ethics, independence"
+     ],
+     [
+      "3",
+      "Two-way communication, not just sending paper"
+     ],
+     [
+      "4",
+      "Review the significant components' files yourself"
+     ]
+    ]
+   },
+   {
+    "head": "Evaluate the Output and Gather Evidence",
+    "bullets": [
+     [
+      "1",
+      "Evaluate the sufficiency of component work"
+     ],
+     [
+      "2",
+      "Aggregate uncorrected misstatements at group level"
+     ],
+     [
+      "3",
+      "Subsequent events and consolidation entries, also at group level"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A small company holding a large internal loan"
+     ],
+     [
+      "2",
+      "Raise the scope on the loan and clearing; review it yourself"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي ستمية بصيغته المعدلة بيبدأ من نقطة ما فيهاش تفاوض: رأي المجموعة بيوقعه مراجع المجموعة، والمسؤولية عنه كاملة عنده هو.",
+  "أنت ممكن تعتمد على شغل فرق مكونات ومراجعين تانيين، بس الاعتماد ده ما بينقلش المسؤولية ولا بيتنازل عن حكمك المهني.",
+  "عشان كده سؤال الدرس: فين بالظبط قراراتك أنت كمراجع مجموعة، من أول تحديد المكونات لحد تجميع الأدلة؟",
+  "أول قرار: حدد المكونات الجوهرية اللي شغلها هيبني رأيك.",
+  "المكون جوهري لو مهم ماليًا للمجموعة: حصته من الأصول أو الإيراد أو النتيجة كبيرة بما يكفي إن تحريفه يحرك قوائم المجموعة.",
+  "أو لو فيه مخاطر جوهرية مخصوصة رغم صغر حجمه: بند معقد، أو تقدير حساس، أو نشاط في بيئة ضعيفة الرقابة.",
+  "والمكونات اللي مش جوهرية ما بتتسابش: بيتنفذ عليها إجراءات تحليلية على مستوى المجموعة، ولو طلع منها إشارات خطر بيتصعد نطاق شغلها فورًا.",
+  "بعد التحديد، وجّه شغل المكونات بتعليمات واضحة ومكتوبة.",
+  "حدد أهمية نسبية للمكون أقل من أهمية المجموعة، لأن مجموع أخطاء المكونات الصغيرة ممكن يعدي أهمية المجموعة لو كل مكون اشتغل بسقفها هو.",
+  "وابعث تعليمات واضحة: النطاق المطلوب، والمخاطر المحددة، ومتطلبات الأخلاقيات والاستقلالية، ومواعيد التسليم وصيغته.",
+  "وخلي التواصل رايح جاي طول الشغل: أسئلة المكون، وردودك، وتعديلات النطاق — مراجعة المجموعة بتدار بالحوار مش بإرسال التعليمات وانتظار النتيجة.",
+  "وراجع بنفسك أوراق عمل المكونات الجوهرية أو ناقش نتائجها بالتفصيل مع مراجع المكون، لأن تعليمات من غير متابعة حقيقية ما بتبنيش دليل تقدر تقف عليه.",
+  "وفي آخر الشغل، دورك بيتحول من التوجيه للتقييم والتجميع.",
+  "قيّم كفاية شغل مراجع المكون: هل نفذ النطاق المطلوب؟ هل أدلة كافية ومناسبة؟ وأي قصور بيتصلح بشغل إضافي من عنده أو من عندك.",
+  "واجمع التحريفات غير المصححة من كل المكونات على مستوى المجموعة، لأن تحريف صغير في خمس مكونات ممكن يجمع رقم جوهري واحد.",
+  "وما تنساش شغل مستوى المجموعة نفسه: قيود التوحيد والاستبعادات الداخلية والأحداث اللاحقة على مستوى المجموعة — دي مسؤوليتك المباشرة مهما كانت المكونات قوية.",
+  "خلينا نشوف مثال سريع بيوريك قرار التصعيد:",
+  "مجموعة فيها شركة تابعة صغيرة بره، بنودها غير جوهرية للمجموعة، لكن عندها قرض داخلي كبير بالنسبة لحجمها وحساب مقاصة متحرك.",
+  "القرار الصح: صعّد نطاق الشغل على القرض وحساب المقاصة بس، وكلّف مراجع أكثر خبرة أو راجع أوراق الشغل بنفسك في النقطة دي — من غير ما تحول المكون كله لمراجعة كاملة بلا داعي.",
+  "والخلاصة اللي تفتكرها: رأي المجموعة مسؤوليتك انت — حدد المكونات الجوهرية، ووجّه شغلها بأهمية أقل من أهمية مجموعتك، واجمع الأدلة قبل ما توقع."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 600, in its revised form, starts from a non-negotiable point: the group opinion is signed by the group auditor, and the responsibility for it is entirely his.",
+  "You may rely on the work of component teams and other auditors — but that reliance does not transfer the responsibility, and it does not surrender your professional judgement.",
+  "So the lesson's question is: where exactly are your own decisions as group auditor, from identifying components to gathering the evidence?",
+  "First decision: identify the significant components whose work will build your opinion.",
+  "A component is significant if it is financially important to the group: its share of assets, revenue or result is large enough that a misstatement in it would move the group statements.",
+  "Or if it carries specific significant risks despite its small size: a complex item, a sensitive estimate, or activity in a weak control environment.",
+  "Components that are not significant are not ignored: group-level analytical procedures are performed on them, and if risk signals appear, their scope is raised immediately.",
+  "After identification, direct the components' work with clear, written instructions.",
+  "Set component materiality below group materiality — because the sum of small errors across components can exceed group materiality if every component works to the group's own ceiling.",
+  "Send clear instructions: the required scope, the identified risks, the ethics and independence requirements, and the deadlines and format for delivery.",
+  "And keep communication two-way throughout the work: the component's questions, your answers, scope changes. A group audit is managed by dialogue, not by sending instructions and waiting for results.",
+  "Review the significant components' working papers yourself, or discuss their results in detail with the component auditor — because instructions without real follow-up do not build evidence you can stand on.",
+  "At the end of the work, your role shifts from direction to evaluation and aggregation.",
+  "Evaluate the sufficiency of the component auditor's work: did he perform the required scope? Is the evidence sufficient and appropriate? Any shortfall is fixed with additional work, from him or from you.",
+  "Aggregate the uncorrected misstatements from all components at group level — because a small misstatement in five components can add up to one material number.",
+  "And do not forget the group-level work itself: consolidation entries, intragroup eliminations and subsequent events at group level. That is your direct responsibility however strong the components are.",
+  "Let us see a quick example showing an escalation decision:",
+  "A group has a small foreign subsidiary whose balances are not material to the group, but it holds an intercompany loan that is large relative to its own size, and a busy clearing account.",
+  "The right decision: raise the scope on the loan and the clearing account only, assign a more experienced auditor, or review the working papers yourself on that point — without turning the whole component into a full audit unnecessarily.",
+  "The takeaway: the group opinion is your responsibility — identify the significant components, direct their work at a materiality below group materiality, and gather the evidence before you sign."
+ ]
+}

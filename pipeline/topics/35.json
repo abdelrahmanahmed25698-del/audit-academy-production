@@ -1,0 +1,225 @@
+{
+ "num": 35,
+ "slug": "isa-706-emphasis-other-matter",
+ "file": "35-لفت الانتباه والأمور الأخرى (ISA 706).mp4",
+ "code_full": "ISA 706 (Revised)",
+ "chip": "ISA 706",
+ "ar": {
+  "title": "لفت الانتباه والأمور الأخرى — إبراز من غير تعديل",
+  "take_text": "لفت الانتباه بيبرز موضوع مفصح عنه أصلًا وأساسي لفهم المستخدمين، من غير ما يعدّل رأيك — والأمور الأخرى بتشرح سياق المراجعة نفسها، والاتنين ممنوع يبقوا بديل عن التحفظ",
+  "scenes": [
+   {
+    "head": "فقرات بتتكلم بعد الرأي",
+    "bullets": [
+     [
+      "✓",
+      "لفت انتباه وأمور أخرى: إبراز مش تعديل"
+     ],
+     [
+      "✓",
+      "والرأي بيفضل غير معدل مع الاتنين"
+     ]
+    ]
+   },
+   {
+    "head": "إمتى تستخدم لفت الانتباه؟",
+    "bullets": [
+     [
+      "١",
+      "موضوع معروض ومفصح عنه صح في القوائم"
+     ],
+     [
+      "٢",
+      "وأساسي لفهم المستخدمين للقوائم"
+     ],
+     [
+      "٣",
+      "أمثلة: عدم تأكد دعوى كبرى، كارثة، تطبيق مبكر"
+     ]
+    ]
+   },
+   {
+    "head": "فقرة الأمور الأخرى",
+    "bullets": [
+     [
+      "١",
+      "موضوع مش معروض في القوائم أصلًا"
+     ],
+     [
+      "٢",
+      "بس مهم لفهم المراجعة أو مسؤولياتك أو تقريرك"
+     ],
+     [
+      "٣",
+      "زي قوائم سابقة راجعها غيرك"
+     ],
+     [
+      "٤",
+      "أو تقييد توزيع التقرير واستخدامه"
+     ]
+    ]
+   },
+   {
+    "head": "الشكل والموضع والتواصل",
+    "bullets": [
+     [
+      "١",
+      "قسم منفصل بعنوان واضح بعد الرأي"
+     ],
+     [
+      "٢",
+      "نص صريح إن الرأي مش معدل بسبب الموضوع"
+     ],
+     [
+      "٣",
+      "تواصل مسبق مع المكلفين بالحوكمة"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "دعوى ضخمة مفصح عنها كويس ونتيجتها مفتوحة"
+     ],
+     [
+      "٢",
+      "لفت انتباه للإيضاح — مش تحفظ"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Emphasis of Matter and Other Matter Paragraphs — Highlighting Without Modifying",
+  "take_text": "An emphasis of matter highlights a matter already disclosed and fundamental to users' understanding, without modifying your opinion — other matter explains the audit's own context — and neither may ever substitute for a qualification",
+  "scenes": [
+   {
+    "head": "Paragraphs That Speak After the Opinion",
+    "bullets": [
+     [
+      "✓",
+      "Emphasis and other matter: highlighting, not modifying"
+     ],
+     [
+      "✓",
+      "And the opinion stays unmodified with both"
+     ]
+    ]
+   },
+   {
+    "head": "When Do You Use an Emphasis of Matter?",
+    "bullets": [
+     [
+      "1",
+      "A matter properly presented and disclosed in the statements"
+     ],
+     [
+      "2",
+      "And fundamental to users' understanding of them"
+     ],
+     [
+      "3",
+      "Examples: major litigation uncertainty, catastrophe, early adoption"
+     ]
+    ]
+   },
+   {
+    "head": "The Other Matter Paragraph",
+    "bullets": [
+     [
+      "1",
+      "A matter not presented in the statements at all"
+     ],
+     [
+      "2",
+      "But relevant to understanding the audit or your report"
+     ],
+     [
+      "3",
+      "Like prior statements audited by a predecessor"
+     ],
+     [
+      "4",
+      "Or a restriction on the report's distribution and use"
+     ]
+    ]
+   },
+   {
+    "head": "Form, Placement and Communication",
+    "bullets": [
+     [
+      "1",
+      "A separate section with a clear heading, after the opinion"
+     ],
+     [
+      "2",
+      "Explicit wording that the opinion is not modified"
+     ],
+     [
+      "3",
+      "Prior communication with those charged with governance"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A huge lawsuit, well disclosed, outcome open"
+     ],
+     [
+      "2",
+      "An emphasis pointing to the note — not a qualification"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي سبعمية وستة بيحكم فقرتين بيجوا في تقريرك بعد الرأي: فقرة لفت الانتباه، وفقرة الأمور الأخرى.",
+  "الفقرتين بيشتركوا في نقطة جوهرية: هما إبراز وتوضيح، مش تعديل. رأيك بيبقى غير معدل تمامًا سواء استخدمت واحدة فيهم أو لا.",
+  "والفرق بينهم في طبيعة الموضوع: واحدة بتتكلم عن موضوع جوه القوائم، والتانية عن موضوع براها بيخص المراجعة نفسها.",
+  "نبدأ بلفت الانتباه وشروطه الدقيقة.",
+  "لفت الانتباه بيُستخدم لما موضوع يكون معروض أو مفصح عنه بشكل سليم في القوائم المالية نفسها — في رقم أو في إيضاح.",
+  "وبشرط إنه يكون أساسي لفهم المستخدمين للقوائم، لدرجة إنك ترى ضرورة تلفت نظرهم له تحديدًا بدل ما يعدي في زحمة الإيضاحات.",
+  "أمثلته الكلاسيكية: عدم تأكد استثنائي حوالين نتيجة دعوى كبرى، أو كارثة أثرت على المركز المالي، أو تطبيق مبكر لمعيار جديد له أثر واسع — كلها مفصح عنها أصلًا ومحتاجة إبراز.",
+  "ننتقل لفقرة الأمور الأخرى، وموضوعها بره القوائم.",
+  "الأمور الأخرى بتعالج موضوع مش معروض ولا مفصح عنه في القوائم، لكنه مهم لفهم المستخدمين للمراجعة أو لمسؤولياتك أو لتقريرك.",
+  "مثال: القوائم المقارنة للسنة اللي فاتت راجعها مراجع سابق وأصدر عليها رأي غير معدل — القارئ محتاج يعرف إن أرقام المقارنة مش من شغلك.",
+  "ومثال تاني: تقييد توزيع التقرير أو استخدامه على أطراف محددة، زي تقرير معد لغرض تنظيمي معين.",
+  "الخط الفاصل بسيط: لو الموضوع مكانه الطبيعي جوه القوائم ومفصح عنه، يبقى لفت انتباه. لو بيخص المراجعة والتقرير، يبقى أمور أخرى.",
+  "والفقرتين ليهم قواعد شكل وموضع وتواصل ثابتة.",
+  "بيتحطوا في قسم منفصل في التقرير بعنوان واضح — «لفت الانتباه» أو «أمور أخرى» — في الموضع اللي بيحدده ترتيب التقرير بعد الرأي والأقسام المرتبطة بيه.",
+  "والنص لازم يصرّح إن رأيك مش معدل فيما يخص الموضوع المشار إليه، ولفت الانتباه بيحيل دايمًا للإفصاح الموجود في القوائم بدل ما يعيد شرحه.",
+  "وبتتواصل مع المكلفين بالحوكمة مسبقًا عن نيتك إدراج أي فقرة منهم وصياغتها المتوقعة، عشان ما تبقاش مفاجأة في آخر لحظة.",
+  "خلينا نشوف مثال سريع بيفرّق بين الإبراز والتحفظ:",
+  "شركة عندها دعوى قضائية ضخمة، والإدارة أفصحت عنها في الإيضاحات بشكل كامل وسليم: طبيعتها والمطالبة وإن النتيجة لا يمكن تقديرها حاليًا.",
+  "الإفصاح سليم فمفيش سبب للتحفظ. بس الموضوع أساسي لفهم أي قارئ للقوائم — هنا بييجي لفت الانتباه: فقرة بتحيل لإيضاح الدعوى وبتقول صراحة إن رأيك غير معدل في هذا الشأن.",
+  "والخلاصة اللي تفتكرها: لفت الانتباه بيبرز موضوع مفصح عنه أصلًا وأساسي لفهم المستخدمين، من غير ما يعدّل رأيك — والأمور الأخرى بتشرح سياق المراجعة نفسها، والاتنين ممنوع يبقوا بديل عن التحفظ."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 706 governs two paragraphs that come in your report after the opinion: the emphasis of matter paragraph, and the other matter paragraph.",
+  "The two share one essential point: they are highlighting and clarification, not modification. Your opinion remains entirely unmodified whether you use either of them or not.",
+  "They differ in the matter's nature: one speaks about a matter inside the statements; the other about a matter outside them that concerns the audit itself.",
+  "We start with emphasis of matter and its precise conditions.",
+  "An emphasis of matter is used when a matter is appropriately presented or disclosed in the financial statements themselves — in a figure or in a note.",
+  "Provided it is fundamental to users' understanding of the statements, to the degree that you judge it necessary to draw their attention to it specifically, rather than let it pass in the crowd of notes.",
+  "Its classic examples: exceptional uncertainty about the outcome of major litigation, a catastrophe that affected the financial position, or early application of a new standard with a wide effect — all already disclosed, needing emphasis.",
+  "We move to the other matter paragraph, whose subject sits outside the statements.",
+  "Other matter addresses a matter not presented or disclosed in the statements, but relevant to users' understanding of the audit, of your responsibilities, or of your report.",
+  "Example: the comparative statements of last year were audited by a predecessor auditor who issued an unmodified opinion — the reader needs to know the comparatives are not from your work.",
+  "Another example: restricting the report's distribution or use to specified parties, such as a report prepared for a particular regulatory purpose.",
+  "The dividing line is simple: if the matter's natural place is inside the statements and it is disclosed, it is an emphasis of matter. If it concerns the audit and the report, it is other matter.",
+  "Both paragraphs have fixed rules of form, placement and communication.",
+  "They sit in a separate section of the report under a clear heading — 'Emphasis of Matter' or 'Other Matter' — in the position the report's ordering sets, after the opinion and its related sections.",
+  "The wording must state explicitly that your opinion is not modified in respect of the matter referred to, and an emphasis of matter always refers to the existing disclosure in the statements rather than re-explaining it.",
+  "You communicate beforehand with those charged with governance about your intention to include either paragraph and its expected wording, so it does not arrive as a last-minute surprise.",
+  "Let us see a quick example separating highlighting from qualification:",
+  "A company has a huge lawsuit, and management disclosed it fully and properly in the notes: its nature, the claim, and that the outcome cannot currently be estimated.",
+  "The disclosure is sound, so there is no cause for qualification. But the matter is fundamental to any reader's understanding of the statements — here comes the emphasis of matter: a paragraph referring to the litigation note and stating expressly that your opinion is not modified in this respect.",
+  "The takeaway: an emphasis of matter highlights a matter already disclosed and fundamental to users' understanding, without modifying your opinion — other matter explains the audit's own context — and neither may ever substitute for a qualification."
+ ]
+}

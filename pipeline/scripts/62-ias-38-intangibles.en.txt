@@ -1,0 +1,20 @@
+1. International Accounting Standard 38 governs intangible assets: assets with genuine economic value despite having no physical substance you can touch.
+2. An intangible asset must first be identifiable: either separable — capable of being sold or licensed on its own — or arising from contractual or legal rights such as patents, licences and copyrights.
+3. Beyond identification, recognition requires: the entity's control over the asset, probable future economic benefits from it, and a cost measurable reliably. Purchased goodwill sits outside this definition and is dealt with in the business combinations standard.
+4. The standard's most famous dividing line is between the research and development phases.
+5. The research phase — exploring new knowledge and evaluating alternatives — has its expenditure always expensed as incurred: no asset may be recognised from research, because benefits at that stage are unproven.
+6. The development phase may be capitalised, but only when six criteria all meet together: technical feasibility of completion, intention and ability to complete and use or sell, probable benefits, availability of resources, and reliably measurable expenditure.
+7. And there are explicit boundaries: internally generated brands, mastheads and customer lists are never recognised as assets — their cost cannot be distinguished reliably from the cost of developing the whole business.
+8. After recognition come measurement and useful life.
+9. Initial measurement is at cost for a separately acquired asset or a qualifying internally developed one, and at fair value for an asset acquired in a business combination, as part of allocating the purchase price.
+10. An asset with a finite useful life is amortised systematically over its life, its residual value assumed zero unless a third party is committed to buy it or an active market exists — and amortisation begins when the asset is available for use.
+11. An asset with an indefinite life — where there is no foreseeable limit to its benefit flows — is not amortised at all, is tested for impairment annually, and its life classification is reviewed each period.
+12. The revaluation model is available in theory only where an active market exists for the asset — and markets for unique intangibles are virtually non-existent, so the model is rarely applicable in practice and the cost model prevails.
+13. Some expenditures the standard settles permanently as expenses.
+14. Training costs, advertising and promotion, and reorganisation and relocation costs: period expenses, even if management sees them as 'investments' — they do not create a controlled intangible asset.
+15. Website costs are treated by their stage: development-and-application stage costs may be capitalised if they meet the development conditions, while operating and operational-content costs are expensed.
+16. Subsequent expenditure on an existing intangible asset is usually expensed: it rarely adds identifiable, measurable benefits beyond the original asset, so capitalisation is a very narrow exception.
+17. Let us see a quick example of the research-development line:
+18. A software company is building a new platform: months of exploring technologies and testing prototypes that failed, then an actual build phase after technical feasibility was proven, funding secured and the market defined.
+19. The exploration phase's costs are expensed in full; from the moment the six development criteria all meet, the build costs are capitalised as an intangible asset. And what was expensed before the criteria is never capitalised retrospectively — the line moves forward only.
+20. The takeaway: an intangible asset must be identifiable, controlled, benefit-generating and reliably measurable: research is always expensed, development capitalised only when six criteria all meet — and internally generated brands are never recognised.

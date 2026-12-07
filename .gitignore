@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+pipeline/work/
+pipeline/work-scene/
+pipeline/out/
+audit/results/
+spike_report*.json
+*.log

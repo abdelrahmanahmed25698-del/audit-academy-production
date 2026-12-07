@@ -1,0 +1,20 @@
+1. Today's lesson joins two standards that work in the territory after the balance sheet date: subsequent events under Standard 560, and going concern under Standard 570. The first rule of subsequent events is classification — everything after it is built on that.
+2. An event that confirms a condition that already existed at the balance sheet date — like the bankruptcy of a customer who was already in difficulty then — is an adjusting event: it changes the numbers.
+3. An event arising from a new condition after the date — a fire, or losing a customer to a new decision — does not adjust, but needs disclosure if it is material.
+4. Your responsibility for these events is active up to your report date, and that imposes specific procedures in that window.
+5. Examine the minutes, meetings, ledgers and entries recorded after the closing — the effect of events shows in the paperwork before anyone tells you.
+6. Enquire of management and legal counsel about new claims, commitments and unusual events, and document the responses in management representations dated near the report.
+7. Look at the latest management accounts and cash flows available after the date: a sudden drop in collections or liquidity may itself be the subsequent event.
+8. In parallel, a bigger assumption must be evaluated in every audit: that the entity is a going concern.
+9. Hunt for the indicators: recurring operating losses, negative working capital, loan defaults, loss of a major customer or supplier, heavy litigation. One indicator can be explained; a cluster is hard to ignore.
+10. Evaluate management's response plans: asset sales, capital injections, debt restructuring — and assess each plan's feasibility: is it within their control? Is there evidence it can actually be executed?
+11. Management's going-concern assessment period must cover at least twelve months from the date of the statements; if it covers less, request that it be extended.
+12. Test that the forecast cash needs over that period are covered by the plans, the balances and the facilities actually available — not by facilities still under negotiation.
+13. The outcome of these two evaluations is what chooses the shape of your report.
+14. If a material uncertainty exists around going concern, the basis itself is still appropriate, and disclosure is adequate: an unmodified opinion with a separate dedicated section drawing attention to that uncertainty.
+15. If disclosure is inadequate or misleading despite the material uncertainty: a qualified or an adverse opinion, depending on pervasiveness.
+16. And if the going-concern basis itself is inappropriate — the entity is heading for liquidation regardless, yet the statements are prepared on a going-concern basis — the opinion is adverse, however good the disclosure.
+17. Let us see a quick example joining both standards:
+18. Your client lost its largest customer after the balance sheet date and before you sign your report. First step, classification: the loss is a new condition, so it is not an adjustment — but its effect on going concern may be radical.
+19. Your work: determine whether a material uncertainty has arisen, evaluate management's plans — asset sale, capital injection, restructuring — by testing evidence of their execution, then test the proposed disclosure. Only from that outcome do you choose your report paragraph.
+20. The takeaway: the work does not end at the balance sheet date: classify the event as adjusting or disclosure, evaluate going concern against testable plans — and adequate disclosure changes the report paragraph.

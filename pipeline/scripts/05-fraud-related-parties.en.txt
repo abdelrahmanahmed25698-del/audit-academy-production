@@ -1,0 +1,20 @@
+1. Today's lesson tackles the hardest question in auditing: how do you test for something management itself can override controls to conceal?
+2. First, fix the responsibilities: the primary responsibility for preventing and detecting fraud rests with management and those charged with governance — they designed the controls and they operate them.
+3. But that does not remove yours: you are responsible for obtaining reasonable assurance that the statements are free from material misstatement due to fraud or error, with professional scepticism alive throughout the engagement.
+4. International Standard on Auditing 240 starts from a clear presumption, specifically about revenue.
+5. The presumption: there is a fraud risk in revenue recognition. Full stop. You start from there — you do not first ask yourself whether a risk exists.
+6. Your job is to identify: which types of revenue, which transactions, and which assertions does the risk focus on, for this particular client?
+7. And if you conclude the presumption does not apply here, do not just write it down: document your reasons and the evidence behind them, because rebutting the presumption is a decision you will be asked about.
+8. After the presumption comes the heart of the lesson: management override of controls — because management is positioned to bypass any control.
+9. Procedure one: test journal entries and adjustments. Review manual entries, period-end entries, and entries posted to accounts that are rarely used.
+10. Procedure two: review accounting estimates for indicators of bias — open last year's estimates, compare them with actual outcomes, and see whether the direction always favours management.
+11. Procedure three: for any significant transaction outside the normal course of business, ask about its business rationale. A transaction with no understandable economic logic is a risk flag in itself.
+12. And add an element of unpredictability to your work: change something every year — a different sample, different timing, an area nobody usually looks at — so your work cannot be anticipated.
+13. Fraud does not always travel alone; very often it passes through the related-party gate.
+14. Under International Standard on Auditing 550: review related party transactions, their business rationale and their disclosure, and check whether terms are arm's length or carry a hidden benefit.
+15. And be alert: the most dangerous related party is the one that is not declared at all. Search records, shareholders and directors for relationships nobody has disclosed.
+16. And if you find non-compliance with laws and regulations, International Standard on Auditing 250 has you understand its nature, discuss it with management and governance, and evaluate its effect on the statements and the report.
+17. Let us see a quick example that ties the threads together:
+18. You find large manual journal entries to revenue posted on the last day of the year — by the finance director himself. That is a classic picture of management override.
+19. The right response: test those entries against documented selection criteria, inspect the supporting documents, ask the reason for each entry, and check whether the pattern repeats in other periods.
+20. The takeaway: preventing fraud is management's responsibility — yours is to never over-trust: presume the risk, test the override, and hunt for what is not declared.

@@ -1,0 +1,225 @@
+{
+ "num": 44,
+ "slug": "isae-3000-other-assurance",
+ "file": "44-ارتباطات التأكيد الأخرى (ISAE 3000).mp4",
+ "code_full": "ISAE 3000",
+ "chip": "ISAE 3000",
+ "ar": {
+  "title": "ارتباطات التأكيد الأخرى — ما وراء المراجعة والفحص",
+  "take_text": "أي تأكيد بره مراجعة وفحص القوائم التاريخية بيعدي من بوابة واحدة: موضوع مناسب، ومعايير مناسبة ومتاحة، وأدلة كافية لنوع التأكيد — ونوع التأكيد بيحدد شغلك وصياغة نتيجتك",
+  "scenes": [
+   {
+    "head": "التأكيد الآخر ده بيغطي إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "أي موضوع غير القوائم المالية التاريخية"
+     ],
+     [
+      "✓",
+      "استدامة، امتثال، مؤشرات أداء، ضوابط موضوعة"
+     ]
+    ]
+   },
+   {
+    "head": "نوعين من الارتباطات",
+    "bullets": [
+     [
+      "١",
+      "تأكيد على تأكيدات الطرف المسؤول"
+     ],
+     [
+      "٢",
+      "أو تقرير مباشر: انت اللي بتقيّم وبتقيس"
+     ],
+     [
+      "٣",
+      "ومستويين: معقول أو محدود بصياغتين مختلفتين"
+     ]
+    ]
+   },
+   {
+    "head": "شروط القبول الجوهرية",
+    "bullets": [
+     [
+      "١",
+      "موضوع مناسب قابل للتقييم المتسق"
+     ],
+     [
+      "٢",
+      "معايير مناسبة: ملاءمة واكتمال وموثوقية وحياد"
+     ],
+     [
+      "٣",
+      "المعايير متاحة للمستخدمين المقصودين"
+     ],
+     [
+      "٤",
+      "تتوقع أدلة كافية ووصول غير مقيد"
+     ]
+    ]
+   },
+   {
+    "head": "التنفيذ والتقرير",
+    "bullets": [
+     [
+      "١",
+      "خطط على أساس مخاطر تحريف جوهري في الموضوع"
+     ],
+     [
+      "٢",
+      "نتيجتك بتتبع مستوى التأكيد في الصياغة"
+     ],
+     [
+      "٣",
+      "قيود جوهرية على الأدلة بتعدّل النتيجة أو تمنعها"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "تأكيد محدود على تقرير انبعاثات شركة"
+     ],
+     [
+      "٢",
+      "المعايير المعلنة والأدلة المتاحة حسمت القبول"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Other Assurance Engagements — Beyond Audit and Review",
+  "take_text": "Any assurance beyond auditing or reviewing historical statements passes through one gate: a suitable subject matter, suitable and available criteria, and sufficient evidence for the assurance type — and the type sets your work and your conclusion's wording",
+  "scenes": [
+   {
+    "head": "What Does Other Assurance Cover?",
+    "bullets": [
+     [
+      "✓",
+      "Any subject matter other than historical statements"
+     ],
+     [
+      "✓",
+      "Sustainability, compliance, performance indicators, controls"
+     ]
+    ]
+   },
+   {
+    "head": "Two Kinds of Engagements",
+    "bullets": [
+     [
+      "1",
+      "Attestation: assurance over the responsible party's assertions"
+     ],
+     [
+      "2",
+      "Or direct reporting: you do the evaluating and measuring"
+     ],
+     [
+      "3",
+      "And two levels: reasonable or limited, worded differently"
+     ]
+    ]
+   },
+   {
+    "head": "The Essential Acceptance Conditions",
+    "bullets": [
+     [
+      "1",
+      "An appropriate subject matter, consistently evaluable"
+     ],
+     [
+      "2",
+      "Suitable criteria: relevant, complete, reliable, neutral"
+     ],
+     [
+      "3",
+      "The criteria available to the intended users"
+     ],
+     [
+      "4",
+      "You expect sufficient evidence and unrestricted access"
+     ]
+    ]
+   },
+   {
+    "head": "Performance and Reporting",
+    "bullets": [
+     [
+      "1",
+      "Plan around risks of material misstatement of the subject"
+     ],
+     [
+      "2",
+      "Your conclusion follows the assurance level in wording"
+     ],
+     [
+      "3",
+      "Material evidence restrictions modify or block the conclusion"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Limited assurance over a company's emissions report"
+     ],
+     [
+      "2",
+      "Stated criteria and available evidence decided acceptance"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التأكيد الدولي تلاتة آلاف بصيغته المعدلة هو الإطار العام لأي ارتباط تأكيد مش مراجعة ولا فحص لقوائم مالية تاريخية.",
+  "مجالاته واسعة: تقارير استدامة وانبعاثات، امتثال لشروط تعاقدية أو تنظيمية، مؤشرات أداء، وتقارير عن ضوابط موضوعة — أي معلومة موضوع محتاجة ثقة طرف تالت.",
+  "والمعيار بيبني كل ارتباط على عناصر ثابتة: علاقة ثلاثية الأطراف، وموضوع، ومعايير، وأدلة، وتقرير تأكيد مكتوب.",
+  "الارتباطات دي بتتقسم تقسيمين بيأثروا على شغلك وتقريرك.",
+  "الأول ارتباط تأكيد على تأكيدات: الطرف المسؤول هو اللي قاس الموضوع على المعايير وقدم تأكيداته، وانت بتعبر عن نتيجة على التأكيدات دي.",
+  "والتاني ارتباط تقرير مباشر: مفيش تأكيدات جاهزة من الطرف المسؤول، فانت اللي بتقيّم الموضوع وبتقيسه على المعايير وبتعبر عن النتيجة على الموضوع نفسه.",
+  "وفوق التقسيم ده فيه مستوى التأكيد: معقول بيتصاغ إيجابي وبيحتاج شغل واسع، أو محدود بيتصاغ سلبي وبإجراءات أضيق أساسها الاستفسار والتحليل.",
+  "قبل القبول، المعيار بيحط بوابة شروط صارمة نسبيًا.",
+  "لازم الموضوع يكون مناسب: قابل للتحديد والتقييم أو القياس المتسق على المعايير، ومعلوماته قابلة للتحقق بأدلة.",
+  "ولازم المعايير تكون مناسبة: ملائمة وموثوقة ومحايدة ومفهومة وكاملة في مجموعها — معايير مختلة أو منحازة بتفسد أي تأكيد مهما كان شغلك نضيف.",
+  "ولازم المعايير تكون متاحة للمستخدمين المقصودين — في التقرير أو بالإحالة — عشان يفهموا أساس القياس اللي نتيجتك مبنية عليه.",
+  "ولازم تتوقع تقدر تحصل على أدلة كافية ومناسبة ووصول غير مقيد للأشخاص والمعلومات — قيد متوقع من الأول بيمنع القبول أو بيغير مستوى التأكيد.",
+  "في التنفيذ، منطق الشغل قريب من المراجعة بس على مقاس الموضوع.",
+  "خطط ونفذ على أساس تقييمك لمخاطر التحريف الجوهري في معلومات الموضوع، مع شك مهني وحكم مهني طول الارتباط، وأهمية نسبية خاصة بالموضوع مش منقولة من مراجعة قوائم.",
+  "ونتيجتك في تقرير التأكيد بتتبع المستوى: إيجابية في التأكيد المعقول، وسلبية — لم يلفت انتباهنا — في المحدود، مع وصف واضح للموضوع والمعايير وحدود الشغل.",
+  "ولو واجهت قيد جوهري على الأدلة أو تحريف جوهري ما اتصححش، النتيجة بتتعدل — تحفظ أو امتناع — بنفس منطق تقارير المراجعة.",
+  "خلينا نشوف مثال سريع:",
+  "شركة طلبت تأكيد محدود على تقرير انبعاثات سنوي أعدته على معايير مبادرة الإفصاح العالمية المعلنة، وبيانات القياس موثقة ومتاحة لفريقك.",
+  "الشروط متوفرة: موضوع قابل للقياس، ومعايير مناسبة ومتاحة للمستخدمين، وأدلة متوقعة كافية لمستوى التأكيد المحدود — فالارتباط بيتقبل، وخطتك بتتبني على مخاطر أرقام الانبعاثات الجوهرية.",
+  "والخلاصة اللي تفتكرها: أي تأكيد بره مراجعة وفحص القوائم التاريخية بيعدي من بوابة واحدة: موضوع مناسب، ومعايير مناسبة ومتاحة، وأدلة كافية لنوع التأكيد — ونوع التأكيد بيحدد شغلك وصياغة نتيجتك."
+ ],
+ "segs_en": [
+  "International Standard on Assurance Engagements 3000, in its revised form, is the general framework for any assurance engagement that is neither an audit nor a review of historical financial information.",
+  "Its fields are wide: sustainability and emissions reports, compliance with contractual or regulatory conditions, performance indicators, and reports on controls in place — any subject-matter information needing a third party's confidence.",
+  "The standard builds every engagement on fixed elements: a three-party relationship, a subject matter, criteria, evidence, and a written assurance report.",
+  "These engagements divide in two ways that affect your work and your report.",
+  "First, an attestation engagement: the responsible party measured the subject matter against the criteria and presented its assertions, and you express a conclusion on those assertions.",
+  "Second, a direct reporting engagement: there are no ready assertions from the responsible party, so you evaluate and measure the subject matter against the criteria yourself, and express the conclusion on the subject matter itself.",
+  "Above that division sits the assurance level: reasonable, worded positively and needing extensive work, or limited, worded negatively with narrower procedures based mainly on enquiry and analysis.",
+  "Before acceptance, the standard sets a relatively strict gate of conditions.",
+  "The subject matter must be appropriate: identifiable and capable of consistent evaluation or measurement against the criteria, with information verifiable by evidence.",
+  "The criteria must be suitable: relevant, reliable, neutral, understandable and complete in aggregate — defective or biased criteria corrupt any assurance however clean your work.",
+  "The criteria must be available to the intended users — in the report or by reference — so they understand the measurement basis your conclusion rests on.",
+  "You must expect to be able to obtain sufficient appropriate evidence and unrestricted access to people and information — a restriction expected from the start bars acceptance or changes the assurance level.",
+  "In performance, the work's logic is close to an audit's, but tailored to the subject matter.",
+  "Plan and perform based on your assessment of the risks of material misstatement of the subject matter information, with professional scepticism and judgement throughout, and materiality specific to the subject matter — not carried over from a statements audit.",
+  "Your conclusion in the assurance report follows the level: positive in reasonable assurance, negative — nothing has come to our attention — in limited, with a clear description of the subject matter, the criteria and the work's limits.",
+  "If you face a material restriction on evidence, or a material misstatement left uncorrected, the conclusion is modified — qualified or disclaimed — on the same logic as audit reports.",
+  "Let us see a quick example:",
+  "A company requested limited assurance over an annual emissions report it prepared under the stated Global Reporting Initiative criteria, with measurement data documented and available to your team.",
+  "The conditions are met: a measurable subject matter, suitable criteria available to users, and evidence expected to be sufficient for the limited level — so the engagement is accepted, and your plan is built on the risks of the material emissions figures.",
+  "The takeaway: any assurance beyond auditing or reviewing historical statements passes through one gate: a suitable subject matter, suitable and available criteria, and sufficient evidence for the assurance type — and the type sets your work and your conclusion's wording."
+ ]
+}

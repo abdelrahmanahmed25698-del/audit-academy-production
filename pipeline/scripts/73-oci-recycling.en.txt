@@ -1,0 +1,20 @@
+1. The statement of profit or loss and other comprehensive income has two parts: the profit or loss we all know, and after it a second section called other comprehensive income — and that is today's subject.
+2. Other comprehensive income collects items of income and expense that the standards decided should not enter profit or loss for now; instead, they accumulate in reserves within equity.
+3. Why does this deserve a video of its own? Because every one of these items has a different fate, and getting an item's fate wrong changes net profit itself in some later year.
+4. So the deciding question for any OCI item is twofold: will this item come back into profit or loss later — reclassified, or recycled? Or will it never pass through profit or loss at all?
+5. And the answer is neither the entity's choice nor the accountant's taste; it is written in the standard that created the item in the first place.
+6. Start with the items that never recycle. The first is the revaluation surplus on property, plant and equipment and intangible assets under IAS 16 and IAS 38.
+7. When the asset is sold or retired, the remaining surplus moves directly within equity to retained earnings — without ever passing through profit or loss, now or later.
+8. The second item: remeasurements of defined benefit plans under IAS 19 — actuarial gains and losses and the return on plan assets. These never recycle either, even if the plan is settled or closed.
+9. The third item: equity instruments for which the entity made the irrevocable election to present fair value changes in OCI under IFRS 9. Their gains and losses will never reach profit or loss.
+10. And the fourth: the part of the fair value change of liabilities measured at fair value that comes from changes in the entity's own credit risk — it stays in OCI and does not recycle even when the liability is settled.
+11. Now the other side: the items that do recycle, meaning they wait in equity until an event brings them out into profit or loss.
+12. First, debt instruments at fair value through OCI: fair value changes accumulate in the reserve, and on sale or disposal of the instrument the whole cumulative amount is recycled to profit or loss.
+13. Second, the cash flow hedge reserve: the effective portion of the hedging instrument's fair value change waits in the reserve, and recycles when the hedged item itself affects profit or loss.
+14. Third, foreign currency translation differences on foreign operations under IAS 21: they accumulate in the translation reserve, and on disposal of the foreign operation the cumulative amount recycles to profit or loss.
+15. Notice the logic: recycling items are a deferred visit to profit or loss — the reclassification happens so that profit or loss reflects the final outcome when the event completes.
+16. As for the non-recycling items, the standards took the view that passing them through profit or loss would distort performance, or would count gains and losses that are not part of the period's activity.
+17. Let us see the difference in two small examples:
+18. A company holds shares under the FVOCI election and sells them at a cumulative loss of fifty thousand: the loss moves within equity to retained earnings, and the year's net profit is not affected by it at all.
+19. The same company sells a foreign subsidiary that had an accumulated translation reserve of eighty thousand: that amount recycles to profit or loss and becomes part of the result on disposal.
+20. The takeaway: OCI is not one basket — every item's fate is written in its own standard. Some items visit profit or loss once, later; others never pass through it at all.

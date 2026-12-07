@@ -1,0 +1,20 @@
+1. Planning an audit is not a form you fill in at the start and forget — that is the first lesson of International Standard on Auditing 300.
+2. Good planning separates two things people constantly mix up: the overall audit strategy, and the detailed audit plan.
+3. The strategy draws the big picture; the plan details the work procedure by procedure. And both keep updating throughout the engagement — they do not freeze at signing.
+4. We start with the overall strategy, which shapes the whole engagement before you get into detail.
+5. The strategy sets the scope, the timing and the direction: exactly what we will audit, when, and with what focus — what is in, and what is out.
+6. It also sets the engagement resources: who will work, with what experience, and when each person comes in. A large complex group is not a small simple company.
+7. And the partner decides, based on it, how the team is directed and supervised and how the work is reviewed — driven by the members' experience and the risks of the engagement.
+8. After the strategy, you drop down to the detailed audit plan — the thing the team actually executes.
+9. The plan describes the nature, timing and extent of the procedures: what we will do, when, and with what sample size or coverage.
+10. It is written at assertion level for every material area: each assertion — existence, completeness, valuation — gets procedures designed for it.
+11. And the golden rule: every risk you identify must translate into a clear procedure in the plan. A risk with no procedure answering it is a risk you may as well not have seen.
+12. It gives special attention to areas of significant risk, because those need wider procedures, closer supervision and carefully chosen timing.
+13. But the plan is not carved in stone: a live engagement changes it, and you must handle change properly.
+14. If circumstances change, update the strategy and the plan together — not the plan alone. A change in reality must move the whole direction.
+15. Deepen your understanding of the client and reallocate resources and supervision: you may need a specialist, closer review, or different timing for procedures.
+16. And document why the planning changed and what effect that has on the procedures, so anyone reviewing your file understands why the plan moved.
+17. Let us see a quick example:
+18. After planning was finished, the client made a significant acquisition of another company. Suddenly there is a new component, new risks, and accounts that were never in the picture.
+19. The right response: update the strategy and the plan, expand your understanding of the new group, reallocate resources and supervision, and document why planning changed and its effect on procedures.
+20. The takeaway: a living plan changes with the engagement — the strategy sets the direction, and the plan turns every risk into a clear procedure.

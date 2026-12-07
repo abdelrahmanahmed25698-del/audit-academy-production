@@ -1,0 +1,225 @@
+{
+ "num": 33,
+ "slug": "isa-700-forming-opinion",
+ "file": "33-تكوين الرأي والتقرير (ISA 700).mp4",
+ "code_full": "ISA 700 (Revised)",
+ "chip": "ISA 700",
+ "ar": {
+  "title": "تكوين الرأي والتقرير",
+  "take_text": "الرأي مش توقيع على ورقة وخلاص — ده حكم مهني مبني على أدلة كافية ومناسبة، والتقرير هو وسيلة توصيله بوضوح",
+  "scenes": [
+   {
+    "head": "المعيار ده بيحكم إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "التقرير هو المنتج النهائي للمراجعة"
+     ]
+    ]
+   },
+   {
+    "head": "تكوين الرأي — تلات أسئلة",
+    "bullets": [
+     [
+      "؟",
+      "جبت أدلة كافية ومناسبة؟"
+     ],
+     [
+      "؟",
+      "التحريفات اللي ما اتصلّحتش جوهرية؟"
+     ],
+     [
+      "؟",
+      "القوائم معمولة طبقًا للإطار وبتعرض بعدالة؟"
+     ]
+    ]
+   },
+   {
+    "head": "عناصر التقرير",
+    "bullets": [
+     [
+      "١",
+      "العنوان والمرسل إليه"
+     ],
+     [
+      "٢",
+      "قسم الرأي — بييجي الأول"
+     ],
+     [
+      "٣",
+      "أساس الرأي"
+     ],
+     [
+      "٤",
+      "قسم الاستمرارية لو احتجناه"
+     ]
+    ]
+   },
+   {
+    "head": "عناصر التقرير — كمّلنا",
+    "bullets": [
+     [
+      "٥",
+      "أمور المراجعة الرئيسية"
+     ],
+     [
+      "٦",
+      "مسؤوليات الإدارة والحوكمة"
+     ],
+     [
+      "٧",
+      "مسؤوليات المراجع"
+     ],
+     [
+      "٨",
+      "التوقيع والتاريخ والعنوان"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "أدلة ناقصة ← قيد على النطاق"
+     ],
+     [
+      "٢",
+      "تحريف جوهري ما اتصلّحش ← تحفظ (ISA 705)"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Forming an Opinion and Reporting",
+  "take_text": "The opinion is a professional judgement built on sufficient appropriate evidence — and the report is how it is communicated",
+  "scenes": [
+   {
+    "head": "What Is This Standard?",
+    "bullets": [
+     [
+      "✓",
+      "The report is the audit's final product"
+     ]
+    ]
+   },
+   {
+    "head": "Forming the Opinion — Three Questions",
+    "bullets": [
+     [
+      "?",
+      "Sufficient appropriate evidence obtained?"
+     ],
+     [
+      "?",
+      "Are the uncorrected misstatements material?"
+     ],
+     [
+      "?",
+      "Prepared under the framework and fairly presented?"
+     ]
+    ]
+   },
+   {
+    "head": "Elements of the Report",
+    "bullets": [
+     [
+      "1",
+      "Title and addressee"
+     ],
+     [
+      "2",
+      "Opinion section — comes first"
+     ],
+     [
+      "3",
+      "Basis for opinion"
+     ],
+     [
+      "4",
+      "Going-concern section, where needed"
+     ]
+    ]
+   },
+   {
+    "head": "Elements of the Report — Continued",
+    "bullets": [
+     [
+      "5",
+      "Key audit matters"
+     ],
+     [
+      "6",
+      "Responsibilities of management and governance"
+     ],
+     [
+      "7",
+      "Auditor's responsibilities"
+     ],
+     [
+      "8",
+      "Signature, date and address"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Missing evidence → scope limitation"
+     ],
+     [
+      "2",
+      "Material uncorrected misstatement → qualified opinion (ISA 705)"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي سبعمية هو المعيار اللي بيقولّك إزاي تكوِّن رأيك على القوائم المالية، وإزاي تكتب رأيك ده في التقرير.",
+  "وليه هو مهم؟ لأن التقرير ده هو المنتج النهائي للمراجعة كلها، وعلى أساسه المستثمرين والدائنين بيقرروا يثقوا في القوائم المالية ولا لأ.",
+  "بس قبل ما تكتب التقرير، لازم تكوِّن رأيك الأول. وتكوين الرأي بيعدّي على تلات أسئلة أساسية.",
+  "السؤال الأول: أنا جبت أدلة كافية ومناسبة؟ يعني كل رقم مهم وراه دليل قوي ومتجمّع في وقته، ومفيش بند جوهري عدّى من غير ما يتفحص.",
+  "السؤال التاني: التحريفات اللي ما اتصلّحتش دي جوهرية؟ المراجع بيجمّع كل الأخطاء اللي ما اتصلّحتش، ولو مجموعها وصل لحد يخلّي اللي بيستخدم القوائم يغيّر قراره، تبقى جوهرية وماينفعش نتجاهلها.",
+  "السؤال التالت: القوائم دي معمولة طبقًا للإطار المعمول بيه وبتعرض بعدالة في كل الجوانب الجوهرية؟ المطلوب صورة كاملة وصادقة، مش مجرد أرقام صح حسابيًا وخلاص.",
+  "بعد ما تكوِّن رأيك، ندخل على التقرير نفسه ونشوف عناصره بالترتيب.",
+  "أولًا: العنوان والمرسل إليه. العنوان بيوضّح إن ده تقرير مراجع مستقل، والمرسل إليه هم الناس اللي المراجع اتعيّن عشانهم، ودول غالبًا المساهمين.",
+  "ثانيًا: قسم الرأي، وهو بييجي الأول في التقرير. فيه المراجع بيقول رأيه: هل القوائم معروضة بعدالة في جوانبها الجوهرية ولا لأ، وطبقًا لأي إطار.",
+  "ثالثًا: أساس الرأي، وبييجي بعد الرأي على طول. بيشرح إن المراجعة اتعملت طبقًا للمعايير الدولية، وإن المراجع مستقل، وإن أدلته كافية ومناسبة.",
+  "رابعًا: قسم الاستمرارية، لو احتجناه. لو فيه شك جوهري إن المنشأة تقدر تكمّل، التقرير بيفرد قسم مخصوص يلفت نظر القارئ للخطر ده ولإفصاحات الإدارة عنه.",
+  "ونكمّل بقية العناصر.",
+  "خامسًا: أمور المراجعة الرئيسية، ودي في تقارير الشركات المدرجة: أهم أمور الفترة، زي تقدير المخصصات المعقدة، وبتوضّح المراجع ركّز مجهوده الأكبر فين.",
+  "سادسًا: مسؤوليات الإدارة والمكلَّفين بالحوكمة: إعداد القوائم وعرضها العادل دي مسؤوليتهم هم، مش مسؤولية المراجع.",
+  "سابعًا: مسؤوليات المراجع: إنه يوصل لتأكيد معقول إن القوائم خالية من أي تحريف جوهري، بس من غير ما يضمن ضمان مطلق إنه هيكتشف كل غلطة.",
+  "أخيرًا: التوقيع والتاريخ والعنوان. التاريخ بيحدّد لحد إمتى المراجع مسؤول عن الأحداث اللاحقة، والتوقيع بيقول مين اللي شايل مسؤولية الرأي.",
+  "خلّينا نشوف مثال سريع يوضّح إمتى الرأي بيتغيّر:",
+  "لو المراجع اتمنع من حضور جرد مخزون جوهري ومفيش بديل مقنع، ده قيد على نطاق المراجعة: الأدلة مش كافية، والرأي ممكن ما يبقاش نظيف.",
+  "ولو لقى تحريف جوهري والإدارة رفضت تصلّحه، برضه مفيش رأي نظيف، هيبقى تحفظ طبقًا لمعيار المراجعة الدولي سبعمية وخمسة.",
+  "والخلاصة اللي تفتكرها: الرأي مش توقيع على ورقة وخلاص، ده حكم مهني مبني على أدلة كافية ومناسبة، والتقرير هو وسيلة توصيله بوضوح للناس اللي بتعتمد عليه."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 700 is the standard that governs how the auditor forms an opinion on the financial statements, and how the auditor writes the report on that opinion.",
+  "It matters because the report is the final product of the whole audit: based on it, investors and lenders decide whether or not to trust the financial statements.",
+  "Before writing the report, the auditor first forms the opinion — and that comes down to three essential questions.",
+  "Question one: have I obtained sufficient appropriate evidence? That means every material figure is supported by strong evidence, gathered at the right time, with no material item left unexamined.",
+  "Question two: are the uncorrected misstatements material? The auditor accumulates the errors that were not corrected, and if their total is large enough to change users' decisions, they are material and cannot be ignored.",
+  "Question three: are the statements prepared under the applicable framework, and do they present fairly in all material respects? What is required is a truthful overall picture — not merely numbers that add up.",
+  "Once the opinion is formed, we move to the report itself and its elements, in order.",
+  "First: the title and the addressee. The title shows this is an independent auditor's report, and the addressee is those who engaged the auditor — usually the shareholders.",
+  "Second: the Opinion section, placed first in the report. Here the auditor states whether the statements present fairly in all material respects, and under which framework.",
+  "Third: the Basis for Opinion, immediately after the opinion. It states that the audit followed the International Standards on Auditing, that the auditor is independent, and that the evidence is sufficient and appropriate.",
+  "Fourth: the going-concern section, where needed. If material uncertainty exists about the entity's ability to continue, a separate section draws the reader's attention to the risk and to management's disclosures.",
+  "We continue with the remaining elements.",
+  "Fifth: Key Audit Matters, in reports of listed entities — the most significant matters of the period, such as estimating complex provisions — showing where the auditor focused the greatest effort.",
+  "Sixth: the responsibilities of management and those charged with governance: preparing the statements and presenting them fairly is their responsibility, not the auditor's.",
+  "Seventh: the auditor's responsibilities: to obtain reasonable assurance that the statements are free from material misstatement — without an absolute guarantee of detecting every error.",
+  "Finally: the signature, the date, and the auditor's address. The date marks the end of the auditor's responsibility for subsequent events; the signature identifies who bears responsibility for the opinion.",
+  "A quick example shows when the opinion changes:",
+  "If the auditor is prevented from attending the count of material inventory, with no convincing alternative, that is a scope limitation: insufficient evidence, and an opinion that may not stay clean.",
+  "And if a material misstatement is found that management refuses to correct, there is no clean opinion — the auditor qualifies it under International Standard on Auditing 705.",
+  "The takeaway: the opinion is not a signature on a piece of paper, but a professional judgement built on sufficient appropriate evidence — and the report is how that judgement is communicated clearly to those who rely on it."
+ ]
+}

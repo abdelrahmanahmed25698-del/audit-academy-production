@@ -1,0 +1,225 @@
+{
+ "num": 3,
+ "slug": "materiality-misstatements",
+ "file": "03-الأهمية النسبية والتحريفات (ISA 320 · ISA 450).mp4",
+ "code_full": "ISA 320 · ISA 450",
+ "chip": "ISA 320 · ISA 450",
+ "ar": {
+  "title": "الأهمية النسبية والتحريفات",
+  "take_text": "الأهمية النسبية حكم مهني بيبدأ من المستخدم — والتحريفات بتتقيم فرديًا ومجمعة، كمًا ونوعًا",
+  "scenes": [
+   {
+    "head": "السؤال الأساسي — ISA 320",
+    "bullets": [
+     [
+      "✓",
+      "أي تحريف ممكن يغيّر قرار المستخدم؟"
+     ],
+     [
+      "✓",
+      "ابدأ من مين بيستخدم القوائم"
+     ]
+    ]
+   },
+   {
+    "head": "اختيار الأساس والنسبة",
+    "bullets": [
+     [
+      "١",
+      "أساس مناسب: ربح أو إيراد أو أصول"
+     ],
+     [
+      "٢",
+      "النسبة حكم مهني مبرر"
+     ],
+     [
+      "٣",
+      "أهمية أداء أقل من الكلية دايمًا"
+     ]
+    ]
+   },
+   {
+    "head": "التلات أرقام اللي توثقها",
+    "bullets": [
+     [
+      "١",
+      "الأهمية النسبية الكلية"
+     ],
+     [
+      "٢",
+      "أهمية الأداء"
+     ],
+     [
+      "٣",
+      "حد التحريفات التافهة بوضوح (CTT)"
+     ],
+     [
+      "٤",
+      "أهمية خاصة لبنود حساسة لو لزم"
+     ]
+    ]
+   },
+   {
+    "head": "تقييم التحريفات — ISA 450",
+    "bullets": [
+     [
+      "١",
+      "جمّع كل التحريفات ما عدا التافهة"
+     ],
+     [
+      "٢",
+      "اطلب من الإدارة التصحيح"
+     ],
+     [
+      "٣",
+      "قيّم غير المصححة فرديًا ومجمعة، كمًا ونوعًا"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "إعادة تقييم عقار شوّهت الربح"
+     ],
+     [
+      "٢",
+      "قارن الأساسات وفكّر في أهمية خاصة للكوفننت"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Materiality and Misstatements",
+  "take_text": "Materiality is a professional judgement that starts with the user — and misstatements are evaluated individually and in aggregate, in size and in nature",
+  "scenes": [
+   {
+    "head": "The Core Question — ISA 320",
+    "bullets": [
+     [
+      "✓",
+      "Which misstatement could change a user's decision?"
+     ],
+     [
+      "✓",
+      "Start from who uses the statements"
+     ]
+    ]
+   },
+   {
+    "head": "Choosing the Benchmark and Percentage",
+    "bullets": [
+     [
+      "1",
+      "A suitable benchmark: profit, revenue, assets"
+     ],
+     [
+      "2",
+      "The percentage is a justified judgement"
+     ],
+     [
+      "3",
+      "Performance materiality sits below overall"
+     ]
+    ]
+   },
+   {
+    "head": "The Three Numbers You Document",
+    "bullets": [
+     [
+      "1",
+      "Overall materiality"
+     ],
+     [
+      "2",
+      "Performance materiality"
+     ],
+     [
+      "3",
+      "The clearly trivial threshold (CTT)"
+     ],
+     [
+      "4",
+      "Specific materiality for sensitive items"
+     ]
+    ]
+   },
+   {
+    "head": "Evaluating Misstatements — ISA 450",
+    "bullets": [
+     [
+      "1",
+      "Accumulate all but the clearly trivial"
+     ],
+     [
+      "2",
+      "Ask management to correct them"
+     ],
+     [
+      "3",
+      "Evaluate uncorrected ones: size and nature"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A one-off property revaluation distorts profit"
+     ],
+     [
+      "2",
+      "Compare benchmarks; consider covenant materiality"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "سؤال الأهمية النسبية ببساطة: أي تحريف في القوائم ممكن يغيّر قرار حد بيستخدم القوائم دي؟ ده قلب معيار المراجعة الدولي تلتمية وعشرين.",
+  "يعني الأهمية النسبية مش رقم بيتاخد من جدول وخلاص، دي عتبة بتحكم بيها على كل شغلك: إيه اللي هتفحصه، وإيه اللي هتعديه، وإمتى التحريف يبقى خطير.",
+  "وعشان تحددها صح، لازم تبدأ من المستخدم: مين بيقرأ القوائم دي وبياخد قرارات على أساسها؟ مساهمين؟ بنوك؟ الاتنين؟",
+  "نبدأ باختيار الأساس والنسبة، وهي أول خطوة عملية في تحديد الأهمية النسبية.",
+  "اختار أساس مناسب لطبيعة الشركة: الربح قبل الضريبة لو الشركة ربحية ومستقرة، أو الإيراد أو إجمالي الأصول لو الربح متقلب أو قريب من الصفر.",
+  "والنسبة اللي تطبقها على الأساس دي حكم مهني لازم تبرره: كل ما مخاطر العميل أعلى، كل ما النسبة تميل للنزول.",
+  "وخلي بالك: أهمية الأداء دايمًا أقل من الأهمية الكلية، ودي مش رقمين للزينة، دي آلية حماية هشرحها لك كمان شوية.",
+  "بعد الاختيار، فيه تلات أرقام لازم يتوثقوا في ملفك بوضوح.",
+  "الرقم الأول: الأهمية النسبية الكلية للقوائم ككل، ودي العتبة اللي فوقها التحريف بيأثر على قرار المستخدم.",
+  "الرقم التاني: أهمية الأداء، وهي أقل من الكلية عشان تقلل احتمال إن مجموع التحريفات اللي ما اكتشفتهاش أو ما اتصلحتش يعدي الأهمية الكلية من غير ما تحس.",
+  "الرقم التالت: حد التحريفات التافهة بوضوح، اللي تحته التحريف مش محتاج حتى يتجمع أو يتبلغ، لأنه تافه بلا جدال.",
+  "ولبنود حساسة معينة — زي إفصاح كوفننت بنكي — ممكن تحتاج أهمية نسبية خاصة أقل من الكلية، لأن حساسية المستخدم للبند ده أعلى.",
+  "دلوقتي نيجي للنص التاني من الدرس: معيار المراجعة الدولي أربعمية وخمسين، وتقييم التحريفات اللي لقيتها فعلًا.",
+  "طول المراجعة، جمّع كل تحريف تكتشفه — ما عدا التافه بوضوح — في قائمة واحدة، وميّز بين التحريف الواقعي والحكمي والتقديري.",
+  "واطلب من الإدارة تصحح اللي اتجمع، وناقش معاها اللي رفضت تصححه وافهم أسبابها، لأن الرفض نفسه معلومة عن النزاهة.",
+  "وفي النهاية قيّم التحريفات غير المصححة فرديًا ومجمعة، وبأثر الفترات السابقة كمان، كمًا ونوعًا: تحريف صغير رقمًا ممكن يكون كبير بطبيعته لو بيخفي كسر كوفننت أو بيحوّل خسارة لربح.",
+  "خلينا نشوف مثال سريع:",
+  "شركة سجّلت إعادة تقييم عقار مرة واحدة، فالربح الظاهر بقى أكبر بكتير من الربح التشغيلي الحقيقي. لو خدت الربح الظاهر أساسًا، أهميتك النسبية هتطلع مضخمة وخطيرة.",
+  "التصرف الصح: قارن الربح المعدل والإيراد والأصول واحتياجات المقرضين، واختار الأساس الأنسب، وفكر إن إفصاح الكوفننت البنكي محتاج أهمية خاصة أقل.",
+  "والخلاصة اللي تفتكرها: الأهمية النسبية حكم مهني بيبدأ من المستخدم — والتحريفات بتتقيم فرديًا ومجمعة، كمًا ونوعًا."
+ ],
+ "segs_en": [
+  "The materiality question, simply put: which misstatement in the statements could change the decision of someone using them? That is the heart of International Standard on Auditing 320.",
+  "Materiality is not a number you lift from a table. It is the threshold that governs all your work: what you examine, what you pass, and when a misstatement becomes dangerous.",
+  "And to set it well, you start with the user: who reads these statements and makes decisions based on them? Shareholders? Banks? Both?",
+  "We start by choosing the benchmark and the percentage — the first practical step in setting materiality.",
+  "Choose a benchmark that fits the entity: profit before tax if the company is profitable and stable, or revenue or total assets if profit is volatile or close to zero.",
+  "The percentage you apply to that benchmark is a professional judgement you must be able to justify: the higher the client's risk, the lower the percentage tends to go.",
+  "And note this: performance materiality is always set below overall materiality — not two decorative numbers, but a safety mechanism I will explain in a moment.",
+  "After choosing, there are three numbers that must be documented clearly in your file.",
+  "Number one: overall materiality for the statements as a whole — the threshold above which a misstatement could influence users' decisions.",
+  "Number two: performance materiality, set lower so as to reduce the probability that the total of undetected and uncorrected misstatements quietly exceeds overall materiality.",
+  "Number three: the threshold for misstatements that are clearly trivial — below it, a misstatement does not even need to be accumulated or reported, because it is trivial beyond argument.",
+  "And for particular sensitive items — such as a bank covenant disclosure — you may need a specific materiality below the overall level, because users are more sensitive to that item.",
+  "Now the second half of the lesson: International Standard on Auditing 450, and evaluating the misstatements you actually found.",
+  "Throughout the audit, accumulate every misstatement you identify — except the clearly trivial — in one schedule, distinguishing factual, judgemental and projected misstatements.",
+  "Ask management to correct what has been accumulated, discuss what they refuse to correct, and understand their reasons — the refusal itself tells you something about integrity.",
+  "At the end, evaluate the uncorrected misstatements individually and in aggregate, including the effect of prior periods, in size and in nature: a misstatement small in amount can be big in nature if it hides a covenant breach or turns a loss into a profit.",
+  "Let us see a quick example:",
+  "A company recorded a one-off property revaluation, so reported profit is far larger than true operating profit. If you take reported profit as your benchmark, your materiality comes out inflated — and dangerous.",
+  "The right response: compare adjusted profit, revenue and assets, and the lenders' needs; choose the most suitable benchmark; and consider whether the bank covenant disclosure needs a lower specific materiality.",
+  "The takeaway: materiality is a professional judgement that starts with the user — and misstatements are evaluated individually and in aggregate, in size and in nature."
+ ]
+}

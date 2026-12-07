@@ -1,0 +1,225 @@
+{
+ "num": 13,
+ "slug": "analytical-procedures-isa520",
+ "file": "13-الإجراءات التحليلية- بناء التوقعات والدقة المرتبطة بالمخاطر.mp4",
+ "code_full": "ISA 520 · ISA 330",
+ "chip": "ISA 520",
+ "ar": {
+  "title": "الإجراءات التحليلية — بناء التوقعات والدقة المرتبطة بالمخاطر",
+  "take_text": "التوقع القوي بيتبني قبل ما تشوف الرقم، من علاقة مفهومة، وبدقة على قد الخطر — والتفسير اللي يتقالك مش دليل",
+  "scenes": [
+   {
+    "head": "إزاي تبني توقع مستقل؟",
+    "bullets": [
+     [
+      "✓",
+      "تلات استخدامات: مخاطر، جوهري، فحص أخير"
+     ],
+     [
+      "✓",
+      "والتوقع بيتبني قبل ما تشوف الرقم المسجل"
+     ]
+    ]
+   },
+   {
+    "head": "ابنِ التوقع بنفسك",
+    "bullets": [
+     [
+      "١",
+      "من علاقة معقولة وقابلة للتنبؤ"
+     ],
+     [
+      "٢",
+      "ومن بيانات موثوقة قدر الإمكان"
+     ],
+     [
+      "٣",
+      "بأعلى تفصيل عملي: شهري، منتج، موقع"
+     ]
+    ]
+   },
+   {
+    "head": "الدقة المرتبطة بالمخاطر",
+    "bullets": [
+     [
+      "١",
+      "كل ما الخطر أعلى، الدقة أشد"
+     ],
+     [
+      "٢",
+      "عتبة الفرق المقبول من أهمية الأداء"
+     ],
+     [
+      "٣",
+      "موثوقية البيانات بتحدد قوة الإجراء"
+     ],
+     [
+      "٤",
+      "توقع رخو = إجراء جوهري ضعيف"
+     ]
+    ]
+   },
+   {
+    "head": "لما يطلع فرق فوق العتبة",
+    "bullets": [
+     [
+      "١",
+      "اسأل، بس ما تقبلش التفسير لوحده"
+     ],
+     [
+      "٢",
+      "قارن التفسير بدليل مؤيد مستقل"
+     ],
+     [
+      "٣",
+      "ما اتحلش؟ شغل أكتر أو إجراء تاني"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "توقع إيجارات شهري لكل عقار عند مطور"
+     ],
+     [
+      "٢",
+      "«تأخير فوترة» من غير جدول لاحق مش تفسير"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Analytical Procedures — Building Expectations and Risk-Linked Precision",
+  "take_text": "A strong expectation is built before you see the number, from an understandable relationship, at a precision matching the risk — and an explanation you are given is not evidence",
+  "scenes": [
+   {
+    "head": "How Do You Build an Independent Expectation?",
+    "bullets": [
+     [
+      "✓",
+      "Three uses: risk, substantive, final review"
+     ],
+     [
+      "✓",
+      "Built before you look at the recorded amount"
+     ]
+    ]
+   },
+   {
+    "head": "Build the Expectation Yourself",
+    "bullets": [
+     [
+      "1",
+      "From a plausible, predictable relationship"
+     ],
+     [
+      "2",
+      "And from data as reliable as you can get"
+     ],
+     [
+      "3",
+      "At the finest practical detail: month, product, site"
+     ]
+    ]
+   },
+   {
+    "head": "Precision Linked to Risk",
+    "bullets": [
+     [
+      "1",
+      "Higher risk means tighter precision"
+     ],
+     [
+      "2",
+      "The acceptable-difference threshold from performance materiality"
+     ],
+     [
+      "3",
+      "Data reliability sets the procedure's strength"
+     ],
+     [
+      "4",
+      "A loose expectation is a weak substantive procedure"
+     ]
+    ]
+   },
+   {
+    "head": "When a Difference Exceeds the Threshold",
+    "bullets": [
+     [
+      "1",
+      "Enquire — but never accept the explanation alone"
+     ],
+     [
+      "2",
+      "Corroborate it with independent evidence"
+     ],
+     [
+      "3",
+      "Unresolved? More work, or another procedure"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A monthly rent expectation per property for a developer"
+     ],
+     [
+      "2",
+      "'Delayed billing' without a later schedule is no explanation"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "الإجراء التحليلي القوي بيبدأ من سؤال: إزاي أبني توقع مستقل للرقم قبل ما أشوف الرقم نفسه؟ ده درس معيار المراجعة الدولي خمسمية وعشرين.",
+  "للإجراءات التحليلية تلات استخدامات: في تقييم المخاطر، وكإجراء جوهري بيقلل شغل التفاصيل، وكفحص شامل في آخر المراجعة. وكل استخدام له هدفه ودقته.",
+  "والقاعدة اللي بتفرق الشغل القوي من الضعيف: التوقع بيتبني الأول، وبعدين يتقارن بالمسجل. لو بصيت على الرقم الأول، توقعك هيتسرق منه ومش هيبقى مستقل.",
+  "الخطوة الأولى: ابنِ التوقع بنفسك، من بره الرقم المسجل.",
+  "ابنيه من علاقة معقولة وقابلة للتنبؤ: إيراد الإيجار بيتحرك مع المساحة المؤجرة والإشغال والسعر، والمصروف بيتحرك مع محركه الطبيعي. علاقة مش مفهومة ما تبنيش عليها توقع.",
+  "وابنيه من بيانات موثوقة قدر الإمكان: بيانات تشغيلية مستقرة أو مصادر خارجية أقوى بكتير من رقم جاي من نفس الدفتر اللي بتختبره.",
+  "واشتغل بأعلى مستوى تفصيل عملي: شهري بدل سنوي، ولكل منتج أو موقع بدل الإجمالي. التفصيل هو اللي بيخلي الانحراف يبان، والإجمالي بيخبيه.",
+  "بعد بناء التوقع، حدد دقتك — يعني الفرق اللي هتقبله من غير تحقيق — ودي مش بتتحدد بمزاجك.",
+  "الدقة بتشتد مع الخطر: حساب عالي المخاطر محتاج توقع أدق وعتبة أضيق، لأنك بتعتمد على الإجراء ده أكتر في استنتاجك.",
+  "وعتبة الفرق المقبول بتتربط بأهمية الأداء للحساب: فرق أصغر من العتبة يعدي، وأي فرق فوقها بيفتح تحقيق إلزامي مش اختياري.",
+  "وموثوقية البيانات اللي بنيت عليها بتحدد قوة الإجراء كله: توقع مبني على بيانات ضعيفة ما ينفعش يقف كإجراء جوهري لوحده مهما بدا دقيق.",
+  "وخليك صريح مع نفسك: توقع رخو بهامش واسع مش إجراء جوهري، ده إجراء شكلي بيعدي أي رقم تقريبًا وبيعطيك راحة كاذبة.",
+  "وطبيعي إن التوقع ما يطابقش المسجل بالحرف. السؤال: هتعمل إيه لما الفرق يعدي العتبة؟",
+  "اسأل الإدارة عن تفسيرها — الاستفسار خطوة لازمة — بس ما تقبلش التفسير كدليل بذاته مهما كان مقنع في الكلام.",
+  "قارن التفسير بدليل مؤيد مستقل: مستندات، بيانات تشغيلية، أحداث لاحقة. التفسير اللي ما بيتأيدش يفضل فرق مفتوح.",
+  "ولو الفرق ما اتحلش بدليل، وسّع شغلك أو روح لإجراءات تفصيلية على البند نفسه. الإجراء التحليلي فشل هنا، والإصرار عليه غلط.",
+  "خلينا نشوف مثال سريع من شغل العقارات:",
+  "مطور عقاري: ابنِ توقعك لإيراد الإيجارات شهر بشهر ولكل عقار لوحده، من المساحات المؤجرة ونسب الإشغال وأسعار الإيجار التعاقدية — وكل ده قبل ما تفتح الدفتر.",
+  "طلع فرق في شهر معين فوق عتبتك، والتفسير اللي اتقالك: الفوترة اتأخرت. التفسير ده ما يتقبلش إلا بجدول فوترة لاحقة بيشرح الفرق كله بند بند.",
+  "والخلاصة اللي تفتكرها: التوقع القوي بيتبني قبل ما تشوف الرقم، من علاقة مفهومة، وبدقة على قد الخطر — والتفسير اللي يتقالك مش دليل."
+ ],
+ "segs_en": [
+  "A strong analytical procedure starts with one question: how do I build an independent expectation of the number before I see the number itself? That is the lesson of International Standard on Auditing 520.",
+  "Analytical procedures have three uses: in risk assessment, as a substantive procedure that reduces detailed testing, and as an overall review near the end of the audit. Each use has its own objective and its own precision.",
+  "And the rule that separates strong work from weak: the expectation is built first, then compared with the recorded amount. Look at the number first, and your expectation gets stolen from it and stops being independent.",
+  "Step one: build the expectation yourself, from outside the recorded figure.",
+  "Build it from a relationship that is plausible and predictable: rental income moves with leased area, occupancy and rate; an expense moves with its natural driver. A relationship you cannot explain cannot carry an expectation.",
+  "Build it from data as reliable as you can get: stable operational data or external sources are far stronger than a number drawn from the very ledger you are testing.",
+  "And work at the highest level of disaggregation that is practical: monthly instead of annual, per product or per location instead of in total. Detail is what makes a deviation visible; totals hide it.",
+  "After building the expectation, set your precision — the difference you will accept without investigation — and it is not set by mood.",
+  "Precision tightens with risk: a high-risk account needs a more precise expectation and a narrower threshold, because you are leaning on this procedure more heavily for your conclusion.",
+  "The threshold for an acceptable difference links to performance materiality for the account: a difference below the threshold passes; anything above it opens a mandatory investigation, not an optional one.",
+  "And the reliability of the data you built on sets the strength of the whole procedure: an expectation built on weak data cannot stand as a substantive procedure on its own, however precise it looks.",
+  "Be honest with yourself: a loose expectation with a wide margin is not a substantive procedure — it is a formality that passes almost any number and gives you false comfort.",
+  "Naturally, the expectation will not match the recorded amount to the pound. The question is: what do you do when the difference exceeds the threshold?",
+  "Enquire of management for their explanation — enquiry is a necessary step — but never accept the explanation as evidence by itself, however convincing it sounds.",
+  "Corroborate the explanation with independent evidence: documents, operational data, subsequent events. An explanation that cannot be corroborated remains an open difference.",
+  "And if the difference is not resolved with evidence, extend your work or move to detailed procedures on the item itself. The analytical procedure has failed here, and insisting on it is a mistake.",
+  "Let us see a quick example from real estate work:",
+  "A property developer: build your expectation of rental income month by month and property by property, from leased areas, occupancy levels and contractual rental rates — all before you open the ledger.",
+  "A difference appears in one month above your threshold, and the explanation offered is: billing was delayed. That explanation is not acceptable unless a schedule of subsequent billings explains the whole of the difference, item by item.",
+  "The takeaway: a strong expectation is built before you see the number, from an understandable relationship, at a precision matching the risk — and an explanation you are given is not evidence."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "num": 67,
+ "slug": "ifrs-10-consolidation",
+ "file": "67-القوائم المالية الموحدة (IFRS 10).mp4",
+ "code_full": "IFRS 10",
+ "chip": "IFRS 10",
+ "ar": {
+  "title": "القوائم المالية الموحدة — نموذج السيطرة الواحد",
+  "take_text": "السيطرة تلات عناصر مجتمعة: سلطة على الأنشطة المؤثرة، وتعرض لعوائد متغيرة، وقدرة على استخدام السلطة للتأثير في العوائد — ومن غير التلاتة مفيش تجميع مهما كانت النسبة",
+  "scenes": [
+   {
+    "head": "معيار عشرة وحد مفهوم السيطرة",
+    "bullets": [
+     [
+      "✓",
+      "نموذج سيطرة واحد لكل أنواع المنشآت"
+     ],
+     [
+      "✓",
+      "التجميع من تاريخ بدء السيطرة لانتهائها"
+     ]
+    ]
+   },
+   {
+    "head": "السلطة على الأنشطة ذات الصلة",
+    "bullets": [
+     [
+      "١",
+      "حقوق قائمة تدي قدرة حالية على توجيه الأنشطة المؤثرة"
+     ],
+     [
+      "٢",
+      "الأغلبية التصويتية طريق معتاد مش شرط"
+     ],
+     [
+      "٣",
+      "حقوق جوهرية بتنفذ فعليًا مقابل حقوق حماية بس"
+     ]
+    ]
+   },
+   {
+    "head": "العوائد والرابطة والوكالة",
+    "bullets": [
+     [
+      "١",
+      "عوائد متغيرة: توزيعات ورسوم وتآزر وخسائر محتملة"
+     ],
+     [
+      "٢",
+      "الرابطة: القدرة على استخدام السلطة للتأثير في العوائد"
+     ],
+     [
+      "٣",
+      "أصيل ولا وكيل: مدير الصندوق بيتقيم بسلطته ومكافأته"
+     ],
+     [
+      "٤",
+      "استثناء منشآت الاستثمار: قياس بالقيمة العادلة"
+     ]
+    ]
+   },
+   {
+    "head": "إجراءات التجميع",
+    "bullets": [
+     [
+      "١",
+      "سياسات موحدة وعمليات داخلية بتستبعد بالكامل"
+     ],
+     [
+      "٢",
+      "الحقوق غير المسيطرة في حقوق الملكية وبتتحمل خسائر"
+     ],
+     [
+      "٣",
+      "تغير الحصة من غير فقد سيطرة: عملية حقوق ملكية"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "خمسة وأربعين في المية وباقي الملكية مشتتة"
+     ],
+     [
+      "٢",
+      "سيطرة فعلية بتجمع — ومدير صندوق وكيل ما بيجمعش"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Consolidated Financial Statements — The Single Control Model",
+  "take_text": "Control is three elements together: power over the relevant activities, exposure to variable returns, and the ability to use the power to affect the returns — without all three there is no consolidation, whatever the percentage",
+  "scenes": [
+   {
+    "head": "Standard 10 Unified the Control Concept",
+    "bullets": [
+     [
+      "✓",
+      "One control model for all types of entities"
+     ],
+     [
+      "✓",
+      "Consolidation from the date control begins to when it ends"
+     ]
+    ]
+   },
+   {
+    "head": "Power over the Relevant Activities",
+    "bullets": [
+     [
+      "1",
+      "Existing rights giving a current ability to direct the relevant activities"
+     ],
+     [
+      "2",
+      "A voting majority is the usual route, not a condition"
+     ],
+     [
+      "3",
+      "Substantive rights actually exercisable, versus merely protective rights"
+     ]
+    ]
+   },
+   {
+    "head": "Returns, the Link, and Agency",
+    "bullets": [
+     [
+      "1",
+      "Variable returns: dividends, fees, synergies, possible losses"
+     ],
+     [
+      "2",
+      "The link: the ability to use power to affect returns"
+     ],
+     [
+      "3",
+      "Principal or agent: a fund manager is judged on power and remuneration"
+     ],
+     [
+      "4",
+      "The investment entity exception: measurement at fair value"
+     ]
+    ]
+   },
+   {
+    "head": "Consolidation Procedures",
+    "bullets": [
+     [
+      "1",
+      "Uniform policies; intragroup transactions fully eliminated"
+     ],
+     [
+      "2",
+      "Non-controlling interest sits in equity and bears losses"
+     ],
+     [
+      "3",
+      "An ownership change without losing control: an equity transaction"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Forty-five percent, with the rest of the ownership dispersed"
+     ],
+     [
+      "2",
+      "De facto control consolidates — a fund-manager agent does not"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التقارير المالية الدولي عشرة بيحكم القوائم المالية الموحدة: بيحدد إمتى منشأة بتتجمع جوه قوائم منشأة تانية كأنهم كيان واحد.",
+  "أهم ما عمله المعيار إنه وحد مفهوم السيطرة في نموذج واحد بينطبق على كل أنواع المنشآت — شركات عادية ومنشآت ذات غرض خاص وصناديق — بدل نماذج منفصلة كانت بتتلاعب بيها الهياكل.",
+  "والتجميع بيبدأ من التاريخ اللي السيطرة بتتحقق فيه وبيقف عند فقدها: قبل وبعد كده العلاقة بتتحاسب بمعايير تانية.",
+  "النموذج بيبدأ بعنصر السلطة.",
+  "السيطرة عنصرها الأول: سلطة على المنشأة المستثمر فيها — حقوق قائمة بتدي حاملها القدرة الحالية على توجيه الأنشطة ذات الصلة، يعني الأنشطة اللي بتأثر جوهريًا على عوائد المنشأة: قرارات التشغيل والتمويل وتعيين الإدارة.",
+  "الطريق المعتاد للسلطة هو أغلبية حقوق التصويت، لكنها مش الطريق الوحيد: ممكن السلطة تيجي من اتفاقات تعاقدية أو حقوق تصويت كامنة قابلة للممارسة فعليًا.",
+  "ولازم الحقوق تكون جوهرية — قابلة للممارسة فعليًا لما القرارات بتتاخد — مش مجرد حقوق حماية بتحمي مصلحة حاملها من غير ما تديله توجيه، زي حق الاعتراض على بيع كل الأصول.",
+  "بس السلطة لوحدها ما بتكفيش: فيه عنصرين تانيين.",
+  "العنصر التاني: التعرض لعوائد متغيرة من الارتباط بالمنشأة أو الحق فيها — توزيعات وأتعاب وفوايد وتآزر، وكمان التعرض لخسائر. العائد لازم يكون متغير مع أداء المنشأة، مش مبلغ ثابت مضمون.",
+  "والعنصر التالت — الرابطة: إن المستثمر يقدر يستخدم سلطته عشان يأثر في عوائده هو. التلات عناصر لازم يجتمعوا: من غير رابطة، صاحب السلطة ممكن يكون مجرد وكيل بينفذ لغيره.",
+  "وتقييم الأصيل والوكيل حاسم لمديري الأصول والصناديق: بيتوزن نطاق سلطة اتخاذ القرار، وحقوق الإقالة عند الآخرين، والمكافأة المتغيرة، وتعرض المدير من حصته الخاصة. الوكيل ما بيجمعش المنشأة اللي بيديرها.",
+  "واستثناء مهم: منشأة الاستثمار المؤهلة — اللي نشاطها الاستثمار لأجل العائد وتقيم أداءها بالقيمة العادلة — ما بتجمعش شركاتها التابعة التشغيلية، وبتقيسها بالقيمة العادلة في الربح أو الخسارة.",
+  "وبعد ما السيطرة تتثبت، إجراءات التجميع ميكانيكية ومنضبطة.",
+  "القوائم بتتجمع بند ببند بعد توحيد السياسات المحاسبية وتواريخ التقرير، والعمليات والأرصدة الداخلية بين المجموعة بتستبعد بالكامل — المجموعة بتتعرض كمنشأة اقتصادية واحدة.",
+  "والحقوق غير المسيطرة بتتعرض ضمن حقوق الملكية منفصلة عن حصة المالكين، وبيتوزع عليها نصيبها من الربح والخسارة حتى لو وصل رصيدها لسالب.",
+  "وتغير حصة الأم في تابعة من غير فقد السيطرة عملية حقوق ملكية: الفرق بيعدل حقوق الملكية من غير أي ربح أو خسارة. أما فقد السيطرة فبيستبعد أصول والتزامات التابعة وبيعترف بربح أو خسارة، وأي حصة متبقية بتتقاس بقيمتها العادلة.",
+  "خلينا نشوف مثال سريع على السيطرة من غير أغلبية:",
+  "مستثمر بيملك خمسة وأربعين في المية من شركة، وباقي الأسهم مشتتة على آلاف المساهمين الصغيرين اللي ما بيحضروش الجمعيات فعليًا، ومجلس الإدارة أغلبه مرشح من المستثمر ده.",
+  "النتيجة: سيطرة فعلية — سلطة عملية على الأنشطة المؤثرة مع تعرض لعوائد متغيرة ورابطة كاملة — فالتجميع واجب رغم غياب الأغلبية الشكلية. في المقابل، مدير صندوق بيملك اتنين في المية وبأتعاب سوقية وقابل للإقالة بسهولة وكيل ما بيجمعش الصندوق.",
+  "والخلاصة اللي تفتكرها: السيطرة تلات عناصر مجتمعة: سلطة على الأنشطة المؤثرة، وتعرض لعوائد متغيرة، وقدرة على استخدام السلطة للتأثير في العوائد — ومن غير التلاتة مفيش تجميع مهما كانت النسبة."
+ ],
+ "segs_en": [
+  "International Financial Reporting Standard 10 governs consolidated financial statements: it determines when one entity is combined into another's statements as if they were a single entity.",
+  "The standard's main achievement was unifying the control concept into one model applying to all types of entities — ordinary companies, special-purpose entities and funds — instead of separate models that structures could game.",
+  "Consolidation begins on the date control is obtained and stops when it is lost: before and after that, the relationship is accounted for under other standards.",
+  "The model starts with the element of power.",
+  "Control's first element: power over the investee — existing rights giving their holder the current ability to direct the relevant activities, the activities that significantly affect the investee's returns: operating and financing decisions and appointing management.",
+  "The usual route to power is a majority of voting rights, but it is not the only route: power can come from contractual arrangements or from potential voting rights that are actually exercisable.",
+  "The rights must be substantive — practically exercisable when decisions are made — not merely protective rights that protect their holder's interest without giving direction, such as a veto over selling all the assets.",
+  "But power alone is not enough: there are two more elements.",
+  "Element two: exposure, or rights, to variable returns from the involvement with the investee — dividends, fees, interest and synergies, and also exposure to losses. The return must vary with the investee's performance, not be a guaranteed fixed amount.",
+  "Element three — the link: the investor can use its power to affect its own returns. All three elements must meet: without the link, the power holder may be merely an agent acting for others.",
+  "The principal-versus-agent assessment is decisive for asset managers and funds: the scope of decision-making authority is weighed, others' removal rights, variable remuneration, and the manager's exposure from its own holding. An agent does not consolidate the entity it manages.",
+  "An important exception: a qualifying investment entity — whose business is investing for returns and which measures its performance at fair value — does not consolidate its operating subsidiaries, measuring them instead at fair value through profit or loss.",
+  "Once control is established, the consolidation procedures are mechanical and disciplined.",
+  "The statements are combined line by line after unifying accounting policies and reporting dates, and intragroup transactions and balances are eliminated in full — the group is presented as one economic entity.",
+  "Non-controlling interest is presented within equity, separately from the owners' share, and is allocated its share of profit and loss even if its balance turns negative.",
+  "A change in the parent's interest in a subsidiary without losing control is an equity transaction: the difference adjusts equity with no gain or loss. Losing control, by contrast, derecognises the subsidiary's assets and liabilities, recognises a gain or loss, and any retained interest is measured at fair value.",
+  "Let us see a quick example of control without a majority:",
+  "An investor owns forty-five percent of a company, the remaining shares dispersed among thousands of small shareholders who do not actually attend general meetings, and most of the board is nominated by this investor.",
+  "The result: de facto control — practical power over the relevant activities with exposure to variable returns and a full link — so consolidation is required despite the absence of a formal majority. By contrast, a fund manager holding two percent, on market fees and easily removable, is an agent and does not consolidate the fund.",
+  "The takeaway: control is three elements together: power over the relevant activities, exposure to variable returns, and the ability to use the power to affect the returns — without all three there is no consolidation, whatever the percentage."
+ ]
+}

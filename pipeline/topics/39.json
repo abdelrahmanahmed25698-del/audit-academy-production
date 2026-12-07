@@ -1,0 +1,225 @@
+{
+ "num": 39,
+ "slug": "isa-710-comparative-information",
+ "file": "39-المعلومات المقارنة (ISA 710).mp4",
+ "code_full": "ISA 710",
+ "chip": "ISA 710",
+ "ar": {
+  "title": "المعلومات المقارنة — أرقام مقارنة وقوائم مقارنة",
+  "take_text": "مسؤوليتك عن المقارن بتتوقف على شكله: أرقام مقارنة جزء من قوائم السنة ورأيك بيغطيها، وقوائم مقارنة رأيك عليها منفصل — وفي الحالتين، تحريف السنة اللي فاتت اللي لسه موجود شغلك انت",
+  "scenes": [
+   {
+    "head": "المقارن بييجي في صورتين",
+    "bullets": [
+     [
+      "✓",
+      "أرقام مقارنة: عمود جنب الحالي"
+     ],
+     [
+      "✓",
+      "قوائم مقارنة: قوائم كاملة لسنة فاتت"
+     ]
+    ]
+   },
+   {
+    "head": "مسؤوليتك مع الأرقام المقارنة",
+    "bullets": [
+     [
+      "١",
+      "قيّم إنها متفقة مع قوائم السنة اللي فاتت"
+     ],
+     [
+      "٢",
+      "وإن السياسات متسقة أو التغيير اتعرض صح"
+     ],
+     [
+      "٣",
+      "رأيك ما بيفرقش بين السنتين هنا"
+     ]
+    ]
+   },
+   {
+    "head": "لما سنة فاتت فيها مشكلة",
+    "bullets": [
+     [
+      "١",
+      "تحريف سابق لسه بيأثر على الحالي: عدّل رأيك"
+     ],
+     [
+      "٢",
+      "اتصحح واتعرض صح: ممكن لفت انتباه"
+     ],
+     [
+      "٣",
+      "قوائم سابقة ما اتراجعتش: صرّح في أمور أخرى"
+     ],
+     [
+      "٤",
+      "راجعها غيرك وعدّل رأيه: اقرأ وقيّم الأثر"
+     ]
+    ]
+   },
+   {
+    "head": "مع القوائم المقارنة",
+    "bullets": [
+     [
+      "١",
+      "رأي منفصل لكل فترة معروضة"
+     ],
+     [
+      "٢",
+      "قيّم كل فترة بأهميتها النسبية الخاصة"
+     ],
+     [
+      "٣",
+      "رأي معدل على فترة ما بيمنعش نضيف على التانية"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "خطأ مخزون السنة اللي فاتت لسه في المقارن"
+     ],
+     [
+      "٢",
+      "ما اتصححش: رأيك الحالي بيتعدل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Comparative Information — Corresponding Figures and Comparative Statements",
+  "take_text": "Your responsibility for the comparative depends on its form: corresponding figures are part of this year's statements and your opinion covers them, comparative statements carry a separate opinion per period — and in both, a prior-year misstatement still present is your business",
+  "scenes": [
+   {
+    "head": "Comparatives Come in Two Forms",
+    "bullets": [
+     [
+      "✓",
+      "Corresponding figures: a column beside the current"
+     ],
+     [
+      "✓",
+      "Comparative statements: full statements for a prior year"
+     ]
+    ]
+   },
+   {
+    "head": "Your Responsibility with Corresponding Figures",
+    "bullets": [
+     [
+      "1",
+      "Evaluate agreement with last year's statements"
+     ],
+     [
+      "2",
+      "And that policies are consistent, or changes presented properly"
+     ],
+     [
+      "3",
+      "Your opinion does not distinguish the two years here"
+     ]
+    ]
+   },
+   {
+    "head": "When the Prior Year Has a Problem",
+    "bullets": [
+     [
+      "1",
+      "A prior misstatement still affecting the current: modify"
+     ],
+     [
+      "2",
+      "Corrected and properly presented: an emphasis may fit"
+     ],
+     [
+      "3",
+      "Prior statements unaudited: state it in other matter"
+     ],
+     [
+      "4",
+      "Audited by a predecessor with a modified opinion: read and assess"
+     ]
+    ]
+   },
+   {
+    "head": "With Comparative Statements",
+    "bullets": [
+     [
+      "1",
+      "A separate opinion for each period presented"
+     ],
+     [
+      "2",
+      "Evaluate each period at its own materiality"
+     ],
+     [
+      "3",
+      "A modified opinion on one period need not taint the other"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Last year's inventory error still in the comparatives"
+     ],
+     [
+      "2",
+      "Uncorrected: your current opinion is modified"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي سبعمية وعشرة بيحكم مسؤوليتك عن المعلومات المقارنة: أرقام السنة اللي فاتت اللي بتتعرض جنب أرقام سنتك في نفس القوائم.",
+  "المعيار بيفرق بين صورتين للمقارن، والمسؤولية والرأي بيختلفوا بينهم اختلاف جوهري.",
+  "الصورة الأولى أرقام مقارنة: عمود واحد للسنة اللي فاتت جزء من قوائم السنة الحالية. والتانية قوائم مقارنة: قوائم مالية كاملة عن فترة سابقة بتتعرض للمقارنة.",
+  "نبدأ بالأرقام المقارنة، وهي الصورة الأشهر في شغلنا.",
+  "قيّم إن الأرقام المقارنة متفقة مع أرقام قوائم السنة اللي فاتت المعتمدة، وإن أي إعادة تبويب اتعملت بشكل سليم واتعرضت صح.",
+  "واتحقق إن السياسات المحاسبية في المقارن متسقة مع السنة الحالية، أو إن أي تغيير سياسة اتعامل معاه واتعرض بأثره الرجعي وفق المعيار المحاسبي.",
+  "ورأيك هنا رأي واحد على القوائم ككل: ما بيفرقش بين أرقام السنة الحالية والمقارنة، فأي مشكلة جوهرية في المقارن بتلمس رأيك كله.",
+  "طيب لو السنة اللي فاتت نفسها فيها مشكلة ظهرت لك دلوقتي؟",
+  "لو فيه تحريف في قوائم السنة اللي فاتت لسه بيأثر جوهريًا على أرقام السنة الحالية أو مقارنها، وما اتصححش: رأيك على قوائم السنة الحالية بيبقى معدل.",
+  "ولو التحريف القديم اتصحح واتعرض واتفسح عنه بشكل سليم، ممكن تضيف فقرة لفت انتباه بتشير للموضوع لو شايفه أساسي لفهم القارئ.",
+  "ولو قوائم السنة اللي فاتت ما اتراجعتش أصلًا، صرّح بده في فقرة أمور أخرى في تقريرك عشان القارئ يعرف حدود التأكيد على المقارن.",
+  "ولو راجعها مراجع سابق وكان رأيه معدل لسبب لسه قائم وبيأثر على سنتك، اقرأ الموضوع وقيّم أثره على رأيك الحالي — التعديل القديم مش بيعدي تلقائيًا ولا بيتنسى تلقائيًا.",
+  "الصورة التانية — القوائم المقارنة الكاملة — ليها منطق رأي مختلف.",
+  "هنا بتعبر عن رأي منفصل على كل فترة معروضة: رأي على السنة الحالية ورأي على السنة المقارنة، كل واحد في فقرته.",
+  "وكل فترة بتتقيم بأهميتها النسبية الخاصة بيها، وبأدلة مراجعتها هي — مش بأهمية السنة التانية.",
+  "وبالتالي رأي معدل على فترة منهم ما بيفرضش تعديل على التانية إلا لو السبب مشترك وبيأثر على الاتنين فعلًا.",
+  "خلينا نشوف مثال سريع على الحالة الأشهر:",
+  "اكتشفت في مراجعة السنة الحالية إن مخزون نهاية السنة اللي فاتت كان مضخم بخطأ تسعير، والرقم الخاطئ ظاهر في عمود المقارن وبيأثر على تكلفة مبيعات المقارنة وافتتاحي سنتك.",
+  "الإدارة رفضت تصحح المقارن: رأيك الحالي بيبقى معدل بسبب المقارن غير المصحح، لأن الأرقام المقارنة جزء من القوائم اللي بترأى عليها — مش ملف قديم اتقفل.",
+  "والخلاصة اللي تفتكرها: مسؤوليتك عن المقارن بتتوقف على شكله: أرقام مقارنة جزء من قوائم السنة ورأيك بيغطيها، وقوائم مقارنة رأيك عليها منفصل — وفي الحالتين، تحريف السنة اللي فاتت اللي لسه موجود شغلك انت."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 710 governs your responsibility for comparative information: last year's figures presented beside your year's figures in the same statements.",
+  "The standard distinguishes two forms of comparative, and the responsibility and the opinion differ between them fundamentally.",
+  "Form one is corresponding figures: a single prior-year column that is part of the current year's statements. Form two is comparative financial statements: complete statements for a prior period presented for comparison.",
+  "We start with corresponding figures — the more common form in our work.",
+  "Evaluate that the corresponding figures agree with the figures in last year's approved statements, and that any reclassification was made properly and presented correctly.",
+  "Verify that the accounting policies in the comparatives are consistent with the current year, or that any policy change was dealt with and presented with its retrospective effect under the accounting standard.",
+  "Your opinion here is a single opinion on the statements as a whole: it does not distinguish between the current year's figures and the comparatives, so any material problem in the comparatives touches your whole opinion.",
+  "What if the prior year itself has a problem that has now come to light?",
+  "If a misstatement in last year's statements still materially affects the current year's figures or its comparatives and remains uncorrected: your opinion on the current statements is modified.",
+  "If the old misstatement was corrected and properly presented and disclosed, you may add an emphasis of matter paragraph pointing to it, if you judge it fundamental to the reader's understanding.",
+  "If last year's statements were never audited at all, state that in an other matter paragraph in your report, so the reader knows the limits of assurance over the comparatives.",
+  "If a predecessor auditor audited them and his opinion was modified for a reason that still stands and affects your year, read the matter and evaluate its effect on your current opinion — an old modification neither carries over automatically nor is forgotten automatically.",
+  "The second form — complete comparative statements — has a different opinion logic.",
+  "Here you express a separate opinion on each period presented: an opinion on the current year and an opinion on the comparative year, each in its own wording.",
+  "Each period is evaluated at its own materiality, and on the evidence of its own audit — not at the other year's materiality.",
+  "Accordingly, a modified opinion on one period does not impose a modification on the other, unless the cause is common and genuinely affects both.",
+  "Let us see a quick example of the most common case:",
+  "During the current year's audit you discover that last year's closing inventory was overstated by a pricing error, and the wrong figure sits in the comparative column, affecting comparative cost of sales and your year's opening balance.",
+  "Management refuses to correct the comparative: your current opinion is modified because of the uncorrected comparative — because corresponding figures are part of the statements you are opining on, not a closed old file.",
+  "The takeaway: your responsibility for the comparative depends on its form: corresponding figures are part of this year's statements and your opinion covers them, comparative statements carry a separate opinion per period — and in both, a prior-year misstatement still present is your business."
+ ]
+}

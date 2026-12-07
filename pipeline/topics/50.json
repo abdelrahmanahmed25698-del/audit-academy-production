@@ -1,0 +1,225 @@
+{
+ "num": 50,
+ "slug": "ias-7-cash-flows",
+ "file": "50-قائمة التدفقات النقدية (IAS 7).mp4",
+ "code_full": "IAS 7",
+ "chip": "IAS 7",
+ "ar": {
+  "title": "قائمة التدفقات النقدية — تشغيل واستثمار وتمويل",
+  "take_text": "التدفقات بتتصنف بطبيعة النشاط مش باسم الحساب: تشغيل من قلب العمل، واستثمار في أصول طويلة، وتمويل من الملاك والدائنين — والطريقة غير المباشرة بترجع من الربح للنقد بخطوات مفهومة",
+  "scenes": [
+   {
+    "head": "القائمة بتجاوب على سؤال إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "النقد اتولد منين واتصرف فين في الفترة"
+     ],
+     [
+      "✓",
+      "ومقسمة على تلات أنشطة بس"
+     ]
+    ]
+   },
+   {
+    "head": "نشاط التشغيل — قلب العمل",
+    "bullets": [
+     [
+      "١",
+      "مقبوضات ومدفوعات النشاط الرئيسي"
+     ],
+     [
+      "٢",
+      "بيتقدم بالطريقة المباشرة أو غير المباشرة"
+     ],
+     [
+      "٣",
+      "هو المؤشر الأهم على توليد النقد ذاتيًا"
+     ]
+    ]
+   },
+   {
+    "head": "الاستثمار والتمويل",
+    "bullets": [
+     [
+      "١",
+      "استثمار: شراء وبيع أصول طويلة واستثمارات"
+     ],
+     [
+      "٢",
+      "تمويل: رأس مال وقروض وتوزيعات مدفوعة"
+     ],
+     [
+      "٣",
+      "فوائد وتوزيعات محصلة: تصنيف ثابت ومعلن"
+     ],
+     [
+      "٤",
+      "معاملات غير نقدية بره القائمة وبتتفصح"
+     ]
+    ]
+   },
+   {
+    "head": "الطريقة غير المباشرة خطوة بخطوة",
+    "bullets": [
+     [
+      "١",
+      "ابدأ من الربح قبل الضريبة"
+     ],
+     [
+      "٢",
+      "عدّل البنود غير النقدية والمستحقات"
+     ],
+     [
+      "٣",
+      "وحركة رأس المال العامل بتكمل الصورة"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "ربح عالي وتدفق تشغيلي سالب"
+     ],
+     [
+      "٢",
+      "الفرق في مخزون ومديونيات اتضخمت"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Statement of Cash Flows — Operating, Investing and Financing",
+  "take_text": "Cash flows are classified by the activity's nature, not the account's name: operating from the heart of the business, investing in long-term assets, financing from owners and lenders — and the indirect method walks from profit back to cash in understandable steps",
+  "scenes": [
+   {
+    "head": "What Question Does the Statement Answer?",
+    "bullets": [
+     [
+      "✓",
+      "Where cash was generated and where it was spent"
+     ],
+     [
+      "✓",
+      "Divided over just three activities"
+     ]
+    ]
+   },
+   {
+    "head": "Operating Activities — the Heart of the Business",
+    "bullets": [
+     [
+      "1",
+      "Receipts and payments of the principal activity"
+     ],
+     [
+      "2",
+      "Presented by the direct or the indirect method"
+     ],
+     [
+      "3",
+      "The key indicator of self-generating cash"
+     ]
+    ]
+   },
+   {
+    "head": "Investing and Financing",
+    "bullets": [
+     [
+      "1",
+      "Investing: buying and selling long-term assets and investments"
+     ],
+     [
+      "2",
+      "Financing: capital, borrowings and dividends paid"
+     ],
+     [
+      "3",
+      "Interest and dividends received: a consistent, stated classification"
+     ],
+     [
+      "4",
+      "Non-cash transactions stay outside, and are disclosed"
+     ]
+    ]
+   },
+   {
+    "head": "The Indirect Method, Step by Step",
+    "bullets": [
+     [
+      "1",
+      "Start from profit before tax"
+     ],
+     [
+      "2",
+      "Adjust for non-cash items and accruals"
+     ],
+     [
+      "3",
+      "Working capital movements complete the picture"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "High profit and negative operating cash flow"
+     ],
+     [
+      "2",
+      "The gap sits in ballooned inventory and receivables"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي سبعة بيحكم قائمة التدفقات النقدية: القائمة اللي بتشرح حركة النقد وما في حكمه خلال الفترة.",
+  "القائمة بتجاوب على سؤال ما بتجاوبش عليه لا قائمة الدخل ولا الميزانية: النقد اتولد منين بالظبط، واتصرف فين، وليه رصيده اتحرك كده.",
+  "وكل تدفق فيها بيتصنف في واحد من تلات أنشطة بس: تشغيل، أو استثمار، أو تمويل — والتصنيف بيتبع طبيعة النشاط مش اسم الحساب.",
+  "نبدأ بنشاط التشغيل لأنه قلب القائمة وأهم مؤشراتها.",
+  "تدفقات التشغيل هي مقبوضات ومدفوعات الأنشطة الرئيسية المدرة للإيراد: تحصيلات العملاء، ومدفوعات الموردين والموظفين، وضرائب الدخل عادة.",
+  "وبيتعرض صافي تدفق التشغيل بإحدى طريقتين: المباشرة ببنود المقبوضات والمدفوعات الإجمالية، أو غير المباشرة بتعديل الربح — والمعيار بيشجع المباشرة وبيسمح بغير المباشرة.",
+  "وأهمية الرقم ده إنه بيقيس قدرة المنشأة على توليد نقد من عملها نفسه يكفي لتشغيلها وديونها واستثماراتها من غير تمويل خارجي.",
+  "النشاطين التانيين حدودهم لازم تبقى نضيفة.",
+  "نشاط الاستثمار: الحصول على الأصول طويلة الأجل والتخلص منها — شراء وبيع عقارات ومعدات واستثمارات غير داخلة في النقد وما في حكمه — لأنه بيوري حجم الإنفاق على موارد المستقبل.",
+  "ونشاط التمويل: العمليات اللي بتغير حجم وتكوين رأس المال والاقتراض: إصدار أسهم، وقروض محصلة ومسددة، وتوزيعات أرباح مدفوعة، وأقساط التزامات الإيجار التمويلية.",
+  "وفيه بنود تصنيفها اختياري بس لازم يبقى ثابت ومعلن: الفوائد والتوزيعات المحصلة والمدفوعة بتتصنف باتساق فترة بعد فترة وفق سياسة المنشأة.",
+  "والمعاملات الاستثمارية والتمويلية غير النقدية — زي شراء أصل بالتزام إيجار أو تحويل دين لأسهم — بتخرج من القائمة وبتتفصح في الإيضاحات، لأن القائمة نقدية صرف.",
+  "ولأن الطريقة غير المباشرة هي الشائعة، خطواتها لازم تبقى محفوظة.",
+  "بتبدأ من الربح قبل الضريبة كما هو في قائمة الدخل.",
+  "وبعدين بتعدل أثر البنود غير النقدية — إهلاك ومخصصات وفروق تقييم — والبنود اللي أثرها النقدي استثماري أو تمويلي، وبتزيل أثر المستحقات والتأجيلات.",
+  "وفي الآخر بتعدل حركة رأس المال العامل: زيادة المخزون والمديونيات بتاكل النقد، وزيادة الدائنيات بتزوده — والحصيلة هي صافي نقد التشغيل الفعلي.",
+  "خلينا نشوف مثال سريع بيوريك ليه القائمة دي مهمة:",
+  "شركة أعلنت ربح كبير، بس صافي تدفق تشغيلها سالب بشكل حاد في نفس السنة.",
+  "التحليل بيوري السبب: الربح اتبنى على مبيعات آجلة ما اتحصلتش، والمخزون اتضخم استعدادًا لنمو ما حصلش. القائمة هنا كشفت إن الربح محاسبي مش نقدي — ودي معلومة ما بتظهرش في أي قائمة تانية.",
+  "والخلاصة اللي تفتكرها: التدفقات بتتصنف بطبيعة النشاط مش باسم الحساب: تشغيل من قلب العمل، واستثمار في أصول طويلة، وتمويل من الملاك والدائنين — والطريقة غير المباشرة بترجع من الربح للنقد بخطوات مفهومة."
+ ],
+ "segs_en": [
+  "International Accounting Standard 7 governs the statement of cash flows: the statement explaining the movement of cash and cash equivalents during the period.",
+  "It answers a question neither the income statement nor the balance sheet answers: exactly where cash was generated, where it was spent, and why its balance moved as it did.",
+  "Every flow in it is classified into just one of three activities: operating, investing or financing — and classification follows the activity's nature, not the account's name.",
+  "We start with operating activities, the statement's heart and its most important indicator.",
+  "Operating flows are the receipts and payments of the principal revenue-producing activities: collections from customers, payments to suppliers and employees, and usually income taxes.",
+  "Net operating cash flow is presented by one of two methods: the direct, with gross receipts and payments lines, or the indirect, by adjusting profit — the standard encourages the direct and permits the indirect.",
+  "That figure matters because it measures the entity's ability to generate cash from its own business sufficient for its operations, debts and investments without external financing.",
+  "The other two activities need clean boundaries.",
+  "Investing activities: acquiring and disposing of long-term assets — buying and selling property, equipment and investments not included in cash and equivalents — showing the scale of spending on future resources.",
+  "Financing activities: transactions changing the size and composition of capital and borrowings: share issues, loans received and repaid, dividends paid, and the principal element of lease payments.",
+  "Some items' classification is a policy choice but must be consistent and stated: interest and dividends received and paid are classified consistently from period to period under the entity's policy.",
+  "Non-cash investing and financing transactions — like acquiring an asset under a lease liability or converting debt to shares — stay outside the statement and are disclosed in the notes, because the statement is purely cash.",
+  "Because the indirect method is the common one, its steps must be second nature.",
+  "You start from profit before tax, as it stands in the income statement.",
+  "Then you adjust for the effect of non-cash items — depreciation, provisions and valuation differences — for items whose cash effect is investing or financing, and you remove the effect of accruals and deferrals.",
+  "Finally you adjust working capital movements: increases in inventory and receivables consume cash, increases in payables add to it — and the result is the actual net operating cash.",
+  "Let us see a quick example showing why this statement matters:",
+  "A company reported a large profit, yet its net operating cash flow was sharply negative in the same year.",
+  "Analysis shows the cause: the profit was built on credit sales never collected, and inventory ballooned in preparation for growth that never came. The statement revealed that the profit was accounting, not cash — information no other statement shows.",
+  "The takeaway: cash flows are classified by the activity's nature, not the account's name: operating from the heart of the business, investing in long-term assets, financing from owners and lenders — and the indirect method walks from profit back to cash in understandable steps."
+ ]
+}

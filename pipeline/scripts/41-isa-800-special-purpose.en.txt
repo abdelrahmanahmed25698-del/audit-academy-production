@@ -1,0 +1,20 @@
+1. International Standard on Auditing 800, in its revised form, governs audits of financial statements prepared under a special purpose framework — accounting rules designed for a specific need, not for general presentation.
+2. Examples of special frameworks: a contractual basis imposed by a financing agreement, a tax basis for a return, the cash basis, or a regulator's basis for a particular sector.
+3. These statements are neither deficient nor wrong: they are made for known users who know their rules — and all your work is shaped around that fact.
+4. Before accepting the engagement, there are evaluations specific to the framework itself.
+5. Determine precisely the purpose for which the statements are prepared and their intended users: a specific bank? A grantor? A contract partner? Clarity here underlies every later decision.
+6. Evaluate the framework's acceptability in the circumstances: are its rules suitable for the purpose and the users? A framework misleading by nature — even if correctly applied — is not an acceptable basis for your report.
+7. Agree from the start that the statements will include a clear description of the framework and its purpose — because a reader who does not know the basis will read the figures by general-framework standards and be misled.
+8. During the audit, the general rules keep working but are adapted.
+9. All relevant auditing standards apply, adapted in nature to the framework's specifics: your understanding, planning and materiality are all built on the special framework's rules, not the general ones.
+10. Focus your effort on the items where the special framework differs from the general one: recognition, measurement and disclosures whose form differs — that is where misunderstanding and misstatement risk concentrate.
+11. Evaluate the adequacy of disclosure about the framework itself and the effect of applying it: can an intended user understand on what basis the figures were prepared, and what that basis's limits are?
+12. Watch for terminology or headings confusable with general-framework statements — like 'statement of comprehensive income' for a basis that knows no comprehensive income — because verbal similarity creates wrong expectations.
+13. Your report in special purpose engagements carries additional elements, obligatory in spirit.
+14. Your report describes the financial reporting framework used and refers to the note explaining it in the statements, so the reader ties your opinion to the right basis.
+15. It includes an emphasis of matter paragraph alerting that the statements are prepared under a special purpose framework and may therefore not be suitable for another purpose.
+16. In many cases it is appropriate to restrict your report's distribution and use to the intended users only — a decision taken and agreed early, not patched in at the end.
+17. Let us see a quick example:
+18. A company prepared statements on a contractual basis imposed by a bank financing agreement: the basis excludes certain items and recognises others by the contract's rules, not by general standards.
+19. Your work: confirm the disclosure explains the contractual basis, its purpose and its limits clearly; audit against that basis itself; add the emphasis of matter and restrict distribution to the intended bank — so your report serves the purpose without misleading any passing reader.
+20. The takeaway: in special purpose work, your first question is not the numbers: who is this framework acceptable for? Design your audit around its nature, describe the framework precisely in your report, and think about restricting distribution early.

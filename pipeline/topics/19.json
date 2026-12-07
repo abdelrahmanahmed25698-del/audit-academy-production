@@ -1,0 +1,225 @@
+{
+ "num": 19,
+ "slug": "written-representations-isa580",
+ "file": "19-الإقرارات المكتوبة- دورها وحدودها.mp4",
+ "code_full": "ISA 580",
+ "chip": "ISA 580",
+ "ar": {
+  "title": "الإقرارات المكتوبة — دورها وحدودها",
+  "take_text": "الإقرار بيكمّل الدليل وما بيبادلوش أبدًا — اطلبه قريب من تاريخ التقرير، وأي تحفظ أو رفض بيغيّر تقييمك للمصداقية والرأي",
+  "scenes": [
+   {
+    "head": "الإقرار بيعمل إيه بالظبط؟",
+    "bullets": [
+     [
+      "✓",
+      "بيأكد مسؤولية الإدارة عن القوائم"
+     ],
+     [
+      "✓",
+      "وبيغطي نوايا واكتمال معلومات صعب إثباتها"
+     ]
+    ]
+   },
+   {
+    "head": "إيه اللي بتطلبه كتابة؟",
+    "bullets": [
+     [
+      "١",
+      "مسؤولية الإعداد والعرض العادل"
+     ],
+     [
+      "٢",
+      "اكتمال المعلومات والسجلات المتاحة لك"
+     ],
+     [
+      "٣",
+      "كل العمليات الجوهرية مسجلة ومفصح عنها"
+     ]
+    ]
+   },
+   {
+    "head": "التوقيت والصياغة",
+    "bullets": [
+     [
+      "١",
+      "بتاريخ قريب من تاريخ التقرير"
+     ],
+     [
+      "٢",
+      "بيغطي كل فترات القوائم"
+     ],
+     [
+      "٣",
+      "من المسؤولين المناسبين وبصلاحياتهم"
+     ],
+     [
+      "٤",
+      "أي تحفظ مكتوب لازم يتفهم ويتقيم"
+     ]
+    ]
+   },
+   {
+    "head": "لما الإقرار يبقى مشكلة",
+    "bullets": [
+     [
+      "١",
+      "تناقض مع أدلة تانية: حقق الأول"
+     ],
+     [
+      "٢",
+      "شك في مصداقية الإدارة: أعد تقييم الكل"
+     ],
+     [
+      "٣",
+      "رفض تقديمه: قيد نطاق، ورأي ممتنع محتمل"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "إقرار عام ما بيغطيش دعوى معروفة"
+     ],
+     [
+      "٢",
+      "اطلب إفصاح محدد بالدعوى وقيّم أثرها"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Written Representations — Their Role and Limits",
+  "take_text": "A representation completes the evidence and never replaces it — request it near the report date, and any reservation or refusal changes your view of reliability and the opinion",
+  "scenes": [
+   {
+    "head": "What Exactly Does a Representation Do?",
+    "bullets": [
+     [
+      "✓",
+      "Confirms management's responsibility for the statements"
+     ],
+     [
+      "✓",
+      "Covers intentions and completeness that are hard to prove"
+     ]
+    ]
+   },
+   {
+    "head": "What Do You Request in Writing?",
+    "bullets": [
+     [
+      "1",
+      "Responsibility for preparation and fair presentation"
+     ],
+     [
+      "2",
+      "Completeness of information and records made available"
+     ],
+     [
+      "3",
+      "All material transactions recorded and disclosed"
+     ]
+    ]
+   },
+   {
+    "head": "Timing and Wording",
+    "bullets": [
+     [
+      "1",
+      "Dated as near as practicable to the report date"
+     ],
+     [
+      "2",
+      "Covering all periods in the statements"
+     ],
+     [
+      "3",
+      "From the appropriate officers, within their authority"
+     ],
+     [
+      "4",
+      "Any written reservation must be understood and evaluated"
+     ]
+    ]
+   },
+   {
+    "head": "When the Representation Becomes a Problem",
+    "bullets": [
+     [
+      "1",
+      "Inconsistent with other evidence: investigate first"
+     ],
+     [
+      "2",
+      "Doubt over management's reliability: re-evaluate everything"
+     ],
+     [
+      "3",
+      "Refusal to provide it: scope limitation, possible disclaimer"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A general representation not covering a known claim"
+     ],
+     [
+      "2",
+      "Request a specific disclosure on the claim; evaluate it"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وتمانين بيحكم ورقة صغيرة في حجمها وكبيرة في أثرها: خطاب الإقرارات المكتوبة من الإدارة.",
+  "الإقرار بيأكد كتابة إن الإدارة مسؤولة عن إعداد القوائم وعرضها العادل، وإن المعلومات اللي وصلتك كاملة على حد علمهم.",
+  "وبيغطي حاجات صعب تثبتها بإجراءات عادية: نوايا الإدارة، واكتمال الإفصاح عن الدعاوى والارتباطات. بس خليك فاكر حدوده من دلوقتي: هو دليل بيكمّل، مش بديل عن شغلك أبدًا.",
+  "الإقرارات الأساسية اللي بتطلبها كتابة تلاتة.",
+  "الأول: إقرار بمسؤولية الإدارة عن إعداد القوائم المالية وعرضها العادل وفق إطار التقرير المالي المطبق.",
+  "والتاني: إن كل المعلومات والسجلات والوثائق ذات الصلة اتاحت لك من غير إخفاء — ده إقرار الاكتمال اللي بيقفل باب «ما قلتولناش».",
+  "والتالت: إن كل العمليات الجوهرية اتسجلت وانعكست في القوائم، وإن آثار أي تحريفات غير مصححة — لو فيه — غير جوهرية من وجهة نظرهم وبتتذكر صراحة.",
+  "بعد المحتوى، فيه قواعد توقيت وصياغة ما ينفعش تتساهل فيها.",
+  "الخطاب بيتدون بتاريخ قريب قدر الإمكان من تاريخ تقريرك، مش قبله بأسابيع، لأنه بيغطي مسؤولية الإدارة لحد لحظة التوقيع.",
+  "وبيغطي كل الفترات المعروضة في القوائم: لو فيه سنة مقارنة، إقرارك لازم يشملها بنفس القوة.",
+  "وبيتوقع من المسؤولين المناسبين — الإدارة التنفيذية والمكلفين بالحوكمة حسب طبيعة كل إقرار — وبما يتناسب مع صلاحياتهم الفعلية.",
+  "وأي تحفظ أو تقييد مكتوب داخل الخطاب لازم يتفهم سببه ويتقيّم أثره: الإقرار المتحفظ مش توقيع وخلاص، ده معلومة.",
+  "وامتى بيتحول الإقرار من ورقة روتينية لمشكلة حقيقية؟",
+  "لو الإقرار تناقض مع أدلة تانية عندك: ما تختارش تصدق واحد منهم فورًا — حقق في التناقض الأول، لأنه ممكن يكشف خطأ في شغلك أو مشكلة عندهم.",
+  "ولو ظهر شك جوهري في مصداقية الإدارة ونزاهتها: أعد تقييم كل اعتمادك السابق على إقراراتهم وكلامهم، لأن أساس أدلة كتير اهتز.",
+  "ولو الإدارة رفضت تقدم إقرار مطلوب: ده قيد على نطاق شغلك، وبتناقشه مع المكلفين بالحوكمة، وأثره ممكن يوصل لامتناع عن إبداء الرأي خصوصًا في إقرار المسؤولية الأساسي.",
+  "خلينا نشوف مثال سريع:",
+  "إدارة وقعت خطاب إقرار عام، بس انت عارف من مراسلات المحامي إن فيه دعوى قائمة غير مفصح عنها تحديدًا في الخطاب ولا في الإيضاحات.",
+  "الرد الصح: الإقرار العام ما بيغطيش الدعوى دي. اطلب إفصاح محدد بيها في الإيضاحات أو تعديل الخطاب، وقيّم أثر غيابه على القوائم — وبعدها قرر أثر الموضوع على تقريرك.",
+  "والخلاصة اللي تفتكرها: الإقرار بيكمّل الدليل وما بيبادلوش أبدًا — اطلبه قريب من تاريخ التقرير، وأي تحفظ أو رفض بيغيّر تقييمك للمصداقية والرأي."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 580 governs a document small in size and large in effect: the letter of written representations from management.",
+  "The representation confirms in writing that management is responsible for preparing the statements and presenting them fairly, and that the information provided to you is complete to the best of their knowledge.",
+  "It covers matters hard to prove by ordinary procedures: management's intentions, and the completeness of disclosure about claims and commitments. But remember its limit from now: it is evidence that completes your work — never a substitute for it.",
+  "The core representations you request in writing are three.",
+  "First: management's responsibility for the preparation and fair presentation of the financial statements in accordance with the applicable financial reporting framework.",
+  "Second: that all relevant information, records and documentation have been made available to you without concealment — the completeness representation that closes the door on 'you never told us'.",
+  "Third: that all material transactions have been recorded and reflected in the statements, and that the effects of any uncorrected misstatements — if any — are immaterial in their view, stated explicitly.",
+  "After content, there are timing and wording rules you cannot relax.",
+  "The letter is dated as near as practicable to the date of your report — not weeks before — because it covers management's responsibility right up to the moment of signing.",
+  "It covers all periods presented in the statements: if there is a comparative year, your representation must cover it with the same force.",
+  "It is signed by the appropriate officers — executive management and those charged with governance, according to each representation's nature — and within their actual authority.",
+  "Any reservation or qualification written into the letter must be understood and its effect evaluated: a qualified representation is not just a signature — it is information.",
+  "And when does a representation turn from a routine paper into a real problem?",
+  "If it is inconsistent with other evidence you hold: do not immediately choose which to believe — investigate the inconsistency first, because it may reveal an error in your work or a problem in theirs.",
+  "If significant doubt arises over management's reliability and integrity: re-evaluate all your previous reliance on their representations and statements, because the foundation of much evidence has shaken.",
+  "If management refuses to provide a required representation: that is a limitation on the scope of your work, discussed with those charged with governance, and its effect can reach a disclaimer of opinion — especially for the fundamental responsibility representation.",
+  "Let us see a quick example:",
+  "Management signed a general representation letter, but you know from the lawyer's correspondence that a claim exists which is not specifically disclosed in the letter or in the notes.",
+  "The right response: the general representation does not cover that claim. Request specific disclosure of it in the notes or an amendment to the letter, evaluate the effect of its absence on the statements — then decide the matter's effect on your report.",
+  "The takeaway: a representation completes the evidence and never replaces it — request it near the report date, and any reservation or refusal changes your view of reliability and the opinion."
+ ]
+}

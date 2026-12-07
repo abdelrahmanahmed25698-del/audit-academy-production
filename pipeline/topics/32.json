@@ -1,0 +1,225 @@
+{
+ "num": 32,
+ "slug": "isa-560-subsequent-events",
+ "file": "32-معيار المراجعة الدولي 560- الأحداث اللاحقة.mp4",
+ "code_full": "ISA 560",
+ "chip": "ISA 560",
+ "ar": {
+  "title": "الأحداث اللاحقة — مسؤوليتك لحد تاريخ التقرير وبعده",
+  "take_text": "مسؤوليتك الفعالة بتمتد لحد تاريخ تقريرك: إجراءات نشطة في الفترة دي، وبعد التوقيع واجبك بيتحول للرد على الحقائق اللي توصلك — وتصرفك بيفرق بين تعديل وإفصاح",
+  "scenes": [
+   {
+    "head": "الفترة بين الإقفال وتقريرك مش فراغ",
+    "bullets": [
+     [
+      "✓",
+      "أحداثها ممكن تعدّل القوائم أو تتفصح"
+     ],
+     [
+      "✓",
+      "ومسؤوليتك عنها فعالة ونشطة"
+     ]
+    ]
+   },
+   {
+    "head": "إجراءات الفترة لحد التقرير",
+    "bullets": [
+     [
+      "١",
+      "افهم إجراءات الإدارة لرصد الأحداث"
+     ],
+     [
+      "٢",
+      "اقرأ المحاضر وآخر قوائم إدارية"
+     ],
+     [
+      "٣",
+      "اسأل الإدارة والمستشار القانوني"
+     ]
+    ]
+   },
+   {
+    "head": "صنّف واستجب",
+    "bullets": [
+     [
+      "١",
+      "حدث بيأكد ظرف قائم: القوائم تتعدل"
+     ],
+     [
+      "٢",
+      "حدث جديد جوهري: الإفصاح هو الاستجابة"
+     ],
+     [
+      "٣",
+      "قيّم أثر أي حدث على الاستمرارية"
+     ],
+     [
+      "٤",
+      "وثّق في إقرارات بتاريخ التقرير"
+     ]
+    ]
+   },
+   {
+    "head": "حقائق اكتشفتها بعد التقرير",
+    "bullets": [
+     [
+      "١",
+      "ناقش الإدارة وقيّم: لو عرفتها قبل، رأيك كان هيختلف؟"
+     ],
+     [
+      "٢",
+      "قوائم اتعدلت: إجراءات على التعديل وتقرير جديد"
+     ],
+     [
+      "٣",
+      "إدارة رافضة التعديل: خطوات لمنع الاعتماد على تقريرك"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "تسوية دعوى بعد الإقفال وقبل تقريرك"
+     ],
+     [
+      "٢",
+      "بتأكد الالتزام القائم: عدّل المخصص"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Subsequent Events — Your Responsibility Up to and Beyond the Report Date",
+  "take_text": "Your active responsibility extends to your report date: active procedures in that window, and after signing your duty becomes responding to facts that reach you — and your response differs between adjustment and disclosure",
+  "scenes": [
+   {
+    "head": "The Period Between Closing and Your Report Is Not a Void",
+    "bullets": [
+     [
+      "✓",
+      "Its events may adjust the statements or be disclosed"
+     ],
+     [
+      "✓",
+      "And your responsibility for them is active"
+     ]
+    ]
+   },
+   {
+    "head": "Procedures for the Period Up to the Report",
+    "bullets": [
+     [
+      "1",
+      "Understand management's procedures for identifying events"
+     ],
+     [
+      "2",
+      "Read the minutes and the latest management accounts"
+     ],
+     [
+      "3",
+      "Enquire of management and legal counsel"
+     ]
+    ]
+   },
+   {
+    "head": "Classify and Respond",
+    "bullets": [
+     [
+      "1",
+      "An event confirming an existing condition: adjust"
+     ],
+     [
+      "2",
+      "A material new event: disclosure is the response"
+     ],
+     [
+      "3",
+      "Evaluate any event's effect on going concern"
+     ],
+     [
+      "4",
+      "Document in representations dated at the report"
+     ]
+    ]
+   },
+   {
+    "head": "Facts You Discover After the Report",
+    "bullets": [
+     [
+      "1",
+      "Discuss with management: had you known, would the opinion differ?"
+     ],
+     [
+      "2",
+      "Statements amended: procedures on the amendment, new report"
+     ],
+     [
+      "3",
+      "Management refusing amendment: steps to prevent reliance"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A lawsuit settled after closing, before your report"
+     ],
+     [
+      "2",
+      "It confirms the existing obligation: adjust the provision"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وستين بيحكم الفترة الحساسة بين تاريخ القوائم وتاريخ تقريرك، وبيحدد مسؤوليتك فيها بدقة.",
+  "الفترة دي مش فراغ زمني: أحداثها ممكن تغير أرقام القوائم أو تستحق إفصاح، وبعضها ممكن يهز افتراض الاستمرارية نفسه.",
+  "ومسؤوليتك عنها مسؤولية فعالة: مطلوب منك إجراءات نشطة مصممة عشان تلقط الأحداث دي، مش مجرد انتظار إن حد يبلغك.",
+  "إجراءات الفترة دي بتبدأ بفهم نظام العميل نفسه.",
+  "افهم إجراءات الإدارة المعمول بيها لتحديد الأحداث اللاحقة ورصدها: مين بيتابع الدعاوى والالتزامات والقرارات بعد الإقفال، وإزاي بتوصل لك.",
+  "واقرأ محاضر اجتماعات المساهمين ومجلس الإدارة ولجانه بعد تاريخ القوائم، وآخر قوائم إدارية وتقارير تشغيل متاحة.",
+  "واستفسر من الإدارة والمستشار القانوني عن أي دعاوى جديدة أو التزامات أو أصول اتباعت أو اتدمرت أو قرارات غير عادية بعد التاريخ.",
+  "لما تلقط حدث، شغلك بيتلخص في تصنيف واستجابة.",
+  "لو الحدث بيقدم دليل على ظرف كان قائم في تاريخ القوائم — زي تسوية دعوى كانت منظورة — القوائم بتتعدل بالمبلغ الجديد.",
+  "ولو الحدث بيشير لظرف نشأ بعد التاريخ — زي حريق أو استحواذ جديد — الاستجابة هي الإفصاح في الإيضاحات لو الأثر جوهري، من غير تعديل أرقام الفترة.",
+  "وقيّم أثر أي حدث جوهري على تقييم الاستمرارية: خسارة عميل رئيسي بعد التاريخ ممكن تحول تقييمك كله، حتى لو تصنيفها إفصاح مش تعديل.",
+  "واختم بإقرارات مكتوبة من الإدارة بتاريخ تقريرك إن كل الأحداث اللي تستحق تعديل أو إفصاح اتعامل معاها واتعرضت صح.",
+  "وماذا لو وصلتك حقيقة مهمة بعد ما وقعت التقرير واتسلم؟ المعيار بيحكم دي كمان.",
+  "ناقش الموضوع مع الإدارة فورًا وحدد: لو الحقيقة دي كانت معروفة قبل التوقيع، هل القوائم أو رأيك كانوا هيختلفوا؟ لو الإجابة لأ، وثّق وخلاص.",
+  "ولو الإجابة أيوه والإدارة عدّلت القوائم: نفذ إجراءات على التعديل، وابعت تقرير جديد، ووسّع إجراءات الأحداث اللاحقة لتاريخ التقرير الجديد.",
+  "ولو الإدارة رفضت تعديل قوائم انت شايف إنها بقت مضللة: بلّغ المكلفين بالحوكمة، واستشر قانونيًا، واتخذ الخطوات المناسبة لمنع الاعتماد المستقبلي على تقريرك حسب القانون المحلي.",
+  "خلينا نشوف مثال سريع من قلب الفترة:",
+  "بعد إقفال السنة وقبل ما توقع تقريرك بأيام، دعوى قضائية كانت قائمة في تاريخ القوائم اتسوت بمبلغ أكبر من المخصص المكون.",
+  "التسوية دي دليل على حجم التزام كان قائم في تاريخ القوائم: حدث معدّل — المخصص بيتعدل لمبلغ التسوية، وتقريرك ما بيطلعش غير بعد التعديل والإفصاح السليم.",
+  "والخلاصة اللي تفتكرها: مسؤوليتك الفعالة بتمتد لحد تاريخ تقريرك: إجراءات نشطة في الفترة دي، وبعد التوقيع واجبك بيتحول للرد على الحقائق اللي توصلك — وتصرفك بيفرق بين تعديل وإفصاح."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 560 governs the sensitive period between the date of the statements and the date of your report, and defines your responsibility in it precisely.",
+  "That period is not a time void: its events can change the statements' figures or deserve disclosure, and some can shake the going-concern assumption itself.",
+  "Your responsibility for it is an active one: you are required to perform procedures designed to catch those events — not merely to wait for someone to inform you.",
+  "The period's procedures begin with understanding the client's own system.",
+  "Understand management's procedures in place to identify and capture subsequent events: who follows claims, commitments and decisions after closing, and how they reach you.",
+  "Read the minutes of shareholders', board and committee meetings after the statements' date, and the latest available management accounts and operating reports.",
+  "Enquire of management and legal counsel about any new claims, commitments, assets sold or destroyed, or unusual decisions after the date.",
+  "When you catch an event, your work reduces to classification and response.",
+  "If the event provides evidence of a condition that existed at the statements' date — like settling a lawsuit that was pending — the statements are adjusted by the new amount.",
+  "If the event indicates a condition that arose after the date — like a fire or a new acquisition — the response is disclosure in the notes if the effect is material, without adjusting the period's figures.",
+  "Evaluate any material event's effect on the going-concern assessment: losing a major customer after the date can transform your whole assessment, even if its classification is disclosure, not adjustment.",
+  "Conclude with written representations from management, dated at your report date, that all events requiring adjustment or disclosure have been dealt with and presented properly.",
+  "And what if an important fact reaches you after you have signed and delivered the report? The standard governs that too.",
+  "Discuss the matter with management immediately and determine: had this fact been known before signing, would the statements or your opinion have differed? If the answer is no, document and stop.",
+  "If the answer is yes and management amends the statements: perform procedures on the amendment, issue a new report, and extend the subsequent-events procedures to the new report date.",
+  "If management refuses to amend statements you now consider misleading: inform those charged with governance, take legal advice, and take the appropriate steps to prevent future reliance on your report under local law.",
+  "Let us see a quick example from the heart of the period:",
+  "After the year end and days before you sign your report, a lawsuit that was pending at the statements' date is settled for an amount larger than the recorded provision.",
+  "That settlement is evidence of the size of an obligation that existed at the statements' date: an adjusting event — the provision is adjusted to the settlement amount, and your report is not issued until the adjustment and proper disclosure are made.",
+  "The takeaway: your active responsibility extends to your report date: active procedures in that window, and after signing your duty becomes responding to facts that reach you — and your response differs between adjustment and disclosure."
+ ]
+}

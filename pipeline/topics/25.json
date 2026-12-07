@@ -1,0 +1,225 @@
+{
+ "num": 25,
+ "slug": "isa-230-documentation",
+ "file": "25-معيار المراجعة الدولي 230- توثيق المراجعة.mp4",
+ "code_full": "ISA 230",
+ "chip": "ISA 230",
+ "ar": {
+  "title": "توثيق المراجعة — ملف يدافع عن شغلك",
+  "take_text": "اكتب ملفك كأن مراجع خبر ما يعرفكش هيقراه ويراجعك: توقيت قريب، وحكم موثق بأسبابه، وتجميع نهائي من غير تعديل في الجوهر",
+  "scenes": [
+   {
+    "head": "التوثيق بيخدم إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "دليل على الشغل اللي اتعمل والنتائج"
+     ],
+     [
+      "✓",
+      "وأساس لمراجعة الجودة والتخطيط الجاي"
+     ]
+    ]
+   },
+   {
+    "head": "قاعدة المراجع الخبر",
+    "bullets": [
+     [
+      "١",
+      "مراجع خبر ما شاركش يفهم من الملف"
+     ],
+     [
+      "٢",
+      "طبيعة الشغل وتوقيته ومداه ونتائجه"
+     ],
+     [
+      "٣",
+      "الأدلة اللي اتجمعت والاستنتاجات"
+     ]
+    ]
+   },
+   {
+    "head": "التوقيت والشكل",
+    "bullets": [
+     [
+      "١",
+      "وثّق في وقته، مش من الذاكرة آخر الشغل"
+     ],
+     [
+      "٢",
+      "سجّل الخصائص المميزة للبنود المفحوصة"
+     ],
+     [
+      "٣",
+      "وثّق المناقشات الجوهرية مع الإدارة"
+     ],
+     [
+      "٤",
+      "أي انحراف عن متطلب: اشرح سببه والبديل"
+     ]
+    ]
+   },
+   {
+    "head": "التجميع النهائي والحفظ",
+    "bullets": [
+     [
+      "١",
+      "جمّع الملف النهائي في المهلة المحددة"
+     ],
+     [
+      "٢",
+      "بعد التجميع مفيش حذف ولا تعديل جوهري"
+     ],
+     [
+      "٣",
+      "احتفظ بالملف فترة الحفظ المطلوبة"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مذكرة حكم على تقدير من غير أسباب"
+     ],
+     [
+      "٢",
+      "أضف البدائل المرفوضة وليه اترفضت"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Audit Documentation — A File That Defends Your Work",
+  "take_text": "Write your file as if an experienced auditor who does not know you will read and review it: timely timing, judgement documented with its reasons, and a final assembly with no change of substance",
+  "scenes": [
+   {
+    "head": "What Does Documentation Serve?",
+    "bullets": [
+     [
+      "✓",
+      "Evidence of the work performed and the results"
+     ],
+     [
+      "✓",
+      "And a basis for quality review and future planning"
+     ]
+    ]
+   },
+   {
+    "head": "The Experienced-Auditor Rule",
+    "bullets": [
+     [
+      "1",
+      "An experienced auditor, uninvolved, understands from the file"
+     ],
+     [
+      "2",
+      "The work's nature, timing, extent and results"
+     ],
+     [
+      "3",
+      "The evidence obtained and the conclusions reached"
+     ]
+    ]
+   },
+   {
+    "head": "Timing and Form",
+    "bullets": [
+     [
+      "1",
+      "Document at the time, not from memory at the end"
+     ],
+     [
+      "2",
+      "Record the identifying characteristics of items tested"
+     ],
+     [
+      "3",
+      "Document significant discussions with management"
+     ],
+     [
+      "4",
+      "Any departure from a requirement: explain it and the alternative"
+     ]
+    ]
+   },
+   {
+    "head": "Final Assembly and Retention",
+    "bullets": [
+     [
+      "1",
+      "Assemble the final file within the set deadline"
+     ],
+     [
+      "2",
+      "After assembly: no deletion or substantive change"
+     ],
+     [
+      "3",
+      "Retain the file for the required retention period"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A judgement memo on an estimate, without reasons"
+     ],
+     [
+      "2",
+      "Add the rejected alternatives and why they were rejected"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي ميتين وتلاتين بيحكم الحاجة اللي بتفضل بعد ما الشغل يخلص والتقرير يتوقع: ملف التوثيق.",
+  "التوثيق مش بيروقراطية: هو دليلك المكتوب إن الشغل اتعمل وفق المعايير، وإن الاستنتاجات اللي وصلت لها ليها أساس تقدر تدافع عنه.",
+  "وهو كمان اللي بيخلي مراجعة الجودة ممكنة، وبيخلي تخطيط السنة الجاية يتبني على شغل موثق مش على ذاكرة الفريق.",
+  "وفيه قاعدة ذهبية واحدة بتلخص مستوى التوثيق المطلوب كله، وهي معيارك وانت بتكتب أي ورقة.",
+  "اكتب ملفك بحيث مراجع خبر — ما شاركش في الارتباط وما يعرفش تفاصيله — يقدر يفهم من الملف لوحده إيه اللي حصل وليه.",
+  "يفهم طبيعة الإجراءات وتوقيتها ومداها، ومين عملها ومين راجعها وإمتى.",
+  "ويفهم الأدلة اللي اتجمعت والنتائج اللي طلعت منها والاستنتاجات اللي اتوصلت لها في الأمور الجوهرية.",
+  "عشان القاعدة دي تتحقق، فيه متطلبات توقيت وشكل عملية.",
+  "وثّق في وقته: الورقة اللي بتتكتب وقت تنفيذ الشغل صادقة ودقيقة، واللي بتتكتب من الذاكرة في آخر الارتباط ناقصة مهما اجتهدت.",
+  "وسجّل الخصائص المميزة للبنود اللي فحصتها: أرقام الفواتير والتواريخ والعقود بعينها — «فحصت عينة من الفواتير» من غير تحديد مش توثيق.",
+  "ووثّق المناقشات الجوهرية مع الإدارة والمكلفين بالحوكمة: اتقالت إمتى ومين كان حاضر وإيه اللي اتفق عليه.",
+  "ولو انحرفت عن متطلب في معيار لأي سبب: وثّق السبب والإجراء البديل اللي عملته وإزاي حقق هدف المتطلب — الانحراف الموثق المبرر مقبول، والصامت لأ.",
+  "وبعد التقرير، فيه مرحلة أخيرة منضبطة: تجميع الملف النهائي.",
+  "جمّع الملف في صورته النهائية خلال المهلة اللي بتحددها سياسات المكتب والقوانين — عادة ستين يوم من تاريخ التقرير كحد أقصى شائع.",
+  "وبعد اكتمال التجميع: ممنوع حذف أو إتلاف أي ورقة قبل نهاية فترة الحفظ، وأي تعديل لاحق لازم يتوثق بسببه ومين عمله وإمتى وأثره على الاستنتاجات.",
+  "واحتفظ بالملف كامل طوال فترة الحفظ المطلوبة قانونيًا ومهنيًا، لأنه ممكن يتطلب في فحص جودة أو نزاع بعد سنين من التقرير.",
+  "خلينا نشوف مثال سريع على توثيق الحكم:",
+  "كتبت مذكرة بتقول إنك قبلت تقدير الإدارة للقيمة العادلة لأنه «يبدو معقول» — دي مش مذكرة حكم، دي جملة.",
+  "المذكرة الصح بتضيف: إيه البدائل اللي درستها، وليه رفضتها، وإيه الأدلة اللي رجحت كفة تقدير الإدارة، وحساسية الناتج للافتراضات. كده المراجع الخبر يقدر يراجع حكمك مش يخمنه.",
+  "والخلاصة اللي تفتكرها: اكتب ملفك كأن مراجع خبر ما يعرفكش هيقراه ويراجعك: توقيت قريب، وحكم موثق بأسبابه، وتجميع نهائي من غير تعديل في الجوهر."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 230 governs what remains after the work ends and the report is signed: the documentation file.",
+  "Documentation is not bureaucracy: it is your written evidence that the work was performed in accordance with the standards, and that the conclusions you reached have a basis you can defend.",
+  "It is also what makes quality review possible, and what lets next year's planning build on documented work rather than on the team's memory.",
+  "One golden rule summarises the whole required level of documentation — and it is your standard while writing any paper.",
+  "Write your file so that an experienced auditor — who took no part in the engagement and knows none of its details — can understand from the file alone what happened and why.",
+  "He understands the nature, timing and extent of the procedures, who performed them, who reviewed them, and when.",
+  "He understands the evidence obtained, the results that came from it, and the conclusions reached on significant matters.",
+  "For that rule to be met, there are practical timing and form requirements.",
+  "Document on a timely basis: the paper written while the work is performed is honest and precise; the one written from memory at the engagement's end is deficient however hard you try.",
+  "Record the identifying characteristics of the items you tested: the specific invoice numbers, dates and contracts — 'tested a sample of invoices' without identification is not documentation.",
+  "Document significant discussions with management and those charged with governance: when they happened, who was present, and what was agreed.",
+  "If you depart from a standard's requirement for any reason: document the reason, the alternative procedure you performed, and how it achieved the requirement's objective. A documented, justified departure is acceptable; a silent one is not.",
+  "After the report, there is a final disciplined stage: assembling the final audit file.",
+  "Assemble the file in its final form within the deadline set by firm policy and law — commonly a maximum of sixty days from the report date.",
+  "After assembly is complete: no documentation may be deleted or discarded before the end of the retention period, and any later change must be documented with its reason, who made it, when, and its effect on the conclusions.",
+  "Retain the complete file for the whole legally and professionally required retention period — because it may be demanded in a quality inspection or a dispute years after the report.",
+  "Let us see a quick example of documenting judgement:",
+  "You wrote a memo saying you accepted management's fair value estimate because it 'seems reasonable' — that is not a judgement memo; that is a sentence.",
+  "The proper memo adds: which alternatives you considered, why you rejected them, what evidence tipped the balance toward management's estimate, and the outcome's sensitivity to the assumptions. Then the experienced auditor can review your judgement instead of guessing it.",
+  "The takeaway: write your file as if an experienced auditor who does not know you will read and review it: timely timing, judgement documented with its reasons, and a final assembly with no change of substance."
+ ]
+}

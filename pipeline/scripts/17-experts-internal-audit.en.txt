@@ -1,0 +1,20 @@
+1. Today's lesson covers two standards joined by one question: when do you rely on someone else's work — an expert outside your field, or the client's internal audit function?
+2. An expert adds expertise in a field other than accounting and auditing: property valuation, actuarial calculations, valuing complex instruments. Expertise you are not required to have yourself.
+3. But remember from the start: responsibility for the opinion does not transfer to the expert. You use his work as evidence, and the final judgement remains yours.
+4. Before relying on any expert, evaluate three fundamentals.
+5. First, competence and capability: his qualifications, his experience in this exact type of work, and his reputation. Second, objectivity: does he have an interest in the conclusion he will reach?
+6. Agree with him in writing on the scope: the nature and timing of the work required, his exact role, and the form of the report you will receive. A vague agreement produces a vague output.
+7. And you must understand the expert's field well enough to judge his work: you will not become a property valuer, but you must understand the valuation logic to ask the right questions.
+8. The second half of the lesson: using the work of the client's internal audit function — International Standard on Auditing 610.
+9. Before using their work, evaluate their organisational status and objectivity, their competence, and whether their work is systematic and disciplined or improvised. A weak evaluation means zero reliance, however good the work looks.
+10. Note that direct assistance — internal auditors performing procedures under your direction as if they were your team — has strict limits, and is prohibited outright in some countries and firms.
+11. And the governing rule: the more a procedure needs professional judgement and the higher the risk, the less you rely on internal audit's work. Sensitive judgement work belongs to you.
+12. When you use their routine work, re-perform a sample of it yourself, to confirm it genuinely deserves reliance rather than deserving it only in theory.
+13. At the end of any reliance — expert or internal audit — there is a closing evaluation that cannot be escaped.
+14. Ask yourself: is the output I received sufficient and appropriate for my purpose, or merely a starting point that needs my own work on top of it?
+15. The expert's assumptions and data are not a sealed box: they are evidence open to your testing, and if a key assumption is unsupported, the expert's whole output shakes.
+16. If the output is insufficient: extend your procedures, request additional work, or change the expert. What you can never do is build your opinion on output you yourself are not convinced is sufficient.
+17. Let us see a quick example from property valuation:
+18. A property valuer sends you a report saying that market offers justify the yield used in valuing an investment property — without showing the comparables or the assumptions.
+19. The right response: that report, as it stands, is not sufficient evidence. Demand the detailed comparables and assumptions and examine them, tighten your independent range, or appoint your own reviewing expert — before relying on the number.
+20. The takeaway: an expert adds expertise outside your field, but your opinion stays yours — evaluate competence and objectivity first, and the higher the judgement and the risk, the less you rely.

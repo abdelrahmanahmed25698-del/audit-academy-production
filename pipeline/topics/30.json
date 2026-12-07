@@ -1,0 +1,225 @@
+{
+ "num": 30,
+ "slug": "isa-540-estimates",
+ "file": "30-معيار المراجعة الدولي 540- مراجعة التقديرات المحاسبية.mp4",
+ "code_full": "ISA 540 (Revised)",
+ "chip": "ISA 540",
+ "ar": {
+  "title": "مراجعة التقديرات المحاسبية — التعقيد والذاتية وعدم التأكد",
+  "take_text": "جهد شغلك في التقدير بيتبع عوامل الخطر الكامنة: كل ما التعقيد والذاتية وعدم التأكد أعلى، شغلك أعمق — واختم دايمًا بخطوة رجوع للصورة الكلية",
+  "scenes": [
+   {
+    "head": "التقدير ده مخاطره جاية منين؟",
+    "bullets": [
+     [
+      "✓",
+      "عوامل كامنة: تعقيد وذاتية وعدم تأكد"
+     ],
+     [
+      "✓",
+      "وجهد الشغل بيتبع طيف الخطر ده"
+     ]
+    ]
+   },
+   {
+    "head": "إجراءات تقييم المخاطر",
+    "bullets": [
+     [
+      "١",
+      "افهم التقدير وضوابط الإدارة عليه"
+     ],
+     [
+      "٢",
+      "راجع نتائج تقديرات السنة اللي فاتت"
+     ],
+     [
+      "٣",
+      "حدد عوامل الخطر الكامنة ودرجتها"
+     ]
+    ]
+   },
+   {
+    "head": "الرد على المخاطر المقيمة",
+    "bullets": [
+     [
+      "١",
+      "اختبر الطريقة والافتراضات والبيانات"
+     ],
+     [
+      "٢",
+      "أو ابنِ تقديرك المستقل أو مداك"
+     ],
+     [
+      "٣",
+      "أو استند لأحداث لاحقة مؤيدة"
+     ],
+     [
+      "٤",
+      "خبيرك بيشتغل لما الموضوع بره خبرتك"
+     ]
+    ]
+   },
+   {
+    "head": "خطوة الرجوع والتقييم الكلي",
+    "bullets": [
+     [
+      "١",
+      "ارجع خطوة: الصورة الكلية معقولة؟"
+     ],
+     [
+      "٢",
+      "دوّر على تحيز الإدارة في الاتجاه"
+     ],
+     [
+      "٣",
+      "قيّم الإفصاح عن عدم التأكد والحساسية"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مخصص قضايا بافتراضات متفائلة دايمًا"
+     ],
+     [
+      "٢",
+      "نمط الاتجاه الواحد هو دليل التحيز"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Auditing Accounting Estimates — Complexity, Subjectivity and Uncertainty",
+  "take_text": "Your work effort on an estimate follows its inherent risk factors: the higher the complexity, subjectivity and uncertainty, the deeper your work — and always finish with a stand-back step",
+  "scenes": [
+   {
+    "head": "Where Does This Estimate's Risk Come From?",
+    "bullets": [
+     [
+      "✓",
+      "Inherent factors: complexity, subjectivity, uncertainty"
+     ],
+     [
+      "✓",
+      "And work effort follows that risk spectrum"
+     ]
+    ]
+   },
+   {
+    "head": "Risk Assessment Procedures",
+    "bullets": [
+     [
+      "1",
+      "Understand the estimate and management's controls over it"
+     ],
+     [
+      "2",
+      "Review the outcomes of last year's estimates"
+     ],
+     [
+      "3",
+      "Identify the inherent risk factors and their degree"
+     ]
+    ]
+   },
+   {
+    "head": "Responding to the Assessed Risks",
+    "bullets": [
+     [
+      "1",
+      "Test the method, assumptions and data"
+     ],
+     [
+      "2",
+      "Or build your own independent estimate or range"
+     ],
+     [
+      "3",
+      "Or rely on corroborating subsequent events"
+     ],
+     [
+      "4",
+      "Your expert works when the matter is beyond your expertise"
+     ]
+    ]
+   },
+   {
+    "head": "The Stand-Back Step and Overall Evaluation",
+    "bullets": [
+     [
+      "1",
+      "Step back: is the whole picture reasonable?"
+     ],
+     [
+      "2",
+      "Look for management bias in the direction"
+     ],
+     [
+      "3",
+      "Evaluate disclosure of uncertainty and sensitivity"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A litigation provision with consistently optimistic assumptions"
+     ],
+     [
+      "2",
+      "The one-direction pattern is the bias evidence"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وأربعين — في صورته المعدلة — بيبني شغل التقديرات المحاسبية على فكرة واحدة: مش كل التقديرات زي بعضها في الخطر.",
+  "خطر التقدير بييجي من عوامل كامنة تلاتة: التعقيد في الطريقة أو النموذج، والذاتية في الافتراضات، وعدم التأكد في الناتج نفسه.",
+  "وكل ما العوامل دي تعلى، التقدير بيتحرك على طيف الخطر لأعلى، وجهد شغلك وعمق تشككك لازم يتحركوا معاه بنفس الاتجاه.",
+  "الشغل بيبدأ بإجراءات تقييم مخاطر مخصوصة للتقديرات.",
+  "افهم كل تقدير جوهري: إزاي الإدارة بتعمله، وإيه ضوابطها عليه، ومين بيراجعه، وإزاي بتختار الطريقة والافتراضات.",
+  "وراجع بأثر رجعي نتائج تقديرات السنة اللي فاتت: تقدير السنة اللي فاتت اتحقق فعليًا بإيه؟ الفروق المتكررة في اتجاه واحد معلومة خطر، مش صدفة.",
+  "وحدد لكل تقدير عوامل الخطر الكامنة ودرجتها: نموذج معقد؟ افتراضات ذاتية عالية؟ بيانات ضعيفة؟ وعلى الأساس ده قيّم خطر التحريف الجوهري.",
+  "بعد التقييم بييجي الرد، وعندك تلات أدوات أساسية بتختار بينها أو تجمعها.",
+  "الأداة الأولى: اختبر تقدير الإدارة نفسه — الطريقة مناسبة ومطبقة صح؟ الافتراضات معقولة ومتسقة مع بعضها ومع السوق؟ البيانات كاملة ودقيقة؟",
+  "والتانية: ابنِ تقديرك أو مداك المستقل وقارن. ناتج الإدارة بره مداك المعقول بيبقى تحريف لازم يتعامل معاه، مش اختلاف وجهات نظر بيعدي.",
+  "والتالتة: استند لأحداث بعد تاريخ التقرير بتلقي ضوء على التقدير — تسوية فعلية أو بيع لاحق — مع التأكد إن الحدث بيعكس ظروف تاريخ التقرير مش ظروف جديدة.",
+  "ولو التقدير بره خبرة فريقك — نموذج اكتواري أو تقييم معقد — استخدم خبير مراجع وقيّم شغله بنفس انضباط أي دليل تاني.",
+  "وفي الآخر، فيه خطوة إلزامية الروح قبل ما تقفل البند: خطوة الرجوع للورا.",
+  "ارجع خطوة وبص على الصورة الكلية: هل التقدير، في سياق القوائم كلها وكل اللي عرفته في المراجعة، معقول؟ خطوة الرجوع دي مصممة تلقط اللي الاختبارات التفصيلية ممكن تفوته.",
+  "ودوّر على مؤشرات تحيز الإدارة: افتراضات كلها في اتجاه تحسين النتيجة، أو نقاط مختارة دايمًا عند الطرف المريح من المدى المعقول.",
+  "وقيّم الإفصاح: هل طبيعة التقدير وعدم تأكده وحساسيته للافتراضات مفصح عنها بما يكفي إن المستخدم يفهم هشاشة الرقم؟",
+  "خلينا نشوف مثال سريع على كشف التحيز:",
+  "شركة بتكوّن مخصص قضايا كل سنة بافتراضات متفائلة: نسبة كسب عالية للمحامي، وتسويات بأقل من المطالب. وكل سنة النتائج الفعلية بتطلع أسوأ من المخصص.",
+  "الفحص بند بند ممكن يعدي كل افتراض لوحده، بس النمط على السنين — اتجاه واحد ثابت لصالح النتيجة — هو نفسه دليل التحيز اللي خطوة الرجوع مصممة تكشفه.",
+  "والخلاصة اللي تفتكرها: جهد شغلك في التقدير بيتبع عوامل الخطر الكامنة: كل ما التعقيد والذاتية وعدم التأكد أعلى، شغلك أعمق — واختم دايمًا بخطوة رجوع للصورة الكلية."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 540 — in its revised form — builds the audit of accounting estimates on one idea: not all estimates carry the same risk.",
+  "An estimate's risk comes from three inherent factors: complexity in the method or model, subjectivity in the assumptions, and uncertainty in the outcome itself.",
+  "The higher those factors, the further the estimate moves up the risk spectrum — and your work effort and the depth of your scepticism must move with it, in the same direction.",
+  "The work begins with risk assessment procedures specific to estimates.",
+  "Understand each material estimate: how management makes it, what controls they have over it, who reviews it, and how the method and assumptions are chosen.",
+  "Review retrospectively the outcomes of last year's estimates: what did last year's estimate actually turn into? Repeated differences in one direction are risk information, not coincidence.",
+  "For each estimate, identify the inherent risk factors and their degree: a complex model? Highly subjective assumptions? Weak data? On that basis, assess the risk of material misstatement.",
+  "After assessment comes the response, with three main tools to choose between — or combine.",
+  "Tool one: test management's estimate itself — is the method appropriate and correctly applied? Are the assumptions reasonable, consistent with each other and with the market? Is the data complete and accurate?",
+  "Tool two: build your own independent estimate or range and compare. Management's outcome outside your reasonable range is a misstatement to be dealt with, not a difference of opinion that passes.",
+  "Tool three: rely on events after the reporting date that shed light on the estimate — an actual settlement or a later sale — while confirming the event reflects conditions at the reporting date, not new conditions.",
+  "If the estimate is beyond your team's expertise — an actuarial model or a complex valuation — use an auditor's expert and evaluate his work with the same discipline as any other evidence.",
+  "At the end, there is a step obligatory in spirit before you close the item: the stand-back step.",
+  "Step back and look at the whole picture: is the estimate, in the context of the statements as a whole and everything you learned in the audit, reasonable? That step is designed to catch what detailed tests might miss.",
+  "Look for indicators of management bias: assumptions all in the direction of improving the result, or points always chosen at the comfortable end of the reasonable range.",
+  "Evaluate the disclosure: are the estimate's nature, its uncertainty and its sensitivity to assumptions disclosed enough for a user to understand the number's fragility?",
+  "Let us see a quick example of detecting bias:",
+  "A company builds its litigation provision every year on optimistic assumptions: a high success rate from counsel, settlements below the claims. And every year the actual outcomes turn out worse than the provision.",
+  "Item-by-item testing might pass each assumption alone — but the pattern across years, one constant direction favouring the result, is itself the bias evidence the stand-back step is designed to catch.",
+  "The takeaway: your work effort on an estimate follows its inherent risk factors: the higher the complexity, subjectivity and uncertainty, the deeper your work — and always finish with a stand-back step."
+ ]
+}

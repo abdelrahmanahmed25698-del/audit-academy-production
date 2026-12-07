@@ -1,0 +1,225 @@
+{
+ "num": 68,
+ "slug": "ifrs-13-fair-value",
+ "file": "68-قياس القيمة العادلة (IFRS 13).mp4",
+ "code_full": "IFRS 13",
+ "chip": "IFRS 13",
+ "ar": {
+  "title": "قياس القيمة العادلة — سعر الخروج والتسلسل الهرمي",
+  "take_text": "القيمة العادلة سعر خروج في عملية منتظمة بين مشاركي سوق في السوق الرئيسي: قياس سوقي مش خاص بالمنشأة — ومدخلاته بتتصنف لتلات مستويات حسب قابليتها للملاحظة",
+  "scenes": [
+   {
+    "head": "معيار تلاتاشر بيجاوب «إزاي» مش «إمتى»",
+    "bullets": [
+     [
+      "✓",
+      "بيحدد القيمة العادلة وإطار قياسها لما معيار تاني يطلبها"
+     ],
+     [
+      "✓",
+      "سعر خروج من منظور مشاركي السوق"
+     ]
+    ]
+   },
+   {
+    "head": "التسلسل الهرمي للمدخلات",
+    "bullets": [
+     [
+      "١",
+      "مستوى أول: أسعار معلنة في سوق نشط لبنود مطابقة"
+     ],
+     [
+      "٢",
+      "مستوى تاني: مدخلات قابلة للملاحظة غير الأسعار المعلنة"
+     ],
+     [
+      "٣",
+      "مستوى تالت: مدخلات غير قابلة للملاحظة وافتراضات المنشأة"
+     ]
+    ]
+   },
+   {
+    "head": "أساليب التقييم والاستخدام الأفضل",
+    "bullets": [
+     [
+      "١",
+      "أسلوب السوق: أسعار صفقات مقارنة"
+     ],
+     [
+      "٢",
+      "أسلوب الدخل: تدفقات مخصومة"
+     ],
+     [
+      "٣",
+      "أسلوب التكلفة: تكلفة الاستبدال الحالية"
+     ],
+     [
+      "٤",
+      "للأصل غير المالي: الاستخدام الأعلى والأفضل"
+     ]
+    ]
+   },
+   {
+    "head": "تفاصيل تطبيقية دقيقة",
+    "bullets": [
+     [
+      "١",
+      "السعر داخل هامش العرض والطلب الأنسب تمثيلًا"
+     ],
+     [
+      "٢",
+      "ممنوع خصم الكتلة: السعر في الكمية للوحدة"
+     ],
+     [
+      "٣",
+      "قيمة الالتزام العادلة تشمل خطر عدم الأداء الذاتي"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "أسهم مدرجة: مستوى أول في الكمية من غير خصم"
+     ],
+     [
+      "٢",
+      "حصة غير مدرجة: مستوى تالت بحساسية مفصح عنها"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Fair Value Measurement — The Exit Price and the Hierarchy",
+  "take_text": "Fair value is an exit price in an orderly transaction between market participants in the principal market: a market-based measurement, not entity-specific — and its inputs classify into three levels by observability",
+  "scenes": [
+   {
+    "head": "Standard 13 Answers 'How', Not 'When'",
+    "bullets": [
+     [
+      "✓",
+      "It defines fair value and its framework when another standard requires it"
+     ],
+     [
+      "✓",
+      "An exit price from market participants' perspective"
+     ]
+    ]
+   },
+   {
+    "head": "The Input Hierarchy",
+    "bullets": [
+     [
+      "1",
+      "Level 1: quoted prices in an active market for identical items"
+     ],
+     [
+      "2",
+      "Level 2: observable inputs other than quoted prices"
+     ],
+     [
+      "3",
+      "Level 3: unobservable inputs and the entity's assumptions"
+     ]
+    ]
+   },
+   {
+    "head": "Valuation Techniques and Best Use",
+    "bullets": [
+     [
+      "1",
+      "The market approach: comparable transaction prices"
+     ],
+     [
+      "2",
+      "The income approach: discounted cash flows"
+     ],
+     [
+      "3",
+      "The cost approach: current replacement cost"
+     ],
+     [
+      "4",
+      "For a non-financial asset: its highest and best use"
+     ]
+    ]
+   },
+   {
+    "head": "Precise Application Details",
+    "bullets": [
+     [
+      "1",
+      "The price within the bid-ask spread most representative"
+     ],
+     [
+      "2",
+      "No blockage discount: price times quantity per unit"
+     ],
+     [
+      "3",
+      "A liability's fair value includes own non-performance risk"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Listed shares: Level 1 price times quantity, no discount"
+     ],
+     [
+      "2",
+      "An unlisted stake: Level 3, with sensitivity disclosed"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التقارير المالية الدولي تلاتاشر بيحكم قياس القيمة العادلة: المعيار اللي بيوحد معنى القيمة العادلة وطريقة قياسها في كل المعايير اللي بتطلبها.",
+  "المعيار ده ما بيفرضش القيمة العادلة على أي بند: هو بيجاوب على سؤال «إزاي تقيسها» لما معيار تاني يطلبها أو يسمح بيها — في الأدوات المالية والعقارات الاستثمارية واندماج الأعمال وغيرها. ونقطة البداية هي تعريفه الشهير.",
+  "القيمة العادلة هي السعر اللي هيتقبض لبيع أصل أو يتدفع لتحويل التزام في عملية منتظمة بين مشاركين في السوق في تاريخ القياس — يعني سعر خروج، مش سعر دخول ولا قيمة تصفية قسرية. والقياس سوقي بالكامل: بيتم من منظور مشاركي السوق اللي بيحتفظوا بالبند وبافتراضاتهم هم مش بنوايا المنشأة الخاصة، وفي السوق الرئيسي للبند — صاحب أكبر حجم ونشاط — أو السوق الأفضل منفعة لو مفيش رئيسي.",
+  "ودرجة اعتماد القياس على السوق بتتدرج في تسلسل هرمي شهير.",
+  "المستوى الأول: أسعار معلنة غير معدلة في أسواق نشطة لأصول أو التزامات مطابقة تمامًا — أنقى دليل قيمة وأعلاها أولوية، وبيستخدم من غير أي تعديل.",
+  "المستوى التاني: مدخلات قابلة للملاحظة غير الأسعار المعلنة المباشرة — أسعار بنود مشابهة، أو أسعار في أسواق غير نشطة، أو منحنيات فايدة وأسعار صرف قابلة للملاحظة.",
+  "المستوى التالت: مدخلات غير قابلة للملاحظة — توقعات المنشأة نفسها عن التدفقات والمخاطر — بتتطور باستخدام أفضل معلومات متاحة، لكن بصياغة افتراضات مشاركي السوق مش خصوصيات المنشأة. تصنيف القياس كله بيحدده أقل مدخل جوهري مستخدم.",
+  "والوصول للقيمة بيتم بأساليب تقييم معترف بيها.",
+  "أسلوب السوق: استخدام أسعار ومضاعفات صفقات سوقية لأصول مطابقة أو مشابهة — مضاعفات الربحية للمقارنات المدرجة مثلًا.",
+  "وأسلوب الدخل: تحويل مبالغ مستقبلية — تدفقات أو أرباح — لمبلغ حالي واحد بالخصم، زي نماذج التدفقات النقدية المخصومة وتسعير الخيارات.",
+  "وأسلوب التكلفة: تكلفة الاستبدال الحالية — المبلغ اللازم حاليًا لاستبدال قدرة خدمة الأصل — وهو أنسب للأصول الملموسة المتخصصة.",
+  "وللأصول غير المالية فيه مفهوم خاص: القياس بياخد أعلى وأفضل استخدام للأصل من منظور السوق — الاستخدام الممكن ماديًا والمسموح قانونًا والمجدي ماليًا — حتى لو المنشأة ناوية استخدام تاني أقل قيمة.",
+  "وفي تفاصيل تطبيقية صغيرة بتعمل فروق كبيرة.",
+  "السعر المستخدم هو الأنسب تمثيلًا للقيمة العادلة داخل هامش العرض والطلب — التسعير بالمنتصف مسموح كوسيلة عملية — وخصومات الحجم أو السيولة بتتاخد بس لو متسقة مع وحدة الحساب للبند.",
+  "وممنوع منعًا صريحًا خصم الكتلة: لو عندك كمية كبيرة من سهم مدرج، القيمة هي السعر المعلن في الكمية كاملة، حتى لو بيعها دفعة واحدة هيحرك السوق فعليًا.",
+  "وقيمة الالتزام العادلة بتعكس خطر عدم الأداء — بما فيه خطر ائتمان المنشأة نفسها: التزام منشأة ضعيفة ائتمانيًا قيمته العادلة أقل، وهي مفارقة مقصودة بمنطق سعر التحويل الحقيقي.",
+  "خلينا نشوف مثال سريع بيفرق بين المستويات:",
+  "صندوق بيملك أسهم مدرجة في بورصة نشطة وحصة في شركة خاصة غير مدرجة. الأسهم المدرجة مستواها الأول: السعر المعلن في عدد الأسهم مباشرة.",
+  "أما الحصة الخاصة فبتتقيم بنموذج تدفقات مخصومة ومضاعفات مقارنات — مدخلاتها الجوهرية غير قابلة للملاحظة فهي مستوى تالت، وإفصاحها بيحتاج شرح للافتراضات وتحليل حساسية. نفس كلمة «قيمة عادلة» بس درجة يقين مختلفة تمامًا — والتسلسل ده هو رسالة المعيار.",
+  "والخلاصة اللي تفتكرها: القيمة العادلة سعر خروج في عملية منتظمة بين مشاركي سوق في السوق الرئيسي: قياس سوقي مش خاص بالمنشأة — ومدخلاته بتتصنف لتلات مستويات حسب قابليتها للملاحظة."
+ ],
+ "segs_en": [
+  "International Financial Reporting Standard 13 governs fair value measurement: the standard that unifies the meaning of fair value and how to measure it across every standard that requires it.",
+  "This standard imposes fair value on no item: it answers the question 'how to measure it' when another standard requires or permits it — in financial instruments, investment property, business combinations and elsewhere. The starting point is its famous definition.",
+  "Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date — an exit price, not an entry price and not a forced liquidation value. The measurement is entirely market-based: it is made from the perspective of the market participants who hold the item, using their assumptions, not the entity's own intentions, and in the item's principal market — the one with the greatest volume and activity — or the most advantageous market if there is no principal one.",
+  "The degree of reliance on the market is graded in a famous hierarchy.",
+  "Level 1: unadjusted quoted prices in active markets for identical assets or liabilities — the purest evidence of value with the highest priority, used without any adjustment.",
+  "Level 2: observable inputs other than direct quoted prices — prices of similar items, prices in inactive markets, or observable interest curves and exchange rates.",
+  "Level 3: unobservable inputs — the entity's own expectations of flows and risks — developed using the best available information, but framed as market participants' assumptions, not the entity's peculiarities. The whole measurement's classification is set by the lowest significant input used.",
+  "Value is reached through recognised valuation techniques.",
+  "The market approach: using prices and multiples from market transactions in identical or similar assets — earnings multiples of listed comparables, for example.",
+  "The income approach: converting future amounts — cash flows or earnings — into a single present amount by discounting, such as discounted cash-flow models and option pricing.",
+  "The cost approach: current replacement cost — the amount currently required to replace the asset's service capacity — most suitable for specialised tangible assets.",
+  "For non-financial assets there is a special concept: measurement takes the asset's highest and best use from the market's perspective — the use that is physically possible, legally permissible and financially feasible — even if the entity intends a different, lower-value use.",
+  "There are small application details that make large differences.",
+  "The price used is the one within the bid-ask spread most representative of fair value — mid-market pricing is allowed as a practical expedient — and size or liquidity discounts are taken only if consistent with the item's unit of account.",
+  "A blockage discount is expressly prohibited: if you hold a large quantity of a listed share, the value is the quoted price times the full quantity, even if selling it all at once would actually move the market.",
+  "A liability's fair value reflects non-performance risk — including the entity's own credit risk: a credit-weak entity's liability has a lower fair value, a deliberate paradox in the logic of a real transfer price.",
+  "Let us see a quick example distinguishing the levels:",
+  "A fund holds shares listed on an active exchange and a stake in a private unlisted company. The listed shares are Level 1: the quoted price times the number of shares, directly.",
+  "The private stake is valued with a discounted cash-flow model and comparable multiples — its significant inputs are unobservable, so it is Level 3, and its disclosure needs an explanation of the assumptions and a sensitivity analysis. The same words 'fair value', but a completely different degree of certainty — and that hierarchy is the standard's message.",
+  "The takeaway: fair value is an exit price in an orderly transaction between market participants in the principal market: a market-based measurement, not entity-specific — and its inputs classify into three levels by observability."
+ ]
+}

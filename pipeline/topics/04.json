@@ -1,0 +1,225 @@
+{
+ "num": 4,
+ "slug": "risks-assertions",
+ "file": "04-المخاطر والتأكيدات.mp4",
+ "code_full": "ISA 315 (Revised 2019) · ISA 330",
+ "chip": "ISA 315",
+ "ar": {
+  "title": "المخاطر والتأكيدات",
+  "take_text": "كل خطر لازم يتربط بحساب وتأكيد واستجابة — والخطر الجوهري بياخد شغل مصمم عشانه بالذات",
+  "scenes": [
+   {
+    "head": "إيه اللي ممكن يبوظ، وهيبان فين؟",
+    "bullets": [
+     [
+      "✓",
+      "خطر على مستوى القوائم ككل"
+     ],
+     [
+      "✓",
+      "وخطر على مستوى التأكيدات"
+     ]
+    ]
+   },
+   {
+    "head": "اربط كل خطر بحساب وتأكيد",
+    "bullets": [
+     [
+      "١",
+      "حساب أو إفصاح محدد"
+     ],
+     [
+      "٢",
+      "تأكيد محدد: وجود، اكتمال، قطع"
+     ],
+     [
+      "٣",
+      "قيّم الخطر الذاتي: احتمالية وحجم"
+     ]
+    ]
+   },
+   {
+    "head": "الخطر الذاتي والخطر الجوهري",
+    "bullets": [
+     [
+      "١",
+      "عوامل: تعقيد وعدم تأكد وقابلية تحيز"
+     ],
+     [
+      "٢",
+      "التقييم على طيف مش نقطة"
+     ],
+     [
+      "٣",
+      "قريب من الطرف الأعلى؟ غالبًا خطر جوهري"
+     ],
+     [
+      "٤",
+      "الخطر الجوهري يحتاج استجابة خاصة — ISA 330"
+     ]
+    ]
+   },
+   {
+    "head": "هتعتمد على الرقابة ولا لأ؟",
+    "bullets": [
+     [
+      "١",
+      "القرار بيغيّر طبيعة شغلك وحجمه"
+     ],
+     [
+      "٢",
+      "من غير اختبار فعالية، الخطر يفضل زي الذاتي"
+     ],
+     [
+      "٣",
+      "استجابات شاملة وإجراءات جوهرية دايمًا"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "عقود بيع حوالين نهاية السنة"
+     ],
+     [
+      "٢",
+      "طابق آخر مبيعات مع التسليم وشروط السيطرة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Risks and Assertions",
+  "take_text": "Every risk must be linked to an account, an assertion and a response — and a significant risk gets work designed specifically for it",
+  "scenes": [
+   {
+    "head": "What Could Go Wrong — and Where?",
+    "bullets": [
+     [
+      "✓",
+      "Risk at financial statement level"
+     ],
+     [
+      "✓",
+      "Risk at assertion level"
+     ]
+    ]
+   },
+   {
+    "head": "Link Every Risk to Account and Assertion",
+    "bullets": [
+     [
+      "1",
+      "A specific account or disclosure"
+     ],
+     [
+      "2",
+      "A specific assertion: existence, completeness, cut-off"
+     ],
+     [
+      "3",
+      "Assess inherent risk: likelihood and magnitude"
+     ]
+    ]
+   },
+   {
+    "head": "Inherent Risk and Significant Risk",
+    "bullets": [
+     [
+      "1",
+      "Factors: complexity, uncertainty, bias"
+     ],
+     [
+      "2",
+      "Assessment sits on a spectrum"
+     ],
+     [
+      "3",
+      "Close to the upper end? Likely significant"
+     ],
+     [
+      "4",
+      "Significant risks need a specific ISA 330 response"
+     ]
+    ]
+   },
+   {
+    "head": "Will You Rely on Controls?",
+    "bullets": [
+     [
+      "1",
+      "The decision changes your work's nature and extent"
+     ],
+     [
+      "2",
+      "No effectiveness testing: RMM stays at inherent"
+     ],
+     [
+      "3",
+      "Overall responses and substantive procedures always"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Sales contracts around the year end"
+     ],
+     [
+      "2",
+      "Match final sales to delivery and control terms"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "السؤال اللي بيبدأ منه شغل المخاطر كله: إيه اللي ممكن يبوظ في القوائم دي، وأثره هيبان فين بالظبط؟",
+  "معيار المراجعة الدولي تلتمية وخمستاشر بيفرق بين مستويين للخطر: خطر على مستوى القوائم المالية ككل، وخطر على مستوى التأكيدات لبند معين.",
+  "الأول بيأثر على القوائم كلها — زي بيئة رقابية ضعيفة — والتاني بيتربط بحساب أو إفصاح وتأكيد محدد، وده اللي بيصمم شغلك التفصيلي.",
+  "القاعدة العملية: كل خطر تحدده لازم يتربط بحساب أو إفصاح معين، مش كلام عام عن الشركة.",
+  "واربطه كمان بتأكيد محدد: الوجود، ولا الاكتمال، ولا القطع، ولا التقييم؟ كل تأكيد بيحتاج إجراءات مختلفة الاتجاه والطبيعة.",
+  "وبعدين قيّم الخطر الذاتي — يعني الخطر قبل ما تبص على أي رقابة — من ناحيتين: احتمال حدوث التحريف، وحجمه لو حصل.",
+  "الخطر الذاتي مش بييجي من فراغ، ليه عوامل بتزوده وبتخليه يستاهل تركيز أكتر.",
+  "بص على التعقيد: المعاملة معقدة أو الحساب بيحتاج حكم وتقدير؟ وبص على عدم التأكد: النتيجة مفتوحة على احتمالات كتير؟",
+  "وبص على قابلية التحيز والتغيير: التقدير ده الإدارة تقدر تميل بيه؟ وحصل تغيير في الظروف أو في طريقة الشغل السنة دي؟",
+  "وتقييمك بيقع على طيف: كل ما الخطر يقرب من الطرف الأعلى للطيف، كل ما احتمالية إنه يبقى خطرًا جوهريًا تزيد.",
+  "والخطر الجوهري مش بيعدي بإجراءات عادية: معيار المراجعة الدولي تلتمية وتلاتين بيطلب استجابة مصممة خصوصًا عشانه، غالبًا إجراءات جوهرية مركزة.",
+  "بعد تقييم الخطر، بييجي قرار عملي بيغير شكل شغلك كله: هتعتمد على الرقابة الداخلية ولا لأ؟",
+  "لو هتعتمد، لازم تختبر فعالية تشغيل الضوابط، وساعتها تقدر تقلل شغلك الجوهري. ولو مش هتعتمد، ما تخترعش اعتماد وهمي.",
+  "ولو ما اختبرتش فعالية التشغيل، خطر التحريف الجوهري يفضل مساوي للخطر الذاتي زي ما هو — وده لازم ينعكس على حجم إجراءاتك الجوهرية.",
+  "وفي كل الحالات فيه استجابات شاملة على مستوى القوائم — شك مهني أعلى وإشراف أقرب وعنصر مفاجأة — وإجراءات جوهرية لكل بند جوهري مهما كان تقييمك.",
+  "الكلام ده بيبان قيمته لما نطبقه على حالة حقيقية من الشغل اليومي.",
+  "خلينا نشوف مثال سريع:",
+  "عميل بيوقع عقود بيع كبيرة حوالين نهاية السنة، والإيراد بيتسجل عند التوقيع. الخطر هنا واضح: إيراد متسجل بدري، وتأكيد القطع والحدوث هما المستهدفين.",
+  "الاستجابة: طابق مبيعات آخر أيام في السنة مع إشعارات التسليم وشروط انتقال السيطرة في العقد، وشوف الإيراد اتسجل في الفترة الصح ولا اتزق بدري.",
+  "والخلاصة اللي تفتكرها: كل خطر لازم يتربط بحساب وتأكيد واستجابة — والخطر الجوهري بياخد شغل مصمم عشانه بالذات."
+ ],
+ "segs_en": [
+  "The question all risk work starts from: what could go wrong in these statements, and exactly where would its effect show up?",
+  "International Standard on Auditing 315 separates two levels of risk: risk at the financial statement level as a whole, and risk at the assertion level for a particular item.",
+  "The first affects the statements overall — like a weak control environment. The second links to a specific account or disclosure and a specific assertion, and it is what designs your detailed work.",
+  "The practical rule: every risk you identify must be linked to a specific account or disclosure — not general talk about the company.",
+  "Link it to a specific assertion too: existence, completeness, cut-off, or valuation? Each assertion needs procedures of a different direction and nature.",
+  "Then assess inherent risk — the risk before you consider any controls — on two dimensions: the likelihood of a misstatement, and its magnitude if it occurs.",
+  "Inherent risk does not come from nowhere; it has factors that raise it and make it deserve more of your focus.",
+  "Look at complexity: is the transaction complex, or does the balance need judgement and estimation? Look at uncertainty: is the outcome open to many possibilities?",
+  "Look at susceptibility to bias and to change: can management lean this estimate one way? And has anything changed in conditions or in how things are done this year?",
+  "Your assessment falls on a spectrum: the closer the risk sits to the upper end of that spectrum, the more likely it is to be a significant risk.",
+  "A significant risk does not get ordinary procedures: International Standard on Auditing 330 requires a response designed specifically for it — usually focused substantive procedures.",
+  "After assessing risk comes a practical decision that shapes all your work: will you rely on internal control, or not?",
+  "If you will rely, you must test the operating effectiveness of the controls — and only then can you reduce your substantive work. If you will not rely, do not invent imaginary reliance.",
+  "And if you do not test operating effectiveness, the risk of material misstatement stays equal to inherent risk — and that must be reflected in the extent of your substantive procedures.",
+  "In all cases there are overall responses at statement level — heightened scepticism, closer supervision, an element of unpredictability — and substantive procedures for every material area, whatever your assessment.",
+  "The value of all this shows when you apply it to a real, everyday case.",
+  "Let us see a quick example:",
+  "A client signs large sales contracts around the year end, and records revenue at signing. The risk is plain: revenue recorded early, with cut-off and occurrence as the target assertions.",
+  "The response: match sales in the last days of the year to delivery notes and the transfer-of-control terms in the contract, and check whether revenue landed in the right period or was pulled forward.",
+  "The takeaway: every risk must be linked to an account, an assertion and a response — and a significant risk gets work designed specifically for it."
+ ]
+}

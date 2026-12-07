@@ -1,0 +1,225 @@
+{
+ "num": 10,
+ "slug": "noclar-isa250",
+ "file": "10-عدم الالتزام بالقوانين والأنظمة (NOCLAR)- مسؤولية المراجع ومسار الاستجابة.mp4",
+ "code_full": "ISA 250 · IESBA NOCLAR",
+ "chip": "ISA 250",
+ "ar": {
+  "title": "عدم الالتزام بالقوانين والأنظمة (NOCLAR)",
+  "take_text": "دورك مش تحكم إن فيه مخالفة — دورك تفهم وتقيّم وتوصّل صح: طبيعة الفعل أولًا، وبعدين أثره على القوائم والتقرير",
+  "scenes": [
+   {
+    "head": "لقيت مخالفة محتملة — حدود دورك فين؟",
+    "bullets": [
+     [
+      "✓",
+      "الالتزام بالقوانين مسؤولية الإدارة والحوكمة"
+     ],
+     [
+      "✓",
+      "والفصل في حدوث المخالفة للمحاكم مش ليك"
+     ]
+    ]
+   },
+   {
+    "head": "افهم قبل ما تحكم",
+    "bullets": [
+     [
+      "١",
+      "افهم طبيعة الفعل وظروف حدوثه"
+     ],
+     [
+      "٢",
+      "اسأل مستوى إدارة أعلى من المتورطين"
+     ],
+     [
+      "٣",
+      "اجمع المعلومات الناقصة قبل أي استنتاج"
+     ]
+    ]
+   },
+   {
+    "head": "قيّم الأثر واستجابة الشركة",
+    "bullets": [
+     [
+      "١",
+      "أثر كمي ونوعي على القوائم المالية"
+     ],
+     [
+      "٢",
+      "هل استجابة الشركة كافية ومناسبة؟"
+     ],
+     [
+      "٣",
+      "غرامات ومخصصات وإفصاحات مطلوبة"
+     ],
+     [
+      "٤",
+      "ناقش الحوكمة واستشر جوه شركتك"
+     ]
+    ]
+   },
+   {
+    "head": "قرر التواصل والتقرير",
+    "bullets": [
+     [
+      "١",
+      "تواصل واضح مع المكلفين بالحوكمة"
+     ],
+     [
+      "٢",
+      "إبلاغ خارجي لو القانون بيطلبه"
+     ],
+     [
+      "٣",
+      "أثر محتمل على رأيك وتقريرك"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "غرامات زكاة متكررة ولمحة عن بيع قبل الترخيص"
+     ],
+     [
+      "٢",
+      "ما تسألش المدير المالي لوحده — اطلع وافحص"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Non-Compliance with Laws and Regulations (NOCLAR)",
+  "take_text": "Your role is not to judge that a breach occurred — it is to understand, evaluate and communicate properly: the nature of the act first, then its effect on the statements and the report",
+  "scenes": [
+   {
+    "head": "A Possible Breach — Where Are Your Limits?",
+    "bullets": [
+     [
+      "✓",
+      "Compliance is management's and governance's responsibility"
+     ],
+     [
+      "✓",
+      "Deciding a breach occurred is for the courts, not you"
+     ]
+    ]
+   },
+   {
+    "head": "Understand Before You Judge",
+    "bullets": [
+     [
+      "1",
+      "Understand the nature of the act and its circumstances"
+     ],
+     [
+      "2",
+      "Enquire above the level of those involved"
+     ],
+     [
+      "3",
+      "Gather the missing information before concluding"
+     ]
+    ]
+   },
+   {
+    "head": "Evaluate the Effect and the Response",
+    "bullets": [
+     [
+      "1",
+      "Effect on the statements: quantitative and qualitative"
+     ],
+     [
+      "2",
+      "Is the company's response adequate?"
+     ],
+     [
+      "3",
+      "Penalties, provisions and disclosures needed"
+     ],
+     [
+      "4",
+      "Discuss with governance; consult within your firm"
+     ]
+    ]
+   },
+   {
+    "head": "Decide Communication and Reporting",
+    "bullets": [
+     [
+      "1",
+      "Clear communication with governance"
+     ],
+     [
+      "2",
+      "External reporting where the law requires it"
+     ],
+     [
+      "3",
+      "A possible effect on your opinion and report"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Recurring ZATCA penalties and a hint of pre-licence sales"
+     ],
+     [
+      "2",
+      "Do not just ask the finance director — go up and inspect"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "وصلت لمعلومة عن مخالفة محتملة لقانون أو نظام عند العميل. تعمل إيه، وبأي ترتيب؟ ده درس معيار المراجعة الدولي ميتين وخمسين.",
+  "أول حاجة لازم تثبت حدود دورك، لأن تجاوزها في الاتجاهين غلط: تقصير لو تجاهلت، وتجاوز لو لعبت دور المحكمة.",
+  "الالتزام بالقوانين والأنظمة مسؤولية الإدارة والمكلفين بالحوكمة. والمراجعة مش مصممة أصلًا عشان تكتشف كل حالة عدم التزام، والفصل في إن مخالفة حصلت فعلًا دي سلطة المحاكم.",
+  "لما يوصلك اشتباه أو معلومة عن عدم التزام، أول خطوة مش الاستنتاج — أول خطوة الفهم.",
+  "افهم طبيعة الفعل المشتبه فيه والظروف اللي حصل فيها: إيه اللي اتعمل، إمتى، ومين كان طرف فيه، وبأي حجم.",
+  "واسأل واستفسر عند مستوى إدارة أعلى من الأشخاص المتورطين في الفعل نفسه، لأن سؤال المتورط لوحده بيضيع عليك الحقيقة وبيحذره كمان.",
+  "واجمع المعلومات الناقصة قبل ما توصل لأي استنتاج: مستندات، مراسلات، محاضر. الحكم المبني على لمحات بيظلم وبيغلطك مهنيًا.",
+  "بعد الفهم، قيّم الأثر من ناحيتين: أثر الموضوع على القوائم، وكفاية استجابة الشركة ليه.",
+  "قيّم الأثر الكمي والنوعي: غرامات مستحقة؟ التزامات محتملة؟ وأثر نوعي على سمعة الشركة وتراخيصها واستمرارية نشاطها؟",
+  "وبص على استجابة الشركة: حققت؟ وقفت الفعل؟ عالجت السبب؟ استجابة ضعيفة أو متسترة هي بحد ذاتها معلومة عن بيئة الرقابة والنزاهة.",
+  "وترجمة الأثر ده ممكن تبقى مخصصات وغرامات مستحقة وإفصاحات في القوائم، أو تعديل في تقييمك لمخاطر الغش والاستمرارية.",
+  "وناقش الموضوع مع المكلفين بالحوكمة، واستشر جوه شركتك — شريك الارتباط والمتخصصين — قبل ما تحسم أي خطوة خارجية.",
+  "وفي الآخر، قرارات التواصل والتقرير بتتاخد بترتيب وبعد استشارة، مش بانفعال.",
+  "بلّغ المكلفين بالحوكمة بوضوح بنتائج فهمك وتقييمك، إلا لو الحوكمة نفسها طرف في الموضوع، وساعتها التصعيد بياخد طريق تاني.",
+  "وشوف هل عليك واجب إبلاغ خارجي لجهة رقابية أو قانونية بره الشركة، لأن بعض الأنظمة بتفرض ده على المراجع في حالات محددة.",
+  "وقيّم الأثر على رأيك وتقريرك: ممكن الموضوع ينتهي بإفصاح كافي وتقرير نظيف، وممكن يوصل لقيد على النطاق أو تعديل رأي أو حتى انسحاب.",
+  "خلينا نشوف مثال سريع من بيئتنا:",
+  "عميل عنده غرامات تأخير متكررة من هيئة الزكاة، وموظف امتثال لمح لك إن فيه مبيعات وحدات على الخارطة تمت قبل ما الترخيص يطلع. الصورة أكبر من غرامة عابرة.",
+  "التصرف الصح: ما تسألش المدير المالي لوحده، اطلع لمستوى أعلى، افحص الملف بنفسك، وقيّم الغرامات والمخصص الواجب والإفصاح قبل ما تستنتج أي حاجة.",
+  "والخلاصة اللي تفتكرها: دورك مش تحكم إن فيه مخالفة — دورك تفهم وتقيّم وتوصّل صح: طبيعة الفعل أولًا، وبعدين أثره على القوائم والتقرير."
+ ],
+ "segs_en": [
+  "Information reaches you about a possible breach of a law or regulation at the client. What do you do, and in what order? That is the lesson of International Standard on Auditing 250.",
+  "First, fix the limits of your role, because crossing them in either direction is wrong: neglect if you ignore it, overreach if you play the court.",
+  "Compliance with laws and regulations is the responsibility of management and those charged with governance. An audit is not designed to detect every instance of non-compliance, and deciding whether a breach has actually occurred is a judgment for the courts.",
+  "When a suspicion or information about non-compliance reaches you, the first step is not a conclusion — the first step is understanding.",
+  "Understand the nature of the suspected act and the circumstances in which it occurred: what was done, when, who was involved, and at what scale.",
+  "Make your enquiries at a level of management above the people involved in the act itself — asking the involved person alone loses you the truth and warns them besides.",
+  "And gather the missing information before reaching any conclusion: documents, correspondence, minutes. A judgement built on hints is both unfair and professionally dangerous.",
+  "After understanding, evaluate the effect from two sides: the matter's effect on the statements, and the adequacy of the company's response to it.",
+  "Evaluate the quantitative and qualitative effect: penalties payable? Possible obligations? And a qualitative effect on the company's reputation, licences and the continuity of its activities?",
+  "Look at the company's response: did it investigate? Stop the act? Fix the cause? A weak or secretive response is itself information about the control environment and integrity.",
+  "That effect may translate into provisions, accrued penalties and disclosures in the statements — or into a change in your assessment of fraud risks and going concern.",
+  "Discuss the matter with those charged with governance, and consult within your firm — the engagement partner and specialists — before deciding any external step.",
+  "Finally, the communication and reporting decisions are taken in order and after consultation, not on impulse.",
+  "Communicate your understanding and evaluation clearly to those charged with governance — unless governance itself is party to the matter, in which case escalation takes a different path.",
+  "Check whether you have a duty to report externally to a regulator or legal authority outside the company, because some regimes impose exactly that on the auditor in defined cases.",
+  "And evaluate the effect on your opinion and report: the matter may end with adequate disclosure and a clean report, or it may lead to a scope limitation, a modified opinion, or even withdrawal.",
+  "Let us see a quick example from our own environment:",
+  "A client has recurring late-filing penalties from ZATCA, and a compliance employee has hinted that off-plan unit sales took place before the licence was obtained. The picture is bigger than a passing penalty.",
+  "The right response: do not just ask the finance director on his own. Go a level higher, examine the file yourself, and evaluate the penalties, the provision required and the disclosure before you conclude anything.",
+  "The takeaway: your role is not to judge that a breach occurred — it is to understand, evaluate and communicate properly: the nature of the act first, then its effect on the statements and the report."
+ ]
+}

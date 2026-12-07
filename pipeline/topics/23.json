@@ -1,0 +1,225 @@
+{
+ "num": 23,
+ "slug": "compilation-isrs4410",
+ "file": "23-مهام التجميع- من غير تأكيد ومن غير إخفاء للدور.mp4",
+ "code_full": "ISRS 4410",
+ "chip": "ISRS 4410",
+ "ar": {
+  "title": "مهام التجميع — من غير تأكيد، ومن غير إخفاء للدور",
+  "take_text": "التجميع شغل محاسبي من غير أي تأكيد: مهمتك الدقة والاكتمال وشكل العرض، وأي معلومة غلط تعرفها ما ينفعش تعدي في صمت",
+  "scenes": [
+   {
+    "head": "التجميع ده إيه بالظبط؟",
+    "bullets": [
+     [
+      "✓",
+      "مساعدة الإدارة في إعداد معلومات مالية"
+     ],
+     [
+      "✓",
+      "من غير تأكيد ومن غير رأي إطلاقًا"
+     ]
+    ]
+   },
+   {
+    "head": "قبل ما تبدأ المهمة",
+    "bullets": [
+     [
+      "١",
+      "اتفق على الشروط والمسؤوليات كتابة"
+     ],
+     [
+      "٢",
+      "افهم نشاط المنشأة ونظامها المحاسبي"
+     ],
+     [
+      "٣",
+      "حدد إطار التقرير المالي المستخدم"
+     ]
+    ]
+   },
+   {
+    "head": "أثناء الشغل",
+    "bullets": [
+     [
+      "١",
+      "اقرأ المعلومات المجمعة بعين ناقدة"
+     ],
+     [
+      "٢",
+      "اسأل عن أي رقم أو علاقة مش منطقية"
+     ],
+     [
+      "٣",
+      "اقترح التعديلات ووثّق رد الإدارة"
+     ],
+     [
+      "٤",
+      "ما تجمّعش معلومة انت عارف إنها مضللة"
+     ]
+    ]
+   },
+   {
+    "head": "تقرير التجميع",
+    "bullets": [
+     [
+      "١",
+      "بيوصف دورك ودور الإدارة بوضوح"
+     ],
+     [
+      "٢",
+      "بيصرّح إن مفيش مراجعة ولا فحص اتعمل"
+     ],
+     [
+      "٣",
+      "لو الإدارة رفضت تعديل جوهري: انسحب"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "أثناء التجميع اكتشفت مخزون مش موجود"
+     ],
+     [
+      "٢",
+      "اقترح الحذف، والرفض يعني الانسحاب"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Compilation Engagements — No Assurance, No Hiding the Role",
+  "take_text": "A compilation is accounting work with no assurance at all: your job is accuracy, completeness and presentation form — and information you know is wrong may never pass in silence",
+  "scenes": [
+   {
+    "head": "What Exactly Is a Compilation?",
+    "bullets": [
+     [
+      "✓",
+      "Assisting management in preparing financial information"
+     ],
+     [
+      "✓",
+      "With no assurance and no opinion whatsoever"
+     ]
+    ]
+   },
+   {
+    "head": "Before You Start the Engagement",
+    "bullets": [
+     [
+      "1",
+      "Agree the terms and responsibilities in writing"
+     ],
+     [
+      "2",
+      "Understand the entity's business and accounting system"
+     ],
+     [
+      "3",
+      "Determine the financial reporting framework used"
+     ]
+    ]
+   },
+   {
+    "head": "During the Work",
+    "bullets": [
+     [
+      "1",
+      "Read the compiled information with a critical eye"
+     ],
+     [
+      "2",
+      "Enquire about any illogical figure or relationship"
+     ],
+     [
+      "3",
+      "Propose amendments and document management's response"
+     ],
+     [
+      "4",
+      "Never compile information you know is misleading"
+     ]
+    ]
+   },
+   {
+    "head": "The Compilation Report",
+    "bullets": [
+     [
+      "1",
+      "Describes your role and management's role clearly"
+     ],
+     [
+      "2",
+      "States that no audit or review was performed"
+     ],
+     [
+      "3",
+      "If management refuses a material fix: withdraw"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "During compilation you find non-existent inventory"
+     ],
+     [
+      "2",
+      "Propose removal — refusal means withdrawal"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "درس النهاردة عن مهمة بتتلخبط كتير مع المراجعة رغم إنها عكسها في التأكيد: مهمة التجميع، وبيحكمها معيار الخدمات ذات الصلة الدولي أربعة آلاف وأربعمية وعشرة.",
+  "في التجميع، أنت بتساعد الإدارة بخبرتك المحاسبية في إعداد المعلومات المالية وعرضها — بتجمع وتصنف وتلخص.",
+  "والنقطة اللي لازم تبقى واضحة لكل الأطراف من الأول: التجميع ما بيديش أي تأكيد. مفيش رأي، ومفيش استنتاج، ومفيش تحقق من دقة الأرقام كهدف للمهمة.",
+  "قبل ما تبدأ، فيه اتفاقات وفهم لازم يسبقوا الشغل.",
+  "اتفق كتابة على شروط المهمة: طبيعة الخدمة، ومسؤولية الإدارة عن المعلومات وسلامتها، ومسؤوليتك أنت حدودها فين بالظبط.",
+  "وافهم نشاط المنشأة ونظامها المحاسبي وسجلاتها، لأنك مش هتقدر تجمّع معلومة صح من غير ما تفهم اللي وراها.",
+  "وحدد إطار التقرير المالي اللي المعلومات هتتعرض على أساسه، لأن شكل التجميع والعرض بيتبع الإطار ده.",
+  "أثناء الشغل، غياب التأكيد ما يعنيش غياب العين الناقدة.",
+  "اقرأ المعلومات المجمعة قراءة عامة ناقدة: هل الشكل مكتمل؟ هل العلاقات بين البنود منطقية؟ هل فيه بند شكله غلطان على طول النظر؟",
+  "ولو رقم أو علاقة بدت مش منطقية، اسأل الإدارة عنها: في التجميع سؤالك مش إجراء تأكيد، بس هو واجب مهني قبل ما تحط اسمك على الشغل.",
+  "واقترح التعديلات اللي شايفها لازمة للعرض السليم، ووثّق رد الإدارة عليها — القبول أو الرفض — في أوراقك.",
+  "والخط الأحمر: ما تجمّعش ولا تساعد في عرض معلومة انت عارف إنها خاطئة أو مضللة جوهريًا. غياب التأكيد مش رخصة للتواطؤ الصامت.",
+  "وفي الآخر، تقرير التجميع لازم يقول الحقيقة عن دورك بصراحة.",
+  "التقرير بيوصف إن الإدارة مسؤولة عن المعلومات، وإن دورك كان المساعدة في الإعداد وفق المعيار، وإن المهمة اتعملت على الأساس المتفق عليه.",
+  "وبيصرّح بوضوح إن التجميع مش مراجعة ولا فحص محدود، وإنك ما بتعبرش عن رأي ولا استنتاج تأكيد على المعلومات.",
+  "ولو الإدارة رفضت تعديل جوهري انت شايفه ضروري وفضلت المعلومات مضللة: ما توقعش وترفق اسمك — الانسحاب من المهمة هو التصرف المهني الصح.",
+  "خلينا نشوف مثال سريع بيوريك الخط الأحمر:",
+  "أثناء تجميع قوائم شركة صغيرة، لاحظت إن المخزون الظاهر في الجرد النظري فيه بنود انت عارف من شغل سابق إنها اتباعت وخرجت من زمان.",
+  "التصرف الصح: اعرض الموضوع على الإدارة واقترح حذف البنود وتعديل الرقم. لو أصرت على إبقائها: ما تكملش التجميع بالشكل المضلل ده — انسحب ووثّق السبب.",
+  "والخلاصة اللي تفتكرها: التجميع شغل محاسبي من غير أي تأكيد: مهمتك الدقة والاكتمال وشكل العرض، وأي معلومة غلط تعرفها ما ينفعش تعدي في صمت."
+ ],
+ "segs_en": [
+  "Today's lesson is about an engagement often confused with an audit, although it is its opposite in assurance: the compilation engagement, governed by International Standard on Related Services 4410.",
+  "In a compilation, you assist management, using your accounting expertise, in preparing and presenting financial information — you collect, classify and summarise.",
+  "And the point that must be clear to all parties from the start: a compilation gives no assurance. No opinion, no conclusion, and no verification of the figures' accuracy as the engagement's purpose.",
+  "Before you start, certain agreements and understanding must precede the work.",
+  "Agree the engagement terms in writing: the nature of the service, management's responsibility for the information and its integrity, and exactly where your own responsibility ends.",
+  "Understand the entity's business, its accounting system and its records — because you cannot compile information properly without understanding what lies behind it.",
+  "Determine the financial reporting framework on the basis of which the information will be presented, because the compilation's form and presentation follow that framework.",
+  "During the work, the absence of assurance does not mean the absence of a critical eye.",
+  "Read the compiled information with a general critical eye: is the form complete? Are the relationships between items logical? Is there a balance that looks wrong at first sight?",
+  "If a figure or relationship looks illogical, enquire of management about it: in a compilation your question is not an assurance procedure, but it is a professional duty before your name goes on the work.",
+  "Propose the amendments you consider necessary for proper presentation, and document management's response to them — acceptance or refusal — in your papers.",
+  "And the red line: never compile or assist in presenting information you know to be materially false or misleading. No assurance is not a licence for silent complicity.",
+  "Finally, the compilation report must state the truth about your role, plainly.",
+  "The report describes that management is responsible for the information, that your role was assisting in its preparation under the standard, and that the engagement was performed on the agreed basis.",
+  "It states clearly that a compilation is neither an audit nor a review, and that you express no opinion and no assurance conclusion on the information.",
+  "And if management refuses a material amendment you consider necessary and the information remains misleading: do not sign and attach your name — withdrawing from the engagement is the right professional response.",
+  "Let us see a quick example showing the red line:",
+  "While compiling a small company's statements, you notice that the inventory in the theoretical listing includes items you know, from earlier work, were sold and left long ago.",
+  "The right response: raise the matter with management and propose removing the items and correcting the figure. If they insist on keeping them: do not complete the compilation in that misleading form — withdraw, and document the reason.",
+  "The takeaway: a compilation is accounting work with no assurance at all: your job is accuracy, completeness and presentation form — and information you know is wrong may never pass in silence."
+ ]
+}

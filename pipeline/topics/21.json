@@ -1,0 +1,225 @@
+{
+ "num": 21,
+ "slug": "ias-10-ias-37",
+ "file": "21-معيار المحاسبة الدولي 10 و 37 (الأحداث اللاحقة والمخصصات).mp4",
+ "code_full": "IAS 10 · IAS 37",
+ "chip": "IAS 10",
+ "ar": {
+  "title": "معيارا المحاسبة الدوليان ١٠ و٣٧ — الأحداث والمخصصات",
+  "take_text": "الاعتراف بالمخصص بيحتاج التزام حالي وتدفق مرجح وتقدير موثوق — نقص شرط بيحوّله لإفصاح أو لا شيء، والحدث اللاحق بيعدّل بس لو أكد ظرف كان قائم",
+  "scenes": [
+   {
+    "head": "معيارين بيحكموا ما بعد الإقفال وما قبله",
+    "bullets": [
+     [
+      "✓",
+      "IAS 10: أحداث بعد فترة التقرير"
+     ],
+     [
+      "✓",
+      "IAS 37: مخصصات والتزامات محتملة"
+     ]
+    ]
+   },
+   {
+    "head": "IAS 10 — صنّف الحدث",
+    "bullets": [
+     [
+      "١",
+      "بيأكد ظرف قائم في التاريخ: عدّل"
+     ],
+     [
+      "٢",
+      "ظرف جديد بعد التاريخ: افصح لو جوهري"
+     ],
+     [
+      "٣",
+      "توزيعات مقترحة بعد التاريخ: مش التزام"
+     ]
+    ]
+   },
+   {
+    "head": "IAS 37 — شروط الاعتراف بالمخصص",
+    "bullets": [
+     [
+      "١",
+      "التزام حالي من حدث سابق"
+     ],
+     [
+      "٢",
+      "تدفق خارج للموارد مرجح"
+     ],
+     [
+      "٣",
+      "تقدير موثوق للمبلغ"
+     ],
+     [
+      "٤",
+      "نقص شرط = التزام محتمل بيتفصح عنه"
+     ]
+    ]
+   },
+   {
+    "head": "قياس المخصص ومراجعته",
+    "bullets": [
+     [
+      "١",
+      "بأفضل تقدير لتسوية الالتزام"
+     ],
+     [
+      "٢",
+      "اخصم لو أثر الزمن جوهري"
+     ],
+     [
+      "٣",
+      "راجع ورجّع في كل فترة تقرير"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "حكم قضائي بعد الإقفال في دعوى قائمة"
+     ],
+     [
+      "٢",
+      "بيأكد الالتزام: عدّل المخصص"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "IAS 10 and IAS 37 — Events and Provisions",
+  "take_text": "Recognising a provision needs a present obligation, a probable outflow and a reliable estimate — miss one condition and it becomes a disclosure or nothing, and a later event adjusts only if it confirms an existing condition",
+  "scenes": [
+   {
+    "head": "Two Standards Governing Before and After Closing",
+    "bullets": [
+     [
+      "✓",
+      "IAS 10: events after the reporting period"
+     ],
+     [
+      "✓",
+      "IAS 37: provisions and contingent liabilities"
+     ]
+    ]
+   },
+   {
+    "head": "IAS 10 — Classify the Event",
+    "bullets": [
+     [
+      "1",
+      "Confirms a condition existing at the date: adjust"
+     ],
+     [
+      "2",
+      "A new condition after the date: disclose if material"
+     ],
+     [
+      "3",
+      "Dividends proposed after the date: not a liability"
+     ]
+    ]
+   },
+   {
+    "head": "IAS 37 — Conditions for Recognising a Provision",
+    "bullets": [
+     [
+      "1",
+      "A present obligation from a past event"
+     ],
+     [
+      "2",
+      "A probable outflow of resources"
+     ],
+     [
+      "3",
+      "A reliable estimate of the amount"
+     ],
+     [
+      "4",
+      "Missing a condition means a disclosed contingency"
+     ]
+    ]
+   },
+   {
+    "head": "Measuring and Reviewing the Provision",
+    "bullets": [
+     [
+      "1",
+      "At the best estimate to settle the obligation"
+     ],
+     [
+      "2",
+      "Discount where the time effect is material"
+     ],
+     [
+      "3",
+      "Review and reverse at every reporting date"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A court judgement after closing, on an existing case"
+     ],
+     [
+      "2",
+      "It confirms the obligation: adjust the provision"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "درس النهاردة بيجمع معيارين من معايير المحاسبة الدولية بيشتغلوا حوالين تاريخ الإقفال: معيار عشرة للأحداث اللاحقة، ومعيار سبعة وتلاتين للمخصصات.",
+  "الأول بيجاوب: حصل إيه بعد نهاية الفترة وقبل اعتماد القوائم، ويتعامل معاه إزاي؟",
+  "والتاني بيجاوب: إمتى الالتزام المتوقع بيبقى مخصص بيتسجل في الميزانية، وإمتى بيقف عند حد الإفصاح؟ والسؤالين بيتلاقوا كتير في نفس القضية.",
+  "نبدأ بمعيار المحاسبة الدولي عشرة وقاعدة التصنيف الأساسية فيه.",
+  "حدث لاحق بيأكد ظرف كان قائم أصلًا في تاريخ التقرير — زي صدور حكم في دعوى كانت منظورة — ده حدث معدّل: بيرجع يعدل أرقام الفترة.",
+  "وحدث ناتج من ظرف نشأ بعد التاريخ — زي حريق في مخزن في السنة الجديدة — ده غير معدّل: الأرقام بتفضل، وبيتفصح عنه لو أثره جوهري.",
+  "وخلي بالك من حالة بتتلخبط كتير: توزيعات الأرباح المقترحة أو المعلنة بعد تاريخ التقرير مش التزام في تاريخ التقرير، فما بتتسجلش كمستحق في الميزانية.",
+  "ننتقل لمعيار المحاسبة الدولي سبعة وتلاتين، وقلبه هو شروط الاعتراف بالمخصص — تلاتة لازم يجتمعوا.",
+  "الشرط الأول: التزام حالي، قانوني أو ضمني، ناتج من حدث سابق حصل خلاص. نية مستقبلية أو خطة لسه ما اتنفذتش ما بتعملش التزام.",
+  "والتاني: يكون مرجح — أكتر من خمسين في المية — إن التسوية هتحتاج تدفق خارج لموارد اقتصادية.",
+  "والتالت: إمكانية عمل تقدير موثوق لمبلغ الالتزام. من غير تقدير موثوق، مفيش اعتراف مهما كان الالتزام حقيقي.",
+  "ولو نقص شرط من التلاتة، الموضوع بيتحول لالتزام محتمل: ما بيتسجلش في الميزانية، بس بيتفصح عنه في الإيضاحات ما لم يكن احتمال التدفق بعيد.",
+  "وبعد الاعتراف، القياس والمراجعة ليهم قواعدهم الخاصة.",
+  "المخصص بيتقاس بأفضل تقدير للمصروف المطلوب لتسوية الالتزام في تاريخ التقرير، مع مراعاة المخاطر وعدم التأكد حوالين الناتج.",
+  "ولو أثر القيمة الزمنية للنقود جوهري، المبلغ بيتخصم بمعدل مناسب يعكس تقييم السوق والمخاطر الخاصة بالالتزام.",
+  "وفي كل فترة تقرير: راجع المخصص وعدّله على آخر المعلومات، ورجّع أي جزء لم يعد مرجحًا خروجه — المخصص مش رقم بيتسجل ويتنسى.",
+  "خلينا نشوف مثال سريع بيجمع المعيارين في قضية واحدة:",
+  "شركة عندها دعوى قضائية قائمة في تاريخ الإقفال ومخصص مكون جزئيًا. بعد الإقفال وقبل اعتماد القوائم، صدر حكم نهائي بمبلغ أكبر من المخصص.",
+  "الحكم ده حدث لاحق بيأكد التزام كان قائم في التاريخ — فهو معدّل حسب معيار عشرة: عدّل المخصص لأفضل تقدير جديد حسب معيار سبعة وتلاتين، وافصح عن طبيعة القضية.",
+  "والخلاصة اللي تفتكرها: الاعتراف بالمخصص بيحتاج التزام حالي وتدفق مرجح وتقدير موثوق — نقص شرط بيحوّله لإفصاح أو لا شيء، والحدث اللاحق بيعدّل بس لو أكد ظرف كان قائم."
+ ],
+ "segs_en": [
+  "Today's lesson joins two international accounting standards that work around the closing date: Standard 10 on subsequent events, and Standard 37 on provisions.",
+  "The first answers: what happened after the period end and before the statements were authorised, and how is it treated?",
+  "The second answers: when does an expected obligation become a provision recorded in the balance sheet, and when does it stop at disclosure? And the two questions often meet in the same case.",
+  "We start with IAS 10 and its fundamental classification rule.",
+  "A subsequent event that confirms a condition that already existed at the reporting date — like a judgement issued in a case that was already pending — is an adjusting event: it goes back and adjusts the period's figures.",
+  "An event arising from a condition that arose after the date — like a warehouse fire in the new year — is non-adjusting: the figures stand, and it is disclosed if its effect is material.",
+  "Watch for a case that is often confused: dividends proposed or declared after the reporting date are not a liability at the reporting date, so they are not recorded as payable in the balance sheet.",
+  "We move to IAS 37, whose heart is the recognition conditions for a provision — three that must all be met together.",
+  "Condition one: a present obligation, legal or constructive, arising from a past event that has already happened. A future intention or a plan not yet executed creates no obligation.",
+  "Condition two: it is probable — more likely than not — that settling it will require an outflow of economic resources.",
+  "Condition three: a reliable estimate can be made of the obligation's amount. Without a reliable estimate there is no recognition, however real the obligation.",
+  "If any of the three is missing, the matter becomes a contingent liability: not recorded in the balance sheet, but disclosed in the notes unless the outflow is remote.",
+  "After recognition, measurement and review have their own rules.",
+  "A provision is measured at the best estimate of the expenditure required to settle the obligation at the reporting date, taking account of the risks and uncertainties around the outcome.",
+  "Where the time value of money is material, the amount is discounted at a suitable rate reflecting market assessments and the risks specific to the liability.",
+  "And at every reporting date: review the provision and adjust it to the latest information, and reverse any part whose outflow is no longer probable. A provision is not a number recorded and forgotten.",
+  "Let us see a quick example joining both standards in one case:",
+  "A company has a lawsuit pending at the closing date and a partial provision recorded. After closing, before the statements are authorised, a final judgement is issued for an amount larger than the provision.",
+  "That judgement is a subsequent event confirming an obligation that existed at the date — so it is adjusting under IAS 10: adjust the provision to the new best estimate under IAS 37, and disclose the case's nature.",
+  "The takeaway: recognising a provision needs a present obligation, a probable outflow and a reliable estimate — miss one condition and it becomes a disclosure or nothing, and a later event adjusts only if it confirms an existing condition."
+ ]
+}

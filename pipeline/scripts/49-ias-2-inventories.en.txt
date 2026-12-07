@@ -1,0 +1,20 @@
+1. International Accounting Standard 2 governs inventories: assets held for sale in the ordinary course of business, in the process of production for such sale, or materials and supplies to be consumed in production or in rendering services.
+2. Its famous measurement rule: inventories are measured at the lower of cost and net realisable value.
+3. The whole standard revolves around two questions: what enters cost, and when must that cost come down.
+4. Cost accumulates from three layers with clear boundaries.
+5. First, costs of purchase: the purchase price, non-refundable duties and taxes, and directly attributable transport and handling, after deducting trade discounts and rebates.
+6. Second, costs of conversion: the direct costs of production, plus a systematic allocation of fixed and variable production overheads that convert materials into finished goods.
+7. Third, any other costs incurred only in bringing the inventories to their present location and condition — such as designing a product for a specific customer — a narrow door, not open to any expense.
+8. Cost's boundaries and formulas carry strict rules.
+9. Entirely outside cost: abnormal waste of materials and labour, storage costs unless necessary for production, general administrative overheads, and selling costs — those are period expenses, not inventory cost.
+10. Fixed overhead is allocated on the basis of normal production capacity: in low-production periods, unallocated fixed overhead goes to expense rather than being spread over fewer units and inflating unit cost.
+11. The permitted cost formulas are first-in-first-out, or weighted average cost — applied consistently to inventories similar in nature and use.
+12. The last-in-first-out formula is expressly prohibited by the standard, because it distorts cost of sales and inventory balances in changing-price environments.
+13. The second side of measurement is net realisable value and the test for cost write-down.
+14. That net value is the estimated selling price in the ordinary course of business, less the estimated costs of completion and the estimated costs necessary to make the sale.
+15. If the net value is below cost, the inventory is written down to it — the write-down is made item by item ordinarily, not on total inventory, so profitable items do not cover losing ones.
+16. The assessment is reviewed every period: if the circumstances that caused the write-down disappear or the selling price rises, the write-down is reversed, up to the amount of the original write-down — a write-down is not a final verdict.
+17. Let us see a quick example joining both sides:
+18. A finished product costs 100, and due to a market change its expected selling price is now 90, with estimated selling costs of 5.
+19. Net realisable value is 85 — below cost — so the inventory is written down to 85, the write-down is recorded as an expense of the period, with disclosure of the write-down amount and its circumstances.
+20. The takeaway: inventories are measured at the lower of cost and net realisable value: a cost including everything that brought them to their condition and location, a consistent cost formula, and a write-down made item by item and reversed when its cause disappears.

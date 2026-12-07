@@ -1,0 +1,225 @@
+{
+ "num": 70,
+ "slug": "ifrs-16-leases",
+ "file": "70-عقود الإيجار (IFRS 16).mp4",
+ "code_full": "IFRS 16",
+ "chip": "IFRS 16",
+ "ar": {
+  "title": "عقود الإيجار — أصل حق الاستخدام والتزام الإيجار",
+  "take_text": "نموذج مستأجر واحد: كل إيجار تقريبًا بيظهر في الميزانية أصل حق استخدام والتزام بقيمة حالية للدفعات — والمؤجر فضل بالنموذج المزدوج تمويلي وتشغيلي",
+  "scenes": [
+   {
+    "head": "معيار ستاشر نقل الإيجار للميزانية",
+    "bullets": [
+     [
+      "✓",
+      "عقد بينقل حق السيطرة على استخدام أصل محدد لمدة بمقابل"
+     ],
+     [
+      "✓",
+      "إعفاءان: قصير الأجل لحد سنة وأصول منخفضة القيمة"
+     ]
+    ]
+   },
+   {
+    "head": "قياس المستأجر عند البدء",
+    "bullets": [
+     [
+      "١",
+      "الالتزام: قيمة حالية لدفعات لم تدفع مخصومة"
+     ],
+     [
+      "٢",
+      "الدفعات: ثابتة ومؤشرية وضمانات وخيارات شراء مؤكدة"
+     ],
+     [
+      "٣",
+      "أصل حق الاستخدام: الالتزام وتكاليف مباشرة ودفعات مقدمة"
+     ]
+    ]
+   },
+   {
+    "head": "القياس اللاحق والعرض",
+    "bullets": [
+     [
+      "١",
+      "الالتزام بيزيد بالفايدة ويقل بالدفعات"
+     ],
+     [
+      "٢",
+      "إعادة قياس مع تغير مؤشرات أو إعادة تقييم المدة"
+     ],
+     [
+      "٣",
+      "مدة الإيجار تشمل خيارات تمديد مؤكدة بدرجة معقولة"
+     ],
+     [
+      "٤",
+      "العرض: إهلاك وفايدة بدل مصروف إيجار واحد"
+     ]
+    ]
+   },
+   {
+    "head": "المؤجر والبيع وإعادة الاستئجار",
+    "bullets": [
+     [
+      "١",
+      "المؤجر بيصنف: تمويلي أو تشغيلي بنقل المخاطر والمنافع"
+     ],
+     [
+      "٢",
+      "تمويلي: صافي استثمار ودخل فايدة — تشغيلي: دخل إيجار"
+     ],
+     [
+      "٣",
+      "بيع وإعادة استئجار: الربح على الحقوق المحولة بس"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "محل مؤجر خمس سنين بمليون سنويًا"
+     ],
+     [
+      "٢",
+      "من خارج الميزانية لالتزام وأصل وعبء فايدة أعلى أولًا"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Leases — The Right-of-Use Asset and the Lease Liability",
+  "take_text": "A single lessee model: nearly every lease now appears on the balance sheet as a right-of-use asset and a liability at the present value of the payments — while the lessor kept the dual finance-and-operating model",
+  "scenes": [
+   {
+    "head": "Standard 16 Brought Leases onto the Balance Sheet",
+    "bullets": [
+     [
+      "✓",
+      "A contract conveying the right to control an identified asset's use for a period, for consideration"
+     ],
+     [
+      "✓",
+      "Two exemptions: short-term up to a year, and low-value assets"
+     ]
+    ]
+   },
+   {
+    "head": "Lessee Measurement at Commencement",
+    "bullets": [
+     [
+      "1",
+      "The liability: the present value of unpaid payments, discounted"
+     ],
+     [
+      "2",
+      "Payments: fixed, index-based, guarantees, reasonably certain purchase options"
+     ],
+     [
+      "3",
+      "The right-of-use asset: the liability plus direct costs and prepayments"
+     ]
+    ]
+   },
+   {
+    "head": "Subsequent Measurement and Presentation",
+    "bullets": [
+     [
+      "1",
+      "The liability accretes interest and reduces with payments"
+     ],
+     [
+      "2",
+      "Remeasurement on index changes or term reassessment"
+     ],
+     [
+      "3",
+      "The lease term includes reasonably certain extension options"
+     ],
+     [
+      "4",
+      "Presentation: depreciation and interest instead of one rent expense"
+     ]
+    ]
+   },
+   {
+    "head": "The Lessor and Sale-and-Leaseback",
+    "bullets": [
+     [
+      "1",
+      "The lessor classifies: finance or operating, by transfer of risks and rewards"
+     ],
+     [
+      "2",
+      "Finance: a net investment and interest income — operating: rental income"
+     ],
+     [
+      "3",
+      "Sale-and-leaseback: gain only on the rights transferred"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A store leased for five years at a million a year"
+     ],
+     [
+      "2",
+      "From off-balance-sheet to a liability, an asset, and front-loaded interest"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التقارير المالية الدولي ستاشر بيحكم عقود الإيجار: المعيار اللي أنهى عصر الإيجارات التشغيلية خارج الميزانية عند المستأجرين.",
+  "نقطة البداية تعريف الإيجار: عقد — أو جزء من عقد — بينقل الحق في السيطرة على استخدام أصل محدد لفترة زمنية مقابل مقابل. السيطرة يعني حق الحصول على المنافع الاقتصادية من الاستخدام وحق توجيه استخدام الأصل.",
+  "واستثناءان اختياريان للمستأجر: الإيجارات قصيرة الأجل — اتناشر شهر أو أقل من غير خيار شراء — والأصول منخفضة القيمة عند جدتها زي اللابتوبات الصغيرة. دول بيتصرفوا كمصروف إيجار عادي.",
+  "محاسبة المستأجر بنموذج واحد بيبدأ بقياسين متوازيين.",
+  "التزام الإيجار بيقاس عند البدء بالقيمة الحالية لدفعات الإيجار اللي لسه ما اتدفعتش، مخصومة بمعدل الفايدة الضمني في الإيجار لو قابل للتحديد، وإلا بمعدل الاقتراض الإضافي للمستأجر.",
+  "والدفعات الداخلة في القياس: الدفعات الثابتة، والدفعات المتغيرة المرتبطة بمؤشر أو معدل بمستواها الحالي، ومبالغ ضمانات القيمة المتبقية المتوقعة، وسعر خيار شراء أو غرامات إنهاء لو ممارستها مؤكدة بدرجة معقولة.",
+  "وأصل حق الاستخدام بيقاس بالتكلفة: مبلغ الالتزام الأولي، زائد التكاليف المباشرة الأولية، ودفعات مدفوعة قبل البدء، وتقدير تكاليف الإزالة والاستعادة — وبيهلك عادة على مدة الإيجار.",
+  "بعد البدء، القياس اللاحق بيتحرك بمنطق الأقساط المالية.",
+  "الالتزام بيزيد بدخل فايدة دوري — بمعدل خصم ثابت على الرصيد — وبيقل بالدفعات المسددة، فمصروف الفايدة أعلى في السنين الأولى: إجمالي عبء الإيجار بقى محملًا مقدمًا بدل خط مستقيم.",
+  "والالتزام بيتعاد قياسه عند تغير الدفعات المستقبلية بسبب مؤشر أو معدل، أو إعادة تقييم مدة الإيجار أو خيارات الشراء، والتعديل بيروح عادة على أصل حق الاستخدام.",
+  "ومدة الإيجار نفسها حكم جوهري: بتشمل فترات خيارات التمديد لو ممارستها مؤكدة بدرجة معقولة، وفترات خيارات الإنهاء لو عدم ممارستها مؤكد — بالحوافز الاقتصادية كلها مش بالنص وحده.",
+  "والعرض اتغير جذريًا: بدل مصروف إيجار واحد، بقى فيه إهلاك لأصل حق الاستخدام وفايدة على الالتزام، فالأرباح التشغيلية قبل الفوائد والإهلاك بترتفع شكليًا والمديونية الظاهرة بتزيد — أثر لازم أي محلل يفهمه.",
+  "أما المؤجر فاحتفظ بالنموذج المزدوج القديم تقريبًا.",
+  "المؤجر بيصنف كل إيجار تمويلي أو تشغيلي حسب انتقال مخاطر ومنافع الملكية جوهريًا للمستأجر — بيع مقنع أو مجرد تأجير استخدام.",
+  "الإيجار التمويلي عند المؤجر: بيستبعد الأصل وبيعترف بصافي استثمار في الإيجار وبدخل فايدة على مدته. والتشغيلي: الأصل بيبقى في دفاتره وبيهلكه، ودخل الإيجار بيتعرف بيه على أساس خط مستقيم غالبًا.",
+  "والبيع وإعادة الاستئجار ليه قاعدة دقيقة: لو البيع نقل سيطرة فعلًا بمعيار الإيراد، البائع المستأجر بيقيس أصل حق الاستخدام بنسبة القيمة الدفترية المحتفظ بيها، وبيعترف بربح الجزء المحول للمشتري المؤجر بس — من غير تضخيم ربح بيع صوري.",
+  "خلينا نشوف مثال سريع على حجم التغيير:",
+  "سلسلة محلات بتأجر محل رئيسي خمس سنين بمليون سنويًا. تحت المعيار القديم، الإيجار التشغيلي كان مصروف سنوي بس والالتزام الكلي بره الميزانية.",
+  "تحت معيار ستاشر: في الميزانية التزام إيجار بقيمة حالية حوالي أربعة ملايين وأصل حق استخدام مقارب، وإهلاك وفايدة سنوية بدل مصروف الإيجار — ربحية تشغيلية ظاهرها أعلى ومديونية حقيقية بقت مرئية. الصورة الاقتصادية نفسها ما اتغيرتش؛ الشفافية هي اللي اتغيرت.",
+  "والخلاصة اللي تفتكرها: نموذج مستأجر واحد: كل إيجار تقريبًا بيظهر في الميزانية أصل حق استخدام والتزام بقيمة حالية للدفعات — والمؤجر فضل بالنموذج المزدوج تمويلي وتشغيلي."
+ ],
+ "segs_en": [
+  "International Financial Reporting Standard 16 governs leases: the standard that ended the era of off-balance-sheet operating leases for lessees.",
+  "The starting point is the lease definition: a contract — or part of a contract — conveying the right to control the use of an identified asset for a period of time in exchange for consideration. Control means the right to obtain the economic benefits from use and to direct the asset's use.",
+  "There are two optional exemptions for the lessee: short-term leases — twelve months or less with no purchase option — and low-value assets when new, such as small laptops. Those are expensed as ordinary rent.",
+  "Lessee accounting follows a single model starting with two parallel measurements.",
+  "The lease liability is measured at commencement at the present value of the lease payments not yet paid, discounted at the interest rate implicit in the lease if determinable, otherwise at the lessee's incremental borrowing rate.",
+  "The payments included in the measurement: fixed payments, variable payments linked to an index or rate at their current level, expected residual-value guarantee amounts, and the price of a purchase option or termination penalties where exercise is reasonably certain.",
+  "The right-of-use asset is measured at cost: the initial liability amount, plus initial direct costs, payments made before commencement, and an estimate of removal and restoration costs — and it is usually depreciated over the lease term.",
+  "After commencement, subsequent measurement moves with financing logic.",
+  "The liability increases with periodic interest — at a constant discount rate on the balance — and decreases with payments made, so the interest expense is higher in the early years: the total lease charge became front-loaded instead of straight-line.",
+  "The liability is remeasured when future payments change due to an index or rate, or when the lease term or purchase options are reassessed, with the adjustment usually going to the right-of-use asset.",
+  "The lease term itself is a significant judgement: it includes extension-option periods where exercise is reasonably certain, and termination-option periods where non-exercise is certain — judged on all economic incentives, not the wording alone.",
+  "Presentation changed radically: instead of a single rent expense, there is now depreciation of the right-of-use asset and interest on the liability, so operating profit before interest and depreciation rises in form and reported debt increases — an effect every analyst must understand.",
+  "The lessor, by contrast, kept broadly the old dual model.",
+  "The lessor classifies each lease as finance or operating according to whether the risks and rewards of ownership transfer substantially to the lessee — a disguised sale, or a mere hire of use.",
+  "A finance lease for the lessor: the asset is derecognised and a net investment in the lease is recognised, with interest income over its term. An operating lease: the asset stays in his books and is depreciated, and rental income is recognised usually on a straight-line basis.",
+  "Sale-and-leaseback has a precise rule: if the sale genuinely transferred control under the revenue standard, the seller-lessee measures the right-of-use asset at the proportion of the carrying amount retained, and recognises only the gain on the part transferred to the buyer-lessor — no inflating profit through a fictitious sale.",
+  "Let us see a quick example of the change's size:",
+  "A retail chain leases a flagship store for five years at a million a year. Under the old standard, the operating lease was just an annual expense and the total commitment sat off the balance sheet.",
+  "Under Standard 16: the balance sheet carries a lease liability at a present value of about four million and a similar right-of-use asset, with annual depreciation and interest instead of rent expense — apparently higher operating profitability, and real indebtedness now visible. The economics did not change; the transparency did.",
+  "The takeaway: a single lessee model: nearly every lease now appears on the balance sheet as a right-of-use asset and a liability at the present value of the payments — while the lessor kept the dual finance-and-operating model."
+ ]
+}

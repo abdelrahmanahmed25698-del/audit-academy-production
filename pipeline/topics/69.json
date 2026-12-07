@@ -1,0 +1,225 @@
+{
+ "num": 69,
+ "slug": "ifrs-15-revenue",
+ "file": "69-الإيراد من العقود مع العملاء (IFRS 15).mp4",
+ "code_full": "IFRS 15",
+ "chip": "IFRS 15",
+ "ar": {
+  "title": "الإيراد من العقود مع العملاء — نموذج الخطوات الخمس",
+  "take_text": "خمس خطوات: حدد العقد، وحدد التزامات الأداء، وحدد سعر المعاملة، ووزعه، واعترف بالإيراد لما السيطرة تنتقل — مع الزمن لو معيار ينطبق، أو في لحظة لو لأ",
+  "scenes": [
+   {
+    "head": "معيار خمستاشر وحد محاسبة الإيراد",
+    "bullets": [
+     [
+      "✓",
+      "مبدأ جوهري: إيراد يعكس نقل سلع وخدمات بمقابل متوقع"
+     ],
+     [
+      "✓",
+      "بيشمل كل عقود العملاء إلا الإيجار والتأمين والأدوات المالية"
+     ]
+    ]
+   },
+   {
+    "head": "الخطوة الأولى والتانية: العقد والالتزامات",
+    "bullets": [
+     [
+      "١",
+      "عقد بشروط: اعتماد وحقوق ودفع وجوهر تجاري وتحصيل مرجح"
+     ],
+     [
+      "٢",
+      "التزامات أداء: وعود بنقل سلع أو خدمات مميزة"
+     ],
+     [
+      "٣",
+      "المميز: العميل يستفيد منه وبيتحدد منفصل في العقد"
+     ]
+    ]
+   },
+   {
+    "head": "الخطوة التالتة والرابعة: السعر والتوزيع",
+    "bullets": [
+     [
+      "١",
+      "سعر معاملة بمقابل متغير مقيد بحد عدم الانعكاس"
+     ],
+     [
+      "٢",
+      "عنصر تمويل جوهري ومقابل غير نقدي ومبالغ للعميل"
+     ],
+     [
+      "٣",
+      "توزيع بنسب أسعار البيع المنفصلة"
+     ],
+     [
+      "٤",
+      "خصم أو متغير بيروح لالتزام بعينه لو الشروط اتحققت"
+     ]
+    ]
+   },
+   {
+    "head": "الخطوة الخامسة: الاعتراف بنقل السيطرة",
+    "bullets": [
+     [
+      "١",
+      "مع الزمن لو معيار من تلاتة انطبق"
+     ],
+     [
+      "٢",
+      "أو في لحظة بمؤشرات السيطرة"
+     ],
+     [
+      "٣",
+      "تقدم بيقاس بمدخلات أو مخرجات وأصول والتزامات عقود"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "باقة اتصالات: جهاز مقدمًا وخدمة على سنتين"
+     ],
+     [
+      "٢",
+      "عقد إنشاءات طويل: إيراد مع الزمن بنسب الإنجاز"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Revenue from Contracts with Customers — The Five-Step Model",
+  "take_text": "Five steps: identify the contract, identify the performance obligations, determine the transaction price, allocate it, and recognise revenue as control transfers — over time if a criterion is met, or at a point in time if not",
+  "scenes": [
+   {
+    "head": "Standard 15 Unified Revenue Accounting",
+    "bullets": [
+     [
+      "✓",
+      "A core principle: revenue depicting transferred goods and services for expected consideration"
+     ],
+     [
+      "✓",
+      "It covers all customer contracts except leases, insurance and financial instruments"
+     ]
+    ]
+   },
+   {
+    "head": "Steps One and Two: Contract and Obligations",
+    "bullets": [
+     [
+      "1",
+      "A contract with criteria: approval, rights, payment, commercial substance, probable collection"
+     ],
+     [
+      "2",
+      "Performance obligations: promises to transfer distinct goods or services"
+     ],
+     [
+      "3",
+      "Distinct: the customer benefits from it, and it is separately identifiable"
+     ]
+    ]
+   },
+   {
+    "head": "Steps Three and Four: Price and Allocation",
+    "bullets": [
+     [
+      "1",
+      "A transaction price with variable consideration constrained against reversal"
+     ],
+     [
+      "2",
+      "Significant financing, non-cash consideration, amounts payable to the customer"
+     ],
+     [
+      "3",
+      "Allocation by relative stand-alone selling prices"
+     ],
+     [
+      "4",
+      "A discount or variable amount goes to a specific obligation if conditions are met"
+     ]
+    ]
+   },
+   {
+    "head": "Step Five: Recognising as Control Transfers",
+    "bullets": [
+     [
+      "1",
+      "Over time if one of three criteria is met"
+     ],
+     [
+      "2",
+      "Or at a point in time by control indicators"
+     ],
+     [
+      "3",
+      "Progress by input or output methods; contract assets and liabilities"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A telecom bundle: handset upfront, service over two years"
+     ],
+     [
+      "2",
+      "A long construction contract: revenue over time by progress"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التقارير المالية الدولي خمستاشر بيحكم الإيراد من العقود مع العملاء: المعيار اللي جمع محاسبة الإيراد كلها في نموذج واحد بعد ما كانت متناثرة بين معايير بيع السلع والإنشاءات والخدمات.",
+  "مبدأه الجوهري في سطر: المنشأة بتعترف بإيراد يعكس نقل السلع أو الخدمات المتعهد بيها للعميل، بمبلغ يعكس المقابل اللي بتتوقع المنشأة حقها فيه مقابل النقل ده.",
+  "ونطاقه بيغطي عقود العملاء عمومًا، وبيستثني عقود الإيجار والتأمين والأدوات المالية لأن لكل منها معياره. والنموذج بيتمشي على خمس خطوات بالترتيب.",
+  "بنبدأ بالخطوتين الأوليين: تحديد العقد والتزامات الأداء.",
+  "الخطوة الأولى: تحديد العقد — اتفاق بيخلق حقوق والتزامات قابلة للتنفيذ، وبيتعرف بيه محاسبيًا لما يكون معتمدًا، وحقوق كل طرف وشروط الدفع محددة، وله جوهر تجاري، وتحصيل المقابل مرجح.",
+  "الخطوة التانية: تحديد التزامات الأداء في العقد — كل وعد بنقل سلعة أو خدمة مميزة للعميل هو التزام أداء منفصل ليه سعره واعترافه المستقل.",
+  "والسلعة أو الخدمة مميزة بشرطين: العميل يقدر يستفيد منها لوحدها أو مع موارد متاحة بسهولة، والوعد بيها قابل للتحديد منفصلًا عن وعود العقد التانية — مش مندمجة فيها كمدخل واحد متكامل.",
+  "بعدين بنحدد السعر ونوزعه.",
+  "الخطوة التالتة: تحديد سعر المعاملة — المقابل المتوقع. والمقابل المتغير — خصومات ومكافآت ومردودات — بيتقدر بقيمة متوقعة أو مبلغ أرجح، وبيتقيد بحد صارم: ما يدخلش منه إلا القدر اللي انعكاسه لاحقًا غير مرجح بدرجة عالية.",
+  "والسعر بيتعدل بعنصر التمويل الجوهري لو توقيت الدفع بيدي منفعة تمويل جوهرية، وبالمقابل غير النقدي بقيمته العادلة، وبينقص بالمبالغ المدفوعة للعميل نفسه زي خصومات المنصات إلا لو مقابل خدمة منفصلة.",
+  "الخطوة الرابعة: توزيع سعر المعاملة على التزامات الأداء بنسب أسعار بيعها المنفصلة — السعر اللي المنشأة هتبيع بيه كل بند لوحده — ملاحظة من السوق أو مقدرة بطرق موثقة.",
+  "وقاعدة أدق: الخصم على العقد كله بيتوزع نسبيًا على الكل افتراضيًا، لكنه بيروح لالتزام بعينه لو فيه دليل إن الخصم خاص بيه؛ والمقابل المتغير بالمثل ممكن يتخصص لالتزام واحد لو شروطه متعلقة بيه والتوزيع متسق مع الهدف.",
+  "والخطوة الخامسة والأخيرة هي لحظة الاعتراف نفسها.",
+  "الإيراد بيتعرف بيه مع الزمن لو معيار من تلاتة انطبق: العميل بيستهلك المنافع وقت الأداء، أو الأداء بينشئ أصل العميل بيسيطر عليه أثناء الإنشاء، أو الأصل المنشأ مالوش استخدام بديل للمنشأة وليها حق قابل للتنفيذ في مقابل الأداء المنجز.",
+  "ولو ما فيش معيار انطبق، الاعتراف في لحظة زمنية: لحظة انتقال السيطرة للعميل، ومؤشراتها الحيازة المادية والملكية القانونية والمخاطر والعوائد والقبول.",
+  "والتقدم في الأداء مع الزمن بيقاس بطرق مخرجات — قيمة ما انتقل فعلًا — أو مدخلات — تكاليف منجزة نسبة لإجمالي متوقع. والفرق بين حق المنشأة المشروط وغير المشروط بيظهر أصل عقد أو التزام عقد في الميزانية، وتكاليف الحصول على العقد وتنفيذه ليها قواعد رسملة خاصة.",
+  "خلينا نشوف مثال سريع على النموذج كاملًا:",
+  "شركة اتصالات بتبيع باقة بألفين وأربعمية: جهاز تليفون وخدمة أربعة وعشرين شهر. سعر الجهاز المنفصل تسعمية والخدمة ألفين مية وستين. السعر بيتوزع بالنسب: تسعمية إيراد جهاز بيتعرف بيه عند التسليم، والباقي إيراد خدمة على السنتين، والفرق بين المستحق والمتعرف بيه أصل عقد.",
+  "وعقد إنشاءات بينشئ مبنى على أرض العميل: الأصل بينشأ تحت سيطرة العميل أثناء التنفيذ، فالإيراد مع الزمن بنسبة إنجاز مدخلات — تكاليف منجزة على إجمالي متوقع — مش عند التسليم النهائي.",
+  "والخلاصة اللي تفتكرها: خمس خطوات: حدد العقد، وحدد التزامات الأداء، وحدد سعر المعاملة، ووزعه، واعترف بالإيراد لما السيطرة تنتقل — مع الزمن لو معيار ينطبق، أو في لحظة لو لأ."
+ ],
+ "segs_en": [
+  "International Financial Reporting Standard 15 governs revenue from contracts with customers: the standard that gathered all revenue accounting into one model after it was scattered across standards for goods, construction and services.",
+  "Its core principle in one line: an entity recognises revenue depicting the transfer of promised goods or services to the customer, in an amount reflecting the consideration the entity expects to be entitled to for that transfer.",
+  "Its scope covers customer contracts generally, excluding leases, insurance and financial instruments, which have their own standards. The model walks through five steps in order.",
+  "We start with the first two steps: identifying the contract and the performance obligations.",
+  "Step one: identify the contract — an agreement creating enforceable rights and obligations, accounted for when it is approved, each party's rights and the payment terms are identified, it has commercial substance, and collection of the consideration is probable.",
+  "Step two: identify the performance obligations in the contract — each promise to transfer a distinct good or service to the customer is a separate performance obligation with its own price and recognition.",
+  "A good or service is distinct on two conditions: the customer can benefit from it alone or with readily available resources, and the promise is separately identifiable from the contract's other promises — not integrated with them into a single combined input.",
+  "Then we determine the price and allocate it.",
+  "Step three: determine the transaction price — the expected consideration. Variable consideration — discounts, bonuses and refunds — is estimated at expected value or the most likely amount, and is strictly constrained: only the amount whose later reversal is highly improbable is included.",
+  "The price is adjusted for a significant financing component where payment timing gives a significant financing benefit, for non-cash consideration at fair value, and reduced by amounts payable to the customer himself, such as platform rebates, unless they pay for a distinct service.",
+  "Step four: allocate the transaction price to the performance obligations by their relative stand-alone selling prices — the price at which the entity would sell each item separately — observed from the market or estimated by documented methods.",
+  "A finer rule: a contract-wide discount is allocated proportionately to all by default, but goes to a specific obligation where evidence shows it relates to it; variable consideration likewise may be allocated entirely to one obligation if its terms relate to it and the allocation is consistent with the objective.",
+  "The fifth and final step is the moment of recognition itself.",
+  "Revenue is recognised over time if one of three criteria is met: the customer consumes the benefits as performance occurs, the performance creates an asset the customer controls as it is created, or the created asset has no alternative use to the entity and it has an enforceable right to payment for performance to date.",
+  "If no criterion is met, recognition is at a point in time: the moment control passes to the customer, indicated by physical possession, legal title, risks and rewards, and acceptance.",
+  "Progress over time is measured by output methods — the value of what has actually transferred — or input methods — costs incurred relative to total expected. The difference between the entity's conditional and unconditional rights appears as a contract asset or contract liability in the balance sheet, and costs of obtaining and fulfilling contracts have their own capitalisation rules.",
+  "Let us see a quick example of the full model:",
+  "A telecom company sells a bundle for two thousand four hundred: a handset and twenty-four months of service. The handset's stand-alone price is nine hundred and the service's is two thousand one hundred and sixty. The price is allocated by those proportions: nine hundred of handset revenue recognised on delivery, the rest as service revenue over the two years, and the difference between entitlement and recognition is a contract asset.",
+  "A construction contract builds on the customer's land: the asset is created under the customer's control during execution, so revenue is over time by an input progress measure — costs incurred over total expected — not at final handover.",
+  "The takeaway: five steps: identify the contract, identify the performance obligations, determine the transaction price, allocate it, and recognise revenue as control transfers — over time if a criterion is met, or at a point in time if not."
+ ]
+}

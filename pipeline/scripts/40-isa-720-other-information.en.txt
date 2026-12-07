@@ -1,0 +1,20 @@
+1. International Standard on Auditing 720, in its revised form, governs your responsibility for other information: everything published with the statements in the annual report.
+2. Other information is financial and non-financial information in the annual report — the directors' report, the chairman's letter, financial analyses — other than the financial statements themselves and your report on them.
+3. You do not audit it and express no assurance on it, but you have a defined reading and examination responsibility — because the reader reads it beside your opinion and assumes it is consistent with it.
+4. Your work on it starts with timing and obtaining the right version.
+5. Obtain the final version of the other information before your report date whenever possible, and discuss with management the timing of its issue if it will lag behind the statements.
+6. Read it and compare: any figures or amounts shared between it and the financial statements must agree, or reconcile in an understandable way.
+7. Compare its narrative content with what you learned during the audit: the description of risks, major events and outlook — any story colliding with your knowledge must stop you.
+8. You hunt specifically for defined problems, and distinguish them because the response differs.
+9. First: a material inconsistency with the financial statements — a figure in the annual report differing from the statements' figure for the same item. Here you must determine where the error lies: in the statements or in the other information.
+10. Second: a material inconsistency with the knowledge you obtained in the audit — narrative contradicting facts you know from your work, even if they are not statement figures.
+11. Third: a material misstatement of fact unrelated to the statements and to your direct knowledge, but apparent to you as wrong from your reading and general experience.
+12. Watch also the style of presentation itself: information literally true but selected by omitting the bad news in a way that misleads the reader about the whole picture — that is an other-information problem too.
+13. If you find a material problem and management refuses to correct it, there is a clear escalation ladder.
+14. Discuss the matter with management and request correction; if they insist, formally inform those charged with governance of the problem's nature and your position.
+15. If it remains uncorrected, describe the material misstatement of the other information in a dedicated section of your report titled 'Other Information' — telling the reader that this part of the annual report is not reliable.
+16. In extreme cases of deliberate, widespread misleading: take legal advice, and consider withholding your report or withdrawing from the engagement under local law — because your name is attached to the whole document in the reader's eye.
+17. Let us see a quick example:
+18. Management's letter in the annual report tells of strong revenue growth this year, while the audited statements show revenue declined, and your file confirms the decline and its causes.
+19. You requested amending the letter and were refused: the matter escalates to governance, and if uncorrected you describe that material inconsistency in the other information section of your report — without changing your opinion on the statements themselves.
+20. The takeaway: other information is not part of your opinion, but your responsibility is to read it and hunt for material inconsistency with the statements or with what you learned in the audit — and an uncorrected inconsistency reaches your report and governance.

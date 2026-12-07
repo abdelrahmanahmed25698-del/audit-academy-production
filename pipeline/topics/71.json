@@ -1,0 +1,225 @@
+{
+ "num": 71,
+ "slug": "ifrs-18-presentation-disclosure",
+ "file": "71-العرض والإفصاح في القوائم المالية (IFRS 18).mp4",
+ "code_full": "IFRS 18",
+ "chip": "IFRS 18",
+ "ar": {
+  "title": "العرض والإفصاح في القوائم المالية — تصنيفات قائمة الدخل الجديدة",
+  "take_text": "معيار تمنتاشر عرف فئات قائمة الدخل: تشغيل واستثمار وتمويل، ومجملين إلزاميين على رأسهم الربح التشغيلي — ومقاييس الأداء المعرفة إداريًا بقت بتتفصح وبتتوافق في إيضاح واحد",
+  "scenes": [
+   {
+    "head": "معيار تمنتاشر بيحل محل معيار واحد للعرض",
+    "bullets": [
+     [
+      "✓",
+      "فئات معرّفة في قائمة الدخل لأول مرة"
+     ],
+     [
+      "✓",
+      "تطبيق إلزامي من يناير ألفين سبعة وعشرين بأثر رجعي"
+     ]
+    ]
+   },
+   {
+    "head": "الفئات التلات ومجملان إلزاميان",
+    "bullets": [
+     [
+      "١",
+      "تشغيل: فئة باقية لنشاط المنشأة الرئيسي"
+     ],
+     [
+      "٢",
+      "استثمار: عوائد أصول مولدة مستقلًا وحصص زميلة ومشتركة"
+     ],
+     [
+      "٣",
+      "تمويل: فوائد وآثار التزامات جمع التمويل"
+     ]
+    ]
+   },
+   {
+    "head": "مقاييس الإدارة والتجميع والفصل",
+    "bullets": [
+     [
+      "١",
+      "مقاييس أداء معرّفة إداريًا: إيضاح واحد وتوفيق كامل"
+     ],
+     [
+      "٢",
+      "تجميع وفصل حسب خصائص مشتركة من غير إخفاء"
+     ],
+     [
+      "٣",
+      "عناوين وفية و«أخرى» ما تبقاش سلة مهملات"
+     ],
+     [
+      "٤",
+      "مصروفات تشغيل بالطبيعة أو الوظيفة بإفصاحات مكملة"
+     ]
+    ]
+   },
+   {
+    "head": "آثار مصاحبة مهمة",
+    "bullets": [
+     [
+      "١",
+      "قائمة تدفقات بتبدأ من الربح التشغيلي"
+     ],
+     [
+      "٢",
+      "فوايد وتوزيعات في التدفقات: خيارات العرض اتقيدت"
+     ],
+     [
+      "٣",
+      "أدوار أوضح للقوائم الأساسية والإيضاحات"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مصنع: فايدة قروضه للتمويل وحصص زميلاته للاستثمار"
+     ],
+     [
+      "٢",
+      "«ربح معدل» معلن بقى مقياس إدارة موثق ومتوافق"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Presentation and Disclosure in Financial Statements — The New Income Statement Categories",
+  "take_text": "Standard 18 defined the income statement's categories: operating, investing and financing, with two mandatory subtotals headed by operating profit — and management-defined performance measures are now disclosed and reconciled in a single note",
+  "scenes": [
+   {
+    "head": "Standard 18 Replaces Standard 1 for Presentation",
+    "bullets": [
+     [
+      "✓",
+      "Defined income-statement categories for the first time"
+     ],
+     [
+      "✓",
+      "Mandatory from January 2027, applied retrospectively"
+     ]
+    ]
+   },
+   {
+    "head": "The Three Categories and Two Mandatory Subtotals",
+    "bullets": [
+     [
+      "1",
+      "Operating: the residual category for the entity's main activity"
+     ],
+     [
+      "2",
+      "Investing: returns of independently generating assets, associates and joint ventures"
+     ],
+     [
+      "3",
+      "Financing: interest and effects of fund-raising liabilities"
+     ]
+    ]
+   },
+   {
+    "head": "Management Measures, Aggregation and Disaggregation",
+    "bullets": [
+     [
+      "1",
+      "Management-defined performance measures: one note, full reconciliation"
+     ],
+     [
+      "2",
+      "Aggregation and disaggregation by shared characteristics, without obscuring"
+     ],
+     [
+      "3",
+      "Faithful labels; 'other' must not become a dustbin"
+     ],
+     [
+      "4",
+      "Operating expenses by nature or function, with supplementary disclosure"
+     ]
+    ]
+   },
+   {
+    "head": "Important Companion Effects",
+    "bullets": [
+     [
+      "1",
+      "The cash-flow statement starts from operating profit"
+     ],
+     [
+      "2",
+      "Interest and dividends in cash flows: presentation choices were restricted"
+     ],
+     [
+      "3",
+      "Clearer roles for the primary statements and the notes"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A manufacturer: loan interest to financing, associates' shares to investing"
+     ],
+     [
+      "2",
+      "A publicised 'adjusted profit' became a documented, reconciled MPM"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التقارير المالية الدولي تمنتاشر بيحكم العرض والإفصاح في القوائم المالية: المعيار الأحدث، وبيحل محل معيار المحاسبة الدولي واحد في متطلبات العرض.",
+  "دافعه الأساسي شكوى قديمة: قوائم دخل الشركات كانت غير قابلة للمقارنة — كل شركة بتصنف وبتجمع على مزاجها، ومجاميع مشهورة زي «الربح التشغيلي» كانت بتتعرف بمعاني مختلفة.",
+  "المعيار بيتطبق إلزاميًا على الفترات اللي بتبدأ من يناير ألفين سبعة وعشرين، بأثر رجعي مع إعادة عرض المقارنات — فالاستعداد له شغال من دلوقتي.",
+  "قلب المعيار هو بنية جديدة ملزمة لقائمة الدخل: كل الدخل والمصروفات بتتصنف في فئات معرّفة — تشغيل واستثمار وتمويل، وفوقها فئتا ضرائب الدخل والعمليات المتوقفة — ومجملان فرعيان إلزاميان بقوا مطلوبين من الكل: الربح التشغيلي، والربح قبل التمويل وضرائب الدخل. الربح التشغيلي بقى رقم معرف معياريًا وقابل للمقارنة بين الشركات، مش اجتهاد كل إدارة.",
+  "محتوى الفئات التلات هو لب التطبيق اليومي، وأولها فئة التشغيل: هي الفئة الباقية — دخل ومصروفات نشاط المنشأة الرئيسي وكل ما لم يدخل الفئتين التانيين: المبيعات وتكلفة الإنتاج والمصروفات الإدارية والتسويقية وشطب المخزون وهبوط المديونيات التجارية.",
+  "وفئة الاستثمار: عوائد الأصول اللي بتولد عوائد مستقلة إلى حد كبير — حصص نتائج الشركات الزميلة والمشاريع المشتركة، ودخل النقد والاستثمارات المالية، وعقارات استثمارية لغير المتخصصين فيها — من غير استهلاك موارد النشاط الرئيسي.",
+  "وفئة التمويل: دخل ومصروفات التزامات جمع التمويل — فوائد القروض والسندات والتزامات الإيجار — وفوائد وآثار خصم الالتزامات التانية زي مخصصات التقاعد. ملحوظة مهمة: المنشآت اللي نشاطها الرئيسي تمويل أو استثمار — بنوك وشركات استثمار — ليها قواعد تصنيف خاصة بتحط البنود دي في التشغيل.",
+  "ومع البنية، المعيار نظم سلوك الإدارة في العرض.",
+  "مقاييس الأداء المعرفة إداريًا — مجاميع فرعية للدخل والمصروف بتستخدمها الإدارة في تواصلها العام زي «الربح المعدل» — لازم تتفصح في إيضاح واحد مخصص، مع توفيق كامل لأقرب مجمل معياري، وأثر الضريبة والحقوق غير المسيطرة لكل بند موفي، وشرح ليه المقياس مفيد — من غير تقديمها ببروز أكبر من مجاميع المعيار.",
+  "ومبادئ التجميع والفصل اتقوت: البنود بتتجمع على خصائص مشتركة وبتتفصل لما الاختلاف جوهري، والتجميع ما يخفيش معلومات مهمة، والعناوين لازم تكون وفية للمحتوى.",
+  "وبند «أخرى» اتقيد: ما يبقاش سلة لبنود جوهرية متنوعة من غير وصف — لو البند جوهري لازم اسم وصفي أو فصل، والإيضاحات بتكمل الصورة.",
+  "ومصروفات التشغيل بتتعرض بالطبيعة أو بالوظيفة حسب الأنسب للفهم، واللي بيختار الوظيفة لازم يفصح في الإيضاحات عن بنود طبيعة محددة زي الإهلاك ومزايا الموظفين والهبوط والشطب.",
+  "وفيه آثار مصاحبة على قوائم تانية.",
+  "قائمة التدفقات النقدية اتعدلت بالتبعية: أنشطة التشغيل بتبدأ دلوقتي من الربح التشغيلي المعرف جديدًا كنقطة بداية موحدة لطريقة غير المباشرة.",
+  "وخيارات تصنيف الفوائد والتوزيعات في التدفقات اتقيدت لمعظم المنشآت: الفوائد المدفوعة للتمويل والمقبوضة وتوزيعات الأرباح المقبوضة للاستثمار غالبًا، فاختفت تفاوتات مقارنة قديمة.",
+  "وأدوار القوائم الأساسية والإيضاحات اتوضحت: الأساسيات بتعرض مجاميع منظمة قابلة للمقارنة، والإيضاحات بتفصل وبتشرح — مع متطلبات إفصاح منقولة ومعاد تنظيمها من معيار واحد القديم.",
+  "خلينا نشوف مثال سريع على أثر التصنيف:",
+  "شركة تصنيع عندها فوائد قروض وحصة أرباح شركة زميلة ومكاسب صرف. تحت المعيار الجديد: الفوائد بتروح لفئة التمويل، وحصة الزميلة لفئة الاستثمار، ومكاسب الصرف بتتبع طبيعة البند اللي ولدها.",
+  "والنتيجة: ربحها التشغيلي بقى بيعكس أداء مصنعها الصافي وقابل للمقارنة بأي منافس، و«ربحها المعدل» اللي كانت بتعلنه في بياناتها الصحفية بقى مقياس إدارة لازم يتوافق بند ببند مع مجاميع المعيار في إيضاح مدقق.",
+  "والخلاصة اللي تفتكرها: معيار تمنتاشر عرف فئات قائمة الدخل: تشغيل واستثمار وتمويل، ومجملين إلزاميين على رأسهم الربح التشغيلي — ومقاييس الأداء المعرفة إداريًا بقت بتتفصح وبتتوافق في إيضاح واحد."
+ ],
+ "segs_en": [
+  "International Financial Reporting Standard 18 governs presentation and disclosure in financial statements: the newest standard, replacing International Accounting Standard 1's presentation requirements.",
+  "Its main driver was an old complaint: companies' income statements were not comparable — each company classified and aggregated as it pleased, and famous subtotals such as 'operating profit' were defined with different meanings.",
+  "The standard applies mandatorily to periods beginning from January 2027, retrospectively with comparatives restated — so preparation for it is already under way.",
+  "The standard's heart is a new mandatory structure for the income statement: all income and expenses are classified into defined categories — operating, investing and financing, with income taxes and discontinued operations above them — and two subtotals became mandatory for everyone: operating profit, and profit before financing and income taxes. Operating profit became a standard-defined, comparable figure across companies, not each management's own construction.",
+  "The three categories' content is the core of daily application, starting with operating: it is the residual category — income and expenses of the entity's main business activity and everything not entering the other two: sales, production cost, administrative and marketing expenses, inventory write-downs and trade receivable impairments.",
+  "The investing category: returns of assets generating returns largely independently — shares of results of associates and joint ventures, income from cash and financial investments, and investment property for non-specialists — without consuming the main activity's resources.",
+  "The financing category: income and expenses of fund-raising liabilities — interest on loans, bonds and lease liabilities — and interest and discounting effects of other liabilities such as pension provisions. An important note: entities whose main activity is financing or investing — banks and investment companies — have special classification rules placing those items in operating.",
+  "Alongside the structure, the standard disciplined management's presentation behaviour.",
+  "Management-defined performance measures — subtotals of income and expense that management uses in its public communications, such as 'adjusted profit' — must be disclosed in a single dedicated note, with a full reconciliation to the nearest standard subtotal, the tax and non-controlling-interest effect of each reconciling item, and an explanation of why the measure is useful — without giving them more prominence than the standard's subtotals.",
+  "Aggregation and disaggregation principles were strengthened: items are grouped on shared characteristics and separated when differences are material, aggregation must not obscure important information, and labels must faithfully represent content.",
+  "The 'other' caption was constrained: it must not be a basket for diverse material items without description — a material item needs a descriptive name or separation, with the notes completing the picture.",
+  "Operating expenses are presented by nature or by function, whichever is more understandable; whoever chooses function must disclose in the notes specified nature items such as depreciation, employee benefits, impairment and write-downs.",
+  "There are companion effects on other statements.",
+  "The cash-flow statement was amended in consequence: operating activities now start from the newly defined operating profit as a unified starting point for the indirect method.",
+  "The classification options for interest and dividends in cash flows were restricted for most entities: interest paid generally to financing, interest and dividends received to investing — and old comparability differences disappeared.",
+  "The roles of the primary statements and the notes were clarified: the primaries present structured, comparable subtotals, and the notes disaggregate and explain — with disclosure requirements carried over and reorganised from the old Standard 1.",
+  "Let us see a quick example of the classification effect:",
+  "A manufacturing company has loan interest, a share of an associate's profit, and exchange gains. Under the new standard: the interest goes to the financing category, the associate's share to investing, and the exchange gains follow the nature of the item that generated them.",
+  "The result: its operating profit now reflects its factory's pure performance and is comparable with any competitor's, and the 'adjusted profit' it used to announce in its press releases became a management measure that must reconcile item by item to the standard's subtotals in an audited note.",
+  "The takeaway: Standard 18 defined the income statement's categories: operating, investing and financing, with two mandatory subtotals headed by operating profit — and management-defined performance measures are now disclosed and reconciled in a single note."
+ ]
+}

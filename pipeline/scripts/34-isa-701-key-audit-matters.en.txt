@@ -1,0 +1,20 @@
+1. International Standard on Auditing 701 brought a new section to the reports of listed entities: key audit matters — simply, the matters of most significance in the audit of the current period, in your professional judgement.
+2. The aim is for the reader to know where the audit placed its heaviest effort, and why, instead of the report being a fixed template that does not differ from one client to another.
+3. Keep its boundaries clear from the start: this section is part of your report mainly in audits of complete statements of listed entities, and applies in other cases by decision or by law.
+4. Determining key audit matters passes through three sequential steps — it does not come by impression.
+5. Step one: start from all the matters you communicated with those charged with governance during the audit — that is the universe you select from, nothing else.
+6. Step two: from that universe, filter the matters that required your significant attention: higher-risk areas, management's significant judgements, and significant events or transactions in the period.
+7. Step three: from those candidates, select the most significant — those are the key audit matters to communicate. The number is not fixed; professional judgement decides.
+8. After selection, each key matter receives its own description in a separate section of the report.
+9. The description answers two questions: why was this matter considered among the most significant in the audit?
+10. And how did the audit address it: a summary of your procedures and the key results you reached, without turning into a lengthy technical explanation.
+11. It refers to the related disclosures in the statements, so the reader connects your description with management's accounting treatment.
+12. Careful: do not provide in the description original information about the entity that management itself has not disclosed — your role is to draw attention to what exists, not to become an alternative source of disclosure.
+13. This section has important limits and exceptions that cannot be crossed.
+14. Key audit matters are not a substitute for anything: not for management's disclosure, not for modifying your opinion when modification is required, and not for the going-concern material uncertainty section.
+15. Any matter that is the cause of a modified opinion belongs naturally in the basis-for-modification section; it is not described here as a key matter — so the reader does not confuse explaining the work with the reason for reservation.
+16. Similarly, a material uncertainty about going concern has its own dedicated section in the report, so it is not presented as a key matter even if it was the heaviest file in the audit.
+17. Let us see a quick example of a classic key matter:
+18. A construction company recognises revenue by percentage of completion, and that percentage stands on the estimated cost to complete — a single assumption moving the whole year's revenue and profit.
+19. That matter is key by merit: your description will explain the estimation uncertainty, and your procedures: testing cost-to-complete estimates, site visits, comparing past projects' estimates with their actual outcomes, and a reference to the revenue disclosure in the statements.
+20. The takeaway: key audit matters are what occupied you most in this year's audit: chosen from what you discussed with governance, described by why they matter and how they were addressed — never a substitute for modifying the opinion.

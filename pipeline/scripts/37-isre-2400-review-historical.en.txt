@@ -1,0 +1,20 @@
+1. Today's lesson views the review of historical financial statements from the angle of the complete method: International Standard on Review Engagements 2400 in its revised form, from the acceptance decision to signing the conclusion.
+2. The revised form organised the engagement as a disciplined journey: preconditions, an understanding that designs the procedures, evaluation and communication requirements, and defined conclusion forms.
+3. Follow it and you will find that the difference between a strong review and a formal one is not the number of procedures — it is the order and discipline of the decisions.
+4. The journey begins before any procedure: with acceptance conditions and agreement.
+5. Confirm there are no ethical or professional bars to acceptance, and that management understands and accepts the basis of preparation of the statements and its responsibility for them.
+6. Agree the engagement terms in writing: the review's nature and its limited assurance, each party's responsibilities, and the expected form of the report.
+7. Make clear from the start — a point that causes many expectation problems — that a review is not an audit, and is not designed to detect every material misstatement the way an audit is.
+8. After acceptance, your understanding of the entity designs all your work.
+9. Understand the entity and its environment: its business and sector, its accounting policies, and the areas where your experience says misstatements usually appear.
+10. Set materiality for the review, and distribute your effort to the higher-risk areas instead of the even distribution that wastes effort on quiet balances.
+11. Design your enquiries and analytical procedures to answer those specific risks: every procedure must be tied to a clear risk question.
+12. Give special attention to areas the standard singles out: related parties and their transactions, going-concern indicators, subsequent events and commitments — because material misstatements like to hide there.
+13. At the journey's end, evaluation and conclusion follow strict rules.
+14. Evaluate whether the evidence you gathered — enquiries, analytics and documented answers — is sufficient and appropriate as a basis for your conclusion. A general feeling is not a basis.
+15. If you become aware of a material misstatement and management does not correct it: your conclusion is modified — qualified or adverse by pervasiveness — on the same logic as modifying an audit opinion.
+16. If you cannot complete the work for any reason — information withheld or a material scope restriction — do not issue a clean conclusion: issue no conclusion, or withdraw from the engagement, as the case requires.
+17. Let us see a quick example of a well-designed review:
+18. Reviewing the annual statements of a distribution company, your analytics showed sixty per cent of revenue coming from a single customer, and your enquiry revealed that customer is in announced financial difficulty.
+19. Focus shifted at once: deeper enquiries about contract terms and collection, and an examination of the concentration and risk disclosure in the notes. Management amended the disclosure, and your conclusion was issued on statements telling the complete picture.
+20. The takeaway: a review of historical statements is a complete journey: disciplined acceptance, an understanding that designs your procedures, focus on the risky areas, and a negative conclusion issued only on a sufficient basis.

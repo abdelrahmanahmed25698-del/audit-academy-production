@@ -1,0 +1,207 @@
+{
+ "generated_from": "manifest.json done videos (15) at derivation time; rerun derive_model_rates.py to refresh",
+ "method": "rate = sum(conditioned speech durations of segments served by the model) / sum(script words of those segments); durations from work/<key>/segments_trimmed.json, words from topics/<NN>.json segs_<lang>, serving model from work/<key>/tts_log.json (last ok entry per segment)",
+ "min_videos_per_rate": 3,
+ "source_videos": [
+  "01-ar",
+  "01-en",
+  "02-ar",
+  "02-en",
+  "03-ar",
+  "04-ar",
+  "04-en",
+  "05-ar",
+  "05-en",
+  "06-ar",
+  "11-en",
+  "17-en",
+  "19-en",
+  "21-ar",
+  "33-ar"
+ ],
+ "models": {
+  "gemini-2.5-flash-preview-tts": {
+   "ar": {
+    "rate_s_per_word": 0.4724,
+    "wpm": 127.0,
+    "videos": 4,
+    "segments": 24,
+    "words": 467,
+    "speech_s": 220.6,
+    "status": "ok"
+   },
+   "en": {
+    "rate_s_per_word": 0.3778,
+    "wpm": 158.8,
+    "videos": 4,
+    "segments": 26,
+    "words": 684,
+    "speech_s": 258.4,
+    "status": "ok"
+   }
+  },
+  "gemini-2.5-pro-preview-tts": {
+   "ar": {
+    "rate_s_per_word": 0.4829,
+    "wpm": 124.2,
+    "videos": 8,
+    "segments": 160,
+    "words": 3086,
+    "speech_s": 1490.3,
+    "status": "fallback-pooled-lang",
+    "note": "model served <3 ar videos in the done fleet; pooled ar rate used"
+   },
+   "en": {
+    "rate_s_per_word": 0.3794,
+    "wpm": 158.2,
+    "videos": 7,
+    "segments": 140,
+    "words": 3610,
+    "speech_s": 1369.6,
+    "status": "fallback-pooled-lang",
+    "note": "model served <3 en videos in the done fleet; pooled en rate used"
+   }
+  },
+  "gemini-3.1-flash-tts-preview": {
+   "ar": {
+    "rate_s_per_word": 0.5095,
+    "wpm": 117.8,
+    "videos": 4,
+    "segments": 30,
+    "words": 616,
+    "speech_s": 313.9,
+    "status": "ok"
+   },
+   "en": {
+    "rate_s_per_word": 0.3869,
+    "wpm": 155.1,
+    "videos": 4,
+    "segments": 40,
+    "words": 998,
+    "speech_s": 386.1,
+    "status": "ok"
+   }
+  },
+  "gemini-3.8-flash-lite-tts": {
+   "ar": {
+    "rate_s_per_word": 0.4969,
+    "wpm": 120.7,
+    "videos": 3,
+    "segments": 22,
+    "words": 384,
+    "speech_s": 190.8,
+    "status": "ok"
+   },
+   "en": {
+    "rate_s_per_word": 0.3788,
+    "wpm": 158.4,
+    "videos": 5,
+    "segments": 57,
+    "words": 1445,
+    "speech_s": 547.4,
+    "status": "ok"
+   }
+  },
+  "gemini-3.8-flash-tts": {
+   "ar": {
+    "rate_s_per_word": 0.4673,
+    "wpm": 128.4,
+    "videos": 5,
+    "segments": 63,
+    "words": 1196,
+    "speech_s": 558.9,
+    "status": "ok"
+   },
+   "en": {
+    "rate_s_per_word": 0.364,
+    "wpm": 164.8,
+    "videos": 5,
+    "segments": 16,
+    "words": 450,
+    "speech_s": 163.8,
+    "status": "ok"
+   }
+  }
+ },
+ "pooled_by_lang": {
+  "ar": {
+   "rate_s_per_word": 0.4829,
+   "wpm": 124.2,
+   "videos": 8,
+   "segments": 160,
+   "words": 3086,
+   "speech_s": 1490.3
+  },
+  "en": {
+   "rate_s_per_word": 0.3794,
+   "wpm": 158.2,
+   "videos": 7,
+   "segments": 140,
+   "words": 3610,
+   "speech_s": 1369.6
+  }
+ },
+ "pooled_by_model_mixed_lang_for_the_record": {
+  "gemini-2.5-flash-preview-tts": {
+   "rate_s_per_word": 0.4162,
+   "wpm": 144.2,
+   "videos": 8,
+   "segments": 50,
+   "words": 1151,
+   "speech_s": 479.0
+  },
+  "gemini-3.1-flash-tts-preview": {
+   "rate_s_per_word": 0.4337,
+   "wpm": 138.4,
+   "videos": 8,
+   "segments": 70,
+   "words": 1614,
+   "speech_s": 699.9
+  },
+  "gemini-3.8-flash-lite-tts": {
+   "rate_s_per_word": 0.4036,
+   "wpm": 148.6,
+   "videos": 8,
+   "segments": 79,
+   "words": 1829,
+   "speech_s": 738.2
+  },
+  "gemini-3.8-flash-tts": {
+   "rate_s_per_word": 0.4391,
+   "wpm": 136.6,
+   "videos": 10,
+   "segments": 79,
+   "words": 1646,
+   "speech_s": 722.7
+  }
+ },
+ "pooled_global": {
+  "rate_s_per_word": 0.4271,
+  "words": 6696,
+  "speech_s": 2859.9
+ },
+ "unattributed_segments_excluded_from_model_cells": [
+  "03-ar/seg06",
+  "17-en/seg16",
+  "33-ar/seg01",
+  "33-ar/seg02",
+  "33-ar/seg03",
+  "33-ar/seg04",
+  "33-ar/seg05",
+  "33-ar/seg06",
+  "33-ar/seg07",
+  "33-ar/seg08",
+  "33-ar/seg09",
+  "33-ar/seg10",
+  "33-ar/seg11",
+  "33-ar/seg12",
+  "33-ar/seg13",
+  "33-ar/seg14",
+  "33-ar/seg15",
+  "33-ar/seg16",
+  "33-ar/seg17",
+  "33-ar/seg18",
+  "33-ar/seg19",
+  "33-ar/seg20"
+ ]
+}

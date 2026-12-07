@@ -1,0 +1,225 @@
+{
+ "num": 22,
+ "slug": "review-engagements-isre2400",
+ "file": "22-مهام الفحص المحدود- التأكيد السلبي وحدوده.mp4",
+ "code_full": "ISRE 2400",
+ "chip": "ISRE 2400",
+ "ar": {
+  "title": "مهام الفحص المحدود — التأكيد السلبي وحدوده",
+  "take_text": "الفحص المحدود بيقول لم يلفت انتباهنا، مش بيقول الرأي إيجابي — إجراءاته استفسار وتحليل أساسًا، وأي مؤشر خطأ بيوسّع شغلك فورًا",
+  "scenes": [
+   {
+    "head": "الفحص المحدود مختلف عن المراجعة إزاي؟",
+    "bullets": [
+     [
+      "✓",
+      "تأكيد محدود بيتصاغ سلبيًا"
+     ],
+     [
+      "✓",
+      "وإجراءاته أضيق من المراجعة بكتير"
+     ]
+    ]
+   },
+   {
+    "head": "إجراءات الفحص الأساسية",
+    "bullets": [
+     [
+      "١",
+      "استفسارات من الإدارة والمسؤولين"
+     ],
+     [
+      "٢",
+      "إجراءات تحليلية على الأرقام"
+     ],
+     [
+      "٣",
+      "قراءة المحاضر والأحداث اللاحقة"
+     ]
+    ]
+   },
+   {
+    "head": "فهم المنشأة بيوجّه شغلك",
+    "bullets": [
+     [
+      "١",
+      "افهم النشاط والمحاسبة والمخاطر الظاهرة"
+     ],
+     [
+      "٢",
+      "حدد الأهمية النسبية للفحص"
+     ],
+     [
+      "٣",
+      "ركّز على البنود اللي شكلها مش طبيعي"
+     ],
+     [
+      "٤",
+      "وثّق الاستفسارات وردودها"
+     ]
+    ]
+   },
+   {
+    "head": "لما حاجة تلفت انتباهك",
+    "bullets": [
+     [
+      "١",
+      "وسّع الاستفسار والتحليل فورًا"
+     ],
+     [
+      "٢",
+      "اعمل إجراءات إضافية لو لسه الشك قائم"
+     ],
+     [
+      "٣",
+      "ما اتحلش؟ عدّل الاستنتاج أو امتنع"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "هامش ربح قفز من غير ما النشاط يتغير"
+     ],
+     [
+      "٢",
+      "حلّل شهريًا واسأل: هتلاقي قيد ترحيل غلط"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Review Engagements — Negative Assurance and Its Limits",
+  "take_text": "A review says 'nothing has come to our attention', not a positive opinion — its procedures are mainly enquiry and analysis, and any sign of error widens your work immediately",
+  "scenes": [
+   {
+    "head": "How Is a Review Different from an Audit?",
+    "bullets": [
+     [
+      "✓",
+      "Limited assurance, expressed negatively"
+     ],
+     [
+      "✓",
+      "And procedures far narrower than an audit's"
+     ]
+    ]
+   },
+   {
+    "head": "The Core Review Procedures",
+    "bullets": [
+     [
+      "1",
+      "Enquiries of management and responsible staff"
+     ],
+     [
+      "2",
+      "Analytical procedures on the figures"
+     ],
+     [
+      "3",
+      "Reading minutes and subsequent events"
+     ]
+    ]
+   },
+   {
+    "head": "Understanding the Entity Directs Your Work",
+    "bullets": [
+     [
+      "1",
+      "Understand the business, accounting and visible risks"
+     ],
+     [
+      "2",
+      "Set materiality for the review"
+     ],
+     [
+      "3",
+      "Focus on balances that look unusual"
+     ],
+     [
+      "4",
+      "Document the enquiries and their answers"
+     ]
+    ]
+   },
+   {
+    "head": "When Something Catches Your Attention",
+    "bullets": [
+     [
+      "1",
+      "Widen the enquiry and analysis immediately"
+     ],
+     [
+      "2",
+      "Perform additional procedures if doubt remains"
+     ],
+     [
+      "3",
+      "Unresolved? Modify the conclusion, or withdraw"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A margin jumped with no change in the business"
+     ],
+     [
+      "2",
+      "Analyse monthly and enquire: a misposted entry appears"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "درس النهاردة عن نوع مهمة مختلف عن المراجعة الكاملة: الفحص المحدود للقوائم المالية التاريخية، وبيحكمه معيار مهام الفحص الدولي ألفين وأربعمية.",
+  "الفرق الجوهري في مستوى التأكيد: المراجعة بتديلك تأكيد معقول بيتصاغ إيجابيًا — الرأي إن القوائم عادلة. الفحص بيديلك تأكيد محدود.",
+  "والتأكيد المحدود بيتصاغ سلبيًا: لم يلفت انتباهنا ما يجعلنا نعتقد إن القوائم محرفة جوهريًا. صياغة أضعف بكتير، لأن إجراءاتها أضيق بكتير.",
+  "إجراءات الفحص المحدود الأساسية بتدور حوالين أداتين رئيسيتين.",
+  "الأداة الأولى: الاستفسارات — من الإدارة ومن المسؤولين عن الشؤون المالية والمحاسبية — حوالين السياسات والتقديرات والأحداث غير العادية والبنود اللي شكلها غريب.",
+  "والتانية: الإجراءات التحليلية — بناء توقعات ومقارنات بين الفترات والنسب والعلاقات — عشان تلقط البنود غير المتناسقة مع فهمك للمنشأة.",
+  "وبتكمل بقراءة محاضر الاجتماعات ومراجعة الأحداث اللاحقة والالتزامات، من غير اختبارات تفصيلية ولا فحص مستندي واسع زي المراجعة.",
+  "وعشان الاستفسار والتحليل يبقوا فعالين، فهمك للمنشأة هو اللي بيوجّه الشغل كله.",
+  "افهم نشاط المنشأة ونظامها المحاسبي والمخاطر الظاهرة من بدري، لأن توقعاتك التحليلية بتتبني على الفهم ده، وردود الإدارة بتتقيم على أساسه.",
+  "وحدد أهمية نسبية خاصة بالفحص: البنود والفروق اللي فوقها هي اللي بتستحق المتابعة، واللي تحتها بيعدي في حدود التأكيد المحدود.",
+  "وركّز جهدك على البنود غير الطبيعية: حركة مفاجئة في هامش، بند ثابت رغم تغير النشاط، علاقة انكسرت بين حسابين مرتبطين.",
+  "ووثّق استفساراتك والردود اللي وصلتك، لأن في الفحص المحدود الورق ده هو عماد دليلك — مفيش اختبارات تفصيلية وراه تسنده.",
+  "وطبعًا الفحص المحدود مش معناه إنك تعدي أي حاجة غريبة تقابلك.",
+  "لو حاجة لفتت انتباهك كمؤشر على تحريف محتمل: وسّع الاستفسار والإجراءات التحليلية فورًا حوالين النقطة دي بالذات.",
+  "ولو الشك فضل قائم بعد التوسيع، اعمل إجراءات إضافية مناسبة — فحص مستند محدد أو إعادة حساب — لأن استنتاجك لازم يبقى مبني على أساس معقول.",
+  "ولو التحريف الجوهري المحتمل ما اتحلش وما اتعدلش: عدّل استنتاجك في التقرير، وفي الحالات الجسيمة امتنع عن المهمة أو عدّل الصياغة حسب الظروف.",
+  "خلينا نشوف مثال سريع من فحص محدود ربع سنوي:",
+  "بتراجع قوائم ربع سنة ولقيت هامش الربح الإجمالي قفز بشكل حاد عن نفس الربع السنة اللي فاتت، والنشاط نفسه ما اتغيرش.",
+  "شغلك: حلّل الهامش شهريًا ومنتج منتج، واسأل الإدارة. التحليل هيشاور على شهر معين، والاستفسار هيوصل لسبب: قيد ترحيل خاطئ نقل تكلفة من الربع ده لربع تاني — انكشف من غير اختبار تفصيلي واحد.",
+  "والخلاصة اللي تفتكرها: الفحص المحدود بيقول لم يلفت انتباهنا، مش بيقول الرأي إيجابي — إجراءاته استفسار وتحليل أساسًا، وأي مؤشر خطأ بيوسّع شغلك فورًا."
+ ],
+ "segs_en": [
+  "Today's lesson is about an engagement type different from a full audit: the review of historical financial statements, governed by International Standard on Review Engagements 2400.",
+  "The fundamental difference is the level of assurance: an audit gives reasonable assurance expressed positively — the opinion that the statements are fair. A review gives limited assurance.",
+  "And limited assurance is expressed negatively: nothing has come to our attention that causes us to believe the statements are materially misstated. A much weaker wording, because its procedures are much narrower.",
+  "A review's core procedures revolve around two main tools.",
+  "Tool one: enquiries — of management and of those responsible for financial and accounting matters — about policies, estimates, unusual events and balances that look strange.",
+  "Tool two: analytical procedures — building expectations and comparing periods, ratios and relationships — to catch balances inconsistent with your understanding of the entity.",
+  "They are completed by reading meeting minutes and reviewing subsequent events and commitments — without the detailed tests and wide document inspection of an audit.",
+  "For enquiry and analysis to be effective, your understanding of the entity directs all the work.",
+  "Understand the entity's business, its accounting system and its visible risks early — because your analytical expectations are built on that understanding, and management's answers are evaluated against it.",
+  "Set materiality for the review: balances and differences above it deserve follow-up; those below pass within the bounds of limited assurance.",
+  "Focus your effort on the unusual balances: a sudden margin movement, a balance frozen while the business changed, a broken relationship between two linked accounts.",
+  "Document your enquiries and the answers you received — because in a review, that paper is the backbone of your evidence; there are no detailed tests behind it to support it.",
+  "Of course, a review does not mean passing anything strange that crosses your path.",
+  "If something comes to your attention as a possible misstatement indicator: widen the enquiry and analytical procedures immediately around that specific point.",
+  "If doubt remains after widening, perform appropriate additional procedures — inspecting a specific document or a re-calculation — because your conclusion must rest on a reasonable basis.",
+  "And if the possible material misstatement is neither resolved nor corrected: modify your conclusion in the report, and in severe cases withdraw from the engagement, as circumstances require.",
+  "Let us see a quick example from a quarterly review:",
+  "Reviewing quarterly statements, you find the gross margin has jumped sharply against the same quarter last year, while the business itself has not changed.",
+  "Your work: analyse the margin monthly and product by product, and enquire of management. The analysis points to one specific month, and the enquiry reaches the cause: a misposted entry moved cost out of this quarter into another — uncovered without a single detailed test.",
+  "The takeaway: a review says 'nothing has come to our attention', not a positive opinion — its procedures are mainly enquiry and analysis, and any sign of error widens your work immediately."
+ ]
+}

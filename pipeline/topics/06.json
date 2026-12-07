@@ -1,0 +1,225 @@
+{
+ "num": 6,
+ "slug": "internal-control-it",
+ "file": "06-الرقابة وتقنية المعلومات.mp4",
+ "code_full": "ISA 315 · ISA 330 · ISA 500",
+ "chip": "ISA 315",
+ "ar": {
+  "title": "الرقابة الداخلية وتقنية المعلومات",
+  "take_text": "المشي بمعاملة واحدة بيوريك التصميم — أما الفعالية فمحتاجة دليل إن الضابط اشتغل باتساق طول الفترة وبإيد صح",
+  "scenes": [
+   {
+    "head": "سؤالين ما يتخلطوش",
+    "bullets": [
+     [
+      "✓",
+      "مصممة ومتطبقة؟ دي أول خطوة"
+     ],
+     [
+      "✓",
+      "واشتغلت بفعالية طول الفترة؟ دي اللي بعدها"
+     ]
+    ]
+   },
+   {
+    "head": "فهم الرقابة وتقييم التصميم",
+    "bullets": [
+     [
+      "١",
+      "وثّق التدفق من المصدر للدفتر العام"
+     ],
+     [
+      "٢",
+      "امشِ بمعاملة واحدة من أولها لآخرها"
+     ],
+     [
+      "٣",
+      "قيّم: لو اتطبق صح، يمنع التحريف؟"
+     ]
+    ]
+   },
+   {
+    "head": "اختبار فعالية التشغيل",
+    "bullets": [
+     [
+      "١",
+      "اختبر لما هتعتمد أو الجوهري لوحده ما يكفيش"
+     ],
+     [
+      "٢",
+      "دليل على الاتساق ومين طبّق الضابط"
+     ],
+     [
+      "٣",
+      "انحراف؟ افهم طبيعته وتكراره"
+     ],
+     [
+      "٤",
+      "وعيد تقييم اعتمادك على أساسه"
+     ]
+    ]
+   },
+   {
+    "head": "التقارير اللي بتعتمد عليها",
+    "bullets": [
+     [
+      "١",
+      "معلومات من إنتاج المنشأة: دقة واكتمال"
+     ],
+     [
+      "٢",
+      "اختبر التقرير نفسه قبل ما تبني عليه"
+     ],
+     [
+      "٣",
+      "وضوابط تقنية المعلومات العامة ورا الكل"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "اعتماد مدفوعات مقاوليين قبل الدفع"
+     ],
+     [
+      "٢",
+      "صلاحيات وسجل تجاوزات ودليل اعتماد"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Internal Control and Information Technology",
+  "take_text": "Tracing one transaction shows you the design — effectiveness needs evidence the control operated consistently, all period, by the right hands",
+  "scenes": [
+   {
+    "head": "Two Questions Never to Mix",
+    "bullets": [
+     [
+      "✓",
+      "Designed and implemented? That is step one"
+     ],
+     [
+      "✓",
+      "Operated effectively all period? That is next"
+     ]
+    ]
+   },
+   {
+    "head": "Understanding and Evaluating Design",
+    "bullets": [
+     [
+      "1",
+      "Document the flow, source to general ledger"
+     ],
+     [
+      "2",
+      "Walk one transaction end to end"
+     ],
+     [
+      "3",
+      "Judge: if applied properly, would it prevent it?"
+     ]
+    ]
+   },
+   {
+    "head": "Testing Operating Effectiveness",
+    "bullets": [
+     [
+      "1",
+      "Test when relying, or when substantive alone won't do"
+     ],
+     [
+      "2",
+      "Evidence of consistency — and who performed it"
+     ],
+     [
+      "3",
+      "A deviation? Understand its nature and rate"
+     ],
+     [
+      "4",
+      "Then reassess your reliance on that basis"
+     ]
+    ]
+   },
+   {
+    "head": "The Reports You Rely On",
+    "bullets": [
+     [
+      "1",
+      "Information produced by the entity: accuracy, completeness"
+     ],
+     [
+      "2",
+      "Test the report itself before building on it"
+     ],
+     [
+      "3",
+      "IT general controls sit behind all of it"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Approving contractor payments before payment"
+     ],
+     [
+      "2",
+      "Access rights, override logs, approval evidence"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "درس الرقابة الداخلية بيبدأ من سؤالين ناس كتير بتخلط بينهم، والخلط بينهم بيبوظ شغل كامل.",
+  "السؤال الأول: هل الضابط مصمم كويس ومتطبق فعلًا؟ والسؤال التاني: هل اشتغل بفعالية طول الفترة اللي أنت ناوي تعتمد عليه فيها؟ الأول فهم وتقييم تصميم، والتاني اختبار تشغيل.",
+  "وكتير من أخطاء المراجعة بتيجي من الإجابة عن الأول واعتبارها إجابة عن التاني. تعال نفصلهم.",
+  "الخطوة الأولى دايمًا: افهم العملية ووثّق تدفقها.",
+  "وثّق تدفق المعاملة من المصدر — طلب، اعتماد، استلام — لحد ما توصل للدفتر العام، وحدد في كل مرحلة فين الخطر ممكن يدخل.",
+  "وامشِ بمعاملة واحدة بعينك من أولها لآخرها: ده اللي بنسميه الـwalkthrough، وبيأكد إن فهمك للتدفق صح وإن الضوابط اللي سجلتها موجودة فعلًا ومتطبقة.",
+  "وبعدين قيّم التصميم: لو الضابط ده اتطبق زي ما هو مصمم وبالشخص الصح، هل هيمنع التحريف الجوهري أو هيكتشفه في وقته؟ لو لأ، يبقى عندك قصور تصميم مهما اشتغل كويس.",
+  "لو التصميم سليم وناوي تعتمد، تنتقل لاختبار فعالية التشغيل.",
+  "اختبر الفعالية في حالتين: لما تخطط تعتمد على الضابط وتقلل شغلك الجوهري، أو لما الإجراءات الجوهرية لوحدها ما تقدرش تديك دليل كافي.",
+  "الاختبار بيدور على دليل إن الضابط اتطبق باتساق طول الفترة، وبواسطة الشخص المختص، وفي وقته: عينة عبر السنة، وفحص أدلة التطبيق، وإعادة أداء عند اللزوم.",
+  "ولو لقيت انحراف — مرة الضابط ما اتطبقش — ما تعديهوش: افهم طبيعته وسببه وتكراره. انحراف ممنهج حاجة، وغلطة معزولة حاجة تانية.",
+  "وعلى أساس فهمك للانحراف، عيد تقييم اعتمادك: ممكن توسع العينة، أو تقلل الاعتماد، أو تلغيه خالص وتزود شغلك الجوهري.",
+  "وفيه طبقة ناس كتير بتنساها وهي واقفة ورا كل اللي فات: البيانات والتقارير اللي شغلك نفسه بيبني عليها.",
+  "أي تقرير أو استخراج بيانات من نظام العميل بتستخدمه في إجراءاتك — ده معلومات من إنتاج المنشأة، ولازم تختبر دقتها واكتمالها قبل ما تعتمد عليها.",
+  "يعني تربط التقرير بمصدره، وتختبر منطق الاستخراج والفلاتر، لأن تقرير ناقص بيخلي عينتك ونتائجك كلها مبنية على أساس غلط.",
+  "وورا كل ده ضوابط تقنية المعلومات العامة: الصلاحيات والتغييرات والتشغيل. لو دي ضعيفة، حتى الضابط التطبيقي الشغال شكله حلو ما تقدرش ترتاح له.",
+  "خلينا نشوف مثال سريع:",
+  "عايز تعتمد على ضابط اعتماد مدفوعات المقاولين قبل الدفع. مش كفاية تشوف توقيع على عينة وخلاص.",
+  "افحص صلاحيات الوصول للنظام، وسجل التجاوزات ومراجعتها، وجودة استخراج تقرير المدفوعات المستحقة، ودليل الاعتماد الفعلي قبل كل دفعة — وساعتها بس قرار اعتمادك يبقى مبني على دليل.",
+  "والخلاصة اللي تفتكرها: المشي بمعاملة واحدة بيوريك التصميم — أما الفعالية فمحتاجة دليل إن الضابط اشتغل باتساق طول الفترة وبإيد صح."
+ ],
+ "segs_en": [
+  "The internal control lesson starts with two questions people constantly mix up — and mixing them ruins whole pieces of work.",
+  "Question one: is the control well designed and actually implemented? Question two: did it operate effectively throughout the period you plan to rely on it? The first is understanding and design evaluation; the second is testing operation.",
+  "Many audit errors come from answering the first and treating it as an answer to the second. Let us separate them.",
+  "Step one, always: understand the process and document its flow.",
+  "Document the transaction flow from source — request, approval, receipt — all the way to the general ledger, and mark at each stage where a misstatement could enter.",
+  "Then walk a single transaction through with your own eyes, end to end: that is the walkthrough, and it confirms your understanding is right and the controls you recorded actually exist and are implemented.",
+  "Then evaluate the design: if this control were applied exactly as designed, by the right person, would it prevent a material misstatement or detect it in time? If not, you have a design deficiency however well it operates.",
+  "If the design is sound and you plan to rely, you move to testing operating effectiveness.",
+  "Test effectiveness in two situations: when you plan to rely on the control and reduce substantive work, or when substantive procedures alone cannot give you sufficient evidence.",
+  "Testing looks for evidence the control was applied consistently throughout the period, by the competent person, on time: a sample across the year, inspecting evidence of performance, and reperformance where needed.",
+  "And if you find a deviation — the control was not applied once — do not wave it through: understand its nature, cause and frequency. A systematic deviation is one thing; an isolated slip is another.",
+  "Based on that understanding, reassess your reliance: you may expand the sample, reduce the reliance, or abandon it entirely and increase your substantive work.",
+  "And there is a layer many forget, standing behind everything above: the data and reports your own work is built on.",
+  "Any report or data extract from the client's system that you use in your procedures is information produced by the entity — and you must test its accuracy and completeness before relying on it.",
+  "That means agreeing the report back to its source and testing the extraction logic and filters, because an incomplete report makes your sample and your conclusions rest on a wrong base.",
+  "Behind all of it sit IT general controls: access, changes and operations. If those are weak, even an application control that looks like it works cannot give you comfort.",
+  "Let us see a quick example:",
+  "You want to rely on the control over approving contractor payments before payment. Seeing a signature on a sample is not enough.",
+  "Examine the system access rights, the log of overrides and their reviews, the quality of the extraction of the payments-due report, and the evidence of approval before each payment — only then is your reliance decision built on evidence.",
+  "The takeaway: tracing one transaction shows you the design — effectiveness needs evidence the control operated consistently, all period, by the right hands."
+ ]
+}

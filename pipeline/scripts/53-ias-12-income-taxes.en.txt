@@ -1,0 +1,20 @@
+1. International Accounting Standard 12 governs accounting for income taxes: the current tax payable for the period, and deferred tax — the standard's heart.
+2. Deferred tax exists for a simple reason: accounting profit and taxable profit differ in the timing of recognising many items, and that difference creates future tax effects that must appear today.
+3. The tool the standard works with is the concept of the temporary difference.
+4. A temporary difference is the difference between the carrying amount of an asset or liability in the balance sheet, and its tax base.
+5. The tax base of an asset is the amount deductible for tax against the economic benefits when the carrying amount is recovered; for a liability, it is its carrying amount less any amounts deductible in the future.
+6. If the difference will generate taxable amounts in the future — like an asset whose carrying amount exceeds its tax base — that is a taxable temporary difference generating a deferred tax liability.
+7. If the difference will generate deductible amounts in the future — like a provision recorded in the accounts not yet deducted for tax — that is a deductible difference that may generate a deferred tax asset, on conditions.
+8. The recognition rules for deferred tax carry a deliberate asymmetry.
+9. A deferred tax liability is recognised for nearly all taxable temporary differences: the tax will be paid when the difference reverses, and recognising it is obligatory whatever the forecasts.
+10. A deferred tax asset, however, is recognised only to the extent that it is probable future taxable profit will be available to absorb the deduction — without probable future profit, that asset is an accounting illusion.
+11. There is the initial recognition exception: a difference arising on initial recognition of an asset or liability in a transaction that is not a business combination and affected neither accounting nor taxable profit at the time — that generates no deferred tax.
+12. Unused carried-forward tax losses need strong convincing evidence of future profits, especially if the entity has a recent history of losses — the standard is consciously strict here.
+13. After recognition, measurement and review follow fixed rules.
+14. Deferred tax is measured at the tax rates — and laws — expected to apply in the period the difference reverses, based on rates enacted or substantively enacted at the reporting date.
+15. Deferred tax assets and liabilities are never discounted, however long the reversal period: they are presented at their full nominal amounts.
+16. The deferred asset is reviewed at each reporting date: if sufficient taxable profit is no longer probable, its carrying amount is reduced — and if conditions later improve, the reduction can be reversed.
+17. Let us see a quick example of the most famous temporary difference:
+18. An asset is depreciated in the accounts over ten years, and for tax over five years. After two years, its carrying amount stands clearly above its tax base.
+19. That difference is taxable in the future: when accounting depreciation continues after tax depreciation has finished, the entity will pay tax on benefits already deducted early for tax. The result: a deferred tax liability at the expected tax rate on the difference.
+20. The takeaway: deferred tax follows the temporary difference between carrying amount and tax base: a liability arises from a future taxable difference, and an asset is recognised only when future taxable profit is probable.

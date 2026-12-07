@@ -1,0 +1,225 @@
+{
+ "num": 40,
+ "slug": "isa-720-other-information",
+ "file": "40-المعلومات الأخرى (ISA 720).mp4",
+ "code_full": "ISA 720",
+ "chip": "ISA 720",
+ "ar": {
+  "title": "المعلومات الأخرى — مسؤوليتك عن التقرير السنوي",
+  "take_text": "المعلومات الأخرى مش جزء من رأيك، بس مسؤوليتك تقراها وتدور على تناقض جوهري مع القوائم أو مع اللي عرفته في المراجعة — والتناقض اللي ما يتصلحش بيوصّل لتقريرك وللحوكمة",
+  "scenes": [
+   {
+    "head": "المعلومات الأخرى دي إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "معلومات مالية وغير مالية في التقرير السنوي"
+     ],
+     [
+      "✓",
+      "بره القوائم المالية وتقريرك عليها"
+     ]
+    ]
+   },
+   {
+    "head": "اقرأ وقارن بدقة",
+    "bullets": [
+     [
+      "١",
+      "احصل على الصورة النهائية قبل التقرير لو أمكن"
+     ],
+     [
+      "٢",
+      "قارن الأرقام المشتركة مع القوائم"
+     ],
+     [
+      "٣",
+      "قارن الكلام مع اللي عرفته في المراجعة"
+     ]
+    ]
+   },
+   {
+    "head": "دوّر على نوعين من المشاكل",
+    "bullets": [
+     [
+      "١",
+      "تناقض جوهري مع القوائم المالية"
+     ],
+     [
+      "٢",
+      "تناقض جوهري مع معرفتك من المراجعة"
+     ],
+     [
+      "٣",
+      "خطأ جوهري في واقعة بره القوائم"
+     ],
+     [
+      "٤",
+      "وخلي عينك على أسلوب عرض بيضلل بالحذف"
+     ]
+    ]
+   },
+   {
+    "head": "لو لقيت مشكلة وما اتصلحتش",
+    "bullets": [
+     [
+      "١",
+      "ناقش الإدارة وبلّغ الحوكمة"
+     ],
+     [
+      "٢",
+      "صِفها في قسم المعلومات الأخرى في تقريرك"
+     ],
+     [
+      "٣",
+      "في حالات قصوى: احجب التقرير أو انسحب"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "رسالة الإدارة بتحكي نمو إيراد عكس القوائم"
+     ],
+     [
+      "٢",
+      "ما اتعدلتش: بتتوصف في تقريرك"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Other Information — Your Responsibility over the Annual Report",
+  "take_text": "Other information is not part of your opinion, but your responsibility is to read it and hunt for material inconsistency with the statements or with what you learned in the audit — and an uncorrected inconsistency reaches your report and governance",
+  "scenes": [
+   {
+    "head": "What Is Other Information?",
+    "bullets": [
+     [
+      "✓",
+      "Financial and non-financial information in the annual report"
+     ],
+     [
+      "✓",
+      "Outside the financial statements and your report on them"
+     ]
+    ]
+   },
+   {
+    "head": "Read and Compare Carefully",
+    "bullets": [
+     [
+      "1",
+      "Obtain the final version before your report if possible"
+     ],
+     [
+      "2",
+      "Compare the shared figures with the statements"
+     ],
+     [
+      "3",
+      "Compare the narrative with your audit knowledge"
+     ]
+    ]
+   },
+   {
+    "head": "Hunt for Two Kinds of Problems",
+    "bullets": [
+     [
+      "1",
+      "Material inconsistency with the financial statements"
+     ],
+     [
+      "2",
+      "Material inconsistency with your audit knowledge"
+     ],
+     [
+      "3",
+      "A material misstatement of fact outside the statements"
+     ],
+     [
+      "4",
+      "Watch for presentation that misleads by omission"
+     ]
+    ]
+   },
+   {
+    "head": "If You Find a Problem and It Stays",
+    "bullets": [
+     [
+      "1",
+      "Discuss with management; inform governance"
+     ],
+     [
+      "2",
+      "Describe it in the other information section of your report"
+     ],
+     [
+      "3",
+      "In extreme cases: withhold the report or withdraw"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Management's letter tells revenue growth opposite to the statements"
+     ],
+     [
+      "2",
+      "Uncorrected: it is described in your report"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي سبعمية وعشرين بصيغته المعدلة بيحكم مسؤوليتك عن المعلومات الأخرى: كل اللي بيتنشر مع القوائم في التقرير السنوي.",
+  "المعلومات الأخرى هي معلومات مالية وغير مالية واردة في التقرير السنوي — تقرير مجلس الإدارة، رسالة الرئيس، التحليلات المالية — غير القوائم المالية نفسها وغير تقريرك.",
+  "انت مش بتراجعها ولا بتعبر عن أي تأكيد عليها، بس عندك مسؤولية قراءة وفحص محددة، لأن القارئ بيقراها جنب رأيك وبيفترض تناسقها معاه.",
+  "شغلك عليها بيبدأ بالتوقيت والحصول على النسخة الصح.",
+  "احصل على الصورة النهائية من المعلومات الأخرى قبل تاريخ تقريرك كل ما أمكن، وناقش مع الإدارة توقيت إصدارها لو هتتأخر عن القوائم.",
+  "واقرأها وقارن: أي أرقام أو مبالغ مشتركة بينها وبين القوائم المالية لازم تتطابق أو تتوافق بشكل مفهوم.",
+  "وقارن محتواها الكلامي مع اللي عرفته خلال المراجعة: وصف المخاطر، والأحداث الكبيرة، والتوقعات — أي حكاية بتتصادم مع معرفتك لازم توقفك.",
+  "وبتدور تحديدًا على مشاكل محددة، وبتفرق بينهم لأن التعامل بيختلف.",
+  "الأولى: تناقض جوهري مع القوائم المالية — رقم في التقرير السنوي بيختلف عن رقم القوائم في نفس البند. هنا لازم تحدد الغلط فين: في القوائم ولا في المعلومات الأخرى.",
+  "والتانية: تناقض جوهري مع معرفتك المكتسبة في المراجعة — كلام بيخالف وقائع انت عارفها من شغلك حتى لو مش أرقام قوائم.",
+  "والتالتة: خطأ جوهري في واقعة لا علاقة لها بالقوائم ولا بمعرفتك المباشرة، بس ظاهر لك إنه غلط من قراءتك وخبرتك العامة.",
+  "وانتبه كمان لأسلوب العرض نفسه: معلومات صحيحة حرفيًا بس منتقاة بحذف الأخبار السيئة بشكل بيضلل القارئ عن الصورة الكلية — دي مشكلة معلومات أخرى برضه.",
+  "ولو لقيت مشكلة جوهرية والإدارة رفضت تصلحها، فيه سلم تصعيد واضح.",
+  "ناقش الموضوع مع الإدارة واطلب التصحيح، ولو أصرت بلّغ المكلفين بالحوكمة رسميًا بطبيعة المشكلة وموقفك.",
+  "ولو فضلت من غير تصحيح، صِف التحريف الجوهري في المعلومات الأخرى في قسم مخصوص في تقريرك اسمه المعلومات الأخرى — ده بيخلي القارئ يعرف إن الجزء ده من التقرير السنوي مش موثوق.",
+  "وفي الحالات القصوى اللي فيها تضليل متعمد واسع: استشر قانونيًا، وفكّر في حجب تقريرك أو الانسحاب من الارتباط وفق القانون المحلي، لأن اسمك مرتبط بالوثيقة كلها في عين القارئ.",
+  "خلينا نشوف مثال سريع:",
+  "رسالة الإدارة في التقرير السنوي بتحكي إن الإيراد نما نمو قوي السنة دي، بينما القوائم المراجعة بتقول إن الإيراد انخفض، وملفك بيأكد الانخفاض وأسبابه.",
+  "طلبت تعديل الرسالة واترفض: الموضوع بيتصعد للحوكمة، ولو ما اتصلحش بتوصف التناقض الجوهري ده في قسم المعلومات الأخرى في تقريرك — من غير ما يغير رأيك على القوائم نفسها.",
+  "والخلاصة اللي تفتكرها: المعلومات الأخرى مش جزء من رأيك، بس مسؤوليتك تقراها وتدور على تناقض جوهري مع القوائم أو مع اللي عرفته في المراجعة — والتناقض اللي ما يتصلحش بيوصّل لتقريرك وللحوكمة."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 720, in its revised form, governs your responsibility for other information: everything published with the statements in the annual report.",
+  "Other information is financial and non-financial information in the annual report — the directors' report, the chairman's letter, financial analyses — other than the financial statements themselves and your report on them.",
+  "You do not audit it and express no assurance on it, but you have a defined reading and examination responsibility — because the reader reads it beside your opinion and assumes it is consistent with it.",
+  "Your work on it starts with timing and obtaining the right version.",
+  "Obtain the final version of the other information before your report date whenever possible, and discuss with management the timing of its issue if it will lag behind the statements.",
+  "Read it and compare: any figures or amounts shared between it and the financial statements must agree, or reconcile in an understandable way.",
+  "Compare its narrative content with what you learned during the audit: the description of risks, major events and outlook — any story colliding with your knowledge must stop you.",
+  "You hunt specifically for defined problems, and distinguish them because the response differs.",
+  "First: a material inconsistency with the financial statements — a figure in the annual report differing from the statements' figure for the same item. Here you must determine where the error lies: in the statements or in the other information.",
+  "Second: a material inconsistency with the knowledge you obtained in the audit — narrative contradicting facts you know from your work, even if they are not statement figures.",
+  "Third: a material misstatement of fact unrelated to the statements and to your direct knowledge, but apparent to you as wrong from your reading and general experience.",
+  "Watch also the style of presentation itself: information literally true but selected by omitting the bad news in a way that misleads the reader about the whole picture — that is an other-information problem too.",
+  "If you find a material problem and management refuses to correct it, there is a clear escalation ladder.",
+  "Discuss the matter with management and request correction; if they insist, formally inform those charged with governance of the problem's nature and your position.",
+  "If it remains uncorrected, describe the material misstatement of the other information in a dedicated section of your report titled 'Other Information' — telling the reader that this part of the annual report is not reliable.",
+  "In extreme cases of deliberate, widespread misleading: take legal advice, and consider withholding your report or withdrawing from the engagement under local law — because your name is attached to the whole document in the reader's eye.",
+  "Let us see a quick example:",
+  "Management's letter in the annual report tells of strong revenue growth this year, while the audited statements show revenue declined, and your file confirms the decline and its causes.",
+  "You requested amending the letter and were refused: the matter escalates to governance, and if uncorrected you describe that material inconsistency in the other information section of your report — without changing your opinion on the statements themselves.",
+  "The takeaway: other information is not part of your opinion, but your responsibility is to read it and hunt for material inconsistency with the statements or with what you learned in the audit — and an uncorrected inconsistency reaches your report and governance."
+ ]
+}

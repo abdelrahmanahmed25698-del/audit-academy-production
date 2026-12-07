@@ -1,0 +1,233 @@
+{
+ "num": 74,
+ "slug": "estimates-judgements-assessments",
+ "file": "74-التقدير والحكم وتقييم الإدارة.mp4",
+ "code_full": "IAS 1 · IAS 8 · ISA 540",
+ "chip": "IAS 1",
+ "ar": {
+  "title": "التقدير والحكم وتقييم الإدارة — إزاي تفرّق بينهم؟",
+  "take_text": "صنّف الأول قبل ما تقيس: مبلغ خاضع لعدم تأكد يبقى تقدير، وقرار في تطبيق سياسة يبقى حكم، وتحليل بيدعم قرار يبقى تقييم إدارة — والتصنيف هو اللي بيحدد الإفصاح والدليل",
+  "scenes": [
+   {
+    "head": "تلات كلمات بتتلخبط",
+    "bullets": [
+     [
+      "✓",
+      "كل مسألة في القوائم وراها واحد من التلاتة"
+     ],
+     [
+      "✓",
+      "التصنيف بيغيّر الإفصاح وشغل المراجع"
+     ]
+    ]
+   },
+   {
+    "head": "أسئلة التفرقة التلاتة",
+    "bullets": [
+     [
+      "؟",
+      "مبلغ نقدي خاضع لعدم تأكد في القياس؟"
+     ],
+     [
+      "؟",
+      "قرار عند تطبيق سياسة على وقائع؟"
+     ],
+     [
+      "؟",
+      "تحليل أوسع بيدعم قرار أو بيغذي تقدير؟"
+     ]
+    ]
+   },
+   {
+    "head": "التلاتة بيتعرفوا إزاي",
+    "bullets": [
+     [
+      "١",
+      "التقدير: مبلغ بوحدات نقدية يخضع لعدم تأكد القياس"
+     ],
+     [
+      "٢",
+      "الحكم: قرار أو تفسير عند تطبيق السياسة"
+     ],
+     [
+      "٣",
+      "تقييم الإدارة: تحليل أوسع يدعم قرارًا بشأن القوائم"
+     ],
+     [
+      "٤",
+      "الإفصاح: IAS 1.122 للأحكام و1.125 لعدم التأكد"
+     ]
+    ]
+   },
+   {
+    "head": "خلي بالك من التداخل",
+    "bullets": [
+     [
+      "١",
+      "المسألة الواحدة ممكن تجمع التلاتة"
+     ],
+     [
+      "٢",
+      "فرّق بين مدخلات التقدير والمبلغ المقدَّر"
+     ],
+     [
+      "٣",
+      "الحكم بييجي قبل القياس الرقمي غالبًا"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع من تطوير عقاري",
+    "bullets": [
+     [
+      "١",
+      "شروط الاعتراف على مدى الزمن ← حكم"
+     ],
+     [
+      "٢",
+      "صافي القيمة القابلة للتحقق للوحدات ← تقدير"
+     ],
+     [
+      "٣",
+      "تحليل السيولة والاستمرارية ← تقييم إدارة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Estimates, Judgements and Management Assessments — Telling Them Apart",
+  "take_text": "Classify before you measure: a monetary amount under measurement uncertainty is an estimate; a decision in applying a policy is a judgement; a broader supporting analysis is a management assessment — and the classification drives the disclosure and the evidence",
+  "scenes": [
+   {
+    "head": "Three Words That Get Mixed Up",
+    "bullets": [
+     [
+      "✓",
+      "Behind every item in the statements sits one of the three"
+     ],
+     [
+      "✓",
+      "The classification changes the disclosure and the audit work"
+     ]
+    ]
+   },
+   {
+    "head": "The Three Sorting Questions",
+    "bullets": [
+     [
+      "?",
+      "A monetary amount under measurement uncertainty?"
+     ],
+     [
+      "?",
+      "A decision in applying a policy to facts?"
+     ],
+     [
+      "?",
+      "A broader analysis supporting a decision or feeding an estimate?"
+     ]
+    ]
+   },
+   {
+    "head": "How the Three Are Defined",
+    "bullets": [
+     [
+      "1",
+      "Estimate: a monetary amount subject to measurement uncertainty"
+     ],
+     [
+      "2",
+      "Judgement: a decision or interpretation in applying a policy"
+     ],
+     [
+      "3",
+      "Management assessment: a broader analysis supporting a decision on the statements"
+     ],
+     [
+      "4",
+      "Disclosure: IAS 1.122 for judgements, 1.125 for estimation uncertainty"
+     ]
+    ]
+   },
+   {
+    "head": "Watch the Overlap",
+    "bullets": [
+     [
+      "1",
+      "One matter can combine all three"
+     ],
+     [
+      "2",
+      "Separate the estimate's inputs from the estimated amount"
+     ],
+     [
+      "3",
+      "The judgement usually comes before the number"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Real-Estate Example",
+    "bullets": [
+     [
+      "1",
+      "Over-time revenue conditions → judgement"
+     ],
+     [
+      "2",
+      "Net realisable value of unsold units → estimate"
+     ],
+     [
+      "3",
+      "Liquidity and going-concern analysis → management assessment"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "في أي ملف مراجعة هتقابلك تلات كلمات شكلهم قريب من بعض: تقدير محاسبي، وحكم محاسبي، وتقييم من الإدارة — وناس كتير بتستخدمهم كأنهم مترادفات.",
+  "وهم مش مترادفات خالص: كل كلمة فيهم ليها معنى مختلف، والتصنيف الصح بيغيّر الإفصاح المطلوب في القوائم وبيغيّر طبيعة شغل المراجع نفسه.",
+  "فالفيديو ده هيديك قاعدة تفرقة بسيطة تقدر تصنّف بيها أي مسألة تقابلك في ثواني.",
+  "اسأل تلات أسئلة بالترتيب. السؤال الأول: هل الناتج مبلغ نقدي هيظهر في القوائم وخاضع لعدم تأكد في القياس؟ لو أيوه، ده تقدير محاسبي.",
+  "السؤال التاني: هل الموضوع قرار أو تفسير عند تطبيق سياسة محاسبية على وقائع معينة — ينطبق ولا ما ينطبقش، يُعترف بيه ولا لأ؟ لو أيوه، ده حكم محاسبي.",
+  "السؤال التالت: هل الموضوع تحليل أوسع من مجرد رقم — بيدعم قرار بشأن القوائم نفسها أو بيغذي تقديرات تانية بمدخلات؟ لو أيوه، ده تقييم من الإدارة.",
+  "نثبّت التعريفات: التقدير المحاسبي مبلغ مقاس بوحدات نقدية يخضع لعدم تأكد في القياس، زي مخصص خسائر الائتمان المتوقعة أو صافي القيمة القابلة للتحقق من المخزون.",
+  "والحكم المحاسبي قرار بيتاخد عند تطبيق السياسة على الوقائع، زي الحكم إن شروط الاعتراف بالإيراد على مدى الزمن منطبقة على عقد معين أو لأ.",
+  "وتقييم الإدارة تحليل أوسع، زي تقييم السيولة وقدرة الشركة على الاستمرارية، وهو اللي بيغذي افتراضات تقديرات تانية ويدعم أساس إعداد القوائم.",
+  "والإفصاح بيأكد الفرق: معيار واحد بيطلب الإفصاح عن الأحكام ذات الأثر الأهم على المبالغ المثبتة في فقرة مية اتنين وعشرين، وعن مصادر عدم التأكد في التقدير في فقرة مية خمسة وعشرين.",
+  "ودلوقتي أهم تحذير: التلاتة مش خانات منفصلة تمامًا، والمسألة الواحدة ممكن تجمعهم بالترتيب.",
+  "فالحكم على الاعتراف بالإيراد على مدى الزمن بيفتح الباب لتقدير نسبة الإنجاز وتكلفة الإكمال، وتقييم الإدارة للسيولة وتكلفة الإكمال بيغذي التقدير ده بمدخلاته.",
+  "وفرّق كمان بين مدخلات التقدير والمبلغ المقدَّر نفسه: العمر الإنتاجي للأصل مدخل، ومصروف الاستهلاك الناتج عنه هو المبلغ المقدَّر.",
+  "وليه التصنيف بيهمّ المراجع؟ لأن التقدير بيختبره بمنطق معيار خمسمية وأربعين: الطريقة والافتراضات والبيانات وعدم التأكد والتحيز.",
+  "أما الحكم فبيختبره بمنطق تاني: هل تفسير الإدارة للمعيار وتطبيقه على الوقائع سليم ومؤيد بأدلة، وهل هو متسق من فترة لفترة؟",
+  "وتقييم الإدارة بيتراجع كتحليل داعم: هل افتراضاته الداخلية متسقة مع باقي التقديرات والخطط المعتمدة، ولا كل تحليل ماشي في وادي لوحده؟",
+  "خلّينا نطبق على ملف تطوير عقاري واحد فيه التلاتة:",
+  "الحكم: هل شروط الاعتراف بالإيراد على مدى الزمن في معيار خمستاشر منطبقة على عقد بيع على الخارطة؟ ده قرار تطبيق سياسة على وقائع العقد.",
+  "التقدير: كام صافي القيمة القابلة للتحقق لوحدات جاهزة لسه ما اتبعتش؟ مبلغ رقمي مصيره سعر بيع مستقبلي وتكاليف بيع لسه ما حصلتش. وتقييم الإدارة: تحليل قدرة الشركة على إكمال مشاريعها وسداد المقاولين خلال اتناشر شهر جايين.",
+  "والخلاصة اللي تفتكرها: صنّف الأول قبل ما تقيس — مبلغ خاضع لعدم تأكد يبقى تقدير، وقرار في تطبيق سياسة يبقى حكم، وتحليل بيدعم قرار يبقى تقييم إدارة؛ والتصنيف هو اللي بيحدد الإفصاح والدليل."
+ ],
+ "segs_en": [
+  "In every audit file you will meet three words that look alike: accounting estimate, accounting judgement, and management assessment — and many people use them as if they were synonyms.",
+  "They are not synonyms at all: each word carries a different meaning, and the right classification changes the disclosure required in the statements and the nature of the auditor's work itself.",
+  "This video gives you a simple sorting rule that lets you classify any matter you meet within seconds.",
+  "Ask three questions in order. Question one: is the output a monetary amount that will appear in the statements and is subject to measurement uncertainty? If yes, it is an accounting estimate.",
+  "Question two: is the matter a decision or an interpretation when applying an accounting policy to specific facts — does it apply or not, is it recognised or not? If yes, it is an accounting judgement.",
+  "Question three: is the matter an analysis broader than a single number — one that supports a decision about the statements themselves or feeds other estimates with inputs? If yes, it is a management assessment.",
+  "Fix the definitions: an accounting estimate is a monetary amount subject to measurement uncertainty, such as the expected-credit-loss allowance or the net realisable value of inventory.",
+  "An accounting judgement is a decision taken when applying a policy to the facts, such as judging whether the conditions for recognising revenue over time are met for a particular contract.",
+  "And a management assessment is a broader analysis, such as assessing liquidity and the entity's ability to continue as a going concern; it feeds the assumptions of other estimates and supports the basis of preparation.",
+  "Disclosure confirms the difference: IAS 1 requires disclosure of the judgements with the most significant effect on recognised amounts in paragraph 122, and of the sources of estimation uncertainty in paragraph 125.",
+  "Now the most important warning: the three are not sealed boxes, and a single matter can combine them in sequence.",
+  "The judgement on recognising revenue over time opens the door to estimating the progress percentage and the cost to complete, while management's assessment of liquidity and completion costs feeds that estimate with its inputs.",
+  "Also separate the inputs of an estimate from the estimated amount itself: the useful life of an asset is an input; the resulting depreciation expense is the estimated amount.",
+  "Why does classification matter to the auditor? Because an estimate is audited with the logic of ISA 540: the method, the assumptions, the data, the uncertainty and the bias.",
+  "A judgement is audited with a different logic: is management's interpretation of the standard and its application to the facts sound and supported by evidence, and is it consistent from one period to the next?",
+  "And a management assessment is reviewed as supporting analysis: are its internal assumptions consistent with the other estimates and the approved plans, or is each analysis living in a world of its own?",
+  "Let us apply this to one real-estate development file that contains all three:",
+  "The judgement: do the IFRS 15 conditions for recognising revenue over time apply to an off-plan sales contract? That is a policy decision applied to the facts of the contract.",
+  "The estimate: what is the net realisable value of finished units not yet sold? A number whose fate rests on a future selling price and selling costs not yet incurred. And the management assessment: the analysis of the entity's ability to complete its projects and pay its contractors over the next twelve months.",
+  "The takeaway: classify before you measure — an amount under uncertainty is an estimate, a decision in applying a policy is a judgement, and an analysis supporting a decision is a management assessment; the classification drives the disclosure and the evidence."
+ ]
+}

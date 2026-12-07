@@ -1,0 +1,225 @@
+{
+ "num": 15,
+ "slug": "recognition-measurement-standards",
+ "file": "15-المعايير المحاسبية- الاعتراف والقياس (IFRS 15-16-9 · IAS 2-23-37).mp4",
+ "code_full": "IFRS 15/16/9 · IAS 2/23/37",
+ "chip": "IFRS 15/16/9",
+ "ar": {
+  "title": "المعايير المحاسبية — الاعتراف والقياس",
+  "take_text": "قرار الاعتراف بييجي قبل أي قياس — اختبر نطاق المعيار الأول، وبعدين احسب، ووثّق القيد واتجاهه وأثره على العرض",
+  "scenes": [
+   {
+    "head": "القرار اللي قبل الأرقام",
+    "bullets": [
+     [
+      "✓",
+      "الاعتراف بييجي قبل القياس دايمًا"
+     ],
+     [
+      "✓",
+      "واختبار النطاق قبل ما تحسب أي حاجة"
+     ]
+    ]
+   },
+   {
+    "head": "الإيراد والإيجار — IFRS 15 و16",
+    "bullets": [
+     [
+      "١",
+      "حدد التزام الأداء وتوقيت انتقال السيطرة"
+     ],
+     [
+      "٢",
+      "المستأجر: أصل حق استخدام والتزام إيجار"
+     ],
+     [
+      "٣",
+      "إعفاءات: قصير الأجل ومنخفض القيمة"
+     ]
+    ]
+   },
+   {
+    "head": "الأدوات والمخزون — IFRS 9 وIAS 2",
+    "bullets": [
+     [
+      "١",
+      "التصنيف: نموذج أعمال وخصائص تدفقات"
+     ],
+     [
+      "٢",
+      "خسائر ائتمانية متوقعة مش واقعة"
+     ],
+     [
+      "٣",
+      "المخزون بالأقل من التكلفة والقابل للتحقق"
+     ],
+     [
+      "٤",
+      "تكاليف الاقتراض: رسملة على أصل مؤهل"
+     ]
+    ]
+   },
+   {
+    "head": "المخصصات وتوثيق القرار",
+    "bullets": [
+     [
+      "١",
+      "مخصص: التزام حالي وتدفق مرجح"
+     ],
+     [
+      "٢",
+      "قياس بأفضل تقدير وخصم لو جوهري"
+     ],
+     [
+      "٣",
+      "وثّق القيود واتجاهها وأثر العرض والإفصاح"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "فواتير ٩٠ وإيراد مستحق مدعوم ١٠٠"
+     ],
+     [
+      "٢",
+      "حدد الحق المشروط وافصل المدين الزمني"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Accounting Standards — Recognition and Measurement",
+  "take_text": "The recognition decision comes before any measurement — test the standard's scope first, then calculate, and document the entry, its direction, and its presentation effect",
+  "scenes": [
+   {
+    "head": "The Decision Before the Numbers",
+    "bullets": [
+     [
+      "✓",
+      "Recognition always comes before measurement"
+     ],
+     [
+      "✓",
+      "Test the scope before you calculate anything"
+     ]
+    ]
+   },
+   {
+    "head": "Revenue and Leases — IFRS 15 and 16",
+    "bullets": [
+     [
+      "1",
+      "Identify the performance obligation and control transfer"
+     ],
+     [
+      "2",
+      "Lessee: a right-of-use asset and a lease liability"
+     ],
+     [
+      "3",
+      "Exemptions: short-term and low-value"
+     ]
+    ]
+   },
+   {
+    "head": "Instruments and Inventories — IFRS 9 and IAS 2",
+    "bullets": [
+     [
+      "1",
+      "Classification: business model and cash flow traits"
+     ],
+     [
+      "2",
+      "Expected credit losses, not incurred losses"
+     ],
+     [
+      "3",
+      "Inventories at the lower of cost and NRV"
+     ],
+     [
+      "4",
+      "Borrowing costs: capitalise only on qualifying assets"
+     ]
+    ]
+   },
+   {
+    "head": "Provisions and Documenting the Decision",
+    "bullets": [
+     [
+      "1",
+      "A provision: present obligation, probable outflow"
+     ],
+     [
+      "2",
+      "Measured at best estimate, discounted if material"
+     ],
+     [
+      "3",
+      "Document entries, direction, presentation effect"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Invoices of 90 and supported accrued revenue of 100"
+     ],
+     [
+      "2",
+      "Determine the conditional right; split the receivable"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "درس النهاردة جولة سريعة في أهم معايير الاعتراف والقياس، بس بخيط واحد بيجمعهم كلهم هتلاقيه بيتكرر.",
+  "الخيط ده هو: قرار الاعتراف بييجي قبل أي قياس. يعني قبل ما تحسب القيمة، لازم تحسم إيه اللي بيتسجل أصلًا وإمتى وبأي طبيعة.",
+  "والخطأ الكلاسيكي إنك تقفز للحساب والأرقام قبل ما تختبر نطاق المعيار: هل المعاملة دي داخلة في المعيار ده أصلًا؟ وده بالظبط اللي هنراجعه معيار معيار.",
+  "نبدأ بالإيراد وعقود الإيجار، وهم أكتر معيارين بيتقابلوا في الشغل العملي.",
+  "في معيار التقرير المالي الدولي خمستاشر: حدد التزامات الأداء في العقد، وحدد توقيت انتقال السيطرة للعميل، لأن لحظة الانتقال دي هي لحظة الاعتراف بالإيراد.",
+  "وفي معيار التقرير المالي الدولي ستاشر: المستأجر بيعترف بأصل حق استخدام وبالتزام إيجار من أول العقد، بدل ما الإيجار كان بيعدي كمصروف وخلاص.",
+  "وما تنساش الإعفاءين العمليين: العقود قصيرة الأجل اتناشر شهر أو أقل، والأصول منخفضة القيمة، ودول لسه بيتحاسبوا كمصروف بسيط.",
+  "ننتقل للأدوات المالية والمخزون وتكاليف الاقتراض.",
+  "في معيار التقرير المالي الدولي تسعة: تصنيف الأصل المالي بيتبني على نموذج الأعمال وخصائص التدفقات النقدية التعاقدية، وعلى الأساس ده بيتحدد القياس.",
+  "ونفس المعيار غيّر فلسفة الاضمحلال: الخسائر الائتمانية بقت متوقعة بتتسجل بدري، مش خسائر واقعة بنستناها لما تحصل.",
+  "وفي معيار المحاسبة الدولي اتنين: المخزون بيتقاس بالأقل من التكلفة وصافي القيمة القابلة للتحقق، والتكلفة بتشمل كل ما اتصرف عشان المخزون يوصل لمكانه وحالته.",
+  "وفي معيار المحاسبة الدولي تلاتة وعشرين: تكاليف الاقتراض بتترسمل بس لو مرتبطة مباشرة بأصل مؤهل بياخد وقت جوهري عشان يجهز، وغير كده مصروف.",
+  "ونختم بالمخصصات وبقاعدة التوثيق اللي بتربط الدرس كله.",
+  "في معيار المحاسبة الدولي سبعة وتلاتين: المخصص بيحتاج التزام حالي من حدث سابق، وتدفق خارج مرجح، وتقدير موثوق. نقص شرط منهم بيحول الموضوع لإفصاح التزام محتمل أو لا شيء.",
+  "والقياس بيبقى بأفضل تقدير للمصروف المطلوب للتسوية، وبيتخصم لو أثر القيمة الزمنية جوهري، وبيتراجع كل فترة تقرير.",
+  "وقاعدة الشغل العامة: وثّق القيود المحاسبية باتجاهها — مدين ودائن — وأثر القرار على العرض والإفصاح، لأن قرار الاعتراف الغلط بيبان في القيد قبل ما يبان في الرقم.",
+  "خلينا نشوف مثال سريع بيجمع الإيراد والأصول المتعاقدة:",
+  "شركة نفذت شغل لعميل: الفواتير الصادرة تسعين، والإيراد المستحق المدعوم بالأدلة مية. المغري تسجل أصل عقد بالفرق وخلاص.",
+  "الصح قبل أي تسجيل: حدد طبيعة حقك في الفرق. لو حقك مشروط بحاجة غير مرور الوقت، ده أصل عقد. ولو حقك بيعتمد على مرور الوقت بس، ده مدين عادي — والفصل بينهم بيغير العرض والقياس اللاحق.",
+  "والخلاصة اللي تفتكرها: قرار الاعتراف بييجي قبل أي قياس — اختبر نطاق المعيار الأول، وبعدين احسب، ووثّق القيد واتجاهه وأثره على العرض."
+ ],
+ "segs_en": [
+  "Today's lesson is a fast tour of the key recognition and measurement standards — held together by one thread you will see repeat.",
+  "That thread is: the recognition decision comes before any measurement. Before you calculate a value, you must settle what is recorded in the first place, when, and as what.",
+  "The classic error is jumping to the calculation before testing the standard's scope: is this transaction even inside this standard? And that is exactly what we will review, standard by standard.",
+  "We start with revenue and leases — the two standards you meet most in practical work.",
+  "Under IFRS 15: identify the performance obligations in the contract, and determine the timing of the transfer of control to the customer — because that moment of transfer is the moment revenue is recognised.",
+  "Under IFRS 16: the lessee recognises a right-of-use asset and a lease liability from the start of the lease, instead of rent simply passing through as an expense.",
+  "And do not forget the two practical exemptions: leases of twelve months or less, and low-value assets — both still accounted for as a simple expense.",
+  "We move to financial instruments, inventories and borrowing costs.",
+  "Under IFRS 9: classification of a financial asset is built on the business model and the contractual cash flow characteristics — and on that basis the measurement is decided.",
+  "The same standard changed the philosophy of impairment: credit losses are now expected losses, recognised early — not incurred losses we wait to happen.",
+  "Under IAS 2: inventories are measured at the lower of cost and net realisable value, and cost includes everything spent to bring the inventories to their present location and condition.",
+  "Under IAS 23: borrowing costs are capitalised only when directly attributable to a qualifying asset that takes a substantial period to get ready — otherwise, they are an expense.",
+  "We finish with provisions, and the documentation rule that ties the whole lesson together.",
+  "Under IAS 37: a provision needs a present obligation from a past event, a probable outflow, and a reliable estimate. Miss one condition and the matter becomes a contingent-liability disclosure — or nothing.",
+  "Measurement is the best estimate of the expenditure required to settle, discounted where the time value effect is material, and reviewed at every reporting date.",
+  "And the general working rule: document the accounting entries with their direction — debit and credit — and the decision's effect on presentation and disclosure, because a wrong recognition decision shows in the entry before it shows in the number.",
+  "Let us see a quick example combining revenue and contract assets:",
+  "A company performed work for a customer: invoices issued are 90, and the supported accrued revenue is 100. The temptation is to record a contract asset for the difference and move on.",
+  "The right step before any recording: determine the nature of your right to the difference. If your right is conditional on something other than the passage of time, it is a contract asset. If it depends only on time passing, it is an ordinary receivable — and separating the two changes presentation and later measurement.",
+  "The takeaway: the recognition decision comes before any measurement — test the standard's scope first, then calculate, and document the entry, its direction, and its presentation effect."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "num": 9,
+ "slug": "communicating-tcwgs-isa260",
+ "file": "09-التواصل مع المكلفين بالحوكمة- تحديد الطرف الصحيح وبناء حوار ثنائي الاتجاه.mp4",
+ "code_full": "ISA 260 (Revised)",
+ "chip": "ISA 260",
+ "ar": {
+  "title": "التواصل مع المكلّفين بالحوكمة",
+  "take_text": "التواصل الصح بيبدأ من تحديد الطرف الصحيح من الواقع مش المسميات — ولو فشل، ده بيغيّر تقييمك للمخاطر والأدلة",
+  "scenes": [
+   {
+    "head": "إنت أصلًا بتكلم مين؟",
+    "bullets": [
+     [
+      "✓",
+      "الطرف الصحيح من الهيكل الفعلي مش المسميات"
+     ],
+     [
+      "✓",
+      "مين بيشرف على الاتجاه وإعداد القوائم"
+     ]
+    ]
+   },
+   {
+    "head": "اتفق بدري على شكل التواصل",
+    "bullets": [
+     [
+      "١",
+      "الشكل والتوقيت والمحتوى المتوقع"
+     ],
+     [
+      "٢",
+      "مين هيتكلم من كل ناحية"
+     ],
+     [
+      "٣",
+      "تواصل في اتجاهين، مش إبلاغ في اتجاه واحد"
+     ]
+    ]
+   },
+   {
+    "head": "اللي بيتنقل في التواصل",
+    "bullets": [
+     [
+      "١",
+      "مسؤوليات المراجع والنطاق المخطط"
+     ],
+     [
+      "٢",
+      "نتائج جوهرية من المراجعة"
+     ],
+     [
+      "٣",
+      "الاستقلال وعلاقات الشركة"
+     ],
+     [
+      "٤",
+      "تقييم مستمر: التواصل ده كافي؟"
+     ]
+    ]
+   },
+   {
+    "head": "لو التواصل فشل",
+    "bullets": [
+     [
+      "١",
+      "عيد تقييم المخاطر وكفاية الأدلة"
+     ],
+     [
+      "٢",
+      "فكّر في قيد على النطاق ومشورة قانونية"
+     ],
+     [
+      "٣",
+      "تصعيد، وفي الآخر انسحاب لو لزم"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "شركة عائلية: الحوكمة هي الإدارة نفسها"
+     ],
+     [
+      "٢",
+      "وثّق الواقع وعوّض بحد أعلى للأدلة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Communicating with Those Charged with Governance",
+  "take_text": "Good communication starts by identifying the right party from reality, not titles — and if it fails, that changes your assessment of risks and evidence",
+  "scenes": [
+   {
+    "head": "Who Are You Actually Talking To?",
+    "bullets": [
+     [
+      "✓",
+      "The right party from the real structure, not titles"
+     ],
+     [
+      "✓",
+      "Who oversees strategy and the statements"
+     ]
+    ]
+   },
+   {
+    "head": "Agree the Communication Early",
+    "bullets": [
+     [
+      "1",
+      "Form, timing and expected content"
+     ],
+     [
+      "2",
+      "Who will speak on each side"
+     ],
+     [
+      "3",
+      "Two-way dialogue, not one-way reporting"
+     ]
+    ]
+   },
+   {
+    "head": "What Travels in the Communication",
+    "bullets": [
+     [
+      "1",
+      "Auditor responsibilities and planned scope"
+     ],
+     [
+      "2",
+      "Significant findings from the audit"
+     ],
+     [
+      "3",
+      "Independence and firm relationships"
+     ],
+     [
+      "4",
+      "Ongoing check: is communication adequate?"
+     ]
+    ]
+   },
+   {
+    "head": "If Communication Fails",
+    "bullets": [
+     [
+      "1",
+      "Reassess risks and evidence sufficiency"
+     ],
+     [
+      "2",
+      "Consider scope limitation and legal advice"
+     ],
+     [
+      "3",
+      "Escalate — and ultimately, withdrawal"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Family company: governance is management itself"
+     ],
+     [
+      "2",
+      "Document reality and compensate with a higher evidence bar"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي ميتين وستين بيبدأ من سؤال بيبان تنظيمي وهو في الحقيقة جوهري: إنت أصلًا بتكلم مين؟",
+  "المكلفون بالحوكمة هم اللي بيشرفوا على الاتجاه الاستراتيجي للشركة وعلى إعداد قوائمها وبيحاسبوا الإدارة. بس أسماؤهم في الهيكل مش دايمًا هي الحقيقة.",
+  "مهمتك تحدد الطرف الصحيح من هيكل الشركة الفعلي: مين بيمارس الحوكمة في الواقع، مش مين مكتوب جنب اسمه لقب في السجل.",
+  "بعد ما حددت الطرف، اتفق معاه بدري على قواعد اللعبة قبل ما الشغل يسخن.",
+  "اتفق على شكل التواصل — اجتماعات ولا كتابة ولا الاتنين — وعلى توقيته عبر السنة، وعلى نوع المحتوى اللي كل طرف متوقعه من التاني.",
+  "وحدد مين هيتكلم من كل ناحية: المراجع بيخاطب مين بالظبط، ومين عندهم مخول يرد ويلتزم. التواصل مع الشخص الغلط بيساوي مفيش تواصل.",
+  "والأهم: التواصل ده في اتجاهين. إنت مش بتبلغ وبس، إنت بتسمع كمان — اللي الحوكمة تعرفه عن الشركة والمخاطر ممكن يغير خطتك.",
+  "وبعدين فيه محتوى أساسي لازم يتنقل في الاتجاهين طول الارتباط.",
+  "من ناحيتك: مسؤوليات المراجع، ونطاق المراجعة المخطط وتوقيته، عشان الحوكمة تبقى فاهمة إنت هتعمل إيه وحدود شغلك فين.",
+  "وأثناء الشغل وبعده: النتائج الجوهرية — تحريفات، قصور رقابة جوهري، صعوبات واجهتك، وأي موضوعات اختلفت فيها مع الإدارة.",
+  "وفي ارتباطات الشركات المدرجة خصوصًا: موضوع الاستقلال — العلاقات والخدمات والأتعاب اللي ممكن تتفهم كتهديد، والإجراءات الوقائية المقابلة.",
+  "وطول الوقت قيّم: هل التواصل ده كافي وفعّال فعلًا؟ التقييم ده مش خطوة أخيرة، ده سؤال بيتسأل بعد كل تواصل.",
+  "بس أوقات التواصل بيفشل، وساعتها المعيار مش بيقف يتفرج.",
+  "لو التواصل مش كافي، أول أثر على شغلك: عيد تقييم المخاطر وكفاية الأدلة اللي جمعتها، لأنك فقدت مصدر فهم وتصحيح مهم.",
+  "وفكر في العواقب الأبعد: ممكن اللي حصل يبقى قيد على نطاق المراجعة، وممكن تحتاج مشورة قانونية عن حقوقك وواجباتك.",
+  "ولو الصورة ما اتحسنتش، صعّد جوّه الشركة، وفي آخر السلم فيه الانسحاب من الارتباط لو القانون والنظام بيسمحوا وده بقى هو التصرف اللازم.",
+  "خلينا نشوف مثال سريع من واقع الشركات العائلية:",
+  "شركة عائلية: الأب رئيس مجلس الإدارة والرئيس التنفيذي في نفس الوقت، وابنه المدير المالي، ومفيش لجنة مراجعة أصلًا. اللي هتكلمه باسم الحوكمة هو الإدارة نفسها بالحرف.",
+  "التصرف الصح: وثّق مين بيمارس الحوكمة فعليًا، وخليك واعي إن التواصل هنا مش مستقل، وعوّض: تواصل كتابي موثق، واجتماعات مش ماشية بأجندة الإدارة، وحد أعلى للأدلة الجوهرية اللي تطلبها.",
+  "والخلاصة اللي تفتكرها: التواصل الصح بيبدأ من تحديد الطرف الصحيح من الواقع مش المسميات — ولو فشل، ده بيغيّر تقييمك للمخاطر والأدلة."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 260 starts with a question that looks administrative and is actually fundamental: who are you actually talking to?",
+  "Those charged with governance oversee the entity's strategic direction and the preparation of its statements, and they hold management to account. But the names in the structure chart are not always the reality.",
+  "Your job is to identify the appropriate party from the company's actual structure: who exercises governance in practice — not whose name carries a title in the register.",
+  "Once you have identified the party, agree the rules of the game with them early, before the work heats up.",
+  "Agree the form of communication — meetings, writing, or both — its timing across the year, and the kind of content each side expects from the other.",
+  "And establish who will speak on each side: exactly whom the auditor addresses, and who on their side is authorised to respond and commit. Communicating with the wrong person equals no communication.",
+  "Most importantly: this communication runs in two directions. You are not only reporting; you are listening — what governance knows about the company and its risks can change your plan.",
+  "Then there is core content that must travel in both directions throughout the engagement.",
+  "From your side: the auditor's responsibilities, and the planned scope and timing of the audit, so governance understands what you will do and where the limits of your work are.",
+  "During and after the work: significant findings — misstatements, significant control deficiencies, difficulties you encountered, and any matters you disagreed with management about.",
+  "Particularly for listed entities: independence — the relationships, services and fees that could be seen as threats, and the safeguards applied in response.",
+  "And keep evaluating throughout: is this communication actually adequate and effective? That is not a final step; it is a question asked after every exchange.",
+  "But sometimes communication fails — and the standard does not stand by and watch.",
+  "If communication is inadequate, the first effect lands on your work: reassess the risks and the sufficiency of the evidence you have gathered, because you have lost an important source of understanding and challenge.",
+  "Consider the further consequences: what happened may amount to a limitation on the scope of the audit, and you may need legal advice about your rights and duties.",
+  "And if the picture does not improve, escalate within the company — and at the top of the ladder sits withdrawal from the engagement, where law and regulation permit and it has become the necessary step.",
+  "Let us see a quick example from the world of family companies:",
+  "A family company: the father is both chairman of the board and chief executive, his son is the finance director, and there is no audit committee at all. The party you will address as governance is management itself, literally.",
+  "The right response: document who actually exercises governance, stay alert that this communication is not independent, and compensate — documented written communication, meetings not run to a management agenda, and a higher bar for the substantive evidence you require.",
+  "The takeaway: good communication starts by identifying the right party from reality, not titles — and if it fails, that changes your assessment of risks and evidence."
+ ]
+}

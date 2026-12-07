@@ -1,0 +1,225 @@
+{
+ "num": 75,
+ "slug": "socpa-clinic-recurring-findings",
+ "file": "75-ملاحظات الفحص المتكررة (SOCPA).mp4",
+ "code_full": "SOCPA · ISQM 1 · ISA 230",
+ "chip": "SOCPA",
+ "ar": {
+  "title": "عيادة SOCPA — ملاحظات الفحص المتكررة",
+  "take_text": "الفاحص ما بيدوّرش على ملف كامل — بيدوّر على منطق متسق وموثّق؛ وأغلب الملاحظات المتكررة مش نقص شغل، دي نقص توثيق لمنطق الشغل",
+  "scenes": [
+   {
+    "head": "العيادة دي إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "44 ملاحظة متكررة من تقرير فحص SOCPA"
+     ],
+     [
+      "✓",
+      "كل حالة: الفاحص لقى إيه، وليه، وعلاجها إيه"
+     ]
+    ]
+   },
+   {
+    "head": "خريطة الملاحظات",
+    "bullets": [
+     [
+      "؟",
+      "التخطيط 10 ملاحظات والتنفيذ 14 — قلب الارتباط"
+     ],
+     [
+      "؟",
+      "الاستنتاج والتقرير 5 وإدارة جودة المكتب 6"
+     ],
+     [
+      "؟",
+      "إجراءات متفق عليها 4 ومكافحة غسل أموال 5"
+     ]
+    ]
+   },
+   {
+    "head": "النمط اللي بيجمعهم",
+    "bullets": [
+     [
+      "١",
+      "إجراء اتعمل بس ما اتوثقش كفاية"
+     ],
+     [
+      "٢",
+      "حكم اتاخد بس منطقه ما اتكتبش"
+     ],
+     [
+      "٣",
+      "خطر اتحدد بس الرد عليه ما اتربطش بيه"
+     ],
+     [
+      "٤",
+      "مراجعة اتعملت متأخر أو من غير أثر في الملف"
+     ]
+    ]
+   },
+   {
+    "head": "أمثلة من الحالات",
+    "bullets": [
+     [
+      "١",
+      "نظامية التعيين وقبول العميل من أول ملف"
+     ],
+     [
+      "٢",
+      "تقديرات اتراجعت بتوثيق مش على قد تعقيدها (ISA 540)"
+     ],
+     [
+      "٣",
+      "نظام جودة المكتب نفسه ممكن يكون هو الملاحظة"
+     ]
+    ]
+   },
+   {
+    "head": "إزاي تستفيد من العيادة؟",
+    "bullets": [
+     [
+      "١",
+      "اقرأ حالات كل مرحلة قبل ما تبدأها"
+     ],
+     [
+      "٢",
+      "اسأل دايمًا: الفاحص هيشوف إيه؟"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "The SOCPA Clinic — Recurring Inspection Findings",
+  "take_text": "The inspector is not hunting for a flawless file — they are looking for consistent, documented logic; most recurring findings are not missing work, but missing documentation of the logic behind the work",
+  "scenes": [
+   {
+    "head": "What Is This Clinic?",
+    "bullets": [
+     [
+      "✓",
+      "44 recurring findings from SOCPA's inspection report"
+     ],
+     [
+      "✓",
+      "Each case: what the inspector found, why, and the fix"
+     ]
+    ]
+   },
+   {
+    "head": "The Map of Findings",
+    "bullets": [
+     [
+      "?",
+      "Planning 10 and execution 14 — the heart of the engagement"
+     ],
+     [
+      "?",
+      "Conclusion and reporting 5, firm quality management 6"
+     ],
+     [
+      "?",
+      "Agreed-upon procedures 4 and anti-money-laundering 5"
+     ]
+    ]
+   },
+   {
+    "head": "The Pattern Behind Them",
+    "bullets": [
+     [
+      "1",
+      "Work done but not documented enough"
+     ],
+     [
+      "2",
+      "A judgement made but its logic never written"
+     ],
+     [
+      "3",
+      "A risk identified but the response never linked to it"
+     ],
+     [
+      "4",
+      "A review done late, or leaving no trace in the file"
+     ]
+    ]
+   },
+   {
+    "head": "Examples from the Cases",
+    "bullets": [
+     [
+      "1",
+      "Appointment regularity and client acceptance from the very first file"
+     ],
+     [
+      "2",
+      "Estimates reviewed with documentation below their complexity (ISA 540)"
+     ],
+     [
+      "3",
+      "The firm's quality system itself can be the finding"
+     ]
+    ]
+   },
+   {
+    "head": "How to Use the Clinic",
+    "bullets": [
+     [
+      "1",
+      "Read each phase's cases before you start that phase"
+     ],
+     [
+      "2",
+      "Always ask: what will the inspector see?"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيل إن ملف المراجعة بتاعك اتفتح قدام فاحص جودة من الهيئة السعودية للمراجعين والمحاسبين — SOCPA — وإنه بيدوّر على أخطاء بعينها. الفيديو ده هيوريك هو بيلاقي إيه فعلًا.",
+  "الهيئة بتنشر تقرير بملاحظات الفحص المتكررة: الملاحظات اللي فاحصوها بيقابلوها مرة بعد مرة في مكاتب مختلفة وارتباطات مختلفة.",
+  "وعيادة SOCPA في الموقع ده واخدة التقرير وحولته لأربع وأربعين حالة تدريبية، كل حالة بنفس الصيغة: الفاحص لقى إيه، وليه ده بيحصل، والمعيار بيطلب إيه، وورقة العمل بتتصلح إزاي.",
+  "وخلّينا نشوف خريطة الأربع وأربعين حالة الأول عشان الصورة تكمل.",
+  "عشر ملاحظات في مرحلة التخطيط — من نظامية تعيين المراجع وقبول العميل لحد اختبارات أدوات الرقابة. وأغلبها ما بيمسش دليل واحد؛ بيمس منطق الارتباط كله قبل ما الشغل الميداني يبدأ.",
+  "وأربع عشرة ملاحظة في مرحلة التنفيذ — وهنا بيظهر الفرق بين إجراء «اتنفذ» وإجراء «اتوثق بما يثبت تنفيذه ونتايجه».",
+  "وخمس ملاحظات في الاستنتاج وإعداد التقرير، وست ملاحظات على نظام إدارة جودة المكتب نفسه، وأربع حالات في الإجراءات المتفق عليها، وخمس في مكافحة غسل الأموال وتمويل الإرهاب.",
+  "طب إيه الخيط اللي بيربط الملاحظات دي كلها ببعض؟ هتلاقي أربع أنماط بتتكرر.",
+  "النمط الأول: إجراء اتعمل فعلًا بس ما اتوثقش كفاية — والفاحص بيحكم على الملف اللي قدامه، مش على اللي في ذهن المراجع.",
+  "النمط التاني: حكم مهني اتاخد بس منطقه ما اتكتبش؛ فالقرار ممكن يكون صح، بس الملف مش قادر يدافع عنه.",
+  "النمط التالت: خطر اتحدد في التخطيط بس الإجراء اللي بيرد عليه ما اتربطش بيه بوضوح، فالخطة والشغل الميداني بيبانوا كأنهم ملفين منفصلين.",
+  "والنمط الرابع: مراجعة أو إشراف حصل متأخر أو من غير ما يسيب أثر واضح في الملف، فبيبان كأنه ما حصلش أصلًا.",
+  "خلّينا نشوف أمثلة سريعة من الحالات نفسها:",
+  "أول حالة في العيادة كلها عن نظامية تعيين مراجع الحسابات نفسه والتوثيق اللي يثبتها — يعني الفحص بيبدأ من قبل أول إجراء مراجعة.",
+  "ومن حالات التنفيذ: إجراءات مراجعة التقديرات المحاسبية وإفصاحاتها — شغل اتعمل على تقديرات معقدة، بس التوثيق ما كانش على قد تعقيد التقدير نفسه.",
+  "ومن حالات الجودة: ملاحظات على نظام إدارة الجودة في المكتب وفق ISQM 1 — دي مش عن ملف واحد، دي عن النظام اللي بينتج كل الملفات.",
+  "طب تستفيد من العيادة دي إزاي عمليًا؟ قاعدتين بس.",
+  "القاعدة الأولى: اقرأ حالات كل مرحلة قبل ما تبدأها في ارتباطك الجاي — حالات التخطيط قبل التخطيط، وحالات الاستنتاج قبل ما تقفل الملف.",
+  "والقاعدة التانية: وانت شغال، اسأل نفسك سؤال الفاحص: لو حد فتح الورقة دي بعد سنة، هيفهم أنا عملت إيه وليه ووصلت لإيه — من غير ما يسألني؟",
+  "والخلاصة اللي تفتكرها: الفاحص ما بيدوّرش على ملف كامل بلا أخطاء؛ بيدوّر على منطق متسق وموثّق — وأغلب الملاحظات المتكررة مش نقص شغل، دي نقص توثيق لمنطق الشغل."
+ ],
+ "segs_en": [
+  "Imagine your audit file opened in front of a quality inspector from the Saudi Organization for Chartered and Professional Accountants — SOCPA — who is hunting for specific failures. This video shows you what they actually find.",
+  "SOCPA publishes a report of recurring inspection findings: the findings its inspectors meet again and again, across different firms and different engagements.",
+  "The SOCPA Clinic on this site takes that report and turns it into forty-four training cases, every case in the same format: what the inspector found, why it happens, what the standard requires, and how the working paper is fixed.",
+  "Let us look at the map of the forty-four cases first, so the picture is complete.",
+  "Ten findings sit in the planning phase — from the regularity of the auditor's appointment and client acceptance to tests of controls. Most of them do not touch a single piece of evidence; they touch the logic of the whole engagement before fieldwork even starts.",
+  "Fourteen findings sit in the execution phase — and here the difference appears between a procedure that was \"performed\" and one that was \"documented in a way that proves its performance and its results\".",
+  "Then five findings in conclusion and reporting, six on the firm's own system of quality management, four cases in agreed-upon procedures, and five in anti-money-laundering and counter-terrorism financing.",
+  "So what thread ties all these findings together? You will find four patterns repeating.",
+  "Pattern one: work that was genuinely done but not documented enough — and the inspector judges the file in front of them, not what was in the auditor's head.",
+  "Pattern two: a professional judgement that was made, but whose logic was never written down; the decision may be right, yet the file cannot defend it.",
+  "Pattern three: a risk identified in planning whose responding procedure was never clearly linked back to it, so the plan and the fieldwork look like two separate files.",
+  "And pattern four: a review or supervision step that happened late, or left no clear trace in the file, so it looks as if it never happened at all.",
+  "Let us look at quick examples from the cases themselves:",
+  "The very first case in the clinic is about the regularity of the auditor's own appointment and the documentation proving it — inspection starts before the first audit procedure.",
+  "From the execution cases: the audit of accounting estimates and their disclosures — work performed on complex estimates, but documentation that did not match the complexity of the estimate itself.",
+  "And from the quality cases: findings on the firm's system of quality management under ISQM 1 — these are not about one file; they are about the system that produces every file.",
+  "So how do you use this clinic in practice? Just two rules.",
+  "Rule one: read each phase's cases before you start that phase in your next engagement — the planning cases before planning, and the conclusion cases before you close the file.",
+  "Rule two: while you work, ask yourself the inspector's question — if someone opens this paper a year from now, will they understand what I did, why, and what I concluded, without having to ask me?",
+  "The takeaway: the inspector is not hunting for a flawless file; they are looking for consistent, documented logic — and most recurring findings are not missing work, but missing documentation of the logic behind the work."
+ ]
+}

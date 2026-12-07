@@ -1,0 +1,20 @@
+1. Today's lesson is about the question that decides the value of all your work: does the evidence you are gathering actually cover the population and the assertion you are testing?
+2. Evidence must be sufficient in quantity and appropriate in quality and relevance to its purpose. And sampling is the tool that takes you from examining a part to concluding on the whole.
+3. But that conclusion is worthless unless the sample honestly represents the population — and that is built before you select the first item.
+4. Step one, always: prepare the population and make sure it is the right population in the first place.
+5. Reconcile the population — the listing you will sample from — to the general ledger and the trial balance. Sampling from an incomplete listing means an incomplete conclusion, however beautiful the sample.
+6. Define the sampling unit clearly: the entry? The invoice? The monetary unit? The unit's definition decides how you select and how you project results.
+7. And isolate the large and unusual items and examine them in full, outside the sample: they do not need sampling, and their size inside a sample would distort its representation of the rest.
+8. After preparing the population, set your sample's parameters before selecting a single item.
+9. Set the expected error from your knowledge of the account and last year, and the tolerable error, which links to performance materiality for that account.
+10. Choose a selection method that fits the test's purpose: random, systematic, or monetary unit sampling for tests of details — what matters is that the method can be defended.
+11. Sample size is not a fixed number: it grows with risk, with lower performance materiality and with higher expected error, and shrinks the other way.
+12. And every item in the population must have a known, non-zero chance of selection — otherwise whole items have quietly left the possibility of examination without you noticing.
+13. After performing the test, the analysis and projection work is what turns sample results into a conclusion.
+14. Understand the nature and cause of every error you find: a systematic error from a system rule is not a random error in one entry, and each is treated differently.
+15. Project the errors onto the population using the same logic as the test design: designed in monetary units, project in monetary units. Projecting on a different basis than the design produces a meaningless number.
+16. Finally, compare the projected error plus the allowance for sampling risk against tolerable error: if it exceeds it, the population is not acceptable as it stands, and you need more work or a correction.
+17. Let us see a quick example that gathers the steps:
+18. You are testing an expense account: a few large cost entries, and thousands of small ones. The temptation is to sample from everything mixed together.
+19. The right approach: isolate the large entries and test them one hundred per cent, reconcile the remaining population, select your sample from it, and define the projection method for that remaining population alone — two populations, two treatments, two clean conclusions.
+20. The takeaway: the sample must represent the population you will conclude on — reconcile the population, set your parameters, and project your errors on the same basis you designed.

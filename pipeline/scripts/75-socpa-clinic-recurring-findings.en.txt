@@ -1,0 +1,20 @@
+1. Imagine your audit file opened in front of a quality inspector from the Saudi Organization for Chartered and Professional Accountants — SOCPA — who is hunting for specific failures. This video shows you what they actually find.
+2. SOCPA publishes a report of recurring inspection findings: the findings its inspectors meet again and again, across different firms and different engagements.
+3. The SOCPA Clinic on this site takes that report and turns it into forty-four training cases, every case in the same format: what the inspector found, why it happens, what the standard requires, and how the working paper is fixed.
+4. Let us look at the map of the forty-four cases first, so the picture is complete.
+5. Ten findings sit in the planning phase — from the regularity of the auditor's appointment and client acceptance to tests of controls. Most of them do not touch a single piece of evidence; they touch the logic of the whole engagement before fieldwork even starts.
+6. Fourteen findings sit in the execution phase — and here the difference appears between a procedure that was "performed" and one that was "documented in a way that proves its performance and its results".
+7. Then five findings in conclusion and reporting, six on the firm's own system of quality management, four cases in agreed-upon procedures, and five in anti-money-laundering and counter-terrorism financing.
+8. So what thread ties all these findings together? You will find four patterns repeating.
+9. Pattern one: work that was genuinely done but not documented enough — and the inspector judges the file in front of them, not what was in the auditor's head.
+10. Pattern two: a professional judgement that was made, but whose logic was never written down; the decision may be right, yet the file cannot defend it.
+11. Pattern three: a risk identified in planning whose responding procedure was never clearly linked back to it, so the plan and the fieldwork look like two separate files.
+12. And pattern four: a review or supervision step that happened late, or left no clear trace in the file, so it looks as if it never happened at all.
+13. Let us look at quick examples from the cases themselves:
+14. The very first case in the clinic is about the regularity of the auditor's own appointment and the documentation proving it — inspection starts before the first audit procedure.
+15. From the execution cases: the audit of accounting estimates and their disclosures — work performed on complex estimates, but documentation that did not match the complexity of the estimate itself.
+16. And from the quality cases: findings on the firm's system of quality management under ISQM 1 — these are not about one file; they are about the system that produces every file.
+17. So how do you use this clinic in practice? Just two rules.
+18. Rule one: read each phase's cases before you start that phase in your next engagement — the planning cases before planning, and the conclusion cases before you close the file.
+19. Rule two: while you work, ask yourself the inspector's question — if someone opens this paper a year from now, will they understand what I did, why, and what I concluded, without having to ask me?
+20. The takeaway: the inspector is not hunting for a flawless file; they are looking for consistent, documented logic — and most recurring findings are not missing work, but missing documentation of the logic behind the work.

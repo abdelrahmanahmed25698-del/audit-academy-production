@@ -1,0 +1,225 @@
+{
+ "num": 60,
+ "slug": "ias-34-interim-reporting",
+ "file": "60-التقارير المالية المرحلية (IAS 34).mp4",
+ "code_full": "IAS 34",
+ "chip": "IAS 34",
+ "ar": {
+  "title": "التقارير المالية المرحلية — قوائم مختصرة بنفس سياسات السنوية",
+  "take_text": "الفترة المرحلية جزء من سنة مالية أكبر: نفس السياسات المحاسبية، وقياس على أساس تراكمي من أول السنة، وموسمية بتتفصح وما بتتنعمش — وضريبة الفترة بمعدل سنوي فعال مقدر",
+  "scenes": [
+   {
+    "head": "إيه هي التقارير المرحلية؟",
+    "bullets": [
+     [
+      "✓",
+      "قوائم عن فترة أقصر من السنة المالية"
+     ],
+     [
+      "✓",
+      "المعيار بيحكم المحتوى والقياس مش إلزامية النشر"
+     ]
+    ]
+   },
+   {
+    "head": "مبادئ الاعتراف والقياس",
+    "bullets": [
+     [
+      "١",
+      "نفس السياسات المحاسبية بتاعة القوائم السنوية"
+     ],
+     [
+      "٢",
+      "القياس على أساس من أول السنة لحد تاريخه"
+     ],
+     [
+      "٣",
+      "الإيراد الموسمي ما يتوقعش والمصروف ما يتأجلش بلا أساس"
+     ]
+    ]
+   },
+   {
+    "head": "تطبيقات محددة",
+    "bullets": [
+     [
+      "١",
+      "الضريبة بالمعدل السنوي الفعال المقدر"
+     ],
+     [
+      "٢",
+      "المخزون بنفس طرق التسعير والمخصصات بشروطها"
+     ],
+     [
+      "٣",
+      "لا مخصصات لنفقات مخططة مستقبلية"
+     ],
+     [
+      "٤",
+      "الأهمية النسبية بتتقاس ببيانات الفترة المرحلية"
+     ]
+    ]
+   },
+   {
+    "head": "المحتوى والإفصاح",
+    "bullets": [
+     [
+      "١",
+      "قوائم مختصرة كاملة المكونات + إيضاحات مختارة"
+     ],
+     [
+      "٢",
+      "إيضاحات: موسمية وبنود غير عادية وأحداث لاحقة"
+     ],
+     [
+      "٣",
+      "فترات مقارنة محددة للمركز والأداء"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "شركة مبيعاتها موسمية في الربع الأخير"
+     ],
+     [
+      "٢",
+      "خسارة نص السنة بتظهر بصدق من غير تنعيم"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Interim Financial Reporting — Condensed Statements on Annual Policies",
+  "take_text": "The interim period is part of a larger financial year: the same accounting policies, measurement on a year-to-date basis, and seasonality disclosed rather than smoothed — with interim tax at an estimated annual effective rate",
+  "scenes": [
+   {
+    "head": "What Is Interim Reporting?",
+    "bullets": [
+     [
+      "✓",
+      "Statements for a period shorter than the financial year"
+     ],
+     [
+      "✓",
+      "The standard governs content and measurement, not the duty to publish"
+     ]
+    ]
+   },
+   {
+    "head": "Recognition and Measurement Principles",
+    "bullets": [
+     [
+      "1",
+      "The same accounting policies as the annual statements"
+     ],
+     [
+      "2",
+      "Measurement on a year-to-date basis"
+     ],
+     [
+      "3",
+      "Seasonal revenue is not anticipated; costs are not deferred without basis"
+     ]
+    ]
+   },
+   {
+    "head": "Specific Applications",
+    "bullets": [
+     [
+      "1",
+      "Tax at the estimated annual effective rate"
+     ],
+     [
+      "2",
+      "Inventories on the same costing methods; provisions on their conditions"
+     ],
+     [
+      "3",
+      "No provisions for planned future expenditures"
+     ],
+     [
+      "4",
+      "Materiality is judged against interim-period data"
+     ]
+    ]
+   },
+   {
+    "head": "Content and Disclosure",
+    "bullets": [
+     [
+      "1",
+      "Condensed statements with all components plus selected notes"
+     ],
+     [
+      "2",
+      "Notes: seasonality, unusual items, subsequent events"
+     ],
+     [
+      "3",
+      "Defined comparative periods for position and performance"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A company whose sales are seasonal in the fourth quarter"
+     ],
+     [
+      "2",
+      "The half-year loss shows honestly, unsmoothed"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي أربعة وتلاتين بيحكم التقارير المالية المرحلية: القوائم اللي بتتعمل عن فترة أقصر من السنة المالية الكاملة — ربع أو نص سنة.",
+  "التقرير المرحلي ممكن يكون مجموعة كاملة أو مختصرة من القوائم؛ والمختصرة هي الشائعة: قوائم مختصرة بنفس مكونات السنوية مع إيضاحات تفسيرية مختارة بس.",
+  "وخلّي بالك: المعيار ما بيفرضش على حد ينشر مرحلي ولا بيحدد التكرار — دي قرارات جهات رقابية وبورصات. المعيار بيقول: لو هتنشر، اعملها بالقواعد دي.",
+  "مبادئ الاعتراف والقياس في المرحلي ليها منطق خاص.",
+  "القاعدة الأولى: نفس السياسات المحاسبية المستخدمة في القوائم السنوية بالظبط — المرحلي مش نظام محاسبي مختلف، وتغيير السياسة بيتم بنفس قواعد معيار تمانية.",
+  "والقاعدة التانية: الفترة المرحلية بتتعامل كجزء من سنة مالية أكبر، فالقياس بيتم على أساس تراكمي من أول السنة لحد تاريخ التقرير — وتكرار التقارير ما بيغيرش نتيجة السنة الكاملة.",
+  "والقاعدة التالتة: الإيرادات الموسمية أو الدورية ما تتوقعش وما تتأجلش إلا لو كان ده مناسب في نهاية السنة نفسها، والمصروفات المتكبدة بشكل غير منتظم بنفس المنطق — المرحلي مش أداة لتنعيم النتائج.",
+  "وفي تطبيقات محددة بتتكرر في كل تقرير مرحلي.",
+  "ضريبة الدخل المرحلية بتتحسب بتطبيق معدل ضريبة سنوي فعال مقدر — أفضل تقدير لمتوسط معدل السنة كلها — على ربح الفترة المرحلية قبل الضريبة، لأن الضريبة في حقيقتها سنوية.",
+  "والمخزون بيتقاس بنفس طرق التسعير السنوية، وشطب الهبوط بيتعرف بيه وبيتعكس بنفس قواعد السنوي؛ والمخصصات ما بتتعرفش إلا لو الالتزام قائم فعلًا بشروط معيار سبعة وتلاتين.",
+  "وبشكل صريح: ما فيش مخصصات ولا استحقاقات لنفقات مخططة مستقبلية لمجرد إن الإدارة ناوية تصرفها — النية مش التزام.",
+  "والأهمية النسبية في المرحلي بتتقيم بناء على بيانات الفترة المرحلية نفسها، مش بمقاييس السنة الكاملة — بند جوهري لربع السنة ما يختفيش بحجة إنه صغير على السنة.",
+  "محتوى التقرير المرحلي المختصر وإفصاحاته محددة.",
+  "الحد الأدنى للمكونات: قائمة مركز مالي مختصرة، وقائمة ربح وخسارة ودخل شامل مختصرة، وتغيرات حقوق ملكية مختصرة، وتدفقات نقدية مختصرة، وإيضاحات مختارة.",
+  "والإيضاحات المختارة بتركز على الجديد: تغييرات السياسات، وشرح موسمية النشاط، والبنود غير العادية بطبيعتها أو حجمها، والأحداث اللاحقة، وتغيرات التقديرات والمخصصات، ومعلومات القطاعات.",
+  "والفترات المقارنة محددة: المركز المالي مقارنة بنهاية السنة المالية السابقة مباشرة، والأداء للفترة الحالية والتراكمي مقارنة بنفس الفترات من السنة اللي قبلها.",
+  "خلينا نشوف مثال سريع بيجمع المنطق:",
+  "شركة ألعاب بتحقق تمانين في المية من مبيعاتها في الربع الأخير. في نص السنة، نتائجها ضعيفة وقريبة من الخسارة.",
+  "المعيار بيمنعها تنعم النتيجة بتوقع أرباح موسم الذروة الجاي: الفترة المرحلية بتتقرر زي ما هي على أساس تراكمي، مع إيضاح بيوضح موسمية النشاط عشان القارئ يفهم إن ضعف النص الأول طبيعة نشاط مش تدهور.",
+  "والخلاصة اللي تفتكرها: الفترة المرحلية جزء من سنة مالية أكبر: نفس السياسات المحاسبية، وقياس على أساس تراكمي من أول السنة، وموسمية بتتفصح وما بتتنعمش — وضريبة الفترة بمعدل سنوي فعال مقدر."
+ ],
+ "segs_en": [
+  "International Accounting Standard 34 governs interim financial reporting: statements prepared for a period shorter than the full financial year — a quarter or a half-year.",
+  "An interim report may be a complete or a condensed set of statements; the condensed is the common one: condensed statements with the same components as the annual, with only selected explanatory notes.",
+  "Note well: the standard does not oblige anyone to publish interim reports, nor set their frequency — those are regulators' and exchanges' decisions. The standard says: if you publish, do it by these rules.",
+  "Recognition and measurement in the interim have their own logic.",
+  "Rule one: exactly the same accounting policies as in the annual statements — the interim is not a different accounting system, and a policy change follows the same rules as Standard 8.",
+  "Rule two: the interim period is treated as part of a larger financial year, so measurement is on a year-to-date basis up to the reporting date — and the frequency of reporting does not change the full year's result.",
+  "Rule three: seasonal or cyclical revenues are not anticipated or deferred unless that would be appropriate at year-end itself, and unevenly incurred costs follow the same logic — the interim is not a tool for smoothing results.",
+  "There are specific applications recurring in every interim report.",
+  "Interim income tax is computed by applying an estimated annual effective tax rate — the best estimate of the year's average rate — to the interim period's pre-tax profit, because tax is in substance annual.",
+  "Inventories are measured on the same costing methods as annual, and obsolescence write-downs are recognised and reversed on the same annual rules; provisions are recognised only when an obligation genuinely exists under Standard 37's conditions.",
+  "Explicitly: no provisions or accruals for planned future expenditures merely because management intends to spend — intention is not an obligation.",
+  "Materiality in the interim is assessed against the interim period's own data, not full-year measures — an item material to the quarter does not vanish on the excuse that it is small against the year.",
+  "The condensed interim report's content and disclosures are defined.",
+  "The minimum components: a condensed statement of financial position, a condensed statement of profit or loss and comprehensive income, condensed changes in equity, condensed cash flows, and selected notes.",
+  "The selected notes focus on what is new: policy changes, an explanation of the activity's seasonality, items unusual by nature or size, subsequent events, changes in estimates and provisions, and segment information.",
+  "Comparative periods are defined: financial position against the end of the immediately preceding financial year, and performance for the current period and cumulatively against the same periods of the prior year.",
+  "Let us see a quick example joining the logic:",
+  "A toy company earns eighty percent of its sales in the fourth quarter. At half-year, its results are weak and close to a loss.",
+  "The standard forbids it to smooth the result by anticipating the coming peak season's profits: the interim period is reported as it is, on a year-to-date basis, with a note explaining the activity's seasonality so the reader understands that the weak first half is the business's nature, not deterioration.",
+  "The takeaway: the interim period is part of a larger financial year: the same accounting policies, measurement on a year-to-date basis, and seasonality disclosed rather than smoothed — with interim tax at an estimated annual effective rate."
+ ]
+}

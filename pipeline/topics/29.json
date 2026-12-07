@@ -1,0 +1,225 @@
+{
+ "num": 29,
+ "slug": "isa-530-sampling",
+ "file": "29-معيار المراجعة الدولي 530- المعاينة في المراجعة.mp4",
+ "code_full": "ISA 530",
+ "chip": "ISA 530",
+ "ar": {
+  "title": "المعاينة في المراجعة — التصميم والتنفيذ والتقييم",
+  "take_text": "العينة الجيدة بتتصمم قبل ما تتنفذ: حدد المجتمع ووحدة المعاينة والخطأ المقبول، وخلي حجم العينة يتبع الخطر — وبعد التنفيذ اسقط وقيّم قبل ما تستنتج",
+  "scenes": [
+   {
+    "head": "المعاينة بتجاوب على سؤال إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "استنتاج عن مجتمع كامل من جزء منه"
+     ],
+     [
+      "✓",
+      "بمخاطر معاينة محسوبة ومقبولة"
+     ]
+    ]
+   },
+   {
+    "head": "صمم العينة قبل التنفيذ",
+    "bullets": [
+     [
+      "١",
+      "حدد المجتمع واكتماله ووحدة المعاينة"
+     ],
+     [
+      "٢",
+      "حدد الخطأ المقبول والمتوقع"
+     ],
+     [
+      "٣",
+      "اختار أسلوب الاختيار المناسب للهدف"
+     ]
+    ]
+   },
+   {
+    "head": "حجم العينة بيتبع عوامل واضحة",
+    "bullets": [
+     [
+      "١",
+      "بيكبر مع خطر التحريف وأهمية الأداء الأقل"
+     ],
+     [
+      "٢",
+      "وبيكبر مع الخطأ المتوقع الأعلى"
+     ],
+     [
+      "٣",
+      "وبيصغر مع اعتمادك على أدلة تانية"
+     ],
+     [
+      "٤",
+      "التقسيم لطبقات بيحسّن الكفاءة والدقة"
+     ]
+    ]
+   },
+   {
+    "head": "نفذ وقيّم النتائج",
+    "bullets": [
+     [
+      "١",
+      "نفذ الإجراء على كل بند مختار أو بديله"
+     ],
+     [
+      "٢",
+      "اسقط الأخطاء على المجتمع بنفس الأسلوب"
+     ],
+     [
+      "٣",
+      "قارن المسقط بالمقبول وقيّم مخاطر المعاينة"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "عينة مدفوعات طلع فيها خطآن ممنهجان"
+     ],
+     [
+      "٢",
+      "الإسقاط والتوسيع قبل أي استنتاج"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Audit Sampling — Design, Performance and Evaluation",
+  "take_text": "A good sample is designed before it is performed: define the population, the sampling unit and tolerable misstatement, let sample size follow risk — and after performing, project and evaluate before you conclude",
+  "scenes": [
+   {
+    "head": "What Question Does Sampling Answer?",
+    "bullets": [
+     [
+      "✓",
+      "A conclusion on a whole population from part of it"
+     ],
+     [
+      "✓",
+      "At a calculated, acceptable sampling risk"
+     ]
+    ]
+   },
+   {
+    "head": "Design the Sample Before Performing",
+    "bullets": [
+     [
+      "1",
+      "Define the population, its completeness, the sampling unit"
+     ],
+     [
+      "2",
+      "Set tolerable and expected misstatement"
+     ],
+     [
+      "3",
+      "Choose the selection method fitting the objective"
+     ]
+    ]
+   },
+   {
+    "head": "Sample Size Follows Clear Factors",
+    "bullets": [
+     [
+      "1",
+      "It grows with misstatement risk and lower performance materiality"
+     ],
+     [
+      "2",
+      "And grows with higher expected misstatement"
+     ],
+     [
+      "3",
+      "And shrinks with reliance on other evidence"
+     ],
+     [
+      "4",
+      "Stratification improves efficiency and precision"
+     ]
+    ]
+   },
+   {
+    "head": "Perform and Evaluate the Results",
+    "bullets": [
+     [
+      "1",
+      "Perform the procedure on each selected item, or its alternative"
+     ],
+     [
+      "2",
+      "Project the misstatements on the same basis"
+     ],
+     [
+      "3",
+      "Compare the projection with tolerable; assess sampling risk"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A payments sample with two systematic errors"
+     ],
+     [
+      "2",
+      "Projection and expansion before any conclusion"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وتلاتين بيحكم المعاينة في المراجعة: إزاي تختار جزء من مجتمع وتستنتج منه على المجتمع كله بثقة محسوبة.",
+  "المعاينة مش اختصار عشوائي للشغل: هي أسلوب مصمم بحيث كل وحدة في المجتمع ليها فرصة اختيار معروفة، وعلى أساسها الإسقاط يبقى له معنى.",
+  "ومفهومها المركزي هو مخاطر المعاينة: خطر إن استنتاجك من العينة يختلف عن استنتاجك لو فحصت المجتمع كله. هدف التصميم الجيد تخفيض الخطر ده لمستوى مقبول.",
+  "وكل ده بيبدأ قبل التنفيذ، في مرحلة التصميم.",
+  "حدد المجتمع بدقة واتأكد من اكتماله وملاءمته لهدف الاختبار: اختبار مدفوعات بيحتاج مجتمع مدفوعات كامل، ووحدة المعاينة ممكن تكون القيد أو الفاتورة أو الوحدة النقدية.",
+  "وحدد الخطأ المقبول — وهو بيرتبط بأهمية الأداء — والخطأ المتوقع بناء على خبرتك بالحساب ونتائج السنة اللي فاتت.",
+  "واختار أسلوب الاختيار المناسب: عشوائي، أو منتظم بفاصل ثابت، أو بالوحدات النقدية للاختبارات الجوهرية للتفاصيل، أو كتلي بحذر في ظروف محدودة.",
+  "بعد التصميم بييجي سؤال: العينة حجمها كام؟ وده مش رقم بيتخمن.",
+  "الحجم بيكبر كل ما خطر التحريف الجوهري أعلى وأهمية الأداء أقل، لأنك محتاج دقة أعلى في الاستنتاج.",
+  "وبيكبر مع الخطأ المتوقع الأعلى: لو متوقع أخطاء كتير، عينة صغيرة مش هتديك الهامش اللي يخليك تستنتج بأمان.",
+  "وبيصغر لما يكون عندك أدلة تانية قوية على نفس التأكيد — إجراءات تحليلية دقيقة أو اختبارات رقابة فعالة — لأن المعاينة مش لازم تحمل التأكيد لوحدها.",
+  "وتقسيم المجتمع لطبقات — بنود كبيرة لوحدها وصغيرة لوحدها — بيحسّن الكفاءة: بتركز الشغل فين الخطر والقيمة، وبتقلل تباين العينة.",
+  "بعد التنفيذ، مرحلة التقييم هي اللي بتحول النتائج لاستنتاج.",
+  "نفذ الإجراء المخطط على كل بند مختار، ولو بند ما أمكنش فحصه عاملته كموقف خاص: بديل مناسب أو اعتباره خطأ حسب طبيعة الاختبار والسبب.",
+  "واسقط الأخطاء اللي لقيتها على المجتمع بنفس أساس التصميم: نسبة العينة بتتعمم على نسبتها من المجتمع، والشذوذ الموثق بيتعامل لوحده من غير تعميم.",
+  "وقارن الخطأ المسقط الكلي بالخطأ المقبول مع مراعاة مخاطر المعاينة: لو المسقط قريب أو أعلى من المقبول، الاستنتاج إن المجتمع محرف جوهريًا وارد بقوة، وبتوسع الشغل أو تطلب تصحيح.",
+  "خلينا نشوف مثال سريع:",
+  "عينة مدفوعات موردين طلع فيها خطآن، والاتنين من نفس السبب: اعتماد مدفوعات من غير مطابقة استلام، في فرع معين بالذات.",
+  "الغلط إنك تسقط الخطأين حسابيًا وتمشي: الخطأ الممنهج بيقول إن المشكلة في العملية مش في القيدين. وسّع العينة على فرع المشكلة، واسقط على أساس سليم، وبعدها بس استنتج على المجتمع.",
+  "والخلاصة اللي تفتكرها: العينة الجيدة بتتصمم قبل ما تتنفذ: حدد المجتمع ووحدة المعاينة والخطأ المقبول، وخلي حجم العينة يتبع الخطر — وبعد التنفيذ اسقط وقيّم قبل ما تستنتج."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 530 governs audit sampling: how to select part of a population and conclude on the whole of it with calculated confidence.",
+  "Sampling is not a random shortcut of the work: it is a method designed so that every unit in the population has a known chance of selection — and on that basis, projection has meaning.",
+  "Its central concept is sampling risk: the risk that your conclusion from the sample differs from the conclusion you would reach examining the whole population. Good design aims to reduce that risk to an acceptable level.",
+  "All of this begins before performance, in the design stage.",
+  "Define the population precisely and confirm its completeness and suitability for the test's objective: a payments test needs a complete payments population, and the sampling unit may be the entry, the invoice, or the monetary unit.",
+  "Set tolerable misstatement — which links to performance materiality — and expected misstatement, based on your knowledge of the account and last year's results.",
+  "Choose the fitting selection method: random, systematic with a fixed interval, monetary unit sampling for substantive tests of details, or block selection with caution in limited circumstances.",
+  "After design comes the question: how large is the sample? And that is not a guessed number.",
+  "Size grows as the risk of material misstatement is higher and performance materiality is lower, because you need greater precision in the conclusion.",
+  "It grows with higher expected misstatement: if you expect many errors, a small sample will not give you the margin to conclude safely.",
+  "It shrinks when you hold other strong evidence on the same assertion — precise analytical procedures or effective tests of controls — because sampling need not carry the assurance alone.",
+  "Stratifying the population — large items apart from small ones — improves efficiency: you focus work where the risk and value sit, and you reduce the sample's variability.",
+  "After performance, the evaluation stage turns results into a conclusion.",
+  "Perform the planned procedure on every selected item; if an item cannot be examined, treat it specially: a suitable alternative, or treating it as a misstatement, according to the test's nature and the reason.",
+  "Project the misstatements found onto the population on the same basis as the design: the sample's rate generalises to its share of the population, and a documented anomaly is dealt with on its own, without generalising.",
+  "Compare total projected misstatement with tolerable misstatement, allowing for sampling risk: if the projection is close to or above tolerable, the conclusion that the population is materially misstated is strongly on the table — extend the work or request correction.",
+  "Let us see a quick example:",
+  "A sample of supplier payments produced two errors, both from the same cause: payments approved without a goods-received match, in one particular branch.",
+  "The mistake would be to project the two errors arithmetically and walk away: a systematic error says the problem is in the process, not in the two entries. Expand the sample over the problem branch, project on a sound basis — and only then conclude on the population.",
+  "The takeaway: a good sample is designed before it is performed: define the population, the sampling unit and tolerable misstatement, let sample size follow risk — and after performing, project and evaluate before you conclude."
+ ]
+}

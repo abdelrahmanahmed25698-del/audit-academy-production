@@ -1,0 +1,225 @@
+{
+ "num": 49,
+ "slug": "ias-2-inventories",
+ "file": "49-المخزون (IAS 2).mp4",
+ "code_full": "IAS 2",
+ "chip": "IAS 2",
+ "ar": {
+  "title": "المخزون — التكلفة وصافي القيمة القابلة للتحقق",
+  "take_text": "المخزون بيتقاس بالأقل من التكلفة وصافي القيمة القابلة للتحقق: تكلفة بتشمل كل ما وصّله لحالته ومكانه، وصيغة تكلفة ثابتة، وتخفيض بيتعمل بند بند وبيترد لما سببه يزول",
+  "scenes": [
+   {
+    "head": "المخزون بيغطي إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "أصول للبيع أو في إنتاج للبيع أو مواد للإنتاج"
+     ],
+     [
+      "✓",
+      "وقياسه بالأقل من التكلفة والقابل للتحقق"
+     ]
+    ]
+   },
+   {
+    "head": "تكلفة المخزون بتتكون من إيه؟",
+    "bullets": [
+     [
+      "١",
+      "تكاليف شراء: سعر ورسوم ونقل غير المسترد"
+     ],
+     [
+      "٢",
+      "تكاليف تحويل: مباشرة + تحميل إنتاجي منظم"
+     ],
+     [
+      "٣",
+      "تكاليف أخرى بتوصله لحالته ومكانه بس"
+     ]
+    ]
+   },
+   {
+    "head": "حدود وصيغ التكلفة",
+    "bullets": [
+     [
+      "١",
+      "بره التكلفة: هدر غير طبيعي وتخزين وإداري وبيع"
+     ],
+     [
+      "٢",
+      "التحميل الثابت على أساس الطاقة العادية"
+     ],
+     [
+      "٣",
+      "صيغ: الوارد أولًا أو المتوسط المرجح"
+     ],
+     [
+      "٤",
+      "الأخير الصادر أولًا ممنوع"
+     ]
+    ]
+   },
+   {
+    "head": "صافي القيمة القابلة للتحقق",
+    "bullets": [
+     [
+      "١",
+      "سعر البيع المقدر ناقص إتمام وبيع"
+     ],
+     [
+      "٢",
+      "التخفيض بند بند، وبيتراجع كل فترة"
+     ],
+     [
+      "٣",
+      "بيترد التخفيض لو الظروف اتغيرت"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "منتج تكلفته ١٠٠ وسعره المتوقع ٩٠"
+     ],
+     [
+      "٢",
+      "بيتخفيض لـ ٨٥ بعد تكاليف البيع ويتفصح"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Inventories — Cost and Net Realisable Value",
+  "take_text": "Inventories are measured at the lower of cost and net realisable value: a cost including everything that brought them to their condition and location, a consistent cost formula, and a write-down made item by item and reversed when its cause disappears",
+  "scenes": [
+   {
+    "head": "What Do Inventories Cover?",
+    "bullets": [
+     [
+      "✓",
+      "Assets for sale, in production for sale, or materials for production"
+     ],
+     [
+      "✓",
+      "Measured at the lower of cost and NRV"
+     ]
+    ]
+   },
+   {
+    "head": "What Makes Up Inventory Cost?",
+    "bullets": [
+     [
+      "1",
+      "Purchase costs: price, duties and non-refundable transport"
+     ],
+     [
+      "2",
+      "Conversion costs: direct plus systematic production overhead"
+     ],
+     [
+      "3",
+      "Other costs only to bring them to condition and location"
+     ]
+    ]
+   },
+   {
+    "head": "Cost Limits and Formulas",
+    "bullets": [
+     [
+      "1",
+      "Outside cost: abnormal waste, storage, admin, selling"
+     ],
+     [
+      "2",
+      "Fixed overhead allocated on normal capacity"
+     ],
+     [
+      "3",
+      "Formulas: first-in-first-out or weighted average"
+     ],
+     [
+      "4",
+      "Last-in-first-out is prohibited"
+     ]
+    ]
+   },
+   {
+    "head": "Net Realisable Value",
+    "bullets": [
+     [
+      "1",
+      "Estimated selling price less completion and selling costs"
+     ],
+     [
+      "2",
+      "The write-down is item by item, reviewed each period"
+     ],
+     [
+      "3",
+      "It reverses if the circumstances change"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A product costing 100 with an expected price of 90"
+     ],
+     [
+      "2",
+      "Written down to 85 after selling costs, and disclosed"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي اتنين بيحكم المخزون: أصول محتفظ بيها للبيع في سياق النشاط العادي، أو في عملية إنتاج للبيع، أو مواد ومستلزمات هتستهلك في الإنتاج أو تقديم الخدمات.",
+  "وقاعدة قياسه الشهيرة: المخزون بيتقاس بالأقل من التكلفة وصافي القيمة القابلة للتحقق.",
+  "والمعيار كله بيدور حوالين سؤالين: إيه اللي بيدخل في التكلفة، وإمتى التكلفة دي لازم تنزل.",
+  "التكلفة بتتجمع من تلات طبقات واضحة الحدود.",
+  "الأولى تكاليف الشراء: سعر الشراء والرسوم والجمارك غير القابلة للاسترداد والنقل والمناولة المباشرة، بعد خصم الخصومات التجارية والمردودات.",
+  "والتانية تكاليف التحويل: التكاليف المباشرة للإنتاج، زائد تحميل منظم من تكاليف الإنتاج غير المباشرة الثابتة والمتغيرة اللي بتحول المواد لمنتج تام.",
+  "والتالتة أي تكاليف أخرى اتكبدت فقط عشان المخزون يوصل لحالته ومكانه الحاليين — زي تصميم منتج لعميل محدد — وده باب ضيق مش مفتوح لأي مصروف.",
+  "وحدود التكلفة وصيغها فيها قواعد صارمة.",
+  "بره التكلفة تمامًا: الهدر غير الطبيعي في المواد والعمالة، وتكاليف التخزين إلا لو ضرورية للإنتاج، والمصروفات الإدارية العامة، وتكاليف البيع — دي مصروفات فترة مش تكلفة مخزون.",
+  "والتحميل الثابت بيتحسب على أساس الطاقة الإنتاجية العادية: في فترات الإنتاج المنخفض التكلفة الثابتة غير المحملة بتروح مصروف، مش بتتوزع على وحدات أقل فتضخم تكلفة الوحدة.",
+  "وصيغ قياس التكلفة المسموحة: الوارد أولًا يصرف أولًا، أو المتوسط المرجح — وبتتطبق باتساق على المخزون المتشابه في الطبيعة والاستخدام.",
+  "وصيغة الوارد أخيرًا يصرف أولًا ممنوعة صراحة في المعيار، لأنها بتشوه تكلفة المبيعات وأرصدة المخزون في بيئات الأسعار المتغيرة.",
+  "والشق التاني من القياس هو صافي القيمة القابلة للتحقق واختبار نزول التكلفة.",
+  "الصافي ده هو سعر البيع المقدر في سياق النشاط العادي، ناقص التكاليف المقدرة للإتمام والتكاليف المقدرة اللازمة لإتمام البيع.",
+  "ولو الصافي أقل من التكلفة، المخزون بيتخفض للصافي — والتخفيض بيتم بند بند عادة، مش على إجمالي المخزون، عشان بنود رابحة ما تغطيش بنود خاسرة.",
+  "والتقييم بيتراجع كل فترة: لو الظروف اللي سببت التخفيض زالت أو سعر البيع ارتفع، التخفيض بيترد في حدود مبلغه الأصلي — التخفيض مش حكم نهائي.",
+  "خلينا نشوف مثال سريع بيجمع الطرفين:",
+  "منتج تام تكلفته مية، وبسبب تغير السوق سعر بيعه المتوقع بقى تسعين، وتكاليف بيعه المقدرة خمسة.",
+  "صافي القيمة القابلة للتحقق خمسة وتمانين — أقل من التكلفة — فالمخزون بيتخفض لخمسة وتمانين وبيتسجل التخفيض مصروف في الفترة، مع إفصاح عن مبلغ التخفيض وظروفه.",
+  "والخلاصة اللي تفتكرها: المخزون بيتقاس بالأقل من التكلفة وصافي القيمة القابلة للتحقق: تكلفة بتشمل كل ما وصّله لحالته ومكانه، وصيغة تكلفة ثابتة، وتخفيض بيتعمل بند بند وبيترد لما سببه يزول."
+ ],
+ "segs_en": [
+  "International Accounting Standard 2 governs inventories: assets held for sale in the ordinary course of business, in the process of production for such sale, or materials and supplies to be consumed in production or in rendering services.",
+  "Its famous measurement rule: inventories are measured at the lower of cost and net realisable value.",
+  "The whole standard revolves around two questions: what enters cost, and when must that cost come down.",
+  "Cost accumulates from three layers with clear boundaries.",
+  "First, costs of purchase: the purchase price, non-refundable duties and taxes, and directly attributable transport and handling, after deducting trade discounts and rebates.",
+  "Second, costs of conversion: the direct costs of production, plus a systematic allocation of fixed and variable production overheads that convert materials into finished goods.",
+  "Third, any other costs incurred only in bringing the inventories to their present location and condition — such as designing a product for a specific customer — a narrow door, not open to any expense.",
+  "Cost's boundaries and formulas carry strict rules.",
+  "Entirely outside cost: abnormal waste of materials and labour, storage costs unless necessary for production, general administrative overheads, and selling costs — those are period expenses, not inventory cost.",
+  "Fixed overhead is allocated on the basis of normal production capacity: in low-production periods, unallocated fixed overhead goes to expense rather than being spread over fewer units and inflating unit cost.",
+  "The permitted cost formulas are first-in-first-out, or weighted average cost — applied consistently to inventories similar in nature and use.",
+  "The last-in-first-out formula is expressly prohibited by the standard, because it distorts cost of sales and inventory balances in changing-price environments.",
+  "The second side of measurement is net realisable value and the test for cost write-down.",
+  "That net value is the estimated selling price in the ordinary course of business, less the estimated costs of completion and the estimated costs necessary to make the sale.",
+  "If the net value is below cost, the inventory is written down to it — the write-down is made item by item ordinarily, not on total inventory, so profitable items do not cover losing ones.",
+  "The assessment is reviewed every period: if the circumstances that caused the write-down disappear or the selling price rises, the write-down is reversed, up to the amount of the original write-down — a write-down is not a final verdict.",
+  "Let us see a quick example joining both sides:",
+  "A finished product costs 100, and due to a market change its expected selling price is now 90, with estimated selling costs of 5.",
+  "Net realisable value is 85 — below cost — so the inventory is written down to 85, the write-down is recorded as an expense of the period, with disclosure of the write-down amount and its circumstances.",
+  "The takeaway: inventories are measured at the lower of cost and net realisable value: a cost including everything that brought them to their condition and location, a consistent cost formula, and a write-down made item by item and reversed when its cause disappears."
+ ]
+}

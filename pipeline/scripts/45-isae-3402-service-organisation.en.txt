@@ -1,0 +1,20 @@
+1. International Standard on Assurance Engagements 3402 governs assurance reports on controls at service organisations: companies providing processing services to other entities.
+2. The practical problem: your client outsources part of its operations — payroll, transaction processing, systems hosting — to a service organisation, so part of its effective internal control now sits outside its walls.
+3. As your client's auditor you need evidence over that service organisation's controls, because its errors flow directly into your client's statements.
+4. The standard organises two types of reports, issued by the service organisation's auditor.
+5. A type 1 report covers the fairness of the system's description and the suitability of the controls' design to achieve the control objectives, at a specified date — it answers: is the design sound?
+6. A type 2 report adds testing of the controls' operating effectiveness over a specified period — it also answers: did the controls actually work throughout the period? That is why it is the stronger and the more used in audits.
+7. Both are built on the service organisation management's description of its system: the services, the controls and the control objectives — and a misleading description demolishes the whole report.
+8. The service auditor works on defined axes.
+9. He evaluates the fairness of the system's description: does it portray the services and controls as they are in reality, including the complementary controls required at user entities?
+10. He evaluates the suitability of the controls' design: if operated as designed, would they achieve the stated control objectives with reasonable assurance?
+11. In type 2, he tests operating effectiveness on samples across the whole period: was the control applied consistently, by authorised persons?
+12. Any deviations appearing in the tests are disclosed in the report with their nature, cause and effect — a documented deviation is not a failure of the report; hiding it is the failure.
+13. Your role as the user auditor begins when the report reaches you.
+14. Read the report critically: does its period cover your client's year? Does its scope include the services your client actually uses? Is the service auditor competent and independent? And how is the gap between the report's end and your client's year end bridged?
+15. Identify the complementary user-entity controls the report assumed to exist at your client, and confirm they actually exist and operate — because their absence empties the service controls of meaning.
+16. If the report is unavailable, deficient, or carries material deviations over your client's services: perform alternative procedures — contact the service organisation, visit it, or test its outputs at your client in greater depth.
+17. Let us see a quick example:
+18. Your client outsources payroll processing to an outside bureau, and the bureau holds a clean type 2 report — but its period covers only nine months of your client's financial year.
+19. The report is useful but not sufficient alone: for the remaining three months you need bridging procedures — enquiries and confirmations that controls did not change, and examination of those months' payroll reports at your client — before relying on the controls in your planning.
+20. The takeaway: when your client outsources its processes to a service organisation, its controls become part of your client's control system: a type 2 report tests operating effectiveness, your understanding of it sets your reliance — and responsibility for your client's evidence stays with you.

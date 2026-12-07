@@ -1,0 +1,225 @@
+{
+ "num": 14,
+ "slug": "estimates-fair-value-isa540",
+ "file": "14-التقديرات والقيمة العادلة.mp4",
+ "code_full": "ISA 540 (Revised) · IFRS 13",
+ "chip": "ISA 540",
+ "ar": {
+  "title": "التقديرات المحاسبية والقيمة العادلة",
+  "take_text": "في التقديرات ما بتسألش الرقم صح ولا غلط — بتسأل الطريقة والافتراضات والبيانات سليمة ولا لأ، وأي افتراض بيحرك الناتج أكتر",
+  "scenes": [
+   {
+    "head": "التقدير حكم على المستقبل",
+    "bullets": [
+     [
+      "✓",
+      "عدم تأكد تقديري بطبيعته"
+     ],
+     [
+      "✓",
+      "وسؤالك: أي افتراض بيحرك الناتج أكتر؟"
+     ]
+    ]
+   },
+   {
+    "head": "افهم التقدير الأول",
+    "bullets": [
+     [
+      "١",
+      "الطريقة أو النموذج المستخدم"
+     ],
+     [
+      "٢",
+      "الافتراضات الجوهرية اللي بني عليها"
+     ],
+     [
+      "٣",
+      "البيانات ومصادرها ودرجة عدم التأكد"
+     ]
+    ]
+   },
+   {
+    "head": "اختار طريقتك في الرد",
+    "bullets": [
+     [
+      "١",
+      "اختبر تقدير الإدارة نفسه"
+     ],
+     [
+      "٢",
+      "بص على أحداث بعد الإقفال"
+     ],
+     [
+      "٣",
+      "اعمل تقدير أو مدى مستقل"
+     ],
+     [
+      "٤",
+      "الاختيار حسب الوقائع والمخاطر"
+     ]
+    ]
+   },
+   {
+    "head": "التحيز والإفصاح",
+    "bullets": [
+     [
+      "١",
+      "دوّر على مؤشرات تحيز الإدارة"
+     ],
+     [
+      "٢",
+      "قارن تقديرات السنين اللي فاتت بالفعلي"
+     ],
+     [
+      "٣",
+      "قيّم إفصاح عدم التأكد: كافي؟"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "عائد ٧٪ ولا ٨٪ بيغيّر التعديل المطلوب"
+     ],
+     [
+      "٢",
+      "افحص عروض السوق والعقود وافهم فروق المقارنات"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Accounting Estimates and Fair Value",
+  "take_text": "With estimates you do not ask whether the number is right or wrong — you ask whether the method, the assumptions and the data are sound, and which assumption moves the outcome most",
+  "scenes": [
+   {
+    "head": "An Estimate Is a Judgement on the Future",
+    "bullets": [
+     [
+      "✓",
+      "Estimation uncertainty is in its nature"
+     ],
+     [
+      "✓",
+      "Your question: which assumption moves it most?"
+     ]
+    ]
+   },
+   {
+    "head": "Understand the Estimate First",
+    "bullets": [
+     [
+      "1",
+      "The method or model used"
+     ],
+     [
+      "2",
+      "The significant assumptions beneath it"
+     ],
+     [
+      "3",
+      "The data, its sources, and the uncertainty"
+     ]
+    ]
+   },
+   {
+    "head": "Choose Your Response Approach",
+    "bullets": [
+     [
+      "1",
+      "Test management's estimate itself"
+     ],
+     [
+      "2",
+      "Look at events after the closing date"
+     ],
+     [
+      "3",
+      "Develop your own estimate or range"
+     ],
+     [
+      "4",
+      "The choice follows the facts and the risk"
+     ]
+    ]
+   },
+   {
+    "head": "Bias and Disclosure",
+    "bullets": [
+     [
+      "1",
+      "Hunt for indicators of management bias"
+     ],
+     [
+      "2",
+      "Compare past estimates with actual outcomes"
+     ],
+     [
+      "3",
+      "Evaluate the uncertainty disclosure: adequate?"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A 7% or 8% yield changes the required adjustment"
+     ],
+     [
+      "2",
+      "Test market offers and contracts; explain comparable gaps"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وأربعين بصيغته المعدلة بيبدأ من طبيعة التقديرات نفسها: دي أرقام مبنية على حكم عن المستقبل، وعدم التأكد جزء من تكوينها.",
+  "عشان كده سؤالك في التقدير مش الرقم صح ولا غلط — مفيش صح مطلق في المستقبل — سؤالك: الطريقة والافتراضات والبيانات سليمة ولا لأ؟",
+  "وأذكى نقطة بداية: أي افتراض واحد لو اتحرك شوية، الناتج بيتحرك قد إيه؟ ده اللي بيوريك فين الخطر الحقيقي مركز.",
+  "الخطوة الأولى دايمًا: افهم التقدير من جوه قبل ما تختبر أي حاجة.",
+  "افهم الطريقة أو النموذج: التقدير ده بيتحسب إزاي؟ تدفقات مخصومة؟ مضاعفات سوق؟ وهل الطريقة مناسبة لطبيعة الأصل والظروف؟",
+  "وحدد الافتراضات الجوهرية اللي الناتج واقف عليها: معدل خصم، عائد سوقي، نسبة تحصيل. افتراض واحد ضعيف ممكن يبني تقدير كامل على رمل.",
+  "وبص على البيانات المستخدمة ومصادرها ودرجة عدم التأكد التقديري: كل ما عدم التأكد أعلى، كل ما خطر التحريف الجوهري أعلى وشغلك لازم يوسع.",
+  "بعد الفهم، عندك تلات طرق أساسية للرد، والاختيار بينهم مش عشوائي.",
+  "الطريق الأول: اختبر تقدير الإدارة نفسه — افحص الطريقة والافتراضات والبيانات والحسابات، وتأكد إنها اتطبقت باتساق ومن غير أخطاء.",
+  "الطريق التاني: بص على أحداث بعد تاريخ الإقفال: نتيجة فعلية لجزء من التقدير — بيع لاحق، تحصيل فعلي — ممكن تديلك دليل قوي على معقولية التقدير.",
+  "الطريق التالت: اعمل تقدير أو مدى مستقل بنفسك أو بخبير، وقارن ناتج الإدارة بيه. الفرق بره مداك المعقول هو تحريف محتمل لازم يتعامل معاه.",
+  "والاختيار بين الطرق بيتحدد بالوقائع: درجة عدم التأكد، وقوة رقابة الإدارة على التقدير، وتوفر أدلة لاحقة أو بيانات سوق مستقلة.",
+  "وفي آخر الشغل، فيه طبقتين ما ينفعش يتسابوا: التحيز، والإفصاح.",
+  "دوّر على مؤشرات تحيز الإدارة: افتراضات دايمًا في اتجاه تحسين النتيجة، أو تغييرات في الطريقة من غير مبرر، أو تقديرات بتقف دايمًا عند الحد اللي الإدارة عايزاه بالمللي.",
+  "وقارن تقديرات السنين اللي فاتت بالنتائج الفعلية: نمط ثابت من التفاؤل المفرط هو دليل تحيز متراكم، مش مجرد أخطاء تقدير بريئة.",
+  "وقيّم الإفصاح: هل القوائم بتوضح طبيعة التقدير ودرجة عدم تأكده والحساسية للتغيرات؟ تقدير معقول برقم وإفصاح ناقص لسه شغل ناقص.",
+  "خلينا نشوف مثال سريع من تقييم العقارات:",
+  "عقار استثماري بيتقيم بمدخل الدخل: لو العائد السوقي سبعة في المية القيمة حاجة، ولو تمانية في المية القيمة حاجة تانية أقل بكتير — والفرق بينهم بيعدي الأهمية النسبية.",
+  "شغلك: افحص عروض السوق والعقود الفعلية المؤيدة للعائد المختار، وافهم ليه العقارات المقارنة بتختلف عن أصلك، واختبر هل الفرق بين السبعة والتمانية بيغير حجم التعديل اللي هتطلبه.",
+  "والخلاصة اللي تفتكرها: في التقديرات ما بتسألش الرقم صح ولا غلط — بتسأل الطريقة والافتراضات والبيانات سليمة ولا لأ، وأي افتراض بيحرك الناتج أكتر."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 540, in its revised form, starts from the nature of estimates themselves: these are numbers built on judgement about the future, and uncertainty is part of their make-up.",
+  "So your question on an estimate is not whether the number is right or wrong — there is no absolute right about the future. Your question is: are the method, the assumptions and the data sound?",
+  "And the smartest starting point: which single assumption, if it moved a little, moves the outcome by how much? That shows you where the real risk is concentrated.",
+  "Step one, always: understand the estimate from the inside before testing anything.",
+  "Understand the method or model: how is this estimate calculated? Discounted cash flows? Market multiples? And is the method appropriate to the asset's nature and the circumstances?",
+  "Identify the significant assumptions the outcome stands on: a discount rate, a market yield, a collection rate. One weak assumption can build a whole estimate on sand.",
+  "Look at the data used, its sources, and the degree of estimation uncertainty: the higher the uncertainty, the higher the risk of material misstatement, and the wider your work must be.",
+  "After understanding, you have three main response approaches — and the choice between them is not random.",
+  "Approach one: test management's estimate itself — examine the method, assumptions, data and calculations, and confirm they were applied consistently and without error.",
+  "Approach two: look at events after the closing date: an actual outcome for part of the estimate — a later sale, an actual collection — can give you strong evidence about the estimate's reasonableness.",
+  "Approach three: develop your own independent estimate or range, yourself or with an expert, and compare management's result with it. A difference outside your reasonable range is a possible misstatement to be dealt with.",
+  "The choice between approaches follows the facts: the degree of uncertainty, the strength of management's controls over the estimate, and the availability of later evidence or independent market data.",
+  "At the end of the work there are two layers that cannot be skipped: bias, and disclosure.",
+  "Hunt for indicators of management bias: assumptions always in the direction of improving the result, method changes without justification, or estimates that always land exactly at the edge management wants.",
+  "Compare past years' estimates with actual outcomes: a consistent pattern of over-optimism is evidence of accumulated bias, not merely innocent estimation errors.",
+  "And evaluate the disclosure: do the statements explain the estimate's nature, its degree of uncertainty and its sensitivity to changes? A reasonable number with inadequate disclosure is still unfinished work.",
+  "Let us see a quick example from property valuation:",
+  "An investment property valued on the income approach: at a market yield of seven per cent the value is one thing; at eight per cent it is something considerably lower — and the difference between them exceeds materiality.",
+  "Your work: examine the market offers and the actual contracts supporting the chosen yield, understand why the comparables diverge from your asset, and test whether the difference between seven and eight changes the size of the adjustment you will require.",
+  "The takeaway: with estimates you do not ask whether the number is right or wrong — you ask whether the method, the assumptions and the data are sound, and which assumption moves the outcome most."
+ ]
+}

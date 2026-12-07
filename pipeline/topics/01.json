@@ -1,0 +1,225 @@
+{
+ "num": 1,
+ "slug": "engagement-acceptance-independence",
+ "file": "01-قبول الارتباط والاستقلال.mp4",
+ "code_full": "ISA 210 · ISQM 1 · ISA 220 · IESBA",
+ "chip": "ISA 210",
+ "ar": {
+  "title": "قبول الارتباط والاستقلال",
+  "take_text": "مفيش قبول من غير إطار مقبول واستقلال نضيف وقرار موثّق — القبول الغلط بيكلّفك الارتباط كله",
+  "scenes": [
+   {
+    "head": "قبل ما تبدأ أي مراجعة",
+    "bullets": [
+     [
+      "✓",
+      "القبول قرار بيحميك قبل ما يكون إجراء"
+     ],
+     [
+      "✓",
+      "القبول على مستويين: الشركة والارتباط"
+     ]
+    ]
+   },
+   {
+    "head": "شروط ISA 210 الأساسية",
+    "bullets": [
+     [
+      "١",
+      "إطار تقرير مالي مقبول"
+     ],
+     [
+      "٢",
+      "الإدارة تقرّ بمسؤوليتها عن القوائم والرقابة"
+     ],
+     [
+      "٣",
+      "وصول كامل للمعلومات من غير حدود"
+     ]
+    ]
+   },
+   {
+    "head": "الاستقلال والأخلاقيات",
+    "bullets": [
+     [
+      "١",
+      "تعارض مصالح وخدمات أخرى"
+     ],
+     [
+      "٢",
+      "علاقات مالية أو عائلية مع العميل"
+     ],
+     [
+      "٣",
+      "الاتصال بالمراجع السابق لو مطلوب"
+     ],
+     [
+      "٤",
+      "أي تهديد يتعامل معاه قبل الشغل"
+     ]
+    ]
+   },
+   {
+    "head": "على مستوى الارتباط — ISA 220",
+    "bullets": [
+     [
+      "١",
+      "تطبيق سياسات الشركة على العميل ده"
+     ],
+     [
+      "٢",
+      "فريق عنده الكفاءة والموارد والوقت"
+     ],
+     [
+      "٣",
+      "خطاب ارتباط وموافقات موثقة في الملف"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "عضو فريق عنده حصة ملكية في العميل"
+     ],
+     [
+      "٢",
+      "يوقف فورًا + تبليغ وتوثيق قبل ما الشغل يكمل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Engagement Acceptance and Independence",
+  "take_text": "No acceptance without an acceptable framework, clean independence and a documented decision — a wrong acceptance costs you the whole engagement",
+  "scenes": [
+   {
+    "head": "Before You Audit Anyone",
+    "bullets": [
+     [
+      "✓",
+      "Acceptance is a decision that protects you"
+     ],
+     [
+      "✓",
+      "Two levels: the firm and the engagement"
+     ]
+    ]
+   },
+   {
+    "head": "ISA 210's Core Preconditions",
+    "bullets": [
+     [
+      "1",
+      "An acceptable reporting framework"
+     ],
+     [
+      "2",
+      "Management acknowledges its responsibilities"
+     ],
+     [
+      "3",
+      "Unrestricted access to information"
+     ]
+    ]
+   },
+   {
+    "head": "Independence and Ethics",
+    "bullets": [
+     [
+      "1",
+      "Conflicts of interest and other services"
+     ],
+     [
+      "2",
+      "Financial and family relationships"
+     ],
+     [
+      "3",
+      "Contact the predecessor auditor if required"
+     ],
+     [
+      "4",
+      "Deal with any threat before work starts"
+     ]
+    ]
+   },
+   {
+    "head": "At Engagement Level — ISA 220",
+    "bullets": [
+     [
+      "1",
+      "Apply firm policies to this client"
+     ],
+     [
+      "2",
+      "A team with competence, resources and time"
+     ],
+     [
+      "3",
+      "Engagement letter and approvals on file"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A team member owns shares in the client"
+     ],
+     [
+      "2",
+      "Stop the assignment, escalate, document — first"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "قبل ما تبدأ مراجعة أي شركة، فيه سؤال لازم يتجاوب الأول: إحنا أصلًا نقدر نقبل الارتباط ده ولا لأ؟",
+  "القبول مش ورقة بتتملى وخلاص، ده قرار بيحميك: بيأكد إن العميل ده ينفع نشتغل معاه، وإننا نقدر نطلع برأي مهني سليم في الآخر.",
+  "والقرار ده بيتم على مستويين: مستوى الشركة ككل بسياساتها العامة، ومستوى الارتباط نفسه لما نطبق السياسات دي على العميل اللي قدامنا بالذات.",
+  "نبدأ بشروط معيار المراجعة الدولي ميتين وعشرة، ودي شروط لو واحدة منها وقعت، مفيش ارتباط أصلًا.",
+  "الشرط الأول: لازم يكون فيه إطار تقرير مالي مقبول، يعني القوائم هتتعد طبقًا لإطار معروف ومناسب لطبيعة الشركة ولمستخدمي القوائم.",
+  "الشرط التاني: الإدارة لازم تقر إن إعداد القوائم المالية والرقابة الداخلية عليها دي مسؤوليتها هي، مش مسؤولية المراجع.",
+  "والشرط التالت: الإدارة تديك وصول كامل للمعلومات وللناس اللي تحتاجهم، من غير حدود مخبية. من غير التلاتة دول، ما تقبلش.",
+  "بعد الشروط الأساسية، ندخل على الاستقلال والأخلاقيات، وده خط أحمر في أي ارتباط.",
+  "راجع تعارض المصالح: الشركة بتقدم للعميل خدمات تانية ممكن تأثر على حكمك؟ وفيه أي علاقة مالية أو عائلية بين فريق الشغل والعميل؟",
+  "أي عضو في الفريق عنده مصلحة مالية مباشرة في العميل، ده تهديد للاستقلال لازم يتعامل معاه فورًا، قبل ما الشغل يبدأ أصلًا.",
+  "ولو فيه مراجع سابق، اتواصل معاه لو اللوائح بتطلب ده، واسمع منه أي ملاحظات عن نزاهة الإدارة أو خلافات حصلت قبل كده.",
+  "وكل ده بيترجم في الآخر لخطاب ارتباط واضح وموافقات موقعة ومتحفظة في الملف، عشان قرار القبول يبقى قابل للدفاع عنه.",
+  "وعلى مستوى الارتباط نفسه، معيار المراجعة الدولي ميتين وعشرين بيطلب منك تطبق سياسات الشركة على العميل ده بالذات.",
+  "يعني تتأكد إن الفريق اللي هيشتغل عنده الكفاءة والوقت والموارد المناسبة لحجم العميل ومخاطره، مش أي فريق فاضي وخلاص.",
+  "ولو طلع أثناء القبول أو تقييم الاستمرارية أي مؤشر خطر — إدارة مش متعاونة أو نزاهة مشكوك فيها — ده بيتناقش وبيتوثق، وممكن يبقى سبب كافي للرفض.",
+  "والخلاصة العملية: القبول والاستمرارية مش خطوة أولى وتتنسي، دي عملية بتتكرر كل سنة ومع كل تغيير جوهري عند العميل.",
+  "خلينا نشوف مثال سريع بيجمع كل ده:",
+  "اكتشفت إن أحد أعضاء فريق المراجعة عنده حصة ملكية مباشرة في أسهم العميل اللي هتراجعه. ده تهديد استقلال واضح وصريح.",
+  "التصرف الصح: توقفه عن الارتباط فورًا، تحدد الأطراف والفترات المتأثرة، تبلغ مسؤول الاستقلال، وتوثق قرار القبول بعد المعالجة — وكل ده قبل ما الشغل يكمل خطوة واحدة.",
+  "والخلاصة اللي تفتكرها: مفيش قبول من غير إطار مقبول واستقلال نضيف وقرار موثق — القبول الغلط بيكلفك الارتباط كله."
+ ],
+ "segs_en": [
+  "Before you start auditing any company, one question has to be answered first: can we actually accept this engagement in the first place?",
+  "Acceptance is not a form you fill in and forget. It is a decision that protects you: it confirms this is a client you can work with, and that you can reach a sound professional opinion at the end.",
+  "And that decision happens on two levels: the firm level, with its overall policies, and the engagement level, where you apply those policies to this particular client.",
+  "We start with the preconditions in International Standard on Auditing 210 — and if any one of them fails, there is no engagement at all.",
+  "Condition one: there must be an acceptable financial reporting framework — the statements will be prepared under a recognised framework that suits the entity and its users.",
+  "Condition two: management must acknowledge that preparing the financial statements, and the internal control over them, is management's responsibility — not the auditor's.",
+  "Condition three: management gives you unrestricted access to the information and the people you need. Without all three, you do not accept.",
+  "Once the preconditions are met, we move to independence and ethics — a red line on every engagement.",
+  "Check for conflicts of interest: does the firm provide other services to this client that could affect your judgement? Are there financial or family relationships between the team and the client?",
+  "Any team member holding a direct financial interest in the client is a threat to independence, and it must be dealt with immediately — before the work even starts.",
+  "And if there is a predecessor auditor, communicate with them where the regulations require it, and listen for anything about management's integrity or past disagreements.",
+  "All of this ends in a clear engagement letter and signed approvals kept on file, so the acceptance decision can be defended later.",
+  "At the engagement level itself, International Standard on Auditing 220 requires you to apply the firm's policies to this specific client.",
+  "That means the team assigned must have the competence, the time and the resources that fit the client's size and risks — not just whoever happens to be available.",
+  "And if acceptance or continuance work raises a risk flag — uncooperative management, or doubts about integrity — it is discussed and documented, and it may be reason enough to decline.",
+  "The practical point: acceptance and continuance is not a first step you forget. It repeats every year, and whenever something significant changes at the client.",
+  "Let us see a quick example that brings it together:",
+  "You discover that a member of the audit team holds a direct ownership interest in the shares of the client you are about to audit. That is a clear, direct threat to independence.",
+  "The right response: stop their assignment immediately, identify the affected parties and periods, inform the independence officer, and document the acceptance decision after the fix — all before the work goes one step further.",
+  "The takeaway: no acceptance without an acceptable framework, clean independence and a documented decision — a wrong acceptance costs you the whole engagement."
+ ]
+}

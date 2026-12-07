@@ -1,0 +1,225 @@
+{
+ "num": 18,
+ "slug": "subsequent-events-going-concern",
+ "file": "18-الأحداث اللاحقة والاستمرارية- حتى تاريخ التقرير.mp4",
+ "code_full": "ISA 560 · ISA 570",
+ "chip": "ISA 560",
+ "ar": {
+  "title": "الأحداث اللاحقة والاستمرارية — حتى تاريخ التقرير",
+  "take_text": "بعد تاريخ الميزانية الشغل ما بيخلصش: صنّف الحدث تعديل ولا إفصاح، وقيّم الاستمرارية بخطط قابلة للاختبار — والإفصاح الكافي بيغيّر فقرة التقرير",
+  "scenes": [
+   {
+    "head": "إيه بيحصل بعد تاريخ الميزانية؟",
+    "bullets": [
+     [
+      "✓",
+      "حدث بيأكد ظرف كان قائم: تعديل"
+     ],
+     [
+      "✓",
+      "وحدث من ظرف جديد: إفصاح لو جوهري"
+     ]
+    ]
+   },
+   {
+    "head": "إجراءاتك لحد تاريخ التقرير",
+    "bullets": [
+     [
+      "١",
+      "افحص المحاضر والدفاتر بعد الإقفال"
+     ],
+     [
+      "٢",
+      "اسأل عن دعاوى والتزامات وأحداث جديدة"
+     ],
+     [
+      "٣",
+      "آخر قوائم إدارية وتدفقات متاحة"
+     ]
+    ]
+   },
+   {
+    "head": "الاستمرارية: افتراض لازم يتقيّم",
+    "bullets": [
+     [
+      "١",
+      "مؤشرات: خسائر متكررة وسيولة وتعثر سداد"
+     ],
+     [
+      "٢",
+      "قيّم خطط الإدارة وواقعية تنفيذها"
+     ],
+     [
+      "٣",
+      "فترة التقييم: اتناشر شهر على الأقل"
+     ],
+     [
+      "٤",
+      "النقد المتوقع لازم يتغطي بالخطط"
+     ]
+    ]
+   },
+   {
+    "head": "النتيجة على تقريرك",
+    "bullets": [
+     [
+      "١",
+      "شك جوهري وإفصاح كافي: فقرة مخصوصة"
+     ],
+     [
+      "٢",
+      "إفصاح ناقص: رأي متحفظ أو معارض"
+     ],
+     [
+      "٣",
+      "الافتراض نفسه غير مناسب: رأي معارض"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "خسارة عميل رئيسي بعد الإقفال"
+     ],
+     [
+      "٢",
+      "اختبر الخطط والإفصاح قبل اختيار التقرير"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Subsequent Events and Going Concern — Up to the Report Date",
+  "take_text": "The work does not end at the balance sheet date: classify the event as adjusting or disclosure, evaluate going concern against testable plans — and adequate disclosure changes the report paragraph",
+  "scenes": [
+   {
+    "head": "What Happens After the Balance Sheet Date?",
+    "bullets": [
+     [
+      "✓",
+      "An event confirming an existing condition: adjust"
+     ],
+     [
+      "✓",
+      "An event from a new condition: disclose if material"
+     ]
+    ]
+   },
+   {
+    "head": "Your Procedures Up to the Report Date",
+    "bullets": [
+     [
+      "1",
+      "Examine minutes and ledgers after the closing"
+     ],
+     [
+      "2",
+      "Enquire about new claims, commitments and events"
+     ],
+     [
+      "3",
+      "The latest management accounts and cash flows"
+     ]
+    ]
+   },
+   {
+    "head": "Going Concern: An Assumption to Evaluate",
+    "bullets": [
+     [
+      "1",
+      "Indicators: recurring losses, liquidity, defaults"
+     ],
+     [
+      "2",
+      "Evaluate management's plans and their feasibility"
+     ],
+     [
+      "3",
+      "Assessment period: at least twelve months"
+     ],
+     [
+      "4",
+      "Forecast cash needs must be covered by the plans"
+     ]
+    ]
+   },
+   {
+    "head": "The Consequence for Your Report",
+    "bullets": [
+     [
+      "1",
+      "Material uncertainty, adequate disclosure: a dedicated section"
+     ],
+     [
+      "2",
+      "Inadequate disclosure: qualified or adverse opinion"
+     ],
+     [
+      "3",
+      "The basis itself inappropriate: adverse opinion"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Loss of a major customer after the closing date"
+     ],
+     [
+      "2",
+      "Test the plans and disclosure before choosing the report"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "درس النهاردة بيجمع معيارين بيشتغلوا في المنطقة اللي بعد تاريخ الميزانية: الأحداث اللاحقة في معيار خمسمية وستين، والاستمرارية في معيار خمسمية وسبعين. والقاعدة الأولى للأحداث اللاحقة هي التصنيف، وكل حاجة بعدها بتتبني عليه.",
+  "حدث بيأكد ظرف كان قائم أصلًا في تاريخ الميزانية — زي إفلاس عميل كان متعثر وقتها — ده حدث بيعدّل الأرقام.",
+  "وحدث ناتج من ظرف جديد نشأ بعد التاريخ — زي حريق أو خسارة عميل بسبب قرار جديد — ده ما بيعدّلش، بس بيحتاج إفصاح لو كان جوهري.",
+  "ومسؤوليتك عن الأحداث دي فعالة لحد تاريخ تقريرك، وده بيفرض إجراءات محددة في الفترة دي.",
+  "افحص المحاضر والاجتماعات والدفاتر والقيود اللي اتسجلت بعد الإقفال، لأن أثر الأحداث بيبان في الورق قبل ما يتقالك.",
+  "واسأل الإدارة والإدارة القانونية عن دعاوى جديدة والتزامات وأحداث غير عادية، ووثّق الردود في إقرارات الإدارة بتاريخ قريب من التقرير.",
+  "وبص على آخر قوائم إدارية وتدفقات نقدية متاحة بعد التاريخ: تراجع مفاجئ في التحصيل أو السيولة ممكن يكون هو الحدث اللاحق بعينه.",
+  "على التوازي، فيه افتراض أكبر لازم يتقيّم في كل مراجعة: إن المنشأة مستمرة.",
+  "دوّر على المؤشرات: خسائر تشغيل متكررة، رأس مال عامل سالب، تعثر في سداد قروض، فقدان عميل أو مورد رئيسي، دعاوى ثقيلة. مؤشر واحد ممكن يتفسر، وتجمعهم صعب يتجاهل.",
+  "وقيّم خطط الإدارة للرد: بيع أصول، ضخ رأس مال، إعادة هيكلة ديون — وقدر واقعية كل خطة: هل هي في سيطرتهم؟ وهل فيه أدلة إنها قابلة للتنفيذ فعلًا؟",
+  "وفترة تقييم الإدارة للاستمرارية لازم تغطي اتناشر شهر على الأقل من تاريخ القوائم، ولو غطت أقل من كده اطلب تمديدها.",
+  "واختبر إن الاحتياج النقدي المتوقع في الفترة دي متغطي بالخطط والأرصدة والتسهيلات المتاحة فعلًا، مش بتسهيلات لسه بتتفاوض.",
+  "ونتيجة التقييمين دول هي اللي بتختار شكل تقريرك.",
+  "لو فيه عدم تأكد جوهري حوالين الاستمرارية والافتراض نفسه لسه مناسب والإفصاح كافي: رأي غير معدل مع فقرة مخصوصة منفصلة بتلفت النظر لعدم التأكد ده.",
+  "ولو الإفصاح ناقص أو مضلل رغم وجود الشك الجوهري: رأي متحفظ أو معارض حسب انتشار الأثر.",
+  "ولو افتراض الاستمرارية نفسه غير مناسب أصلًا — المنشأة رايحة للتصفية لا محالة والقوائم معمولة على أساس الاستمرار — فالرأي معارض مهما كان الإفصاح.",
+  "خلينا نشوف مثال سريع بيجمع المعيارين:",
+  "عميلك خسر أكبر عميل عنده بعد تاريخ الإقفال وقبل ما توقع تقريرك. أول خطوة تصنيف: الخسارة دي ظرف جديد، فهي مش تعديل — بس أثرها على الاستمرارية ممكن يكون جذري.",
+  "شغلك: حدد هل قام شك جوهري، وقيّم خطط الإدارة — بيع أصل، ضخ رأس مال، إعادة هيكلة — باختبار أدلة تنفيذها، وبعدين اختبر الإفصاح المقترح. ومن النتيجة دي بس اختار فقرة تقريرك.",
+  "والخلاصة اللي تفتكرها: بعد تاريخ الميزانية الشغل ما بيخلصش: صنّف الحدث تعديل ولا إفصاح، وقيّم الاستمرارية بخطط قابلة للاختبار — والإفصاح الكافي بيغيّر فقرة التقرير."
+ ],
+ "segs_en": [
+  "Today's lesson joins two standards that work in the territory after the balance sheet date: subsequent events under Standard 560, and going concern under Standard 570. The first rule of subsequent events is classification — everything after it is built on that.",
+  "An event that confirms a condition that already existed at the balance sheet date — like the bankruptcy of a customer who was already in difficulty then — is an adjusting event: it changes the numbers.",
+  "An event arising from a new condition after the date — a fire, or losing a customer to a new decision — does not adjust, but needs disclosure if it is material.",
+  "Your responsibility for these events is active up to your report date, and that imposes specific procedures in that window.",
+  "Examine the minutes, meetings, ledgers and entries recorded after the closing — the effect of events shows in the paperwork before anyone tells you.",
+  "Enquire of management and legal counsel about new claims, commitments and unusual events, and document the responses in management representations dated near the report.",
+  "Look at the latest management accounts and cash flows available after the date: a sudden drop in collections or liquidity may itself be the subsequent event.",
+  "In parallel, a bigger assumption must be evaluated in every audit: that the entity is a going concern.",
+  "Hunt for the indicators: recurring operating losses, negative working capital, loan defaults, loss of a major customer or supplier, heavy litigation. One indicator can be explained; a cluster is hard to ignore.",
+  "Evaluate management's response plans: asset sales, capital injections, debt restructuring — and assess each plan's feasibility: is it within their control? Is there evidence it can actually be executed?",
+  "Management's going-concern assessment period must cover at least twelve months from the date of the statements; if it covers less, request that it be extended.",
+  "Test that the forecast cash needs over that period are covered by the plans, the balances and the facilities actually available — not by facilities still under negotiation.",
+  "The outcome of these two evaluations is what chooses the shape of your report.",
+  "If a material uncertainty exists around going concern, the basis itself is still appropriate, and disclosure is adequate: an unmodified opinion with a separate dedicated section drawing attention to that uncertainty.",
+  "If disclosure is inadequate or misleading despite the material uncertainty: a qualified or an adverse opinion, depending on pervasiveness.",
+  "And if the going-concern basis itself is inappropriate — the entity is heading for liquidation regardless, yet the statements are prepared on a going-concern basis — the opinion is adverse, however good the disclosure.",
+  "Let us see a quick example joining both standards:",
+  "Your client lost its largest customer after the balance sheet date and before you sign your report. First step, classification: the loss is a new condition, so it is not an adjustment — but its effect on going concern may be radical.",
+  "Your work: determine whether a material uncertainty has arisen, evaluate management's plans — asset sale, capital injection, restructuring — by testing evidence of their execution, then test the proposed disclosure. Only from that outcome do you choose your report paragraph.",
+  "The takeaway: the work does not end at the balance sheet date: classify the event as adjusting or disclosure, evaluate going concern against testable plans — and adequate disclosure changes the report paragraph."
+ ]
+}

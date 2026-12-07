@@ -1,0 +1,20 @@
+1. International Accounting Standard 19 governs employee benefits: all consideration an entity gives in exchange for its employees' service.
+2. The standard divides benefits into four families: short-term benefits, post-employment benefits — the big pensions file — other long-term benefits, and termination benefits.
+3. Each family has a different measurement logic, so the first step is always classifying the benefit correctly.
+4. We start with the relatively simple families.
+5. Short-term benefits — wages, paid leave and bonuses settled wholly within twelve months of the end of the service period — are recorded as an expense and a liability, undiscounted.
+6. Accumulating paid leave that the employee can carry forward is accrued as service increases the entitlement, and bonuses and profit-sharing are recorded when there is a legal or constructive obligation and a reliable estimate.
+7. Defined contribution plans are the simplest post-employment plans: the entity's obligation ends with paying the agreed contribution into a separate fund — no further obligation and no actuarial calculations; the contribution is the period's expense.
+8. The real complexity comes with defined benefit plans, where the entity carries a promise of a formula-defined future benefit.
+9. The defined benefit obligation is measured at present value by the projected unit credit method: each period of service generates an additional unit of entitlement, projecting future salaries and demographic rates.
+10. Plan assets — if the entity funded its obligation in a separate fund — are measured at fair value, and what appears in the balance sheet is the net liability or asset: the obligation less the plan assets.
+11. The discount rate is set by the yield on high-quality corporate bonds in the currency and terms of the benefits — and absent a deep market in them, by government bonds. That rate is among the most dangerous assumptions in the whole standard.
+12. Profit or loss carries: current and past service cost, and net interest on the net liability at the same discount rate.
+13. Remeasurements of the net liability have their own protected place.
+14. Remeasurements — actuarial gains and losses from assumption changes and experience, and the return on plan assets above the interest — are recorded in other comprehensive income.
+15. The strict rule: remeasurement amounts are never reclassified to profit or loss in later periods. They stay within equity.
+16. If the plan produces a net asset — its assets exceeding its obligation — recognition is capped by the asset ceiling: the present value of economic benefits available as refunds or reductions in future contributions.
+17. Let us see a quick example of actuarial sensitivity:
+18. A fall in high-quality corporate bond yields lowered the discount rate, so the present value of the company's pension obligation jumped by a material amount with no change at all in its promises to employees.
+19. That jump is an actuarial loss from remeasurement: its place is other comprehensive income, not profit or loss — and understanding that placement is the difference between a reader who panics and a reader who understands the item's nature.
+20. The takeaway: employee benefits come in four families, the hardest being defined benefit plans: an obligation measured actuarially by the projected unit credit method, plan assets at fair value, and remeasurements in other comprehensive income with no recycling.

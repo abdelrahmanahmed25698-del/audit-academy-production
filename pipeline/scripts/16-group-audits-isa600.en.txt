@@ -1,0 +1,20 @@
+1. International Standard on Auditing 600, in its revised form, starts from a non-negotiable point: the group opinion is signed by the group auditor, and the responsibility for it is entirely his.
+2. You may rely on the work of component teams and other auditors — but that reliance does not transfer the responsibility, and it does not surrender your professional judgement.
+3. So the lesson's question is: where exactly are your own decisions as group auditor, from identifying components to gathering the evidence?
+4. First decision: identify the significant components whose work will build your opinion.
+5. A component is significant if it is financially important to the group: its share of assets, revenue or result is large enough that a misstatement in it would move the group statements.
+6. Or if it carries specific significant risks despite its small size: a complex item, a sensitive estimate, or activity in a weak control environment.
+7. Components that are not significant are not ignored: group-level analytical procedures are performed on them, and if risk signals appear, their scope is raised immediately.
+8. After identification, direct the components' work with clear, written instructions.
+9. Set component materiality below group materiality — because the sum of small errors across components can exceed group materiality if every component works to the group's own ceiling.
+10. Send clear instructions: the required scope, the identified risks, the ethics and independence requirements, and the deadlines and format for delivery.
+11. And keep communication two-way throughout the work: the component's questions, your answers, scope changes. A group audit is managed by dialogue, not by sending instructions and waiting for results.
+12. Review the significant components' working papers yourself, or discuss their results in detail with the component auditor — because instructions without real follow-up do not build evidence you can stand on.
+13. At the end of the work, your role shifts from direction to evaluation and aggregation.
+14. Evaluate the sufficiency of the component auditor's work: did he perform the required scope? Is the evidence sufficient and appropriate? Any shortfall is fixed with additional work, from him or from you.
+15. Aggregate the uncorrected misstatements from all components at group level — because a small misstatement in five components can add up to one material number.
+16. And do not forget the group-level work itself: consolidation entries, intragroup eliminations and subsequent events at group level. That is your direct responsibility however strong the components are.
+17. Let us see a quick example showing an escalation decision:
+18. A group has a small foreign subsidiary whose balances are not material to the group, but it holds an intercompany loan that is large relative to its own size, and a busy clearing account.
+19. The right decision: raise the scope on the loan and the clearing account only, assign a more experienced auditor, or review the working papers yourself on that point — without turning the whole component into a full audit unnecessarily.
+20. The takeaway: the group opinion is your responsibility — identify the significant components, direct their work at a materiality below group materiality, and gather the evidence before you sign.

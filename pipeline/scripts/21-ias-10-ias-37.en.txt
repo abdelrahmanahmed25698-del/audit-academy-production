@@ -1,0 +1,20 @@
+1. Today's lesson joins two international accounting standards that work around the closing date: Standard 10 on subsequent events, and Standard 37 on provisions.
+2. The first answers: what happened after the period end and before the statements were authorised, and how is it treated?
+3. The second answers: when does an expected obligation become a provision recorded in the balance sheet, and when does it stop at disclosure? And the two questions often meet in the same case.
+4. We start with IAS 10 and its fundamental classification rule.
+5. A subsequent event that confirms a condition that already existed at the reporting date — like a judgement issued in a case that was already pending — is an adjusting event: it goes back and adjusts the period's figures.
+6. An event arising from a condition that arose after the date — like a warehouse fire in the new year — is non-adjusting: the figures stand, and it is disclosed if its effect is material.
+7. Watch for a case that is often confused: dividends proposed or declared after the reporting date are not a liability at the reporting date, so they are not recorded as payable in the balance sheet.
+8. We move to IAS 37, whose heart is the recognition conditions for a provision — three that must all be met together.
+9. Condition one: a present obligation, legal or constructive, arising from a past event that has already happened. A future intention or a plan not yet executed creates no obligation.
+10. Condition two: it is probable — more likely than not — that settling it will require an outflow of economic resources.
+11. Condition three: a reliable estimate can be made of the obligation's amount. Without a reliable estimate there is no recognition, however real the obligation.
+12. If any of the three is missing, the matter becomes a contingent liability: not recorded in the balance sheet, but disclosed in the notes unless the outflow is remote.
+13. After recognition, measurement and review have their own rules.
+14. A provision is measured at the best estimate of the expenditure required to settle the obligation at the reporting date, taking account of the risks and uncertainties around the outcome.
+15. Where the time value of money is material, the amount is discounted at a suitable rate reflecting market assessments and the risks specific to the liability.
+16. And at every reporting date: review the provision and adjust it to the latest information, and reverse any part whose outflow is no longer probable. A provision is not a number recorded and forgotten.
+17. Let us see a quick example joining both standards in one case:
+18. A company has a lawsuit pending at the closing date and a partial provision recorded. After closing, before the statements are authorised, a final judgement is issued for an amount larger than the provision.
+19. That judgement is a subsequent event confirming an obligation that existed at the date — so it is adjusting under IAS 10: adjust the provision to the new best estimate under IAS 37, and disclose the case's nature.
+20. The takeaway: recognising a provision needs a present obligation, a probable outflow and a reliable estimate — miss one condition and it becomes a disclosure or nothing, and a later event adjusts only if it confirms an existing condition.

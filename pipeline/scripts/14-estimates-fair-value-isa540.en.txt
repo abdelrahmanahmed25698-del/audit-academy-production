@@ -1,0 +1,20 @@
+1. International Standard on Auditing 540, in its revised form, starts from the nature of estimates themselves: these are numbers built on judgement about the future, and uncertainty is part of their make-up.
+2. So your question on an estimate is not whether the number is right or wrong — there is no absolute right about the future. Your question is: are the method, the assumptions and the data sound?
+3. And the smartest starting point: which single assumption, if it moved a little, moves the outcome by how much? That shows you where the real risk is concentrated.
+4. Step one, always: understand the estimate from the inside before testing anything.
+5. Understand the method or model: how is this estimate calculated? Discounted cash flows? Market multiples? And is the method appropriate to the asset's nature and the circumstances?
+6. Identify the significant assumptions the outcome stands on: a discount rate, a market yield, a collection rate. One weak assumption can build a whole estimate on sand.
+7. Look at the data used, its sources, and the degree of estimation uncertainty: the higher the uncertainty, the higher the risk of material misstatement, and the wider your work must be.
+8. After understanding, you have three main response approaches — and the choice between them is not random.
+9. Approach one: test management's estimate itself — examine the method, assumptions, data and calculations, and confirm they were applied consistently and without error.
+10. Approach two: look at events after the closing date: an actual outcome for part of the estimate — a later sale, an actual collection — can give you strong evidence about the estimate's reasonableness.
+11. Approach three: develop your own independent estimate or range, yourself or with an expert, and compare management's result with it. A difference outside your reasonable range is a possible misstatement to be dealt with.
+12. The choice between approaches follows the facts: the degree of uncertainty, the strength of management's controls over the estimate, and the availability of later evidence or independent market data.
+13. At the end of the work there are two layers that cannot be skipped: bias, and disclosure.
+14. Hunt for indicators of management bias: assumptions always in the direction of improving the result, method changes without justification, or estimates that always land exactly at the edge management wants.
+15. Compare past years' estimates with actual outcomes: a consistent pattern of over-optimism is evidence of accumulated bias, not merely innocent estimation errors.
+16. And evaluate the disclosure: do the statements explain the estimate's nature, its degree of uncertainty and its sensitivity to changes? A reasonable number with inadequate disclosure is still unfinished work.
+17. Let us see a quick example from property valuation:
+18. An investment property valued on the income approach: at a market yield of seven per cent the value is one thing; at eight per cent it is something considerably lower — and the difference between them exceeds materiality.
+19. Your work: examine the market offers and the actual contracts supporting the chosen yield, understand why the comparables diverge from your asset, and test whether the difference between seven and eight changes the size of the adjustment you will require.
+20. The takeaway: with estimates you do not ask whether the number is right or wrong — you ask whether the method, the assumptions and the data are sound, and which assumption moves the outcome most.

@@ -1,0 +1,20 @@
+1. International Accounting Standard 8 governs three accounting events that get confused with each other: changes in accounting policies, changes in estimates, and the correction of errors.
+2. The distinction is not naming: a policy is the chosen basis of recognition and measurement; an estimate is judgement on an amount uncertain by nature; an error is the omission or misuse of information that was available when the statements were prepared.
+3. Each of the three has a completely different time treatment — so a wrong label actually changes the numbers.
+4. We start with policies: selecting and changing them.
+5. When a specific standard governs a transaction, its policy applies as it stands. Absent a specific standard, management uses its judgement to select a policy producing relevant and reliable information, referring to similar standards and the Conceptual Framework.
+6. A policy is not changed at management's whim: change happens only if a new standard requires it, or if the change will produce more reliable and more relevant information about the transactions' effects.
+7. Even a legitimate voluntary change needs real documented justification — because changing policies is a known tool for dressing up trends if left undisciplined.
+8. Now the three treatments side by side, so the difference sticks.
+9. A policy change is applied retrospectively: comparatives and opening balances are adjusted as if the new policy had always applied, so the reader compares two periods on one basis.
+10. An estimate change is applied prospectively: its effect appears in the period of change and the future periods it affects, without touching past periods — because the old estimate was sound on the information of its time.
+11. Correcting a material prior-period error is retrospective, by restating the comparatives and correcting the opening balances, as if the error had never occurred in the comparative presentation.
+12. If retrospective application is impracticable for a particular period for a genuine documented reason, the correction is made from the earliest period practicable, with disclosure of the circumstances — a narrow exception, not a back door.
+13. Disclosure is what makes these treatments transparent to the reader.
+14. For a policy change: disclose its nature, its reason, and the adjustment amount for each affected line in each period presented and for the opening balances.
+15. For errors: disclose the error's nature, the correction amount for each line and for each prior period presented, and the correction to earnings per share where applicable.
+16. On a material restatement, a third opening statement of financial position is presented at the beginning of the earliest comparative period, so the correction's effect is fully visible.
+17. Let us see a quick example of the most famous deliberate confusion:
+18. A company discovered last year's inventory was priced at outdated purchase prices although the correct invoices were available at closing, and labelled the correction an 'estimate change' to pass it prospectively.
+19. That label is wrong: the information was available and was misused, so it is an error, not an estimate change. The right treatment is retrospective correction restating the comparatives with full disclosure — and this distinction is among your most important roles as auditor.
+20. The takeaway: three events with three treatments: a policy change retrospectively, an estimate change prospectively, and a material error corrected by restatement — and confusing an estimate with an error is the most famous dressing-up game.

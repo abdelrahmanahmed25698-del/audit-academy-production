@@ -1,0 +1,20 @@
+1. The question all risk work starts from: what could go wrong in these statements, and exactly where would its effect show up?
+2. International Standard on Auditing 315 separates two levels of risk: risk at the financial statement level as a whole, and risk at the assertion level for a particular item.
+3. The first affects the statements overall — like a weak control environment. The second links to a specific account or disclosure and a specific assertion, and it is what designs your detailed work.
+4. The practical rule: every risk you identify must be linked to a specific account or disclosure — not general talk about the company.
+5. Link it to a specific assertion too: existence, completeness, cut-off, or valuation? Each assertion needs procedures of a different direction and nature.
+6. Then assess inherent risk — the risk before you consider any controls — on two dimensions: the likelihood of a misstatement, and its magnitude if it occurs.
+7. Inherent risk does not come from nowhere; it has factors that raise it and make it deserve more of your focus.
+8. Look at complexity: is the transaction complex, or does the balance need judgement and estimation? Look at uncertainty: is the outcome open to many possibilities?
+9. Look at susceptibility to bias and to change: can management lean this estimate one way? And has anything changed in conditions or in how things are done this year?
+10. Your assessment falls on a spectrum: the closer the risk sits to the upper end of that spectrum, the more likely it is to be a significant risk.
+11. A significant risk does not get ordinary procedures: International Standard on Auditing 330 requires a response designed specifically for it — usually focused substantive procedures.
+12. After assessing risk comes a practical decision that shapes all your work: will you rely on internal control, or not?
+13. If you will rely, you must test the operating effectiveness of the controls — and only then can you reduce your substantive work. If you will not rely, do not invent imaginary reliance.
+14. And if you do not test operating effectiveness, the risk of material misstatement stays equal to inherent risk — and that must be reflected in the extent of your substantive procedures.
+15. In all cases there are overall responses at statement level — heightened scepticism, closer supervision, an element of unpredictability — and substantive procedures for every material area, whatever your assessment.
+16. The value of all this shows when you apply it to a real, everyday case.
+17. Let us see a quick example:
+18. A client signs large sales contracts around the year end, and records revenue at signing. The risk is plain: revenue recorded early, with cut-off and occurrence as the target assertions.
+19. The response: match sales in the last days of the year to delivery notes and the transfer-of-control terms in the contract, and check whether revenue landed in the right period or was pulled forward.
+20. The takeaway: every risk must be linked to an account, an assertion and a response — and a significant risk gets work designed specifically for it.

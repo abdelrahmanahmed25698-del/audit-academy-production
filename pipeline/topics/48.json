@@ -1,0 +1,225 @@
+{
+ "num": 48,
+ "slug": "ias-1-presentation",
+ "file": "48-عرض القوائم المالية (IAS 1).mp4",
+ "code_full": "IAS 1",
+ "chip": "IAS 1",
+ "ar": {
+  "title": "عرض القوائم المالية — البنية والمقاصة والتصنيف",
+  "take_text": "العرض مش تجميل: قوائم كاملة بمكوناتها، ومقاصة ممنوعة إلا بشرط، وتصنيف متداول بيتبع دورة التشغيل والحقوق في تاريخ التقرير — وقارن وافصح وخلّي الصورة مفهومة",
+  "scenes": [
+   {
+    "head": "القوائم الكاملة مكوناتها إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "مركز مالي، أداء، تغيرات حقوق، تدفقات، إيضاحات"
+     ],
+     [
+      "✓",
+      "ومقارنة بفترة سابقة على الأقل"
+     ]
+    ]
+   },
+   {
+    "head": "مبادئ عرض عامة",
+    "bullets": [
+     [
+      "١",
+      "عرض عادل وامتثال صريح للمعايير"
+     ],
+     [
+      "٢",
+      "استمرارية وتجميع وفصل الجوهري"
+     ],
+     [
+      "٣",
+      "اتساق العرض من فترة لفترة"
+     ]
+    ]
+   },
+   {
+    "head": "قواعد بيتخبط فيها كتير",
+    "bullets": [
+     [
+      "١",
+      "المقاصة ممنوعة إلا لما معيار يطلبها أو يسمح"
+     ],
+     [
+      "٢",
+      "متداول وغير متداول بدورة التشغيل والاتناشر شهر"
+     ],
+     [
+      "٣",
+      "قرض اتكسر تعهده بيبقى متداول غالبًا"
+     ],
+     [
+      "٤",
+      "إعادة تمويل بعد التاريخ ما بتغيرش التصنيف"
+     ]
+    ]
+   },
+   {
+    "head": "في قائمة الأداء والإيضاحات",
+    "bullets": [
+     [
+      "١",
+      "تحليل مصروفات بطبيعتها أو وظيفتها باتساق"
+     ],
+     [
+      "٢",
+      "بنود الدخل الشامل الآخر بمجموعاتها الصح"
+     ],
+     [
+      "٣",
+      "إفصاحات: سياسات وأحكام ومصادر عدم تأكد"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "قرض طويل اتصنف غير متداول رغم كسر تعهد"
+     ],
+     [
+      "٢",
+      "من غير إعفاء قبل التاريخ، التصنيف غلط"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Presentation of Financial Statements — Structure, Offsetting and Classification",
+  "take_text": "Presentation is not cosmetics: a complete set of statements, offsetting barred except on conditions, current classification following the operating cycle and rights at the reporting date — compare, disclose, and keep the picture understandable",
+  "scenes": [
+   {
+    "head": "What Makes a Complete Set?",
+    "bullets": [
+     [
+      "✓",
+      "Financial position, performance, equity changes, cash flows, notes"
+     ],
+     [
+      "✓",
+      "With comparatives for at least one prior period"
+     ]
+    ]
+   },
+   {
+    "head": "General Presentation Principles",
+    "bullets": [
+     [
+      "1",
+      "Fair presentation and explicit compliance with the standards"
+     ],
+     [
+      "2",
+      "Going concern, aggregation, and separating the material"
+     ],
+     [
+      "3",
+      "Consistency of presentation from period to period"
+     ]
+    ]
+   },
+   {
+    "head": "Rules Frequently Got Wrong",
+    "bullets": [
+     [
+      "1",
+      "Offsetting barred unless a standard requires or permits it"
+     ],
+     [
+      "2",
+      "Current versus non-current by operating cycle and twelve months"
+     ],
+     [
+      "3",
+      "A loan in covenant breach is usually current"
+     ],
+     [
+      "4",
+      "Refinancing after the date does not change classification"
+     ]
+    ]
+   },
+   {
+    "head": "In the Performance Statement and Notes",
+    "bullets": [
+     [
+      "1",
+      "Expense analysis by nature or by function, consistently"
+     ],
+     [
+      "2",
+      "Other comprehensive income items in their right groups"
+     ],
+     [
+      "3",
+      "Disclosures: policies, judgements, sources of uncertainty"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A long-term loan classified non-current despite a breach"
+     ],
+     [
+      "2",
+      "Without a waiver before the date, the classification is wrong"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي واحد هو دستور عرض القوائم المالية: بيحدد مكوناتها ومبادئ عرضها وقواعد تصنيف بنودها.",
+  "مجموعة القوائم الكاملة خمس مكونات: قائمة مركز مالي، وقائمة ربح أو خسارة ودخل شامل، وقائمة تغيرات في حقوق الملكية، وقائمة تدفقات نقدية، وإيضاحات — ومعاهم أرقام مقارنة لفترة سابقة على الأقل.",
+  "وأي نقص في مكون منهم مش قرار عرض: ده نقص في اكتمال القوائم نفسها.",
+  "فوق المكونات، فيه مبادئ عرض عامة بتحكم كل قائمة.",
+  "الأول العرض العادل: القوائم بتمثل بصدق أثر العمليات والأحداث، وبيتصرح فيها بالامتثال الكامل لمعايير التقرير المالي الدولية من غير تحفظ لما تكون ممتثلة فعلًا.",
+  "والتاني مبادئ الاتساق والتجميع: الإعداد على أساس الاستمرارية ما لم يثبت العكس، وتجميع البنود المتشابهة وفصل كل بند أو مجموعة جوهرية بطبيعتها أو وظيفتها.",
+  "والتالت اتساق العرض والتصنيف من فترة لفترة: تغيير الشكل بيحتاج مبرر وبيتطلب إعادة عرض المقارنات عشان القارئ يقدر يقارن فعلًا.",
+  "وفيه قواعد تصنيف وعرض بتتخبط فيها فرق كتير عمليًا.",
+  "قاعدة المقاصة: ممنوع تقاص أصل مع التزام أو إيراد مع مصروف إلا لما معيار يطلب أو يسمح بالمقاصة تحديدًا. الصافي أجمل شكليًا بس بيخفي الحجم الحقيقي للطرفين.",
+  "وقاعدة المتداول: الأصل متداول لو بيتحقق في دورة التشغيل العادية أو خلال اتناشر شهر أو نقد وما في حكمه — والالتزام متداول بنفس المنطق أو لو مفيش حق غير مشروط لتأجيل تسويته اتناشر شهر.",
+  "والحالة العملية الأخطر: قرض طويل الأجل اتكسر تعهد من تعهداته في تاريخ التقرير بقى مستحق عند الطلب — بيتصنف متداول حتى لو المدى الأصلي طويل.",
+  "وإعادة التمويل أو الاتفاقات اللي بتحصل بعد تاريخ التقرير ما بتغيرش التصنيف في تاريخ التقرير: التصنيف بيتبع الحقوق والحقائق في التاريخ نفسه، واللي بعده إفصاح حدث لاحق.",
+  "وفي قائمة الأداء والإيضاحات قواعد مكملة.",
+  "المصروفات بتتحلل بطبيعتها أو بوظيفتها — أيهما بيدي معلومة أوثق — وبيتطبق باتساق، وتحليل الوظيفة بيحتاج إفصاح إضافي عن طبيعة بنود زي الإهلاك ومنافع الموظفين.",
+  "وبنود الدخل الشامل الآخر بتتعرض في مجموعتين: بنود هيعاد تبويبها للربح أو الخسارة لاحقًا، وبنود مش هيعاد تبويبها أبدًا — الخلط بينهم بيشوه قراءة الأداء.",
+  "والإيضاحات لازم تفصح عن السياسات المحاسبية الجوهرية، وأحكام الإدارة المؤثرة، ومصادر عدم التأكد في التقديرات اللي ممكن تسبب تعديل جوهري في السنة الجاية.",
+  "خلينا نشوف مثال سريع على قاعدة التصنيف:",
+  "شركة عندها قرض خمس سنين، وفي تاريخ الإقفال كسرت تعهد نسبة تغطية، فبقى البنك له حق طلب السداد الفوري. الإدارة صنفته غير متداول بحجة إن البنك «متعاون» وما طلبش السداد.",
+  "التصنيف ده غلط: في تاريخ التقرير الشركة ما عندهاش حق غير مشروط للتأجيل، والإعفاء أو التعاون اللاحق ما بيتصلحش بيه التصنيف — القرض متداول، والموضوع بيتفصح عنه بالكامل.",
+  "والخلاصة اللي تفتكرها: العرض مش تجميل: قوائم كاملة بمكوناتها، ومقاصة ممنوعة إلا بشرط، وتصنيف متداول بيتبع دورة التشغيل والحقوق في تاريخ التقرير — وقارن وافصح وخلّي الصورة مفهومة."
+ ],
+ "segs_en": [
+  "International Accounting Standard 1 is the constitution of financial statement presentation: it sets their components, the principles of presenting them, and the classification rules for their items.",
+  "A complete set has five components: a statement of financial position, a statement of profit or loss and other comprehensive income, a statement of changes in equity, a statement of cash flows, and notes — together with comparatives for at least one prior period.",
+  "Any missing component is not a presentation choice: it is a gap in the completeness of the statements themselves.",
+  "Above the components sit general presentation principles governing every statement.",
+  "First, fair presentation: the statements faithfully represent the effect of transactions and events, with an explicit, unreserved statement of compliance with IFRS when they genuinely comply.",
+  "Second, consistency and aggregation principles: preparation on a going-concern basis unless the contrary is proven, aggregating similar items and presenting separately each material class of a different nature or function.",
+  "Third, consistency of presentation and classification from period to period: changing the form needs justification and requires re-presenting the comparatives so the reader can truly compare.",
+  "Some classification and presentation rules are frequently got wrong in practice.",
+  "The offsetting rule: you may not offset an asset against a liability, or income against expense, unless a standard requires or permits offsetting specifically. Netting looks neater but hides the true size of both sides.",
+  "The current rule: an asset is current if realised within the normal operating cycle or within twelve months, or if it is cash or its equivalent — and a liability is current by the same logic, or if there is no unconditional right to defer its settlement for twelve months.",
+  "The most dangerous practical case: a long-term loan whose covenant was breached at the reporting date has become payable on demand — it is classified current even if its original term is long.",
+  "Refinancing or agreements occurring after the reporting date do not change the classification at the reporting date: classification follows the rights and facts at that date itself; what comes after is subsequent-event disclosure.",
+  "In the performance statement and the notes, complementary rules apply.",
+  "Expenses are analysed by nature or by function — whichever gives more reliable information — applied consistently; a by-function analysis needs additional disclosure of the nature of items like depreciation and employee benefits.",
+  "Other comprehensive income items are presented in two groups: items that will be reclassified to profit or loss later, and items that will never be reclassified — mixing them distorts the reading of performance.",
+  "The notes must disclose the material accounting policies, management's influential judgements, and the sources of estimation uncertainty that could cause a material adjustment next year.",
+  "Let us see a quick example of the classification rule:",
+  "A company has a five-year loan, and at the closing date it breached a coverage-ratio covenant, giving the bank the right to demand immediate repayment. Management classified it as non-current, arguing the bank is 'cooperative' and has not demanded repayment.",
+  "That classification is wrong: at the reporting date the company has no unconditional right to defer, and a later waiver or cooperation does not repair the classification — the loan is current, and the matter is fully disclosed.",
+  "The takeaway: presentation is not cosmetics: a complete set of statements, offsetting barred except on conditions, current classification following the operating cycle and rights at the reporting date — compare, disclose, and keep the picture understandable."
+ ]
+}

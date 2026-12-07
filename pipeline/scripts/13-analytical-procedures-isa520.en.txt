@@ -1,0 +1,20 @@
+1. A strong analytical procedure starts with one question: how do I build an independent expectation of the number before I see the number itself? That is the lesson of International Standard on Auditing 520.
+2. Analytical procedures have three uses: in risk assessment, as a substantive procedure that reduces detailed testing, and as an overall review near the end of the audit. Each use has its own objective and its own precision.
+3. And the rule that separates strong work from weak: the expectation is built first, then compared with the recorded amount. Look at the number first, and your expectation gets stolen from it and stops being independent.
+4. Step one: build the expectation yourself, from outside the recorded figure.
+5. Build it from a relationship that is plausible and predictable: rental income moves with leased area, occupancy and rate; an expense moves with its natural driver. A relationship you cannot explain cannot carry an expectation.
+6. Build it from data as reliable as you can get: stable operational data or external sources are far stronger than a number drawn from the very ledger you are testing.
+7. And work at the highest level of disaggregation that is practical: monthly instead of annual, per product or per location instead of in total. Detail is what makes a deviation visible; totals hide it.
+8. After building the expectation, set your precision — the difference you will accept without investigation — and it is not set by mood.
+9. Precision tightens with risk: a high-risk account needs a more precise expectation and a narrower threshold, because you are leaning on this procedure more heavily for your conclusion.
+10. The threshold for an acceptable difference links to performance materiality for the account: a difference below the threshold passes; anything above it opens a mandatory investigation, not an optional one.
+11. And the reliability of the data you built on sets the strength of the whole procedure: an expectation built on weak data cannot stand as a substantive procedure on its own, however precise it looks.
+12. Be honest with yourself: a loose expectation with a wide margin is not a substantive procedure — it is a formality that passes almost any number and gives you false comfort.
+13. Naturally, the expectation will not match the recorded amount to the pound. The question is: what do you do when the difference exceeds the threshold?
+14. Enquire of management for their explanation — enquiry is a necessary step — but never accept the explanation as evidence by itself, however convincing it sounds.
+15. Corroborate the explanation with independent evidence: documents, operational data, subsequent events. An explanation that cannot be corroborated remains an open difference.
+16. And if the difference is not resolved with evidence, extend your work or move to detailed procedures on the item itself. The analytical procedure has failed here, and insisting on it is a mistake.
+17. Let us see a quick example from real estate work:
+18. A property developer: build your expectation of rental income month by month and property by property, from leased areas, occupancy levels and contractual rental rates — all before you open the ledger.
+19. A difference appears in one month above your threshold, and the explanation offered is: billing was delayed. That explanation is not acceptable unless a schedule of subsequent billings explains the whole of the difference, item by item.
+20. The takeaway: a strong expectation is built before you see the number, from an understandable relationship, at a precision matching the risk — and an explanation you are given is not evidence.

@@ -1,0 +1,20 @@
+1. What is it that makes a piece of work an assurance engagement? And what separates its levels? That is the lesson of the fundamentals of International Standard on Assurance Engagements 3000.
+2. Every assurance engagement is built on five elements that must all be present — if one is missing, the work is not assurance at all, whatever it is called.
+3. And it comes at two levels: reasonable assurance, the higher, and limited assurance, the lower. The level is not a detail; it is your promise to the user, and it designs all your work.
+4. We start with the five elements — the skeleton of any assurance engagement.
+5. Element one: a three-party relationship — a practitioner who evaluates, a responsible party behind the subject matter, and intended users who will rely on the report.
+6. Element two: an appropriate underlying subject matter — something capable of consistent measurement and evaluation. Element three: suitable criteria to measure it against.
+7. And elements four and five: sufficient appropriate evidence supporting your conclusion, and a written report expressing that conclusion in the form fitting its level.
+8. Before you accept any assurance engagement, there is a gate of preconditions you must pass through first.
+9. Make sure the roles and responsibilities are clear, the subject matter is appropriate, you can access the evidence you will need, and the report will reach the intended users.
+10. The criteria you will measure against must be relevant to the subject matter, complete with nothing significant missing, and reliable — producing the same result in different hands.
+11. They must also be neutral, not biased towards a party, and understandable to the users who will build decisions on them. Vague criteria make the conclusion meaningless.
+12. And if that gate does not open — a subject matter that cannot be measured, or criteria unavailable to users — do not accept the engagement as assurance in the first place.
+13. After acceptance, your work is designed around the level you promised.
+14. In reasonable assurance: identify the risks of material misstatement in the subject matter information, assess them, and respond with procedures that reduce engagement risk to an acceptably low level.
+15. In limited assurance: focus your procedures on the areas where misstatement is most likely to arise; their nature and extent are less than for reasonable assurance, and the conclusion comes in negative form.
+16. And at both levels: if an indicator of misstatement appears while you work, do not carry on with the same plan. Deepen your work where the indicator sits until it is resolved or confirmed.
+17. Let us see a quick example:
+18. You are providing limited assurance over a sustainability report for a real estate developer, and one aggregate shows an unexplained jump in energy consumption from one year to the next.
+19. The right response: deepen your work in that area only — supplier invoices and meter readings — until the indicator is resolved, and do not accept the first explanation you are given, however comfortable it sounds.
+20. The takeaway: assurance is built on five elements and an acceptance gate — the level you promised designs your work, and any indicator that appears deepens the work right where it sits.

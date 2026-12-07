@@ -1,0 +1,225 @@
+{
+ "num": 2,
+ "slug": "planning-the-audit",
+ "file": "02-تخطيط المراجعة.mp4",
+ "code_full": "ISA 300 · ISA 315",
+ "chip": "ISA 300",
+ "ar": {
+  "title": "تخطيط المراجعة",
+  "take_text": "الخطة الحية بتتغير مع الارتباط — الاستراتيجية بترسم الاتجاه، والخطة بتترجم كل خطر لإجراء واضح",
+  "scenes": [
+   {
+    "head": "التخطيط مش نموذج بيتملى",
+    "bullets": [
+     [
+      "✓",
+      "حاجتين مختلفتين: الاستراتيجية والخطة"
+     ],
+     [
+      "✓",
+      "الخطة بتتحدث طول الارتباط"
+     ]
+    ]
+   },
+   {
+    "head": "الاستراتيجية العامة — ISA 300",
+    "bullets": [
+     [
+      "١",
+      "النطاق والتوقيت والاتجاه"
+     ],
+     [
+      "٢",
+      "موارد الارتباط: مين هيشتغل وإمتى"
+     ],
+     [
+      "٣",
+      "إشراف وتوجيه وفحص حسب الخبرة والمخاطر"
+     ]
+    ]
+   },
+   {
+    "head": "خطة المراجعة التفصيلية",
+    "bullets": [
+     [
+      "١",
+      "طبيعة الإجراءات وتوقيتها ومداها"
+     ],
+     [
+      "٢",
+      "على مستوى التأكيدات لكل بند"
+     ],
+     [
+      "٣",
+      "كل خطر بيترجم لإجراء واضح"
+     ],
+     [
+      "٤",
+      "إجراءات للمناطق ذات المخاطر الخاصة"
+     ]
+    ]
+   },
+   {
+    "head": "لما الظروف تتغير",
+    "bullets": [
+     [
+      "١",
+      "حدّث الاستراتيجية والخطة"
+     ],
+     [
+      "٢",
+      "وسّع فهمك وعدّل الموارد والإشراف"
+     ],
+     [
+      "٣",
+      "وثّق سبب التغيير وأثره على الإجراءات"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "العميل عمل استحواذ جوهري بعد التخطيط"
+     ],
+     [
+      "٢",
+      "الخطة بتتكتب من جديد حوالين الواقع الجديد"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Planning the Audit",
+  "take_text": "A living plan changes with the engagement — the strategy sets the direction, and the plan turns every risk into a clear procedure",
+  "scenes": [
+   {
+    "head": "Planning Is Not a Form",
+    "bullets": [
+     [
+      "✓",
+      "Two different things: strategy and plan"
+     ],
+     [
+      "✓",
+      "The plan keeps updating all engagement long"
+     ]
+    ]
+   },
+   {
+    "head": "The Overall Strategy — ISA 300",
+    "bullets": [
+     [
+      "1",
+      "Scope, timing and direction"
+     ],
+     [
+      "2",
+      "Engagement resources: who, and when"
+     ],
+     [
+      "3",
+      "Direction, supervision and review by risk"
+     ]
+    ]
+   },
+   {
+    "head": "The Detailed Audit Plan",
+    "bullets": [
+     [
+      "1",
+      "Nature, timing and extent of procedures"
+     ],
+     [
+      "2",
+      "At assertion level, for each area"
+     ],
+     [
+      "3",
+      "Every risk becomes a clear procedure"
+     ],
+     [
+      "4",
+      "Procedures for areas of special risk"
+     ]
+    ]
+   },
+   {
+    "head": "When Circumstances Change",
+    "bullets": [
+     [
+      "1",
+      "Update the strategy and the plan"
+     ],
+     [
+      "2",
+      "Deepen understanding, reallocate resources"
+     ],
+     [
+      "3",
+      "Document why, and the effect on procedures"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "The client makes a big acquisition mid-audit"
+     ],
+     [
+      "2",
+      "The plan is rebuilt around the new reality"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخطيط المراجعة مش نموذج بتملاه في أول الارتباط وتنساه، وده أول درس في معيار المراجعة الدولي تلتمية.",
+  "التخطيط الصح بيفرق بين حاجتين ناس كتير بتخلط بينهم: الاستراتيجية العامة للمراجعة، وخطة المراجعة التفصيلية.",
+  "الاستراتيجية بترسم الصورة الكبيرة، والخطة بتفصّل الشغل إجراء إجراء. والاتنين بيتحدثوا طول ما الارتباط شغال، مش بيتجمدوا عند التوقيع.",
+  "نبدأ بالاستراتيجية العامة، وهي اللي بتحدد شكل الارتباط كله قبل ما تنزل للتفاصيل.",
+  "الاستراتيجية بتحدد النطاق والتوقيت والاتجاه: هنراجع إيه بالظبط، وإمتى، وبأي تركيز. يعني إيه اللي داخل الشغل وإيه اللي براه.",
+  "وبتحدد كمان موارد الارتباط: مين هيشتغل، بخبرة قد إيه، وإمتى كل واحد يدخل. الشركة الكبيرة المعقدة مش زي الشركة الصغيرة البسيطة.",
+  "والشريك بيقرر على أساسها إزاي الفريق هيتوجه ويتشرف عليه وشغله هيتفحص، وده بيتحدد حسب خبرة الأعضاء ومخاطر الارتباط.",
+  "بعد الاستراتيجية، تنزل لخطة المراجعة التفصيلية، وهي دي اللي الفريق بينفذها فعليًا.",
+  "الخطة بتوصف طبيعة الإجراءات وتوقيتها ومداها: هنعمل إيه، إمتى، وبأي حجم عينة أو تغطية.",
+  "وبتتكتب على مستوى التأكيدات لكل بند جوهري: كل تأكيد — وجود، اكتمال، تقييم — له إجراءاته المصممة عشانه.",
+  "والقاعدة الذهبية: كل خطر حددته لازم يترجم لإجراء واضح في الخطة. خطر من غير إجراء يقابله يبقى كأنك ما شفتوش.",
+  "وبتفرد اهتمام خاص للمناطق ذات المخاطر الجوهرية، لأن دي اللي بتحتاج إجراءات أوسع وإشراف أقرب وتوقيت مدروس.",
+  "بس الخطة مش حجر منحوت: الارتباط الحي بيغيرها، ولازم تعرف تتعامل مع التغيير صح.",
+  "لو الظروف اتغيرت، حدّث الاستراتيجية والخطة مع بعض، مش الخطة بس. التغيير في الواقع لازم ينعكس على الاتجاه كله.",
+  "وسّع فهمك للعميل، وعدّل الموارد والإشراف: ممكن تحتاج متخصص، أو مراجعة أقرب، أو توقيت مختلف للإجراءات.",
+  "ووثّق سبب التغيير وأثره على الإجراءات، عشان أي حد يراجع ملفك يفهم ليه الخطة اتحركت من مكانها.",
+  "خلينا نشوف مثال سريع:",
+  "بعد ما خلصت التخطيط، العميل عمل استحواذ جوهري على شركة تانية. فجأة بقى عندك مكون جديد، ومخاطر جديدة، وحسابات ما كانتش في الصورة.",
+  "التصرف الصح: تحدث الاستراتيجية والخطة، توسع فهمك للمجموعة الجديدة، تعيد توزيع الموارد والإشراف، وتوثق ليه التخطيط اتغير وأثره إيه على الإجراءات.",
+  "والخلاصة اللي تفتكرها: الخطة الحية بتتغير مع الارتباط — الاستراتيجية بترسم الاتجاه، والخطة بتترجم كل خطر لإجراء واضح."
+ ],
+ "segs_en": [
+  "Planning an audit is not a form you fill in at the start and forget — that is the first lesson of International Standard on Auditing 300.",
+  "Good planning separates two things people constantly mix up: the overall audit strategy, and the detailed audit plan.",
+  "The strategy draws the big picture; the plan details the work procedure by procedure. And both keep updating throughout the engagement — they do not freeze at signing.",
+  "We start with the overall strategy, which shapes the whole engagement before you get into detail.",
+  "The strategy sets the scope, the timing and the direction: exactly what we will audit, when, and with what focus — what is in, and what is out.",
+  "It also sets the engagement resources: who will work, with what experience, and when each person comes in. A large complex group is not a small simple company.",
+  "And the partner decides, based on it, how the team is directed and supervised and how the work is reviewed — driven by the members' experience and the risks of the engagement.",
+  "After the strategy, you drop down to the detailed audit plan — the thing the team actually executes.",
+  "The plan describes the nature, timing and extent of the procedures: what we will do, when, and with what sample size or coverage.",
+  "It is written at assertion level for every material area: each assertion — existence, completeness, valuation — gets procedures designed for it.",
+  "And the golden rule: every risk you identify must translate into a clear procedure in the plan. A risk with no procedure answering it is a risk you may as well not have seen.",
+  "It gives special attention to areas of significant risk, because those need wider procedures, closer supervision and carefully chosen timing.",
+  "But the plan is not carved in stone: a live engagement changes it, and you must handle change properly.",
+  "If circumstances change, update the strategy and the plan together — not the plan alone. A change in reality must move the whole direction.",
+  "Deepen your understanding of the client and reallocate resources and supervision: you may need a specialist, closer review, or different timing for procedures.",
+  "And document why the planning changed and what effect that has on the procedures, so anyone reviewing your file understands why the plan moved.",
+  "Let us see a quick example:",
+  "After planning was finished, the client made a significant acquisition of another company. Suddenly there is a new component, new risks, and accounts that were never in the picture.",
+  "The right response: update the strategy and the plan, expand your understanding of the new group, reallocate resources and supervision, and document why planning changed and its effect on procedures.",
+  "The takeaway: a living plan changes with the engagement — the strategy sets the direction, and the plan turns every risk into a clear procedure."
+ ]
+}

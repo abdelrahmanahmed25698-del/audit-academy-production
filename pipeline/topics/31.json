@@ -1,0 +1,225 @@
+{
+ "num": 31,
+ "slug": "isa-550-related-parties",
+ "file": "31-معيار المراجعة الدولي 550- الأطراف ذات العلاقة.mp4",
+ "code_full": "ISA 550",
+ "chip": "ISA 550",
+ "ar": {
+  "title": "الأطراف ذات العلاقة — الإفصاح والتسعير والعمليات غير العادية",
+  "take_text": "الخطر في الأطراف ذات العلاقة مش الرقم — الخطر في اللي مش متقال: دوّر على الطرف المخفي، واسأل عن سبب أي عملية غير عادية، وما تقبلش ادعاء السوقية من غير دليل",
+  "scenes": [
+   {
+    "head": "ليه الأطراف ذات العلاقة ملف خطر؟",
+    "bullets": [
+     [
+      "✓",
+      "علاقات ممكن تتلاعب بالشروط والإفصاح"
+     ],
+     [
+      "✓",
+      "وخطرها الأكبر: طرف موجود ومش معلن"
+     ]
+    ]
+   },
+   {
+    "head": "اعرف أطراف عميلك",
+    "bullets": [
+     [
+      "١",
+      "اسأل الإدارة ووثّق قائمة الأطراف"
+     ],
+     [
+      "٢",
+      "راجع المحاضر والسجلات والتعارضات"
+     ],
+     [
+      "٣",
+      "خلي فريقك صاحي لمؤشرات أطراف جديدة"
+     ]
+    ]
+   },
+   {
+    "head": "افحص العمليات الجوهرية غير العادية",
+    "bullets": [
+     [
+      "١",
+      "بره نطاق العمل الطبيعي = علامة خطر"
+     ],
+     [
+      "٢",
+      "اسأل عن المنطق التجاري للعملية"
+     ],
+     [
+      "٣",
+      "راجع العقود والاعتمادات والتسعير"
+     ],
+     [
+      "٤",
+      "عمليات نهاية السنة تستحق شك مضاعف"
+     ]
+    ]
+   },
+   {
+    "head": "الإفصاح وادعاء التسعير السوقي",
+    "bullets": [
+     [
+      "١",
+      "الإفصاح لازم يشمل الطبيعة والأرصدة والشروط"
+     ],
+     [
+      "٢",
+      "«بشروط السوق» ادعاء محتاج دليل"
+     ],
+     [
+      "٣",
+      "قيّم أثر النقص على الرأي لو ما اتصلحش"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "بيع كبير آخر السنة لشركة مدير سابق"
+     ],
+     [
+      "٢",
+      "تحقق من الملكية والتسعير والتحصيل اللاحق"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Related Parties — Disclosure, Pricing and Unusual Transactions",
+  "take_text": "The risk in related parties is not the number — it is what is not said: hunt for the hidden party, ask the reason behind any unusual transaction, and never accept an arm's-length claim without evidence",
+  "scenes": [
+   {
+    "head": "Why Are Related Parties a Risk File?",
+    "bullets": [
+     [
+      "✓",
+      "Relationships that can manipulate terms and disclosure"
+     ],
+     [
+      "✓",
+      "And their biggest risk: an existing, undeclared party"
+     ]
+    ]
+   },
+   {
+    "head": "Know Your Client's Parties",
+    "bullets": [
+     [
+      "1",
+      "Enquire of management and document the parties list"
+     ],
+     [
+      "2",
+      "Review minutes, registers and conflicts of interest"
+     ],
+     [
+      "3",
+      "Keep your team alert to indicators of new parties"
+     ]
+    ]
+   },
+   {
+    "head": "Examine Significant Unusual Transactions",
+    "bullets": [
+     [
+      "1",
+      "Outside the normal course of business means a risk flag"
+     ],
+     [
+      "2",
+      "Ask for the transaction's business rationale"
+     ],
+     [
+      "3",
+      "Review the contracts, approvals and pricing"
+     ],
+     [
+      "4",
+      "Year-end transactions deserve doubled scepticism"
+     ]
+    ]
+   },
+   {
+    "head": "Disclosure and the Arm's-Length Claim",
+    "bullets": [
+     [
+      "1",
+      "Disclosure must cover nature, balances and terms"
+     ],
+     [
+      "2",
+      "'On market terms' is a claim needing evidence"
+     ],
+     [
+      "3",
+      "Evaluate the effect of any gap on the opinion"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A large year-end sale to a former director's company"
+     ],
+     [
+      "2",
+      "Verify ownership, pricing and later collection"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وخمسين بيعالج ملف خطر من نوع خاص: الأطراف ذات العلاقة وعملياتهم مع المنشأة.",
+  "العلاقات دي مش غلط في حد ذاتها، بس طبيعتها بتسمح بشروط غير سوقية وإفصاح ناقص، وبتخلي العمليات شكلها طبيعي وهي مدارة لصالح طرف معين.",
+  "والخطر الأكبر مش في الطرف المعلن اللي بتختبره — الخطر في الطرف الموجود أصلًا ومش معلن، لأنه بيهرب من كل إجراءاتك.",
+  "شغلك بيبدأ ببناء صورة كاملة عن أطراف عميلك.",
+  "اسأل الإدارة والمكلفين بالحوكمة عن هوية الأطراف ذات العلاقة وطبيعة العلاقات وأي عمليات تمت معاهم، ووثّق القائمة اللي بتشتغل عليها.",
+  "وراجع بنفسك مصادر مستقلة نسبيًا: محاضر الاجتماعات، سجلات المساهمين والملكية، إقرارات تعارض المصالح، ومراسلات البنوك والمحامين.",
+  "وخلي فريق الارتباط كله صاحي طول الشغل لمؤشرات أطراف جديدة: اسم بيتكرر، عنوان مشترك، مدير سابق ظهر فجأة كعميل أو مورد كبير.",
+  "بعد المعرفة، ركّز على العمليات الجوهرية غير العادية مع الأطراف دي أو مع أي طرف.",
+  "أي عملية جوهرية بره نطاق العمل الطبيعي للمنشأة هي علامة خطر بحد ذاتها، والمعيار بيربطها كمان بمخاطر الغش.",
+  "اسأل عن المنطق التجاري للعملية: ليه اتعملت، وليه دلوقتي، وليه مع الطرف ده بالذات؟ عملية من غير منطق تجاري مفهوم هي عملية محتاجة تفسير أعمق.",
+  "وراجع مستنداتها: العقود والاعتمادات من المستوى المناسب والتسعير مقارنة بعمليات مشابهة مع أطراف مستقلة.",
+  "وخلي بالك خصوصًا من عمليات نهاية السنة الكبيرة: توقيتها لوحده سؤال، لأنها النافذة الأشهر لتجميل النتيجة أو نقل أرباح بين أطراف.",
+  "وفي الآخر، الإفصاح والتسعير هم محك الحكم على الملف كله.",
+  "الإفصاح المطلوب بيغطي طبيعة العلاقة والعمليات والأرصدة والشروط والضمانات — إفصاح ناقص في أي عنصر جوهري بيخلي الصورة مضللة حتى لو الأرقام صح.",
+  "ولو الإدارة ادعت إن العمليات تمت بشروط مكافئة لشروط السوق، الادعاء ده مش معلومة: هو تأكيد محتاج دليل مؤيد، وما يتقبلش من غير مقارنة فعلية بأسعار وشروط مستقلة.",
+  "ولو الإفصاح الناقص أو العملية المشبوهة ما اتصلحتش، قيّم أثرها على رأيك — ونقص إفصاح جوهري في الأطراف ذات العلاقة سبب كلاسيكي لرأي متحفظ.",
+  "خلينا نشوف مثال سريع بيجمع الخيوط:",
+  "في آخر أسبوعين من السنة، الشركة باعت بضاعة بمبلغ كبير لشركة جديدة ظهرت كعميل لأول مرة، وبسعر أعلى من سعر البيع المعتاد.",
+  "التحقق هيكشف إن الشركة دي مملوكة لمدير سابق في المنشأة: بقت عملية طرف ذي علاقة غير معلن. هنا بتفحص التسعير، وواقعية البيع، والتحصيل اللاحق للمديونية، وبتطلب الإفصاح الكامل — أو بتعدل رأيك.",
+  "والخلاصة اللي تفتكرها: الخطر في الأطراف ذات العلاقة مش الرقم — الخطر في اللي مش متقال: دوّر على الطرف المخفي، واسأل عن سبب أي عملية غير عادية، وما تقبلش ادعاء السوقية من غير دليل."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 550 addresses a special kind of risk file: related parties and their transactions with the entity.",
+  "These relationships are not wrong in themselves, but their nature allows non-market terms and incomplete disclosure, and lets transactions look normal while managed for one party's benefit.",
+  "The biggest risk is not in the declared party you test — it is in the party that exists but is not declared, because it escapes all your procedures.",
+  "Your work starts by building a complete picture of your client's parties.",
+  "Enquire of management and those charged with governance about the identity of related parties, the nature of the relationships, and any transactions with them — and document the list you work from.",
+  "Review relatively independent sources yourself: meeting minutes, shareholder and ownership registers, conflict-of-interest declarations, and bank and lawyer correspondence.",
+  "Keep the whole engagement team alert throughout the work to indicators of new parties: a recurring name, a shared address, a former director suddenly appearing as a major customer or supplier.",
+  "After identification, focus on significant unusual transactions with those parties — or with any party.",
+  "Any significant transaction outside the entity's normal course of business is a risk flag in itself, and the standard links it to fraud risks as well.",
+  "Ask for the transaction's business rationale: why was it done, why now, and why with this particular party? A transaction without an understandable business logic needs a deeper explanation.",
+  "Review its documentation: the contracts, approvals at the appropriate level, and pricing compared with similar transactions with independent parties.",
+  "Watch especially for large year-end transactions: their timing alone is a question, because that window is the most famous for dressing up results or shifting profits between parties.",
+  "In the end, disclosure and pricing are the test of the whole file.",
+  "The required disclosure covers the relationship's nature, the transactions, balances, terms and guarantees — disclosure missing any material element makes the picture misleading even if the numbers are right.",
+  "If management claims the transactions were on terms equivalent to market terms, that claim is not information: it is an assertion needing corroborating evidence, unacceptable without an actual comparison with independent prices and terms.",
+  "If incomplete disclosure or a suspicious transaction is not corrected, evaluate its effect on your opinion — materially incomplete related-party disclosure is a classic cause of a qualified opinion.",
+  "Let us see a quick example tying the threads:",
+  "In the last two weeks of the year, the company sold goods for a large amount to a new company appearing as a customer for the first time, at a price above the usual selling price.",
+  "Verification reveals the company is owned by a former director of the entity: it has become an undeclared related-party transaction. Now you examine the pricing, the sale's reality, the later collection of the receivable — and you demand full disclosure, or you modify your opinion.",
+  "The takeaway: the risk in related parties is not the number — it is what is not said: hunt for the hidden party, ask the reason behind any unusual transaction, and never accept an arm's-length claim without evidence."
+ ]
+}

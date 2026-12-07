@@ -1,0 +1,225 @@
+{
+ "num": 20,
+ "slug": "evaluating-misstatements-isa450",
+ "file": "20-تقييم التحريفات- التجميع والأهمية النوعية.mp4",
+ "code_full": "ISA 450",
+ "chip": "ISA 450",
+ "ar": {
+  "title": "تقييم التحريفات — التجميع والأهمية النوعية",
+  "take_text": "التحريف الصغير ممكن يبقى جوهري بنوعه مش بحجمه — اجمع، وقيّم كمًا ونوعًا، وخلي أثر التراكم والاتجاه جزء من حكمك",
+  "scenes": [
+   {
+    "head": "التقييم بيبدأ من أول تحريف",
+    "bullets": [
+     [
+      "✓",
+      "اجمع كل تحريف تلاقيه من أول يوم"
+     ],
+     [
+      "✓",
+      "بس فرّق بين الواقعي والحكمي والتقديري"
+     ]
+    ]
+   },
+   {
+    "head": "اجمع ووثّق صح",
+    "bullets": [
+     [
+      "١",
+      "واضح إنه غير جوهري: سجّله برضه لو فوق حد التافه"
+     ],
+     [
+      "٢",
+      "تواصل مع الإدارة واطلب التصحيح"
+     ],
+     [
+      "٣",
+      "غير المصحح بيتراكم ويتقيم على بعضه"
+     ]
+    ]
+   },
+   {
+    "head": "قيّم كمًا ونوعًا",
+    "bullets": [
+     [
+      "١",
+      "الكم: مقابل الأهمية النسبية للمجموع"
+     ],
+     [
+      "٢",
+      "النوع: بيقلب خسارة لربح؟ بيكسر تعهد؟"
+     ],
+     [
+      "٣",
+      "أثره على الاتجاهات والمكافآت والنسب"
+     ],
+     [
+      "٤",
+      "وتحريفات فترة فاتت لسه أثرها موجود"
+     ]
+    ]
+   },
+   {
+    "head": "النتيجة والتواصل",
+    "bullets": [
+     [
+      "١",
+      "أعد تقييم الأهمية واستراتيجية الشغل"
+     ],
+     [
+      "٢",
+      "بلّغ المكلفين بالحوكمة بغير المصحح"
+     ],
+     [
+      "٣",
+      "إقرار مكتوب إن أثرها غير جوهري عندهم"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "تحريف صغير بيقلب النتيجة من خسارة لربح"
+     ],
+     [
+      "٢",
+      "جوهري نوعيًا مهما كان الرقم صغير"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Evaluating Misstatements — Aggregation and Qualitative Materiality",
+  "take_text": "A small misstatement can be material by its nature, not its size — accumulate, evaluate quantitatively and qualitatively, and let accumulation and direction be part of your judgement",
+  "scenes": [
+   {
+    "head": "Evaluation Starts with the First Misstatement",
+    "bullets": [
+     [
+      "✓",
+      "Accumulate every misstatement you find, from day one"
+     ],
+     [
+      "✓",
+      "But distinguish factual, judgemental and projected"
+     ]
+    ]
+   },
+   {
+    "head": "Accumulate and Document Properly",
+    "bullets": [
+     [
+      "1",
+      "Clearly trivial only: still record anything above that line"
+     ],
+     [
+      "2",
+      "Communicate with management and request correction"
+     ],
+     [
+      "3",
+      "The uncorrected accumulates and is evaluated together"
+     ]
+    ]
+   },
+   {
+    "head": "Evaluate Quantitatively and Qualitatively",
+    "bullets": [
+     [
+      "1",
+      "Quantitative: against materiality, in aggregate"
+     ],
+     [
+      "2",
+      "Qualitative: turns a loss into a profit? Breaches a covenant?"
+     ],
+     [
+      "3",
+      "Its effect on trends, bonuses and ratios"
+     ],
+     [
+      "4",
+      "And prior-period misstatements whose effect remains"
+     ]
+    ]
+   },
+   {
+    "head": "The Outcome and Communication",
+    "bullets": [
+     [
+      "1",
+      "Re-evaluate materiality and your work strategy"
+     ],
+     [
+      "2",
+      "Report the uncorrected to those charged with governance"
+     ],
+     [
+      "3",
+      "A written representation that their effect is immaterial"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A small misstatement turning a loss into a profit"
+     ],
+     [
+      "2",
+      "Material qualitatively, however small the number"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي أربعمية وخمسين بيحكم سؤال بيقابلك في كل ارتباط: التحريفات اللي لقيتها دي، مجمعة وكل واحدة لوحدها، جوهرية ولا لأ؟",
+  "التقييم ما بيبدأش في آخر الشغل: من أول تحريف تلاقيه بيتجمع ويتقيّم، لأن قرارك في الآخر مبني على الصورة الكاملة مش على آخر بند.",
+  "بس فرّق بين أنواع التحريف: واقعي ما فيهوش خلاف، وحكمي ناتج اختلاف حكمك عن حكم الإدارة، وتقديري ناتج إسقاط نتائج عينة على مجتمع.",
+  "خطوات الشغل العملية بتبدأ بالتجميع والتوثيق المنظم.",
+  "حدد حد «التافه بوضوح» الصغير: اللي فوقه بيتسجل ويتجمع حتى لو صغير، واللي تحته بيعدي من غير تراكم.",
+  "وتواصل مع الإدارة بكل تحريف في وقته واطلب تصحيحه، لأن التصحيح بدري بيغير تقييم الخطر نفسه وباقي الشغل.",
+  "والتحريفات اللي الإدارة رفضت تصححها ما بتتنسيش: بتتراكم في جدول واحد وبتتقيم على بعضها في آخر الشغل، مش كل واحدة بمعزل.",
+  "والقلب الحقيقي للمعيار هو التقييم، وهو شقين: كمي ونوعي.",
+  "الشق الكمي: قارن مجموع التحريفات غير المصححة بالأهمية النسبية. قريب منها؟ ده بيزود الخطر إن فيه تحريفات تانية ما اكتشفتهاش وبيشدد تقييمك.",
+  "والشق النوعي أهم من الكمي في حالات كتير: تحريف صغير بيقلب خسارة معلنة لربح، أو بيكسر تعهد بنكي، أو بيحقق هدف مكافآت — جوهري بنوعه مهما صغر رقمه.",
+  "وبص على أثر التحريف على اتجاهات النتائج والنسب اللي المستخدمين بيراقبوها: تحريف بيخفي تدهور مستمر أخطر من نفس الرقم في بند هامشي.",
+  "وما تنساش تحريفات فترات سابقة ما اتصححتش ولسه أثرها موجود في أرصدة السنة دي: التقييم بيبص على الأثر الحالي مهما كان عمر الخطأ.",
+  "وبناء على التقييم ده بتطلع بنتائج وتواصل محدد.",
+  "لو الصورة اتغيرت، أعد تقييم الأهمية النسبية واستراتيجية المراجعة وطبيعة شغلك الباقي — التقييم مش محطة أخيرة بس، ده بيرجع يعدل الخطة.",
+  "وبلّغ المكلفين بالحوكمة بالتحريفات غير المصححة وأثرها، فردي ومجمع، وخلي القرار والمناقشة موثقين.",
+  "واطلب إقرار مكتوب من الإدارة إنهم شايفين أثر غير المصحح غير جوهري — إقرار بيدعم تقييمك بس ما بيحلش محله.",
+  "خلينا نشوف مثال سريع بيوريك قوة النوعي:",
+  "لقيت تحريف بمبلغ صغير جدًا مقارنة بالأهمية النسبية، تصحيحه بيحول نتيجة السنة من ربح بسيط معلن لخسارة.",
+  "الحكم الصح: الرقم صغير كميًا، بس أثره النوعي — قلب اتجاه النتيجة اللي السوق بيقرأه — بيخليه جوهري، ولازم يتصحح أو ينعكس على رأيك.",
+  "والخلاصة اللي تفتكرها: التحريف الصغير ممكن يبقى جوهري بنوعه مش بحجمه — اجمع، وقيّم كمًا ونوعًا، وخلي أثر التراكم والاتجاه جزء من حكمك."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 450 governs a question you meet in every engagement: are the misstatements you found — individually and in aggregate — material or not?",
+  "Evaluation does not begin at the end of the work: from the first misstatement you find, it is accumulated and evaluated, because your final decision is built on the complete picture, not on the last item.",
+  "But distinguish the types: factual misstatements with no doubt, judgemental ones from your judgement differing from management's, and projected ones from extrapolating sample results to a population.",
+  "The practical workflow begins with organised accumulation and documentation.",
+  "Set a 'clearly trivial' threshold: anything above it is recorded and accumulated even if small; anything below it passes without accumulating.",
+  "Communicate every misstatement to management when found and request its correction — early correction changes the risk assessment itself and the remaining work.",
+  "Misstatements management refuses to correct are not forgotten: they accumulate in one schedule and are evaluated together at the end, never each in isolation.",
+  "The real heart of the standard is the evaluation, and it has two sides: quantitative and qualitative.",
+  "The quantitative side: compare the total of uncorrected misstatements with materiality. Close to it? That raises the risk that further misstatements remain undetected, and sharpens your evaluation.",
+  "The qualitative side matters more in many cases: a small misstatement that turns a reported loss into a profit, breaches a bank covenant, or achieves a bonus target is material by its nature, however small its number.",
+  "Look at the misstatement's effect on result trends and the ratios users watch: a misstatement hiding a continuing deterioration is more dangerous than the same figure in a marginal line.",
+  "And do not forget uncorrected prior-period misstatements whose effect still sits in this year's balances: the evaluation looks at the current effect, however old the error.",
+  "From that evaluation flow specific outcomes and communications.",
+  "If the picture has changed, re-evaluate materiality, the audit strategy and the nature of your remaining work — evaluation is not only a final station; it feeds back into the plan.",
+  "Report the uncorrected misstatements and their effect — individually and in aggregate — to those charged with governance, and document the discussion and the decision.",
+  "Request a written representation from management that they consider the effect of the uncorrected items immaterial — a representation that supports your evaluation but does not replace it.",
+  "Let us see a quick example showing the power of the qualitative side:",
+  "You found a misstatement that is tiny compared with materiality — correcting it turns the year's result from a small reported profit into a loss.",
+  "The right judgement: the figure is small quantitatively, but its qualitative effect — reversing the direction of the result the market reads — makes it material, and it must be corrected or reflected in your opinion.",
+  "The takeaway: a small misstatement can be material by its nature, not its size — accumulate, evaluate quantitatively and qualitatively, and let accumulation and direction be part of your judgement."
+ ]
+}

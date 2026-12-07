@@ -1,0 +1,20 @@
+1. International Standard on Auditing 580 governs a document small in size and large in effect: the letter of written representations from management.
+2. The representation confirms in writing that management is responsible for preparing the statements and presenting them fairly, and that the information provided to you is complete to the best of their knowledge.
+3. It covers matters hard to prove by ordinary procedures: management's intentions, and the completeness of disclosure about claims and commitments. But remember its limit from now: it is evidence that completes your work — never a substitute for it.
+4. The core representations you request in writing are three.
+5. First: management's responsibility for the preparation and fair presentation of the financial statements in accordance with the applicable financial reporting framework.
+6. Second: that all relevant information, records and documentation have been made available to you without concealment — the completeness representation that closes the door on 'you never told us'.
+7. Third: that all material transactions have been recorded and reflected in the statements, and that the effects of any uncorrected misstatements — if any — are immaterial in their view, stated explicitly.
+8. After content, there are timing and wording rules you cannot relax.
+9. The letter is dated as near as practicable to the date of your report — not weeks before — because it covers management's responsibility right up to the moment of signing.
+10. It covers all periods presented in the statements: if there is a comparative year, your representation must cover it with the same force.
+11. It is signed by the appropriate officers — executive management and those charged with governance, according to each representation's nature — and within their actual authority.
+12. Any reservation or qualification written into the letter must be understood and its effect evaluated: a qualified representation is not just a signature — it is information.
+13. And when does a representation turn from a routine paper into a real problem?
+14. If it is inconsistent with other evidence you hold: do not immediately choose which to believe — investigate the inconsistency first, because it may reveal an error in your work or a problem in theirs.
+15. If significant doubt arises over management's reliability and integrity: re-evaluate all your previous reliance on their representations and statements, because the foundation of much evidence has shaken.
+16. If management refuses to provide a required representation: that is a limitation on the scope of your work, discussed with those charged with governance, and its effect can reach a disclaimer of opinion — especially for the fundamental responsibility representation.
+17. Let us see a quick example:
+18. Management signed a general representation letter, but you know from the lawyer's correspondence that a claim exists which is not specifically disclosed in the letter or in the notes.
+19. The right response: the general representation does not cover that claim. Request specific disclosure of it in the notes or an amendment to the letter, evaluate the effect of its absence on the statements — then decide the matter's effect on your report.
+20. The takeaway: a representation completes the evidence and never replaces it — request it near the report date, and any reservation or refusal changes your view of reliability and the opinion.

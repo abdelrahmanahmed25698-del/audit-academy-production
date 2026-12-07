@@ -1,0 +1,225 @@
+{
+ "num": 36,
+ "slug": "isqm-2-engagement-quality-reviews",
+ "file": "36-فحوصات جودة الارتباطات (ISQM 2).mp4",
+ "code_full": "ISQM 2",
+ "chip": "ISQM 2",
+ "ar": {
+  "title": "فحوصات جودة الارتباطات — مراجع موضوعي قبل التقرير",
+  "take_text": "فحص جودة الارتباط تقييم موضوعي للأحكام الجوهرية قبل ما التقرير يطلع: مراجع مؤهل مش من الفريق، بيشتغل أثناء الارتباط مش بعده، والتقرير ما يتدونش غير لما الفحص يخلص",
+  "scenes": [
+   {
+    "head": "فحص الجودة ده إيه ومين يحتاجه؟",
+    "bullets": [
+     [
+      "✓",
+      "تقييم موضوعي للأحكام والاستنتاجات الجوهرية"
+     ],
+     [
+      "✓",
+      "إلزامي لمراجعات المنشآت المدرجة وارتباطات يحددها المكتب"
+     ]
+    ]
+   },
+   {
+    "head": "مين يقدر يبقى فاحص جودة؟",
+    "bullets": [
+     [
+      "١",
+      "مش عضو في فريق الارتباط"
+     ],
+     [
+      "٢",
+      "كفاءة وخبرة وسلطة كافية للمساءلة"
+     ],
+     [
+      "٣",
+      "فترة تهدئة: الشريك السابق ما يفحصش فورًا"
+     ]
+    ]
+   },
+   {
+    "head": "طبيعة الفحص وتوقيته ومداه",
+    "bullets": [
+     [
+      "١",
+      "بيتم في نقاط مناسبة أثناء الارتباط"
+     ],
+     [
+      "٢",
+      "مناقشة الأمور الجوهرية مع شريك الارتباط"
+     ],
+     [
+      "٣",
+      "مراجعة وثائق مختارة وأساس التقرير"
+     ],
+     [
+      "٤",
+      "تقييم الاستنتاجات في الأمور الصعبة والمثيرة للجدل"
+     ]
+    ]
+   },
+   {
+    "head": "الاختلافات والتوثيق والإتمام",
+    "bullets": [
+     [
+      "١",
+      "اختلاف الرأي بيتحل بسياسات المكتب"
+     ],
+     [
+      "٢",
+      "التقرير ما يتدونش قبل إتمام الفحص"
+     ],
+     [
+      "٣",
+      "توثيق الفحص جزء من ملف الارتباط"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "فاحص بيتحدى افتراضات تقييم قبل الإصدار"
+     ],
+     [
+      "٢",
+      "مدى مستقل غيّر النتيجة قبل ما التقرير يطلع"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Engagement Quality Reviews — An Objective Reviewer Before the Report",
+  "take_text": "An engagement quality review is an objective evaluation of the significant judgements before the report leaves: a qualified reviewer outside the team, working during the engagement not after it, and the report is not dated until the review is complete",
+  "scenes": [
+   {
+    "head": "What Is a Quality Review, and Who Needs One?",
+    "bullets": [
+     [
+      "✓",
+      "An objective evaluation of significant judgements and conclusions"
+     ],
+     [
+      "✓",
+      "Mandatory for listed audits and engagements the firm specifies"
+     ]
+    ]
+   },
+   {
+    "head": "Who Can Be a Quality Reviewer?",
+    "bullets": [
+     [
+      "1",
+      "Not a member of the engagement team"
+     ],
+     [
+      "2",
+      "Sufficient competence, experience and authority to challenge"
+     ],
+     [
+      "3",
+      "A cooling-off period: the former partner cannot review at once"
+     ]
+    ]
+   },
+   {
+    "head": "The Review's Nature, Timing and Extent",
+    "bullets": [
+     [
+      "1",
+      "Performed at appropriate points during the engagement"
+     ],
+     [
+      "2",
+      "Discussing significant matters with the engagement partner"
+     ],
+     [
+      "3",
+      "Reviewing selected documentation and the report's basis"
+     ],
+     [
+      "4",
+      "Evaluating conclusions on difficult, contentious matters"
+     ]
+    ]
+   },
+   {
+    "head": "Differences, Documentation and Completion",
+    "bullets": [
+     [
+      "1",
+      "Differences of opinion are resolved under firm policy"
+     ],
+     [
+      "2",
+      "The report is not dated before the review completes"
+     ],
+     [
+      "3",
+      "The review's documentation is part of the engagement file"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A reviewer challenging valuation assumptions pre-issuance"
+     ],
+     [
+      "2",
+      "An independent range changed the outcome before reporting"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار إدارة الجودة الدولي اتنين بيحكم فحوصات جودة الارتباطات: طبقة مراجعة موضوعية فوق شغل فريق الارتباط قبل ما التقرير يطلع للناس.",
+  "الفحص ده تقييم موضوعي للأحكام الجوهرية اللي عملها الفريق والاستنتاجات اللي وصلها، بينفذه شخص معيّن خصيصًا لدور الفاحص.",
+  "وهو إلزامي لمراجعات قوائم المنشآت المدرجة، ولأي ارتباطات تانية المكتب بيحددها بمعايير المخاطر في نظام إدارة الجودة عنده.",
+  "أول سؤال عملي: مين أصلًا مؤهل يبقى فاحص جودة؟",
+  "شرط بديهي: الفاحص مش عضو في فريق الارتباط، ومش هو اللي عمل الأحكام اللي هيراجعها — مفيش حد بيراجع نفسه.",
+  "ولازم عنده الكفاءة والقدرات والوقت والسلطة اللي تخليه يقدر يسائل شريك الارتباط فعلًا: فاحص أضعف من الفريق نفوذًا وخبرة بيتحول لختم شكلي.",
+  "وفيه قاعدة تهدئة مهمة: شريك الارتباط السابق ما ينفعش يبقى فاحص جودة لنفس الارتباط فورًا بعد ما يسيبه — المعيار بيطلب فترة تهدئة سنتين عادة عشان الموضوعية تبقى حقيقية.",
+  "بعد التعيين، طبيعة شغل الفاحص وتوقيته ليهم انضباط خاص.",
+  "الفحص بيتم في نقاط مناسبة أثناء الارتباط، مش كله في آخر يوم: لو اكتشف مشكلة جوهري قبل الإصدار بساعات، الوقت لتصحيحها بيبقى ضيق ومكلف.",
+  "وبيتناقش مع شريك الارتباط في الأمور الجوهرية: المخاطر الكبرى، والأحكام الحساسة، ومواضع الخلاف مع الإدارة.",
+  "وبيراجع وثائق ارتباط مختارة مرتبطة بأحكام الفريق الجوهرية، وبيقيّم أساس الاستنتاجات وأساس صياغة التقرير المقترح.",
+  "وتركيزه الأثقل على الأمور الصعبة أو المثيرة للجدل: تقديرات معقدة، ومواقف استمرارية، وعمليات غير عادية — فين ما الحكم غلطته غالية.",
+  "وفي نهاية الفحص، فيه قواعد اختلاف وإتمام صارمة.",
+  "لو الفاحص اختلف مع الفريق في حكم جوهري، الاختلاف بيتحل وفق سياسات المكتب وإجراءاته — وممكن يوصل لاستشارة أو تصعيد — والتقرير ما بيطلعش والخلاف مفتوح.",
+  "والقاعدة الحاكمة: شريك الارتباط ممنوع يدوّن تاريخ التقرير قبل ما الفاحص يبلغ إتمام الفحص. التقرير اللي يسبق إتمام الفحص كسر مباشر للمعيار.",
+  "وتوثيق الفحص — إجراءاته ونتائجه وإتمامه — جزء من وثائق الارتباط، والمسؤولية النهائية عن الارتباط بتفضل عند شريك الارتباط مش عند الفاحص.",
+  "خلينا نشوف مثال سريع بيوريك قيمة الفحص الحقيقي:",
+  "فريق ارتباط قبل تقدير إدارة لقيمة أصل غير ملموس بافتراضات نمو متفائلة، وشريك الارتباط مرتاح للنتيجة.",
+  "فاحص الجودة اتحدى الافتراضات وطلب مدى مستقل: المدى طلع أقل من تقدير الإدارة بفرق جوهري، والملف رجع للشغل، والتعديل اتعمل قبل الإصدار — بدل ما المشكلة تظهر في فحص خارجي بعد ما التقرير بقى في السوق.",
+  "والخلاصة اللي تفتكرها: فحص جودة الارتباط تقييم موضوعي للأحكام الجوهرية قبل ما التقرير يطلع: مراجع مؤهل مش من الفريق، بيشتغل أثناء الارتباط مش بعده، والتقرير ما يتدونش غير لما الفحص يخلص."
+ ],
+ "segs_en": [
+  "International Standard on Quality Management 2 governs engagement quality reviews: a layer of objective review over the engagement team's work, before the report goes out to the world.",
+  "This review is an objective evaluation of the significant judgements the team made and the conclusions it reached, performed by a person appointed specifically as the quality reviewer.",
+  "It is mandatory for audits of listed entities' statements, and for any other engagements the firm specifies by risk criteria in its quality management system.",
+  "First practical question: who is even eligible to be a quality reviewer?",
+  "An obvious condition: the reviewer is not a member of the engagement team, and is not the one who made the judgements he will review — nobody reviews himself.",
+  "He must have the competence, capabilities, time and authority to genuinely challenge the engagement partner: a reviewer weaker than the team in influence and experience becomes a rubber stamp.",
+  "There is an important cooling-off rule: the former engagement partner cannot become the quality reviewer for the same engagement immediately after leaving it — the standard requires a cooling-off period, ordinarily two years, so objectivity is real.",
+  "After appointment, the reviewer's work has its own discipline of nature and timing.",
+  "The review is performed at appropriate points during the engagement, not all on the last day: discovering a significant problem hours before issuance leaves correction time narrow and costly.",
+  "He discusses the significant matters with the engagement partner: the major risks, the sensitive judgements, and the points of disagreement with management.",
+  "He reviews selected engagement documentation related to the team's significant judgements, and evaluates the basis for the conclusions and for the wording of the proposed report.",
+  "His heaviest focus is on difficult or contentious matters: complex estimates, going-concern positions, unusual transactions — wherever a wrong judgement is expensive.",
+  "At the review's end, there are strict rules on differences and completion.",
+  "If the reviewer disagrees with the team on a significant judgement, the difference is resolved under the firm's policies and procedures — possibly reaching consultation or escalation — and the report does not go out with the disagreement open.",
+  "The governing rule: the engagement partner may not date the report before the reviewer notifies completion of the review. A report that precedes completion is a direct breach of the standard.",
+  "Documentation of the review — its procedures, results and completion — is part of the engagement documentation, and final responsibility for the engagement remains with the engagement partner, not the reviewer.",
+  "Let us see a quick example showing a real review's value:",
+  "An engagement team accepted management's valuation of an intangible asset on optimistic growth assumptions, and the engagement partner was comfortable with the result.",
+  "The quality reviewer challenged the assumptions and requested an independent range: the range came out materially below management's estimate, the file went back to work, and the adjustment was made before issuance — instead of the problem surfacing in an external inspection after the report was already in the market.",
+  "The takeaway: an engagement quality review is an objective evaluation of the significant judgements before the report leaves: a qualified reviewer outside the team, working during the engagement not after it, and the report is not dated until the review is complete."
+ ]
+}

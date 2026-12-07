@@ -1,0 +1,225 @@
+{
+ "num": 52,
+ "slug": "ias-10-events-after-reporting",
+ "file": "52-الأحداث بعد فترة التقرير (IAS 10).mp4",
+ "code_full": "IAS 10",
+ "chip": "IAS 10",
+ "ar": {
+  "title": "الأحداث بعد فترة التقرير — لحد تاريخ الاعتماد",
+  "take_text": "الفترة بين نهاية السنة واعتماد القوائم فترة حية: حدث بيأكد ظرف قائم بيعدّل، وحدث من ظرف جديد بيتفصح — وتاريخ الاعتماد هو الحد الفاصل، وكسر الاستمرارية بيقلب القاعدة كلها",
+  "scenes": [
+   {
+    "head": "الفترة والحد الفاصل",
+    "bullets": [
+     [
+      "✓",
+      "من نهاية فترة التقرير لحد تاريخ اعتماد الإصدار"
+     ],
+     [
+      "✓",
+      "وبعد الاعتماد، الأحداث بره نطاق المعيار"
+     ]
+    ]
+   },
+   {
+    "head": "أحداث معدّلة — أمثلة عملية",
+    "bullets": [
+     [
+      "١",
+      "تسوية دعوى كانت قائمة في التاريخ"
+     ],
+     [
+      "٢",
+      "إفلاس عميل بيأكد تعثره السابق"
+     ],
+     [
+      "٣",
+      "بيع مخزون بسعر بيكشف قيمة تاريخ التقرير"
+     ]
+    ]
+   },
+   {
+    "head": "أحداث غير معدّلة — إفصاح بس",
+    "bullets": [
+     [
+      "١",
+      "حريق أو كارثة بعد التاريخ"
+     ],
+     [
+      "٢",
+      "صفقة اندماج أو إعادة هيكلة معلنة بعد التاريخ"
+     ],
+     [
+      "٣",
+      "تغيرات أسعار صرف أو سوق استثنائية"
+     ],
+     [
+      "٤",
+      "الإفصاح: طبيعة الحدث وأثره المالي المقدر"
+     ]
+    ]
+   },
+   {
+    "head": "حالات خاصة دقيقة",
+    "bullets": [
+     [
+      "١",
+      "توزيعات معلنة بعد التاريخ: مش التزام"
+     ],
+     [
+      "٢",
+      "تدهور بيهدد الاستمرارية: القوائم ما تتعملش بافتراضها"
+     ],
+     [
+      "٣",
+      "تاريخ الاعتماد نفسه بيتفصح عنه ومين اعتمد"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "حكم نهائي بعد الإقفال أكبر من المخصص"
+     ],
+     [
+      "٢",
+      "بيأكد التزام التاريخ: المخصص بيتعدل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Events after the Reporting Period — Up to the Authorisation Date",
+  "take_text": "The period between year end and authorising the statements is a live period: an event confirming an existing condition adjusts, an event from a new condition is disclosed — the authorisation date is the dividing line, and a broken going concern overturns the whole rule",
+  "scenes": [
+   {
+    "head": "The Period and Its Dividing Line",
+    "bullets": [
+     [
+      "✓",
+      "From the period end to the authorisation-for-issue date"
+     ],
+     [
+      "✓",
+      "After authorisation, events fall outside the standard"
+     ]
+    ]
+   },
+   {
+    "head": "Adjusting Events — Practical Examples",
+    "bullets": [
+     [
+      "1",
+      "Settlement of a case pending at the date"
+     ],
+     [
+      "2",
+      "A customer's bankruptcy confirming earlier difficulty"
+     ],
+     [
+      "3",
+      "Inventory sold at a price revealing its date value"
+     ]
+    ]
+   },
+   {
+    "head": "Non-Adjusting Events — Disclosure Only",
+    "bullets": [
+     [
+      "1",
+      "A fire or catastrophe after the date"
+     ],
+     [
+      "2",
+      "A combination or restructuring announced after the date"
+     ],
+     [
+      "3",
+      "Exceptional exchange-rate or market movements"
+     ],
+     [
+      "4",
+      "The disclosure: the event's nature and estimated financial effect"
+     ]
+    ]
+   },
+   {
+    "head": "Delicate Special Cases",
+    "bullets": [
+     [
+      "1",
+      "Dividends declared after the date: not a liability"
+     ],
+     [
+      "2",
+      "Deterioration threatening going concern: no going-concern basis"
+     ],
+     [
+      "3",
+      "The authorisation date itself is disclosed, and by whom"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A final judgement after closing, above the provision"
+     ],
+     [
+      "2",
+      "It confirms the date's obligation: the provision adjusts"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي عشرة بيحكم الأحداث اللي بتحصل بعد نهاية فترة التقرير وقبل اعتماد القوائم المالية للإصدار.",
+  "الفترة دي محددة بدقة: بتبدأ بنهاية فترة التقرير وبتخلص بتاريخ الاعتماد — التاريخ اللي القوائم بقت فيه معتمدة للإصدار بره المنشأة.",
+  "وأي حدث بعد تاريخ الاعتماد بيخرج من نطاق المعيار ده، وبيتعامل معاه بمنطق مختلف تمامًا لو القوائم هتتعدل أو هتتسحب.",
+  "النوع الأول من الأحداث هو الأحداث المعدّلة، وأمثلتها بتثبت القاعدة.",
+  "حدث بيقدم دليل على ظرف كان قائم في تاريخ التقرير بيعدّل الأرقام: أشهره تسوية دعوى قضائية كانت منظورة في التاريخ بمبلغ مختلف عن المخصص.",
+  "وإفلاس عميل بعد التاريخ بيأكد إنه كان متعثر أصلًا في التاريخ: رصيده بيُعاد تقييمه في قوائم السنة المنتهية مش بيتأجل للسنة الجاية.",
+  "وبالمثل، بيع مخزون بعد التاريخ بسعر أقل من تكلفته ممكن يكون دليل على صافي قيمته القابلة للتحقق في تاريخ التقرير نفسه، فبيعدّل التقييم.",
+  "النوع التاني أحداث غير معدّلة: بتشير لظروف نشأت بعد التاريخ.",
+  "حريق دمر مصنع أو مخزن بعد نهاية السنة: ظرف جديد، فأرقام السنة المنتهية ما بتتعدلش — بس الحدث جوهري وبيحتاج إفصاح.",
+  "وصفقات كبيرة بعد التاريخ: اندماج أعمال، أو شراء أو بيع شركة تابعة، أو خطة إعادة هيكلة معلنة، أو إصدار أسهم أو سندات جوهري.",
+  "وتغيرات استثنائية في أسعار الصرف أو أسعار السوق بعد التاريخ، أو التزامات وضمانات جديدة كبيرة نشأت بعد التاريخ.",
+  "والإفصاح المطلوب لكل حدث غير معدل جوهري: طبيعة الحدث، وتقدير أثره المالي — أو التصريح إن التقدير غير ممكن — عشان القارئ يعدل قراءته بنفسه.",
+  "وفيه حالات خاصة دقيقة المعيار بيعالجها صراحة.",
+  "توزيعات الأرباح المعلنة أو المقترحة بعد تاريخ التقرير ما بتعملش التزام في تاريخ التقرير، فما بتتسجلش في الميزانية — بتتفصح عنها بس.",
+  "ولو تدهور بعد التاريخ أوضح إن افتراض الاستمرارية لم يعد مناسب، القوائم ما بتتعملش أصلًا على أساس الاستمرارية — دي الحالة الوحيدة اللي حدث لاحق بيغير أساس الإعداد كله مش رقم فيه.",
+  "وبيتفصح عن تاريخ اعتماد القوائم للإصدار ومين اللي اعتمدها، لأن التاريخ ده هو اللي بيقفل نافذة مسؤولية الأحداث اللاحقة.",
+  "خلينا نشوف مثال سريع بيجمع التصنيف والتعديل:",
+  "شركة عندها دعوى في تاريخ الإقفال ومخصص جزئي. بعد الإقفال بشهر، وقبل اعتماد القوائم، صدر حكم نهائي بمبلغ أكبر من المخصص بكتير.",
+  "الحكم حدث معدل: بيأكد حجم التزام كان قائم في التاريخ. المخصص بيتعدل للمبلغ الجديد، والقوائم ما بتتعتمدش غير بعد التعديل والإفصاح عن طبيعة القضية وأثر الحكم.",
+  "والخلاصة اللي تفتكرها: الفترة بين نهاية السنة واعتماد القوائم فترة حية: حدث بيأكد ظرف قائم بيعدّل، وحدث من ظرف جديد بيتفصح — وتاريخ الاعتماد هو الحد الفاصل، وكسر الاستمرارية بيقلب القاعدة كلها."
+ ],
+ "segs_en": [
+  "International Accounting Standard 10 governs events occurring after the end of the reporting period and before the financial statements are authorised for issue.",
+  "That period is defined precisely: it starts at the end of the reporting period and ends at the authorisation date — the date the statements became authorised for issue outside the entity.",
+  "Any event after the authorisation date falls outside this standard's scope, and is dealt with under entirely different logic if the statements are to be amended or withdrawn.",
+  "The first type of events is adjusting events, and its examples establish the rule.",
+  "An event providing evidence of a condition that existed at the reporting date adjusts the figures: the most famous is settling a lawsuit that was pending at the date for an amount different from the provision.",
+  "A customer's bankruptcy after the date confirms he was already in difficulty at the date: his balance is re-measured in the ended year's statements, not deferred to the next year.",
+  "Similarly, selling inventory after the date below its cost may be evidence of its net realisable value at the reporting date itself, so it adjusts the measurement.",
+  "The second type is non-adjusting events: they indicate conditions that arose after the date.",
+  "A fire destroying a plant or warehouse after year end: a new condition, so the ended year's figures are not adjusted — but the event is material and needs disclosure.",
+  "Major transactions after the date: a business combination, buying or selling a subsidiary, an announced restructuring plan, or a material issue of shares or bonds.",
+  "Exceptional changes in exchange rates or market prices after the date, or major new commitments and guarantees arising after the date.",
+  "The disclosure required for each material non-adjusting event: the event's nature, and an estimate of its financial effect — or a statement that estimation is not possible — so the reader can adjust his own reading.",
+  "There are delicate special cases the standard addresses expressly.",
+  "Dividends declared or proposed after the reporting date create no liability at the reporting date, so they are not recorded in the balance sheet — they are only disclosed.",
+  "If deterioration after the date shows the going-concern assumption is no longer appropriate, the statements are not prepared on a going-concern basis at all — the one case where a subsequent event changes the whole basis of preparation, not a figure in it.",
+  "The authorisation date of the statements for issue is disclosed, and who authorised them — because that date closes the window of subsequent-events responsibility.",
+  "Let us see a quick example joining classification and adjustment:",
+  "A company has a lawsuit at the closing date and a partial provision. A month after closing, before the statements are authorised, a final judgement is issued for an amount far above the provision.",
+  "The judgement is an adjusting event: it confirms the size of an obligation that existed at the date. The provision is adjusted to the new amount, and the statements are not authorised until the adjustment and disclosure of the case's nature and the judgement's effect are made.",
+  "The takeaway: the period between year end and authorising the statements is a live period: an event confirming an existing condition adjusts, an event from a new condition is disclosed — the authorisation date is the dividing line, and a broken going concern overturns the whole rule."
+ ]
+}

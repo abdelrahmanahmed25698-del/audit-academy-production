@@ -1,0 +1,225 @@
+{
+ "num": 58,
+ "slug": "ias-24-related-party-disclosures",
+ "file": "58-الإفصاحات عن الأطراف ذات العلاقة (IAS 24).mp4",
+ "code_full": "IAS 24",
+ "chip": "IAS 24",
+ "ar": {
+  "title": "الإفصاحات عن الأطراف ذات العلاقة — مين وبيتفصح عن إيه",
+  "take_text": "إفصاح الطرف ذي العلاقة بيخلي القارئ يشوف العمليات اللي ممكن ما تكونش بشروط السوق: حدد الطرف صح، وافصح عن الطبيعة والمبالغ والشروط، وادعاء التسعير السوقي ما يتقالش من غير أساس",
+  "scenes": [
+   {
+    "head": "الطرف ذو العلاقة بيتحدد إزاي؟",
+    "bullets": [
+     [
+      "✓",
+      "سيطرة أو سيطرة مشتركة أو نفوذ جوهري"
+     ],
+     [
+      "✓",
+      "وأفراد إدارة رئيسيين وأقاربهم المقربين"
+     ]
+    ]
+   },
+   {
+    "head": "علاقات دايمًا داخلة وأخرى لأ",
+    "bullets": [
+     [
+      "١",
+      "أم وتابعة وشقيقة وأعضاء مجلس وإدارة عليا"
+     ],
+     [
+      "٢",
+      "خطط منافع ما بعد الخدمة للموظفين"
+     ],
+     [
+      "٣",
+      "مش طرف: ممول عادي أو عميل كبير أو جهة حكومية بذاتها"
+     ]
+    ]
+   },
+   {
+    "head": "إيه اللي بيتفصح عنه؟",
+    "bullets": [
+     [
+      "١",
+      "علاقات أم وتابعة حتى من غير عمليات"
+     ],
+     [
+      "٢",
+      "مبالغ العمليات والأرصدة القائمة وشروطها"
+     ],
+     [
+      "٣",
+      "مخصصات ديون مشكوك فيها على الأرصدة"
+     ],
+     [
+      "٤",
+      "تعويضات الإدارة الرئيسية بفئاتها"
+     ]
+    ]
+   },
+   {
+    "head": "ادعاء شروط السوق وحدوده",
+    "bullets": [
+     [
+      "١",
+      "ما يتقالش «بشروط مكافئة للسوق» إلا بدليل"
+     ],
+     [
+      "٢",
+      "الإفصاح بيتجمع بفئات الأطراف مش باسم كل طرف"
+     ],
+     [
+      "٣",
+      "عمليات الحكومة المستثناة ليها إفصاح مخفف"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "قرض لشركة شقيقة من غير فايدة ولا ضمان"
+     ],
+     [
+      "٢",
+      "الإفصاح الكامل بالشروط هو اللي بيحمي القارئ"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Related Party Disclosures — Who Counts and What Is Disclosed",
+  "take_text": "Related-party disclosure lets the reader see transactions that may not be on market terms: identify the party correctly, disclose the nature, amounts and terms — and an arm's-length claim is never made without a basis",
+  "scenes": [
+   {
+    "head": "How Is a Related Party Identified?",
+    "bullets": [
+     [
+      "✓",
+      "Control, joint control, or significant influence"
+     ],
+     [
+      "✓",
+      "Plus key management personnel and their close family"
+     ]
+    ]
+   },
+   {
+    "head": "Relationships Always In, and Others Not",
+    "bullets": [
+     [
+      "1",
+      "Parent, subsidiary, fellow subsidiary, directors and senior management"
+     ],
+     [
+      "2",
+      "Post-employment benefit plans for the employees"
+     ],
+     [
+      "3",
+      "Not a party: an ordinary lender, a big customer, a government as such"
+     ]
+    ]
+   },
+   {
+    "head": "What Is Disclosed?",
+    "bullets": [
+     [
+      "1",
+      "Parent-subsidiary relationships even without transactions"
+     ],
+     [
+      "2",
+      "Transaction amounts, outstanding balances and their terms"
+     ],
+     [
+      "3",
+      "Doubtful-debt provisions on those balances"
+     ],
+     [
+      "4",
+      "Key management compensation in its categories"
+     ]
+    ]
+   },
+   {
+    "head": "The Arm's-Length Claim and Its Limits",
+    "bullets": [
+     [
+      "1",
+      "'On terms equivalent to market' is said only with evidence"
+     ],
+     [
+      "2",
+      "Disclosure is aggregated by party category, not every name"
+     ],
+     [
+      "3",
+      "Government-related exemptions carry lighter disclosure"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "An interest-free, unsecured loan to a fellow subsidiary"
+     ],
+     [
+      "2",
+      "Full disclosure of the terms is what protects the reader"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي أربعة وعشرين بيحكم الإفصاح عن الأطراف ذات العلاقة: المعيار اللي بيخلي العمليات غير السوقية المحتملة مرئية لقارئ القوائم. منطقه الأساسي: لما طرفين بينهم علاقة خاصة، عملياتهم ممكن ما تكونش اتعملت بنفس شروط السوق المستقل، فوجود العلاقة نفسه معلومة جوهرية.",
+  "الطرف ذو العلاقة — بتعريف المعيار الدقيق — شخص أو منشأة مرتبط بالمنشأة المعدة للقوائم: بسيطرة كاملة أو مشتركة عليها، أو بنفوذ جوهري فيها، أو بعضوية في إدارتها الرئيسية.",
+  "وبيشمل كمان أفراد العائلة المقربين للأشخاص دول، والمنشآت اللي أي منهم بيسيطر عليها أو ليه نفوذ جوهري فيها — العلاقة بتتنقل عبر الأشخاص.",
+  "وبعض العلاقات بتتصنف تلقائيًا وأخرى بتخرج صراحة.",
+  "داخلة دايمًا: الشركة الأم والتابعة والشقيقة، والمشاريع المشتركة والشركات الزميلة، وأعضاء مجلس الإدارة والإدارة الرئيسية وأقاربهم، وخطط منافع ما بعد الخدمة لصالح موظفي المنشأة.",
+  "وخارجة بطبيعتها: الممولون والبنوك في تعاملهم العادي، والعملاء والموردون الكبار لمجرد حجم التعامل، والجهات الحكومية لمجرد سلطتها العامة — الاعتماد الاقتصادي لوحده ما بيعملش طرف ذي علاقة.",
+  "ولاحظ إن العلاقة بين شركتين تابعتين لنفس الأم طرف ذو علاقة حتى لو ما فيش عمليات بينهم في الفترة — العلاقة بتتفصح والعمليات موضوع تاني.",
+  "بعد التحديد، الإفصاح المطلوب له محاور ثابتة.",
+  "علاقات الأم والتابعة بتتفصح دايمًا — اسم الأم والمساهم النهائي المسيطر — حتى لو ما حصلتش أي عمليات في الفترة، لأن هيكل السيطرة معلومة بذاتها.",
+  "ولو حصلت عمليات: بيتفصح عن طبيعتها ومبالغها، والأرصدة القائمة في تاريخ التقرير وشروطها — مضمونة ولا لأ، وطبيعة المقابل — وأي ضمانات مقدمة أو مستلمة.",
+  "وبيتفصح عن مخصصات الديون المشكوك في تحصيلها المتعلقة بأرصدة الأطراف ومصروفها في الفترة، لأن جودة أرصدة الأقارب سؤال مشروع عند أي قارئ.",
+  "وتعويضات أفراد الإدارة الرئيسية بتتفصح بإجماليها وفئاتها: قصيرة الأجل، وما بعد الخدمة، وأخرى طويلة الأجل، وإنهاء خدمة، ومدفوعات على أساس أسهم.",
+  "وفيه حدود وانضباط لطريقة الإفصاح نفسها.",
+  "ادعاء إن العمليات تمت بشروط مكافئة لشروط السوق ما يتقالش في الإيضاحات إلا لو يقدر يتأيد بدليل فعلي — الادعاء الفارغ أخطر من سكوته.",
+  "والإفصاح بيتم بتجميع البنود المتشابهة حسب فئات الأطراف — أم، تابعة، إدارة رئيسية، أخرى — مش بسرد كل طرف بالاسم، إلا لو الفصل ضروري للفهم.",
+  "وللمنشآت المرتبطة بالحكومة فيه إعفاء جزئي من تفاصيل العمليات الفردية، مقابل إفصاح عن اسم الحكومة وطبيعة العلاقة والعمليات الجوهرية نوعيًا وكميًا بشكل إجمالي.",
+  "خلينا نشوف مثال سريع:",
+  "شركة أقرضت شركة شقيقة مبلغ كبير من غير فايدة ومن غير ضمان وبأجل مفتوح، واكتفت في الإيضاحات بذكر «قروض لأطراف ذات علاقة» برقم إجمالي.",
+  "الإفصاح ده ناقص جوهريًا: القارئ محتاج يعرف الشروط — غياب الفايدة والضمان والأجل — لأنها هي اللي بتخليه يقيم إن القرض ده دعم مالي متنكر مش عملية سوقية. اكتمال الشروط هو جوهر المعيار.",
+  "والخلاصة اللي تفتكرها: إفصاح الطرف ذي العلاقة بيخلي القارئ يشوف العمليات اللي ممكن ما تكونش بشروط السوق: حدد الطرف صح، وافصح عن الطبيعة والمبالغ والشروط، وادعاء التسعير السوقي ما يتقالش من غير أساس."
+ ],
+ "segs_en": [
+  "International Accounting Standard 24 governs related party disclosures: the standard that makes potentially non-market transactions visible to the statements' reader. Its basic logic: when two parties share a special relationship, their transactions may not have been made on independent market terms — so the existence of the relationship itself is material information.",
+  "A related party — by the standard's precise definition — is a person or entity related to the reporting entity: through full or joint control over it, significant influence over it, or membership of its key management.",
+  "It also includes the close family members of those persons, and entities any of them controls or significantly influences — the relationship travels through people.",
+  "Some relationships classify automatically, and others are expressly excluded.",
+  "Always in: the parent, subsidiaries and fellow subsidiaries, joint ventures and associates, board members and key management and their relatives, and post-employment benefit plans for the entity's employees.",
+  "Out by nature: lenders and banks in their ordinary dealings, large customers and suppliers merely by volume of trade, and government bodies merely by their general authority — economic dependence alone does not create a related party.",
+  "Note that the relationship between two subsidiaries of the same parent is a related-party relationship even if no transactions occurred between them in the period — the relationship is disclosed; transactions are another matter.",
+  "After identification, the required disclosure has fixed axes.",
+  "Parent-subsidiary relationships are always disclosed — the parent's name and the ultimate controlling party — even if no transactions occurred in the period, because the control structure is information in itself.",
+  "If transactions occurred: their nature and amounts are disclosed, the outstanding balances at the reporting date and their terms — secured or not, and the nature of consideration — and any guarantees given or received.",
+  "Provisions for doubtful debts relating to related-party balances, and their expense for the period, are disclosed — because the quality of relatives' balances is a legitimate question for any reader.",
+  "Key management personnel compensation is disclosed in total and by its categories: short-term, post-employment, other long-term, termination benefits, and share-based payments.",
+  "There are limits and discipline on the manner of disclosure itself.",
+  "A claim that transactions were made on terms equivalent to market terms is stated in the notes only if it can be substantiated by actual evidence — an empty claim is more dangerous than its silence.",
+  "Disclosure is made by aggregating similar items by party category — parent, subsidiaries, key management, others — not by listing every party by name, unless separation is necessary for understanding.",
+  "For government-related entities there is a partial exemption from individual transaction details, in exchange for disclosing the government's name, the relationship's nature, and the material transactions qualitatively and quantitatively in aggregate.",
+  "Let us see a quick example:",
+  "A company lent a fellow subsidiary a large amount, interest-free, unsecured and with an open term, and its note merely stated 'loans to related parties' with a total figure.",
+  "That disclosure is materially deficient: the reader needs to know the terms — the absence of interest, security and term — because they let him judge that this loan is disguised financial support, not a market transaction. Completeness of terms is the standard's essence.",
+  "The takeaway: related-party disclosure lets the reader see transactions that may not be on market terms: identify the party correctly, disclose the nature, amounts and terms — and an arm's-length claim is never made without a basis."
+ ]
+}

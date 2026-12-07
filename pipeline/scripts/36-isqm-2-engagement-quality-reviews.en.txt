@@ -1,0 +1,20 @@
+1. International Standard on Quality Management 2 governs engagement quality reviews: a layer of objective review over the engagement team's work, before the report goes out to the world.
+2. This review is an objective evaluation of the significant judgements the team made and the conclusions it reached, performed by a person appointed specifically as the quality reviewer.
+3. It is mandatory for audits of listed entities' statements, and for any other engagements the firm specifies by risk criteria in its quality management system.
+4. First practical question: who is even eligible to be a quality reviewer?
+5. An obvious condition: the reviewer is not a member of the engagement team, and is not the one who made the judgements he will review — nobody reviews himself.
+6. He must have the competence, capabilities, time and authority to genuinely challenge the engagement partner: a reviewer weaker than the team in influence and experience becomes a rubber stamp.
+7. There is an important cooling-off rule: the former engagement partner cannot become the quality reviewer for the same engagement immediately after leaving it — the standard requires a cooling-off period, ordinarily two years, so objectivity is real.
+8. After appointment, the reviewer's work has its own discipline of nature and timing.
+9. The review is performed at appropriate points during the engagement, not all on the last day: discovering a significant problem hours before issuance leaves correction time narrow and costly.
+10. He discusses the significant matters with the engagement partner: the major risks, the sensitive judgements, and the points of disagreement with management.
+11. He reviews selected engagement documentation related to the team's significant judgements, and evaluates the basis for the conclusions and for the wording of the proposed report.
+12. His heaviest focus is on difficult or contentious matters: complex estimates, going-concern positions, unusual transactions — wherever a wrong judgement is expensive.
+13. At the review's end, there are strict rules on differences and completion.
+14. If the reviewer disagrees with the team on a significant judgement, the difference is resolved under the firm's policies and procedures — possibly reaching consultation or escalation — and the report does not go out with the disagreement open.
+15. The governing rule: the engagement partner may not date the report before the reviewer notifies completion of the review. A report that precedes completion is a direct breach of the standard.
+16. Documentation of the review — its procedures, results and completion — is part of the engagement documentation, and final responsibility for the engagement remains with the engagement partner, not the reviewer.
+17. Let us see a quick example showing a real review's value:
+18. An engagement team accepted management's valuation of an intangible asset on optimistic growth assumptions, and the engagement partner was comfortable with the result.
+19. The quality reviewer challenged the assumptions and requested an independent range: the range came out materially below management's estimate, the file went back to work, and the adjustment was made before issuance — instead of the problem surfacing in an external inspection after the report was already in the market.
+20. The takeaway: an engagement quality review is an objective evaluation of the significant judgements before the report leaves: a qualified reviewer outside the team, working during the engagement not after it, and the report is not dated until the review is complete.

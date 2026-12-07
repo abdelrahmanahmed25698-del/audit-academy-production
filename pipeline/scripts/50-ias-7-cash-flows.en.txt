@@ -1,0 +1,20 @@
+1. International Accounting Standard 7 governs the statement of cash flows: the statement explaining the movement of cash and cash equivalents during the period.
+2. It answers a question neither the income statement nor the balance sheet answers: exactly where cash was generated, where it was spent, and why its balance moved as it did.
+3. Every flow in it is classified into just one of three activities: operating, investing or financing — and classification follows the activity's nature, not the account's name.
+4. We start with operating activities, the statement's heart and its most important indicator.
+5. Operating flows are the receipts and payments of the principal revenue-producing activities: collections from customers, payments to suppliers and employees, and usually income taxes.
+6. Net operating cash flow is presented by one of two methods: the direct, with gross receipts and payments lines, or the indirect, by adjusting profit — the standard encourages the direct and permits the indirect.
+7. That figure matters because it measures the entity's ability to generate cash from its own business sufficient for its operations, debts and investments without external financing.
+8. The other two activities need clean boundaries.
+9. Investing activities: acquiring and disposing of long-term assets — buying and selling property, equipment and investments not included in cash and equivalents — showing the scale of spending on future resources.
+10. Financing activities: transactions changing the size and composition of capital and borrowings: share issues, loans received and repaid, dividends paid, and the principal element of lease payments.
+11. Some items' classification is a policy choice but must be consistent and stated: interest and dividends received and paid are classified consistently from period to period under the entity's policy.
+12. Non-cash investing and financing transactions — like acquiring an asset under a lease liability or converting debt to shares — stay outside the statement and are disclosed in the notes, because the statement is purely cash.
+13. Because the indirect method is the common one, its steps must be second nature.
+14. You start from profit before tax, as it stands in the income statement.
+15. Then you adjust for the effect of non-cash items — depreciation, provisions and valuation differences — for items whose cash effect is investing or financing, and you remove the effect of accruals and deferrals.
+16. Finally you adjust working capital movements: increases in inventory and receivables consume cash, increases in payables add to it — and the result is the actual net operating cash.
+17. Let us see a quick example showing why this statement matters:
+18. A company reported a large profit, yet its net operating cash flow was sharply negative in the same year.
+19. Analysis shows the cause: the profit was built on credit sales never collected, and inventory ballooned in preparation for growth that never came. The statement revealed that the profit was accounting, not cash — information no other statement shows.
+20. The takeaway: cash flows are classified by the activity's nature, not the account's name: operating from the heart of the business, investing in long-term assets, financing from owners and lenders — and the indirect method walks from profit back to cash in understandable steps.

@@ -1,0 +1,225 @@
+{
+ "num": 38,
+ "slug": "isre-2410-interim-review",
+ "file": "38-فحص المعلومات المالية الأولية (ISRE 2410).mp4",
+ "code_full": "ISRE 2410",
+ "chip": "ISRE 2410",
+ "ar": {
+  "title": "فحص المعلومات المالية الأولية — مراجع المنشأة نفسه",
+  "take_text": "فحص المعلومات الأولية بيبني على فهمك من مراجعة السنة: حدّث فهمك، واسأل وحلّل حوالين التغيرات، وأي تحريف جوهري يقابلك بيتحرك فورًا للإدارة والحوكمة",
+  "scenes": [
+   {
+    "head": "فحص أولي بخصوصية مهمة",
+    "bullets": [
+     [
+      "✓",
+      "بينفذه مراجع القوائم السنوية نفسه"
+     ],
+     [
+      "✓",
+      "وبيستند لفهمه المتراكم عن المنشأة"
+     ]
+    ]
+   },
+   {
+    "head": "حدّث فهمك الأول",
+    "bullets": [
+     [
+      "١",
+      "اقرأ المعلومات الأولية وقارن بفترات سابقة"
+     ],
+     [
+      "٢",
+      "حدّث فهمك للنشاط والسياسات والتغيرات"
+     ],
+     [
+      "٣",
+      "حدد الأهمية للمعلومات الأولية"
+     ]
+    ]
+   },
+   {
+    "head": "استفسارات وتحليلات موجهة",
+    "bullets": [
+     [
+      "١",
+      "اسأل عن تغيرات السياسات والعمليات غير العادية"
+     ],
+     [
+      "٢",
+      "حلّل العلاقات وقارن بالسنوي والأولي السابق"
+     ],
+     [
+      "٣",
+      "اقرأ المحاضر وراجع الأحداث اللاحقة"
+     ],
+     [
+      "٤",
+      "اسأل عن الدعاوى والأطراف ذات العلاقة والاستمرارية"
+     ]
+    ]
+   },
+   {
+    "head": "التواصل والاستنتاج",
+    "bullets": [
+     [
+      "١",
+      "بلّغ الإدارة فورًا بأي تحريف محتمل"
+     ],
+     [
+      "٢",
+      "ما اتصححش؟ بلّغ الحوكمة وعدّل الاستنتاج"
+     ],
+     [
+      "٣",
+      "وثّق الأمور الجوهرية المتواصلة"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "ربع تاني: هامش غريب كشف تخفيض مخزون ناقص"
+     ],
+     [
+      "٢",
+      "الإدارة رفضت التعديل: الاستنتاج اتعدل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Review of Interim Financial Information — by the Entity's Own Auditor",
+  "take_text": "An interim review builds on your understanding from the annual audit: update that understanding, enquire and analyse around the changes, and any material misstatement you meet moves immediately to management and governance",
+  "scenes": [
+   {
+    "head": "An Interim Review with an Important Special Feature",
+    "bullets": [
+     [
+      "✓",
+      "Performed by the auditor of the annual statements himself"
+     ],
+     [
+      "✓",
+      "Resting on his accumulated understanding of the entity"
+     ]
+    ]
+   },
+   {
+    "head": "Update Your Understanding First",
+    "bullets": [
+     [
+      "1",
+      "Read the interim information; compare with prior periods"
+     ],
+     [
+      "2",
+      "Update your grasp of the business, policies and changes"
+     ],
+     [
+      "3",
+      "Set materiality for the interim information"
+     ]
+    ]
+   },
+   {
+    "head": "Directed Enquiries and Analytics",
+    "bullets": [
+     [
+      "1",
+      "Enquire about policy changes and unusual transactions"
+     ],
+     [
+      "2",
+      "Analyse relationships; compare with annual and prior interim"
+     ],
+     [
+      "3",
+      "Read minutes and review subsequent events"
+     ],
+     [
+      "4",
+      "Enquire on litigation, related parties and going concern"
+     ]
+    ]
+   },
+   {
+    "head": "Communication and Conclusion",
+    "bullets": [
+     [
+      "1",
+      "Report any possible misstatement to management at once"
+     ],
+     [
+      "2",
+      "Uncorrected? Inform governance and modify the conclusion"
+     ],
+     [
+      "3",
+      "Document the significant matters communicated"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Second quarter: a strange margin exposing a missing write-down"
+     ],
+     [
+      "2",
+      "Management refused the fix: the conclusion was modified"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار مهام الفحص الدولي ألفين وأربعمية وعشرة بيحكم فحص المعلومات المالية الأولية — الربع سنوية ونصف السنوية — وله خصوصية بتفرقه عن أي فحص تاني.",
+  "الخصوصية هي إن اللي بينفذ الفحص هو مراجع القوائم السنوية للمنشأة نفسه، مش أي محاسب خارجي.",
+  "وبالتالي الفحص بيبني على فهم عميق متراكم من مراجعة السنة: أنظمة المنشأة ومخاطرها ومواضع ضعفها معروفة لك من قبل ما تبدأ.",
+  "شغلك بيبدأ بتحديث الفهم ده على الفترة الأولية.",
+  "اقرأ المعلومات المالية الأولية وقارنها بالفترة المقابلة والفترة السابقة، وحط عينك من أول لحظة على أي حركة غير متوقعة.",
+  "وحدّث فهمك لنشاط المنشأة وسياساتها المحاسبية وأي تغيرات حصلت من آخر مراجعة سنوية: هيكل جديد، نظام جديد، إدارة جديدة.",
+  "وحدد أهمية نسبية خاصة بالمعلومات الأولية — عادة على أساس نتائج الفترة الأولية نفسها — لأن استنتاجك بيقف عليها هي مش على قوائم السنة.",
+  "بعد التحديث، أدواتك الأساسية هي الاستفسار والتحليل، موجهة بدقة.",
+  "استفسر عن أي تغيرات في السياسات المحاسبية، وعمليات غير عادية أو معقدة في الفترة، وأي تعديلات جوهرية اتعملت في الإقفال الأولي.",
+  "ونفذ إجراءات تحليلية: قارن العلاقات والنسب بالفترات الأولية السابقة وبالسنة الكاملة، ودوّر على العلاقات اللي انكسرت من غير تفسير.",
+  "واقرأ محاضر الاجتماعات في الفترة، وراجع الأحداث اللاحقة لتاريخ المعلومات الأولية والأمور اللي ممكن تحتاج تعديل أو إفصاح.",
+  "واستفسر تحديدًا عن تحديثات الدعاوى والمطالبات، وعمليات الأطراف ذات العلاقة، وأي مؤشرات على مشاكل استمرارية ظهرت في الفترة.",
+  "وختام الفحص بيحكمه تواصل سريع واستنتاج منضبط.",
+  "لو قابلك ما يلفت انتباهك لتحريف جوهري محتمل، بلّغ الإدارة فورًا واطلب التحقيق والتعديل — في الفحص الأولي السرعة مهمة لأن التقرير بيطلع في مواعيد سوق ضيقة.",
+  "ولو التحريف الجوهري ما اتصححش، بلّغ المكلفين بالحوكمة وعدّل استنتاجك في تقرير الفحص أو امتنع عن إصداره حسب الحال.",
+  "ووثّق الأمور الجوهرية اللي تواصلت بيها ونتائجها، لأنها جزء من أساس استنتاجك السلبي ومدخلات مهمة لمراجعة نهاية السنة الجاية.",
+  "خلينا نشوف مثال سريع من فحص ربع سنوي:",
+  "في فحص الربع التاني لشركة تجزئة، تحليلك أظهر هامش ربح إجمالي ثابت تقريبًا رغم ارتفاع تكلفة المخزون المعلن في السوق وانخفاض أسعار البيع.",
+  "الاستفسار والتحليل الأعمق وصلوا للسبب: تخفيض قيمة مخزون بطيء الحركة كان لازم يتسجل في الربع ومتأجل لآخر السنة. الإدارة رفضت التعديل الربعي — فاستنتاج فحصك اتعدل، والموضوع اتوثق لملف مراجعة السنة.",
+  "والخلاصة اللي تفتكرها: فحص المعلومات الأولية بيبني على فهمك من مراجعة السنة: حدّث فهمك، واسأل وحلّل حوالين التغيرات، وأي تحريف جوهري يقابلك بيتحرك فورًا للإدارة والحوكمة."
+ ],
+ "segs_en": [
+  "International Standard on Review Engagements 2410 governs the review of interim financial information — quarterly and half-yearly — and it has a special feature separating it from any other review.",
+  "The special feature is that the reviewer is the auditor of the entity's annual statements himself, not any outside accountant.",
+  "The review therefore builds on deep accumulated understanding from the annual audit: the entity's systems, risks and weak points are known to you before you begin.",
+  "Your work starts by updating that understanding for the interim period.",
+  "Read the interim financial information and compare it with the corresponding and preceding periods, with your eye from the first moment on any unexpected movement.",
+  "Update your grasp of the entity's business, its accounting policies, and any changes since the last annual audit: a new structure, a new system, new management.",
+  "Set materiality specifically for the interim information — ordinarily based on the interim period's own results — because your conclusion stands on it, not on the annual statements.",
+  "After updating, your main tools are enquiry and analysis, precisely directed.",
+  "Enquire about any changes in accounting policies, unusual or complex transactions in the period, and any material adjustments made in the interim closing.",
+  "Perform analytical procedures: compare relationships and ratios with prior interim periods and with the full year, and hunt for relationships that broke without explanation.",
+  "Read the period's meeting minutes, and review events subsequent to the interim information's date and matters that may need adjustment or disclosure.",
+  "Enquire specifically about updates to litigation and claims, related-party transactions, and any going-concern problem indicators that appeared in the period.",
+  "The review's close is governed by fast communication and a disciplined conclusion.",
+  "If something comes to your attention suggesting a possible material misstatement, inform management immediately and request investigation and correction — in an interim review speed matters, because the report is issued against tight market deadlines.",
+  "If the material misstatement is not corrected, inform those charged with governance and modify your conclusion in the review report, or refrain from issuing it, as the case requires.",
+  "Document the significant matters you communicated and their outcomes — they are part of the basis of your negative conclusion, and important inputs to the coming year-end audit.",
+  "Let us see a quick example from a quarterly review:",
+  "Reviewing the second quarter of a retail company, your analysis showed a nearly flat gross margin despite announced rises in inventory cost in the market and falling selling prices.",
+  "Deeper enquiry and analysis reached the cause: a write-down of slow-moving inventory that should have been recorded in the quarter, deferred to year end. Management refused the quarterly correction — so your review conclusion was modified, and the matter documented into the annual audit file.",
+  "The takeaway: an interim review builds on your understanding from the annual audit: update that understanding, enquire and analyse around the changes, and any material misstatement you meet moves immediately to management and governance."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "num": 27,
+ "slug": "isa-501-specific-items",
+ "file": "27-معيار المراجعة الدولي 501- أدلة المراجعة- اعتبارات محددة لبنود مختارة.mp4",
+ "code_full": "ISA 501",
+ "chip": "ISA 501",
+ "ar": {
+  "title": "اعتبارات خاصة لبنود مختارة — المخزون والدعاوى والأطراف",
+  "take_text": "بنود معينة ليها أدلة معينة: احضر الجرد واختبر العدين، واقرأ مراسلات المحامين، وقسّم معلومات القطاعات على مصدرها",
+  "scenes": [
+   {
+    "head": "ليه بنود معينة ليها معيار خاص؟",
+    "bullets": [
+     [
+      "✓",
+      "لأن إثباتها بالإجراءات العادية صعب"
+     ],
+     [
+      "✓",
+      "المخزون والدعاوى ومعلومات القطاعات"
+     ]
+    ]
+   },
+   {
+    "head": "المخزون: حضور الجرد",
+    "bullets": [
+     [
+      "١",
+      "احضر الجرد الفعلي وقيم تعليماته"
+     ],
+     [
+      "٢",
+      "اختبر العد من الأرضية للدفاتر والعكس"
+     ],
+     [
+      "٣",
+      "سجّل آخر أرقام الاستلام والصرف للقطع"
+     ]
+    ]
+   },
+   {
+    "head": "الدعاوى والمطالبات",
+    "bullets": [
+     [
+      "١",
+      "راجع مراسلات المحامين والمستشارين"
+     ],
+     [
+      "٢",
+      "ناقش الإدارة في القضايا القائمة والمحتملة"
+     ],
+     [
+      "٣",
+      "قيّم الاعتراف والإفصاح على أساس الردود"
+     ],
+     [
+      "٤",
+      "رفض التواصل مع المحامي = قيد نطاق"
+     ]
+    ]
+   },
+   {
+    "head": "معلومات القطاعات",
+    "bullets": [
+     [
+      "١",
+      "افهم طريقة التحديد والتجميع"
+     ],
+     [
+      "٢",
+      "قارن بمصادر داخلية متوافقة"
+     ],
+     [
+      "٣",
+      "اختبر التوزيعات والاستبعادات بين القطاعات"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "في الجرد: عدّك بيختلف عن عد العميل"
+     ],
+     [
+      "٢",
+      "أعد العد فورًا ووثّق الفرق وسببه"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Specific Considerations for Selected Items — Inventory, Litigation and Segments",
+  "take_text": "Certain items have certain evidence: attend the count and test both directions, read the lawyers' correspondence, and trace segment information back to its source",
+  "scenes": [
+   {
+    "head": "Why Do Certain Items Have Their Own Standard?",
+    "bullets": [
+     [
+      "✓",
+      "Because ordinary procedures struggle to prove them"
+     ],
+     [
+      "✓",
+      "Inventory, litigation and segment information"
+     ]
+    ]
+   },
+   {
+    "head": "Inventory: Attending the Count",
+    "bullets": [
+     [
+      "1",
+      "Attend the physical count and evaluate its instructions"
+     ],
+     [
+      "2",
+      "Test counting from floor to records and back"
+     ],
+     [
+      "3",
+      "Record the last receipt and issue numbers for cut-off"
+     ]
+    ]
+   },
+   {
+    "head": "Litigation and Claims",
+    "bullets": [
+     [
+      "1",
+      "Review correspondence with lawyers and counsel"
+     ],
+     [
+      "2",
+      "Discuss existing and possible cases with management"
+     ],
+     [
+      "3",
+      "Evaluate recognition and disclosure on the replies"
+     ],
+     [
+      "4",
+      "Refusal to contact the lawyer is a scope limitation"
+     ]
+    ]
+   },
+   {
+    "head": "Segment Information",
+    "bullets": [
+     [
+      "1",
+      "Understand the identification and aggregation method"
+     ],
+     [
+      "2",
+      "Compare with consistent internal sources"
+     ],
+     [
+      "3",
+      "Test allocations and eliminations between segments"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "At the count: your count differs from the client's"
+     ],
+     [
+      "2",
+      "Recount immediately and document the difference and cause"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وواحد بيعالج بنود مختارة إثباتها بالإجراءات العادية صعب، فالمعيار بيحدد لها أدلة وإجراءات مخصوصة.",
+  "البنود دي هي أساسًا: المخزون، والدعاوى والمطالبات، ومعلومات القطاعات — وكل واحد فيهم له طبيعة خطر مختلفة.",
+  "القاعدة العامة اللي بتجمعهم: لما البند ما بيتشافش في الدفاتر بسهولة، لازم تروح لمصدره الفيزيائي أو القانوني أو الإداري بنفسك.",
+  "نبدأ بالمخزون، وهو أشهر بنود المعيار.",
+  "لو المخزون جوهري، احضر الجرد الفعلي: قيّم تعليمات الإدارة للجرد وسيطرتها على العملية، وراقب التنفيذ بعينك مش بتقاريرهم.",
+  "ونفذ عدك الاختباري في الاتجاهين: من الأرضية لقوائم الجرد عشان الاكتمال، ومن القوائم للأرضية عشان الوجود. اتجاه واحد بيغطي تأكيد واحد بس.",
+  "وسجّل آخر أرقام مستندات الاستلام والصرف قبل الجرد وبعده، لأنها مفتاح اختبار القطع الصحيح للمخزون والمشتريات والمبيعات حوالين تاريخ الإقفال.",
+  "البند التاني: الدعاوى والمطالبات، ودليلها الأساسي بره الشركة.",
+  "راجع مراسلات الإدارة مع المحامين والمستشارين القانونيين، واطلب خطاب مباشر من المحامي عن القضايا القائمة وتقييمه لنتائجها المحتملة.",
+  "وناقش الإدارة في اكتمال قائمة القضايا: هل فيه مطالبات محتملة أو تهديدات بدعاوى ما اتقالتش؟ وقارن كلامهم بمصروفات القضايا والمحاضر.",
+  "وبناء على ردود المحامين قيّم سلامة الاعتراف بالمخصصات والإفصاح عن الالتزامات المحتملة وفق معيار المحاسبة سبعة وتلاتين.",
+  "وخلي بالك: لو الإدارة رفضت تسمح لك بالتواصل مع محاميها في قضية جوهرية، ده قيد على نطاق شغلك وأثره ممكن يوصل لتعديل الرأي.",
+  "البند التالت أخف بس محتاج فهم: معلومات القطاعات.",
+  "افهم الطريقة اللي الإدارة بتحدد بيها القطاعات وبتجمعها، لأن الإفصاح القطاعي مبني على أسلوب الإدارة الداخلي في التقرير.",
+  "وقارن أرقام القطاعات بمصادر داخلية متوافقة — تقارير مجلس الإدارة والموازنات — ودوّر على أي اختلاف بين اللي بيتراجع داخليًا واللي بيتفصح عنه.",
+  "واختبر منطق التوزيعات والاستبعادات بين القطاعات، لأن الخطأ الشائع إن إجمالي القطاعات ما يرجعش لإجمالي القوائم من غير فروق مفصولة وموضحة.",
+  "خلينا نشوف مثال سريع من قلب الجرد:",
+  "أثناء حضورك الجرد، عدّك الاختباري لصنف معين طلع أقل من عد فريق العميل لنفس الموقع.",
+  "ما تسجلش الفرق وتمشي: أعد العد فورًا بحضور الطرفين، وحدد السبب — صنف متكرر في موقعين أو وحدة قياس مختلفة — ووثّق النتيجة ومدى انتشارها قبل ما الجرد يخلص والأدلة تتحرك.",
+  "والخلاصة اللي تفتكرها: بنود معينة ليها أدلة معينة: احضر الجرد واختبر العدين، واقرأ مراسلات المحامين، وقسّم معلومات القطاعات على مصدرها."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 501 addresses selected items that ordinary procedures struggle to prove, so the standard specifies particular evidence and procedures for them.",
+  "These items are mainly: inventory, litigation and claims, and segment information — each with a different risk nature.",
+  "The general rule joining them: when an item cannot easily be seen in the ledgers, you must go to its physical, legal or managerial source yourself.",
+  "We start with inventory — the standard's most famous item.",
+  "If inventory is material, attend the physical count: evaluate management's counting instructions and their control over the process, and observe the execution with your own eyes, not through their reports.",
+  "Perform your test counts in both directions: from the floor to the count sheets for completeness, and from the sheets to the floor for existence. One direction covers only one assertion.",
+  "Record the last goods-received and issue document numbers before and after the count — they are the key to testing cut-off of inventory, purchases and sales around the closing date.",
+  "The second item: litigation and claims, whose main evidence sits outside the company.",
+  "Review management's correspondence with lawyers and legal counsel, and request a direct letter from the lawyer about existing cases and his assessment of their possible outcomes.",
+  "Discuss with management the completeness of the case list: are there possible claims or threatened actions that were not mentioned? Compare their account with legal expenses and minutes.",
+  "On the basis of the lawyers' replies, evaluate the soundness of provision recognition and contingent-liability disclosure under Accounting Standard 37.",
+  "Note: if management refuses to allow you to communicate with their lawyer on a material case, that is a limitation on your scope, whose effect can reach a modified opinion.",
+  "The third item is lighter but needs understanding: segment information.",
+  "Understand the method by which management identifies and aggregates segments, because segment disclosure is built on management's internal reporting approach.",
+  "Compare the segment figures with consistent internal sources — board reports and budgets — and look for any divergence between what is reviewed internally and what is disclosed.",
+  "Test the logic of allocations and eliminations between segments, because the common error is segment totals that do not reconcile back to the statements' totals without unexplained differences.",
+  "Let us see a quick example from the heart of the count:",
+  "While attending the count, your test count of one item comes out lower than the client's team count for the same location.",
+  "Do not just record the difference and walk away: recount immediately with both parties present, determine the cause — an item duplicated across two locations, or a different unit of measure — and document the result and its spread before the count ends and the evidence moves.",
+  "The takeaway: certain items have certain evidence: attend the count and test both directions, read the lawyers' correspondence, and trace segment information back to its source."
+ ]
+}

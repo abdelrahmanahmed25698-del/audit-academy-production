@@ -1,0 +1,20 @@
+1. International Auditing Practice Note 1000 focuses on auditing financial instruments — not a binding standard, but the most important risk map for this file.
+2. Financial instruments — from loans and bonds to complex derivatives — combine structural complexity, valuation difficulty, accounting sensitivity, and volumes that can move with the market faster than any other item.
+3. That is why this file needs understanding before testing, and expertise that may exceed the ordinary team's.
+4. The right start: understand your client's portfolio, product by product.
+5. Understand each instrument's nature and its actual contractual terms from its original documents, not from management's description: the cash flows, maturities, embedded options and settlement terms.
+6. Determine the business purpose of holding it: hedging a specific risk? Investment? Speculation? The purpose sets the expected accounting and exposes any suspicious classification.
+7. Understand management's risk management strategy and the limits approved by the board — because breached limits, or their absence altogether, are risk information in themselves.
+8. After understanding, the work concentrates on four simultaneous fronts.
+9. Front one, classification and measurement: was the instrument classified correctly by business model and contractual cash flow characteristics? A classification error changes the entire measurement basis.
+10. Front two, valuation: evaluate the fair value and its inputs — active market prices, observable inputs, or models with unobservable inputs, which are the most dangerous and the most in need of independent testing.
+11. Front three, controls around treasury and dealing: segregation between execution, recording and settlement, approved and monitored limits, and periodic reconciliations with counterparties and banks.
+12. Front four, completeness: hunt for derivatives and commitments sitting off balance sheet or unrecorded — bank and counterparty confirmations here are a primary discovery tool, not merely balance confirmation.
+13. Two closing fronts complete the picture.
+14. Hedge accounting: it is not applied by intentions — it needs formal documentation of the hedging relationship from its inception, a genuine economic relationship between the item and the instrument, and ongoing effectiveness assessment. Missing documentation bars hedge treatment however sincere the intention.
+15. Risk disclosures: evaluate the completeness and adequacy of credit, liquidity and market risk disclosures and fair value sensitivities under Disclosure Standard 7 — in financial instruments, disclosure is part of the number itself.
+16. When models or products exceed your team's expertise, using your own valuation expert becomes a professional necessity: you evaluate his competence and test his assumptions and inputs, and the responsibility stays with you.
+17. Let us see a quick example of the documentation rule:
+18. A company bought a currency derivative and accounts for it as a hedge of future purchase cash flows, deferring its valuation differences in other comprehensive income.
+19. Examining the file, you find no formal hedge documentation from the instrument's purchase date — the documentation was created retrospectively during your audit. Without contemporaneous documentation of the relationship, hedge accounting does not apply: the differences go to profit or loss, and the adjustment may be material.
+20. The takeaway: financial instruments gather every risk factor into one file: understand the product and its business purpose first, then fight on the fronts of classification, valuation and controls — and an expert is a necessity, not a luxury, for the complex ones.

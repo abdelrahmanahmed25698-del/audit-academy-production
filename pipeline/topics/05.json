@@ -1,0 +1,225 @@
+{
+ "num": 5,
+ "slug": "fraud-related-parties",
+ "file": "05-الغش والأطراف ذات العلاقة.mp4",
+ "code_full": "ISA 240 · ISA 250 · ISA 550",
+ "chip": "ISA 240",
+ "ar": {
+  "title": "الغش والأطراف ذات العلاقة",
+  "take_text": "مسؤولية منع الغش على الإدارة — ومسؤوليتك إنك ما تثقش بزيادة: افترض الخطر، واختبر التجاوز، ودوّر على اللي مش معلن",
+  "scenes": [
+   {
+    "head": "الغش: مين مسؤول عن إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "المنع والاكتشاف مسؤولية الإدارة والحوكمة"
+     ],
+     [
+      "✓",
+      "ومسؤوليتك: تأكيد معقول بشك مهني"
+     ]
+    ]
+   },
+   {
+    "head": "افتراض الغش في الإيراد — ISA 240",
+    "bullets": [
+     [
+      "١",
+      "افترض خطر غش في الاعتراف بالإيراد"
+     ],
+     [
+      "٢",
+      "حدد أنواع الإيراد والتأكيدات المتأثرة"
+     ],
+     [
+      "٣",
+      "نفيت الافتراض؟ وثّق ليه بالدليل"
+     ]
+    ]
+   },
+   {
+    "head": "مواجهة تجاوز الإدارة للرقابة",
+    "bullets": [
+     [
+      "١",
+      "اختبار قيود اليومية والتسويات"
+     ],
+     [
+      "٢",
+      "فحص التقديرات عن مؤشرات التحيز"
+     ],
+     [
+      "٣",
+      "منطق الأعمال للمعاملات غير المعتادة"
+     ],
+     [
+      "٤",
+      "عنصر عدم القدرة على التنبؤ"
+     ]
+    ]
+   },
+   {
+    "head": "الأطراف ذات العلاقة — ISA 550",
+    "bullets": [
+     [
+      "١",
+      "راجع المعاملات ومنطقها والإفصاح عنها"
+     ],
+     [
+      "٢",
+      "الأطراف غير المعلنة هي الأخطر"
+     ],
+     [
+      "٣",
+      "وعدم الالتزام بالقوانين — ISA 250: قيّم الأثر"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "قيود يدوية كبيرة على الإيراد آخر يوم"
+     ],
+     [
+      "٢",
+      "اختبرها بمعايير محددة وأدلة مؤيدة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Fraud and Related Parties",
+  "take_text": "Preventing fraud is management's responsibility — yours is to never over-trust: presume the risk, test the override, and hunt for what is not declared",
+  "scenes": [
+   {
+    "head": "Fraud: Who Is Responsible for What?",
+    "bullets": [
+     [
+      "✓",
+      "Prevention and detection: management and governance"
+     ],
+     [
+      "✓",
+      "Yours: reasonable assurance with scepticism"
+     ]
+    ]
+   },
+   {
+    "head": "The Presumed Fraud Risk in Revenue — ISA 240",
+    "bullets": [
+     [
+      "1",
+      "Presume a fraud risk in revenue recognition"
+     ],
+     [
+      "2",
+      "Identify the revenue types and assertions affected"
+     ],
+     [
+      "3",
+      "Rebutted the presumption? Document why"
+     ]
+    ]
+   },
+   {
+    "head": "Addressing Management Override",
+    "bullets": [
+     [
+      "1",
+      "Test journal entries and adjustments"
+     ],
+     [
+      "2",
+      "Review estimates for indicators of bias"
+     ],
+     [
+      "3",
+      "Business rationale of unusual transactions"
+     ],
+     [
+      "4",
+      "An element of unpredictability"
+     ]
+    ]
+   },
+   {
+    "head": "Related Parties — ISA 550",
+    "bullets": [
+     [
+      "1",
+      "Review transactions, rationale and disclosure"
+     ],
+     [
+      "2",
+      "Undeclared parties are the most dangerous"
+     ],
+     [
+      "3",
+      "Non-compliance — ISA 250: evaluate the effect"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Large manual journals to revenue on the last day"
+     ],
+     [
+      "2",
+      "Test them against set criteria and corroboration"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "درس النهاردة عن أصعب سؤال في المراجعة: إزاي تختبر حاجة الإدارة نفسها تقدر تتجاوز الرقابة وتخفيها؟",
+  "أول حاجة لازم تثبت: المسؤولية الأساسية عن منع الغش واكتشافه على الإدارة والمكلفين بالحوكمة، هم اللي صمموا الرقابة وهم اللي بيشغلوها.",
+  "بس ده ما بيوقعش مسؤوليتك: إنت مسؤول توصل لتأكيد معقول إن القوائم خالية من تحريف جوهري بسبب غش أو خطأ، وبشك مهني صاحي طول الارتباط.",
+  "معيار المراجعة الدولي ميتين وأربعين بيبدأ من افتراض واضح في موضوع الإيراد بالذات.",
+  "الافتراض: فيه خطر غش في الاعتراف بالإيراد. نقطة. إنت بتبدأ من هنا، مش بتسأل نفسك الأول هل فيه خطر ولا لأ.",
+  "شغلك إنك تحدد: أي أنواع إيراد وأي معاملات وأي تأكيدات هي اللي الخطر مركز عليها عند العميل ده بالذات؟",
+  "ولو وصلت إن الافتراض مش منطبق في الحالة دي، ما تكتبهاش وخلاص: وثّق أسبابك والدليل اللي بنيت عليه، لأن نفي الافتراض قرار هيتسأل عنه.",
+  "بعد الافتراض، بييجي قلب الدرس: تجاوز الإدارة للرقابة، لأن الإدارة في موقع يسمح لها تتخطى أي ضابط.",
+  "الإجراء الأول: اختبار قيود اليومية والتسويات. راجع القيود اليدوية والقيود آخر الفترة والقيود اللي اتعملت بحسابات نادرًا ما بتستخدم.",
+  "الإجراء التاني: افحص التقديرات المحاسبية عن مؤشرات التحيز — افتح تقديرات السنة اللي فاتت وقارنها بالنتائج الفعلية، وشوف الاتجاه دايمًا لصالح الإدارة ولا لأ.",
+  "الإجراء التالت: أي معاملة جوهرية بره النشاط المعتاد، اسأل عن منطق الأعمال وراها. معاملة من غير منطق اقتصادي مفهوم هي علامة خطر بحد ذاتها.",
+  "وضيف لشغلك عنصر عدم القدرة على التنبؤ: غيّر كل سنة حاجة في إجراءاتك — عينة مختلفة، توقيت مختلف، بند ما حدش بيبص عليه — عشان شغلك ما يبقاش متوقع.",
+  "الغش مش بيشتغل لوحده دايمًا، وكتير بيعدي من بوابة الأطراف ذات العلاقة.",
+  "بمعيار المراجعة الدولي خمسمية وخمسين: راجع معاملات الأطراف ذات العلاقة ومنطق أعمالها وإفصاحها، وتأكد إن المعاملة بشروط السوق ولا فيها ميزة مخبية.",
+  "وخلي بالك: أخطر طرف ذي علاقة هو اللي مش معلن أصلًا. دوّر في السجلات والمساهمين والمديرين عن علاقات مش مصرح بيها.",
+  "ولو اكتشفت عدم التزام بقوانين وأنظمة، معيار المراجعة الدولي ميتين وخمسين بيخليك تفهم طبيعته، وتناقشه مع الإدارة والحوكمة، وتقيّم أثره على القوائم والتقرير.",
+  "خلينا نشوف مثال سريع بيجمع خيوط الدرس:",
+  "لقيت قيود يومية يدوية كبيرة على حساب الإيراد اتسجلت في آخر يوم في السنة، واللي عملها المدير المالي نفسه. دي صورة كلاسيكية لتجاوز الإدارة.",
+  "التصرف الصح: اختبر القيود دي بمعايير اختيار محددة وموثقة، افحص المستندات المؤيدة، اسأل عن سبب كل قيد، وشوف لو النمط ده متكرر في فترات تانية.",
+  "والخلاصة اللي تفتكرها: مسؤولية منع الغش على الإدارة — ومسؤوليتك إنك ما تثقش بزيادة: افترض الخطر، واختبر التجاوز، ودوّر على اللي مش معلن."
+ ],
+ "segs_en": [
+  "Today's lesson tackles the hardest question in auditing: how do you test for something management itself can override controls to conceal?",
+  "First, fix the responsibilities: the primary responsibility for preventing and detecting fraud rests with management and those charged with governance — they designed the controls and they operate them.",
+  "But that does not remove yours: you are responsible for obtaining reasonable assurance that the statements are free from material misstatement due to fraud or error, with professional scepticism alive throughout the engagement.",
+  "International Standard on Auditing 240 starts from a clear presumption, specifically about revenue.",
+  "The presumption: there is a fraud risk in revenue recognition. Full stop. You start from there — you do not first ask yourself whether a risk exists.",
+  "Your job is to identify: which types of revenue, which transactions, and which assertions does the risk focus on, for this particular client?",
+  "And if you conclude the presumption does not apply here, do not just write it down: document your reasons and the evidence behind them, because rebutting the presumption is a decision you will be asked about.",
+  "After the presumption comes the heart of the lesson: management override of controls — because management is positioned to bypass any control.",
+  "Procedure one: test journal entries and adjustments. Review manual entries, period-end entries, and entries posted to accounts that are rarely used.",
+  "Procedure two: review accounting estimates for indicators of bias — open last year's estimates, compare them with actual outcomes, and see whether the direction always favours management.",
+  "Procedure three: for any significant transaction outside the normal course of business, ask about its business rationale. A transaction with no understandable economic logic is a risk flag in itself.",
+  "And add an element of unpredictability to your work: change something every year — a different sample, different timing, an area nobody usually looks at — so your work cannot be anticipated.",
+  "Fraud does not always travel alone; very often it passes through the related-party gate.",
+  "Under International Standard on Auditing 550: review related party transactions, their business rationale and their disclosure, and check whether terms are arm's length or carry a hidden benefit.",
+  "And be alert: the most dangerous related party is the one that is not declared at all. Search records, shareholders and directors for relationships nobody has disclosed.",
+  "And if you find non-compliance with laws and regulations, International Standard on Auditing 250 has you understand its nature, discuss it with management and governance, and evaluate its effect on the statements and the report.",
+  "Let us see a quick example that ties the threads together:",
+  "You find large manual journal entries to revenue posted on the last day of the year — by the finance director himself. That is a classic picture of management override.",
+  "The right response: test those entries against documented selection criteria, inspect the supporting documents, ask the reason for each entry, and check whether the pattern repeats in other periods.",
+  "The takeaway: preventing fraud is management's responsibility — yours is to never over-trust: presume the risk, test the override, and hunt for what is not declared."
+ ]
+}

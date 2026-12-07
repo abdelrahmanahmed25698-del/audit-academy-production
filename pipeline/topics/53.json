@@ -1,0 +1,225 @@
+{
+ "num": 53,
+ "slug": "ias-12-income-taxes",
+ "file": "53-ضرائب الدخل (IAS 12).mp4",
+ "code_full": "IAS 12",
+ "chip": "IAS 12",
+ "ar": {
+  "title": "ضرائب الدخل — فروق مؤقتة وضرائب مؤجلة",
+  "take_text": "الضريبة المؤجلة بتتبع الفرق المؤقت بين القيمة الدفترية والأساس الضريبي: التزام بيتولد من فرق خاضع مستقبلًا، وأصل ما بيتعرفش بيه إلا لو الربح الخاضع المستقبلي مرجح",
+  "scenes": [
+   {
+    "head": "ليه فيه ضريبة مؤجلة أصلًا؟",
+    "bullets": [
+     [
+      "✓",
+      "لأن الربح المحاسبي والخاضع بيختلفوا في التوقيت"
+     ],
+     [
+      "✓",
+      "والفرق المؤقت هو بطل المعيار"
+     ]
+    ]
+   },
+   {
+    "head": "الفرق المؤقت والأساس الضريبي",
+    "bullets": [
+     [
+      "١",
+      "الأساس الضريبي: المبلغ المنسوب ضريبيًا للأصل أو الالتزام"
+     ],
+     [
+      "٢",
+      "فرق خاضع مستقبلًا بيولّد التزام مؤجل"
+     ],
+     [
+      "٣",
+      "وفرق قابل للخصم بيولّد أصل محتمل"
+     ]
+    ]
+   },
+   {
+    "head": "الاعتراف والاستثناءات",
+    "bullets": [
+     [
+      "١",
+      "الالتزام المؤجل بيتعرف بيه لكل الفروق الخاضعة تقريبًا"
+     ],
+     [
+      "٢",
+      "الأصل المؤجل: بس لو الربح الخاضع المستقبلي مرجح"
+     ],
+     [
+      "٣",
+      "استثناء الاعتراف الأولي في ظروف ضيقة"
+     ],
+     [
+      "٤",
+      "الخسائر الضريبية المرحلة محتاجة دليل إقناع أقوى"
+     ]
+    ]
+   },
+   {
+    "head": "القياس والمراجعة والعرض",
+    "bullets": [
+     [
+      "١",
+      "بالمعدلات المتوقع تطبيقها عند الانعكاس"
+     ],
+     [
+      "٢",
+      "من غير خصم أبدًا"
+     ],
+     [
+      "٣",
+      "الأصل المؤجل بيتراجع كل فترة وممكن ينخفض"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "إهلاك ضريبي أسرع من المحاسبي"
+     ],
+     [
+      "٢",
+      "فرق خاضع بيولّد التزام ضريبي مؤجل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Income Taxes — Temporary Differences and Deferred Tax",
+  "take_text": "Deferred tax follows the temporary difference between carrying amount and tax base: a liability arises from a future taxable difference, and an asset is recognised only when future taxable profit is probable",
+  "scenes": [
+   {
+    "head": "Why Does Deferred Tax Exist at All?",
+    "bullets": [
+     [
+      "✓",
+      "Because accounting and taxable profit differ in timing"
+     ],
+     [
+      "✓",
+      "And the temporary difference is the standard's hero"
+     ]
+    ]
+   },
+   {
+    "head": "Temporary Differences and the Tax Base",
+    "bullets": [
+     [
+      "1",
+      "The tax base: the amount attributed for tax to the asset or liability"
+     ],
+     [
+      "2",
+      "A future taxable difference generates a deferred liability"
+     ],
+     [
+      "3",
+      "And a deductible difference generates a possible asset"
+     ]
+    ]
+   },
+   {
+    "head": "Recognition and the Exceptions",
+    "bullets": [
+     [
+      "1",
+      "A deferred liability is recognised for nearly all taxable differences"
+     ],
+     [
+      "2",
+      "A deferred asset: only if future taxable profit is probable"
+     ],
+     [
+      "3",
+      "The initial recognition exception in narrow conditions"
+     ],
+     [
+      "4",
+      "Carried-forward tax losses need stronger convincing evidence"
+     ]
+    ]
+   },
+   {
+    "head": "Measurement, Review and Presentation",
+    "bullets": [
+     [
+      "1",
+      "At the rates expected to apply on reversal"
+     ],
+     [
+      "2",
+      "Never discounted"
+     ],
+     [
+      "3",
+      "The deferred asset is reviewed each period and may fall"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Tax depreciation faster than accounting depreciation"
+     ],
+     [
+      "2",
+      "A taxable difference generating a deferred tax liability"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي اتناشر بيحكم المحاسبة عن ضرائب الدخل: الضريبة الحالية المستحقة عن الفترة، والضريبة المؤجلة اللي هي قلب المعيار.",
+  "سبب وجود المؤجلة بسيط: الربح المحاسبي والربح الخاضع للضريبة بيختلفوا في توقيت الاعتراف بك بنود كتير، والاختلاف ده بيخلق آثار ضريبية مستقبلية لازم تظهر النهاردة.",
+  "والأداة اللي المعيار بيشتغل بيها هي مفهوم الفرق المؤقت.",
+  "الفرق المؤقت هو الفرق بين القيمة الدفترية للأصل أو الالتزام في الميزانية، وأساسه الضريبي.",
+  "الأساس الضريبي للأصل هو المبلغ اللي هيتخصم ضريبيًا مقابل المنافع الاقتصادية لما القيمة الدفترية تتحقق، وللالتزام هو قيمته الدفترية ناقص أي مبالغ هتتخصم مستقبلًا.",
+  "ولو الفرق هيولّد مبالغ خاضعة للضريبة في المستقبل — زي أصل قيمته الدفترية أعلى من أساسه الضريبي — فده فرق مؤقت خاضع بيولّد التزام ضريبي مؤجل.",
+  "ولو الفرق هيولّد مبالغ قابلة للخصم مستقبلًا — زي مخصص مسجل محاسبيًا ولسه ما اتخصمش ضريبيًا — فده فرق قابل للخصم ممكن يولّد أصل ضريبي مؤجل بشروط.",
+  "قواعد الاعتراف بالمؤجل فيها عدم تماثل مقصود.",
+  "الالتزام الضريبي المؤجل بيتعرف بيه لكل الفروق المؤقتة الخاضعة تقريبًا: الضريبة هتتدفع لما الفرق ينعكس، والاعتراف بيها واجب مهما كانت التوقعات.",
+  "أما الأصل الضريبي المؤجل فبيتعرف بيه بس بالقدر اللي مرجح معاه توفر ربح خاضع مستقبلي يقدر يستوعب الخصم — من غير ربح مستقبلي مرجح، الأصل ده وهم محاسبي.",
+  "وفيه استثناء الاعتراف الأولي: فرق ناتج من الاعتراف الأولي بأصل أو التزام في معاملة مش تجميع أعمال وما أثرتش على ربح محاسبي ولا خاضع وقتها — ده ما بيولّدش مؤجل.",
+  "والخسائر الضريبية غير المستخدمة المرحلة بتحتاج دليل إقناع قوي على أرباح مستقبلية، خصوصًا لو المنشأة عندها تاريخ خسائر حديث — المعيار هنا متشدد بوعي.",
+  "وبعد الاعتراف، القياس والمراجعة ليهم قواعد ثابتة.",
+  "المؤجل بيتقاس بمعدلات الضريبة — والقوانين — المتوقع تطبيقها في الفترة اللي الفرق هينعكس فيها، على أساس المعدلات المقررة أو شبه المقررة في تاريخ التقرير.",
+  "وممنوع خصم الأصول والالتزامات المؤجلة أبدًا مهما طالت فترة الانعكاس: بتتعرض بقيمتها الاسمية الكاملة.",
+  "والأصل المؤجل بيتراجع في كل تاريخ تقرير: لو لم يعد مرجح توفر الربح الخاضع الكافي، قيمته الدفترية بتنخفض — ولو الظروف اتحسنت بعد كده، الانخفاض ممكن يترد.",
+  "خلينا نشوف مثال سريع على أشهر فرق مؤقت:",
+  "أصل بيتهلك محاسبيًا على عشر سنين، وضريبيًا على خمس سنين. بعد سنتين، قيمته الدفترية بقت أعلى من أساسه الضريبي بفرق واضح.",
+  "الفرق ده خاضع مستقبلًا: لما الإهلاك المحاسبي يكمل بعد ما الضريبي خلص، المنشأة هتدفع ضريبة على منافع اتخصمت ضريبيًا بدري. النتيجة: التزام ضريبي مؤجل بمعدل الضريبة المتوقع على مبلغ الفرق.",
+  "والخلاصة اللي تفتكرها: الضريبة المؤجلة بتتبع الفرق المؤقت بين القيمة الدفترية والأساس الضريبي: التزام بيتولد من فرق خاضع مستقبلًا، وأصل ما بيتعرفش بيه إلا لو الربح الخاضع المستقبلي مرجح."
+ ],
+ "segs_en": [
+  "International Accounting Standard 12 governs accounting for income taxes: the current tax payable for the period, and deferred tax — the standard's heart.",
+  "Deferred tax exists for a simple reason: accounting profit and taxable profit differ in the timing of recognising many items, and that difference creates future tax effects that must appear today.",
+  "The tool the standard works with is the concept of the temporary difference.",
+  "A temporary difference is the difference between the carrying amount of an asset or liability in the balance sheet, and its tax base.",
+  "The tax base of an asset is the amount deductible for tax against the economic benefits when the carrying amount is recovered; for a liability, it is its carrying amount less any amounts deductible in the future.",
+  "If the difference will generate taxable amounts in the future — like an asset whose carrying amount exceeds its tax base — that is a taxable temporary difference generating a deferred tax liability.",
+  "If the difference will generate deductible amounts in the future — like a provision recorded in the accounts not yet deducted for tax — that is a deductible difference that may generate a deferred tax asset, on conditions.",
+  "The recognition rules for deferred tax carry a deliberate asymmetry.",
+  "A deferred tax liability is recognised for nearly all taxable temporary differences: the tax will be paid when the difference reverses, and recognising it is obligatory whatever the forecasts.",
+  "A deferred tax asset, however, is recognised only to the extent that it is probable future taxable profit will be available to absorb the deduction — without probable future profit, that asset is an accounting illusion.",
+  "There is the initial recognition exception: a difference arising on initial recognition of an asset or liability in a transaction that is not a business combination and affected neither accounting nor taxable profit at the time — that generates no deferred tax.",
+  "Unused carried-forward tax losses need strong convincing evidence of future profits, especially if the entity has a recent history of losses — the standard is consciously strict here.",
+  "After recognition, measurement and review follow fixed rules.",
+  "Deferred tax is measured at the tax rates — and laws — expected to apply in the period the difference reverses, based on rates enacted or substantively enacted at the reporting date.",
+  "Deferred tax assets and liabilities are never discounted, however long the reversal period: they are presented at their full nominal amounts.",
+  "The deferred asset is reviewed at each reporting date: if sufficient taxable profit is no longer probable, its carrying amount is reduced — and if conditions later improve, the reduction can be reversed.",
+  "Let us see a quick example of the most famous temporary difference:",
+  "An asset is depreciated in the accounts over ten years, and for tax over five years. After two years, its carrying amount stands clearly above its tax base.",
+  "That difference is taxable in the future: when accounting depreciation continues after tax depreciation has finished, the entity will pay tax on benefits already deducted early for tax. The result: a deferred tax liability at the expected tax rate on the difference.",
+  "The takeaway: deferred tax follows the temporary difference between carrying amount and tax base: a liability arises from a future taxable difference, and an asset is recognised only when future taxable profit is probable."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "num": 11,
+ "slug": "assurance-fundamentals-isae3000",
+ "file": "11-أساسيات ارتباطات التأكيد — ISAE 3000.mp4",
+ "code_full": "ISAE 3000 (Revised)",
+ "chip": "ISAE 3000",
+ "ar": {
+  "title": "أساسيات ارتباطات التأكيد",
+  "take_text": "التأكيد بيتبني على خمسة عناصر وبوابة قبول — والمستوى اللي وعدت بيه هو اللي بيصمم شغلك، وأي مؤشر يظهر بيعمّق الشغل في مكانه",
+  "scenes": [
+   {
+    "head": "إيه اللي يخلي شغل يبقى «تأكيد»؟",
+    "bullets": [
+     [
+      "✓",
+      "خمسة عناصر لازم تكتمل"
+     ],
+     [
+      "✓",
+      "ومستويين: تأكيد معقول أو محدود"
+     ]
+    ]
+   },
+   {
+    "head": "العناصر الخمسة",
+    "bullets": [
+     [
+      "١",
+      "علاقة ثلاثية الأطراف"
+     ],
+     [
+      "٢",
+      "موضوع مناسب ومعايير مناسبة"
+     ],
+     [
+      "٣",
+      "أدلة كافية ومناسبة وتقرير كتابي"
+     ]
+    ]
+   },
+   {
+    "head": "بوابة القبول والمعايير",
+    "bullets": [
+     [
+      "١",
+      "شروط مسبقة قبل ما تقبل"
+     ],
+     [
+      "٢",
+      "المعايير: ملائمة وكاملة وموثوقة"
+     ],
+     [
+      "٣",
+      "ومحايدة ومفهومة للمستخدمين"
+     ],
+     [
+      "٤",
+      "أدوار ومسؤوليات واضحة من الأول"
+     ]
+    ]
+   },
+   {
+    "head": "صمم الشغل حسب المستوى",
+    "bullets": [
+     [
+      "١",
+      "معقول: مخاطر وتقييم واستجابة"
+     ],
+     [
+      "٢",
+      "محدود: تركيز على أماكن التحريف الأرجح"
+     ],
+     [
+      "٣",
+      "أي مؤشر يظهر: عمّق في مكانه بس"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "تأكيد محدود على تقرير استدامة — قفزة طاقة"
+     ],
+     [
+      "٢",
+      "عمّق بفواتير وقراءات لحد ما المؤشر يتحل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Fundamentals of Assurance Engagements",
+  "take_text": "Assurance is built on five elements and an acceptance gate — the level you promised designs your work, and any indicator that appears deepens the work right where it sits",
+  "scenes": [
+   {
+    "head": "What Makes Work 'Assurance'?",
+    "bullets": [
+     [
+      "✓",
+      "Five elements must all be present"
+     ],
+     [
+      "✓",
+      "And two levels: reasonable or limited"
+     ]
+    ]
+   },
+   {
+    "head": "The Five Elements",
+    "bullets": [
+     [
+      "1",
+      "A three-party relationship"
+     ],
+     [
+      "2",
+      "An appropriate subject matter and suitable criteria"
+     ],
+     [
+      "3",
+      "Sufficient appropriate evidence and a written report"
+     ]
+    ]
+   },
+   {
+    "head": "The Acceptance Gate and Criteria",
+    "bullets": [
+     [
+      "1",
+      "Preconditions before you accept"
+     ],
+     [
+      "2",
+      "Criteria: relevant, complete, reliable"
+     ],
+     [
+      "3",
+      "Neutral and understandable to users"
+     ],
+     [
+      "4",
+      "Roles and responsibilities clear from the start"
+     ]
+    ]
+   },
+   {
+    "head": "Design the Work by Level",
+    "bullets": [
+     [
+      "1",
+      "Reasonable: risks, assessment, response"
+     ],
+     [
+      "2",
+      "Limited: focus where misstatement is likeliest"
+     ],
+     [
+      "3",
+      "An indicator appears: deepen right there"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Limited assurance over a sustainability report — an energy jump"
+     ],
+     [
+      "2",
+      "Deepen with invoices and meter readings until resolved"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "إيه اللي يخلي حتة شغل اسمها ارتباط تأكيد؟ وإيه الفرق بين مستوياته؟ ده درس أساسيات معيار التأكيد الدولي تلاتة آلاف.",
+  "أي ارتباط تأكيد بيتبني على خمسة عناصر لازم تكتمل، لو واحد وقع الشغل ما يبقاش تأكيد أصلًا مهما اتسمى.",
+  "وبييجي على مستويين: تأكيد معقول وهو الأعلى، وتأكيد محدود وهو الأقل. المستوى مش تفصيلة، ده وعدك للمستخدم وبيصمم شغلك كله.",
+  "نبدأ بالعناصر الخمسة، وهي هيكل أي ارتباط تأكيد.",
+  "العنصر الأول: علاقة ثلاثية الأطراف — ممارس بيقيم، وطرف مسؤول عن الموضوع، ومستخدمين مقصودين هيعتمدوا على التقرير.",
+  "العنصر التاني: موضوع مناسب — حاجة قابلة للقياس والتقييم باتساق — والعنصر التالت: معايير مناسبة نقيس الموضوع عليها.",
+  "والعنصرين الرابع والخامس: أدلة كافية ومناسبة تدعم استنتاجك، وتقرير كتابي بيعبر عن الاستنتاج ده بالشكل المناسب لمستواه.",
+  "قبل ما تقبل أي ارتباط تأكيد، فيه بوابة شروط مسبقة لازم تعدي منها الأول.",
+  "اتأكد إن الأدوار والمسؤوليات واضحة، وإن الموضوع مناسب، وإنك هتقدر توصل للأدلة اللي تحتاجها، وإن التقرير هيوصل للمستخدمين المقصودين.",
+  "والمعايير اللي هتقيس عليها لازم تكون ملائمة للموضوع، وكاملة ما ناقصهاش حاجة جوهرية، وموثوقة تنتج نفس النتيجة على إيد ناس مختلفة.",
+  "ولازم تكون كمان محايدة مش منحازة لطرف، ومفهومة للمستخدمين اللي هيبنوا قراراتهم عليها. معايير غامضة بتخلي الاستنتاج بلا معنى.",
+  "ولو البوابة دي ما عدتش — موضوع مش قابل للقياس أو معايير مش متاحة للمستخدمين — ما تقبلش الارتباط كتأكيد من الأساس.",
+  "بعد القبول، شغلك بيتصمم على حسب المستوى اللي وعدت بيه.",
+  "في التأكيد المعقول: حدد مخاطر التحريف الجوهري في معلومات الموضوع، وقيّمها، واستجب ليها بإجراءات بتقلل خطر الارتباط لمستوى مقبول ومنخفض.",
+  "في التأكيد المحدود: ركز إجراءاتك على الأماكن اللي التحريف فيها أرجح، وطبيعة الإجراءات ومداها أقل من المعقول، والاستنتاج بييجي بصيغة النفي.",
+  "وفي المستويين: لو ظهر مؤشر على تحريف وانت شغال، ما تكملش بنفس الخطة. عمّق شغلك في مكان المؤشر لحد ما يتحل أو يثبت.",
+  "خلينا نشوف مثال سريع:",
+  "بتعمل تأكيد محدود على تقرير استدامة لمطور عقاري، ولقيت بند مجمع بيوري قفزة غير مفسرة في استهلاك الطاقة من سنة لسنة.",
+  "التصرف الصح: عمّق شغلك في المنطقة دي بس — فواتير الموردين وقراءات العدادات — لحد ما المؤشر يتحل، وما تقبلش أول تفسير يتقالك مهما بدا مريح.",
+  "والخلاصة اللي تفتكرها: التأكيد بيتبني على خمسة عناصر وبوابة قبول — والمستوى اللي وعدت بيه هو اللي بيصمم شغلك، وأي مؤشر يظهر بيعمّق الشغل في مكانه."
+ ],
+ "segs_en": [
+  "What is it that makes a piece of work an assurance engagement? And what separates its levels? That is the lesson of the fundamentals of International Standard on Assurance Engagements 3000.",
+  "Every assurance engagement is built on five elements that must all be present — if one is missing, the work is not assurance at all, whatever it is called.",
+  "And it comes at two levels: reasonable assurance, the higher, and limited assurance, the lower. The level is not a detail; it is your promise to the user, and it designs all your work.",
+  "We start with the five elements — the skeleton of any assurance engagement.",
+  "Element one: a three-party relationship — a practitioner who evaluates, a responsible party behind the subject matter, and intended users who will rely on the report.",
+  "Element two: an appropriate underlying subject matter — something capable of consistent measurement and evaluation. Element three: suitable criteria to measure it against.",
+  "And elements four and five: sufficient appropriate evidence supporting your conclusion, and a written report expressing that conclusion in the form fitting its level.",
+  "Before you accept any assurance engagement, there is a gate of preconditions you must pass through first.",
+  "Make sure the roles and responsibilities are clear, the subject matter is appropriate, you can access the evidence you will need, and the report will reach the intended users.",
+  "The criteria you will measure against must be relevant to the subject matter, complete with nothing significant missing, and reliable — producing the same result in different hands.",
+  "They must also be neutral, not biased towards a party, and understandable to the users who will build decisions on them. Vague criteria make the conclusion meaningless.",
+  "And if that gate does not open — a subject matter that cannot be measured, or criteria unavailable to users — do not accept the engagement as assurance in the first place.",
+  "After acceptance, your work is designed around the level you promised.",
+  "In reasonable assurance: identify the risks of material misstatement in the subject matter information, assess them, and respond with procedures that reduce engagement risk to an acceptably low level.",
+  "In limited assurance: focus your procedures on the areas where misstatement is most likely to arise; their nature and extent are less than for reasonable assurance, and the conclusion comes in negative form.",
+  "And at both levels: if an indicator of misstatement appears while you work, do not carry on with the same plan. Deepen your work where the indicator sits until it is resolved or confirmed.",
+  "Let us see a quick example:",
+  "You are providing limited assurance over a sustainability report for a real estate developer, and one aggregate shows an unexplained jump in energy consumption from one year to the next.",
+  "The right response: deepen your work in that area only — supplier invoices and meter readings — until the indicator is resolved, and do not accept the first explanation you are given, however comfortable it sounds.",
+  "The takeaway: assurance is built on five elements and an acceptance gate — the level you promised designs your work, and any indicator that appears deepens the work right where it sits."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "num": 73,
+ "slug": "oci-recycling",
+ "file": "73-الدخل الشامل الآخر (OCI).mp4",
+ "code_full": "IAS 1 · IFRS 9 · IAS 16 · IAS 19 · IAS 21",
+ "chip": "IAS 1",
+ "ar": {
+  "title": "الدخل الشامل الآخر — ما يُرحَّل وما لا يُرحَّل أبدًا",
+  "take_text": "الدخل الشامل الآخر مش سلة واحدة: كل بند مصيره مكتوب في معياره — بنود بتزور قائمة الدخل مرة واحدة مؤجلة، وبنود عمرها ما هتعدّي عليها أبدًا",
+  "scenes": [
+   {
+    "head": "الدخل الشامل الآخر ده إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "بنود دخل ومصروف ما بتدخلش الربح أو الخسارة"
+     ],
+     [
+      "✓",
+      "بتتراكم في احتياطيات جوه حقوق الملكية"
+     ]
+    ]
+   },
+   {
+    "head": "السؤال الفاصل",
+    "bullets": [
+     [
+      "؟",
+      "البند ده هيرجع لقائمة الدخل بعدين؟"
+     ],
+     [
+      "؟",
+      "ولا عمره ما هيعدّي عليها؟"
+     ],
+     [
+      "؟",
+      "الإجابة في المعيار اللي ولّده"
+     ]
+    ]
+   },
+   {
+    "head": "بنود لا تُرحَّل أبدًا",
+    "bullets": [
+     [
+      "١",
+      "فائض إعادة تقييم الأصول (IAS 16)"
+     ],
+     [
+      "٢",
+      "إعادة قياس خطط المنافع المحددة (IAS 19)"
+     ],
+     [
+      "٣",
+      "أدوات حقوق ملكية باختيار FVOCI (IFRS 9)"
+     ],
+     [
+      "٤",
+      "أثر مخاطر الائتمان الذاتية على الالتزامات"
+     ]
+    ]
+   },
+   {
+    "head": "بنود تُرحَّل لقائمة الدخل",
+    "bullets": [
+     [
+      "١",
+      "أدوات دين FVOCI عند البيع أو الاستبعاد"
+     ],
+     [
+      "٢",
+      "تحوط التدفقات النقدية عند أثر البند المتحوط له"
+     ],
+     [
+      "٣",
+      "فروق ترجمة العملات عند استبعاد العملية الأجنبية"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "أسهم FVOCI اتباعت بخسارة ← الخسارة ما تدخلش قائمة الدخل"
+     ],
+     [
+      "٢",
+      "عملية أجنبية اتباعت ← احتياطي الترجمة يُرحَّل للربح أو الخسارة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Other Comprehensive Income — What Recycles and What Never Does",
+  "take_text": "OCI is not one basket: every item's fate is written in its own standard — some items visit profit or loss once, later; others never pass through it at all",
+  "scenes": [
+   {
+    "head": "What Is Other Comprehensive Income?",
+    "bullets": [
+     [
+      "✓",
+      "Income and expense items kept out of profit or loss"
+     ],
+     [
+      "✓",
+      "They accumulate in reserves within equity"
+     ]
+    ]
+   },
+   {
+    "head": "The Deciding Question",
+    "bullets": [
+     [
+      "?",
+      "Will this item come back into profit or loss later?"
+     ],
+     [
+      "?",
+      "Or will it never pass through it?"
+     ],
+     [
+      "?",
+      "The answer sits in the standard that created it"
+     ]
+    ]
+   },
+   {
+    "head": "Items That Never Recycle",
+    "bullets": [
+     [
+      "1",
+      "Revaluation surplus on assets (IAS 16)"
+     ],
+     [
+      "2",
+      "Remeasurements of defined benefit plans (IAS 19)"
+     ],
+     [
+      "3",
+      "Equity instruments under the FVOCI election (IFRS 9)"
+     ],
+     [
+      "4",
+      "Own credit risk on designated liabilities"
+     ]
+    ]
+   },
+   {
+    "head": "Items That Do Recycle to Profit or Loss",
+    "bullets": [
+     [
+      "1",
+      "FVOCI debt instruments on sale or disposal"
+     ],
+     [
+      "2",
+      "Cash flow hedges when the hedged item hits profit or loss"
+     ],
+     [
+      "3",
+      "Foreign currency translation on disposal of the foreign operation"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "FVOCI shares sold at a loss → the loss never enters profit or loss"
+     ],
+     [
+      "2",
+      "A foreign operation sold → the translation reserve recycles"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "قائمة الدخل الشامل فيها جزئين: الربح أو الخسارة اللي كلنا عارفينه، وبعده قسم تاني اسمه الدخل الشامل الآخر — وده اللي هنتكلم عنه النهاردة.",
+  "الدخل الشامل الآخر بيجمع بنود دخل ومصروف المعايير قررت إنها ما تدخلش الربح أو الخسارة دلوقتي، وبتتراكم بدل كده في احتياطيات جوه حقوق الملكية.",
+  "وليه الموضوع يستاهل فيديو لوحده؟ لأن كل بند من البنود دي ليه مصير مختلف، والغلط في مصيره بيغيّر صافي الربح نفسه في سنة من السنين.",
+  "فالسؤال الفاصل لأي بند دخل شامل آخر سؤالين: البند ده هيرجع لقائمة الدخل بعدين — يعني هيُعاد تصنيفه أو يُرحَّل؟ ولا عمره ما هيعدّي عليها أبدًا؟",
+  "والإجابة مش اختيار الشركة ولا ذوق المحاسب؛ الإجابة مكتوبة في المعيار اللي ولّد البند من الأول.",
+  "نبدأ بالبنود اللي ما بتُرحَّلش أبدًا، وأولها فائض إعادة تقييم الممتلكات والآلات والمعدات والأصول غير الملموسة وفق معيار ستاشر.",
+  "لو الأصل اتباع أو خرج من الخدمة، الفائض المتبقي بيتنقل مباشرة جوه حقوق الملكية للأرباح المبقاة — من غير ما يمر على قائمة الدخل لا دلوقتي ولا بعدين.",
+  "تاني بند: إعادة قياس خطط المنافع المحددة وفق معيار تسعتاشر — المكاسب والخسائر الاكتوارية وفروق عائد أصول الخطة؛ دي كمان ما بتُرحَّلش أبدًا، حتى لو الخطة اتسوت أو اتقفلت.",
+  "تالت بند: أدوات حقوق الملكية اللي الشركة اختارت — اختيار لا رجعة فيه — تعرض تغيرات قيمتها العادلة في الدخل الشامل الآخر وفق معيار تسعة؛ أرباحها وخسايرها عمرها ما هتوصل لقائمة الدخل.",
+  "ورابع بند: الجزء من تغير القيمة العادلة للالتزامات المقاسة بالقيمة العادلة اللي راجع لتغير مخاطر الائتمان الذاتية للشركة نفسها — بيقعد في الدخل الشامل الآخر وما بيُرحَّلش حتى عند سداد الالتزام.",
+  "ونروح للناحية التانية: البنود اللي بتُرحَّل، يعني بتستنى في حقوق الملكية لحد ما ييجي حدث يطلعها على قائمة الدخل.",
+  "أولها أدوات الدين بالقيمة العادلة من خلال الدخل الشامل الآخر: تغيرات القيمة العادلة بتتراكم في الاحتياطي، وعند بيع الأداة أو استبعادها المبلغ التراكمي كله بيُرحَّل للربح أو الخسارة.",
+  "تانيها احتياطي تحوط التدفقات النقدية: الجزء الفعّال من تغير القيمة العادلة لأداة التحوط بيقعد في الاحتياطي، وبيُرحَّل لما البند المتحوط له يأثر هو نفسه على الربح أو الخسارة.",
+  "وتالتها فروق ترجمة القوائم المالية للعمليات الأجنبية وفق معيار واحد وعشرين: بتتراكم في احتياطي الترجمة، وعند استبعاد العملية الأجنبية المبلغ التراكمي بيُرحَّل لقائمة الدخل.",
+  "ولاحظ المنطق: البنود اللي بتُرحَّل دي «زيارة مؤجلة» لقائمة الدخل — الترحيل بيحصل عشان الربح أو الخسارة تعكس النتيجة النهائية لما الحدث يكتمل.",
+  "أما البنود اللي ما بتُرحَّلش، فالمعايير اعتبرت إن مرورها على قائمة الدخل هيشوّه الأداء أو هيعدّ مكاسب وخساير ما اتحققتش في نشاط الفترة.",
+  "خلّينا نشوف الفرق ده في مثالين صغيرين:",
+  "شركة عندها استثمار في أسهم اختارت له FVOCI، وباعته بخسارة تراكمية خمسين ألف: الخسارة بتتنقل جوه حقوق الملكية للأرباح المبقاة، وصافي ربح السنة ما بيتأثرش بيها خالص.",
+  "ونفس الشركة باعت شركة تابعة أجنبية كان ليها احتياطي ترجمة متراكم تمانين ألف: المبلغ ده بيُرحَّل للربح أو الخسارة وبيبقى جزء من نتيجة الاستبعاد.",
+  "والخلاصة اللي تفتكرها: الدخل الشامل الآخر مش سلة واحدة — كل بند مصيره مكتوب في معياره، فبنود بتزور قائمة الدخل مرة واحدة مؤجلة، وبنود عمرها ما هتعدّي عليها أبدًا."
+ ],
+ "segs_en": [
+  "The statement of profit or loss and other comprehensive income has two parts: the profit or loss we all know, and after it a second section called other comprehensive income — and that is today's subject.",
+  "Other comprehensive income collects items of income and expense that the standards decided should not enter profit or loss for now; instead, they accumulate in reserves within equity.",
+  "Why does this deserve a video of its own? Because every one of these items has a different fate, and getting an item's fate wrong changes net profit itself in some later year.",
+  "So the deciding question for any OCI item is twofold: will this item come back into profit or loss later — reclassified, or recycled? Or will it never pass through profit or loss at all?",
+  "And the answer is neither the entity's choice nor the accountant's taste; it is written in the standard that created the item in the first place.",
+  "Start with the items that never recycle. The first is the revaluation surplus on property, plant and equipment and intangible assets under IAS 16 and IAS 38.",
+  "When the asset is sold or retired, the remaining surplus moves directly within equity to retained earnings — without ever passing through profit or loss, now or later.",
+  "The second item: remeasurements of defined benefit plans under IAS 19 — actuarial gains and losses and the return on plan assets. These never recycle either, even if the plan is settled or closed.",
+  "The third item: equity instruments for which the entity made the irrevocable election to present fair value changes in OCI under IFRS 9. Their gains and losses will never reach profit or loss.",
+  "And the fourth: the part of the fair value change of liabilities measured at fair value that comes from changes in the entity's own credit risk — it stays in OCI and does not recycle even when the liability is settled.",
+  "Now the other side: the items that do recycle, meaning they wait in equity until an event brings them out into profit or loss.",
+  "First, debt instruments at fair value through OCI: fair value changes accumulate in the reserve, and on sale or disposal of the instrument the whole cumulative amount is recycled to profit or loss.",
+  "Second, the cash flow hedge reserve: the effective portion of the hedging instrument's fair value change waits in the reserve, and recycles when the hedged item itself affects profit or loss.",
+  "Third, foreign currency translation differences on foreign operations under IAS 21: they accumulate in the translation reserve, and on disposal of the foreign operation the cumulative amount recycles to profit or loss.",
+  "Notice the logic: recycling items are a deferred visit to profit or loss — the reclassification happens so that profit or loss reflects the final outcome when the event completes.",
+  "As for the non-recycling items, the standards took the view that passing them through profit or loss would distort performance, or would count gains and losses that are not part of the period's activity.",
+  "Let us see the difference in two small examples:",
+  "A company holds shares under the FVOCI election and sells them at a cumulative loss of fifty thousand: the loss moves within equity to retained earnings, and the year's net profit is not affected by it at all.",
+  "The same company sells a foreign subsidiary that had an accumulated translation reserve of eighty thousand: that amount recycles to profit or loss and becomes part of the result on disposal.",
+  "The takeaway: OCI is not one basket — every item's fate is written in its own standard. Some items visit profit or loss once, later; others never pass through it at all."
+ ]
+}

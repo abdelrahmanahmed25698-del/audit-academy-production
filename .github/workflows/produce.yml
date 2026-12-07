@@ -1,0 +1,152 @@
+name: Produce Audit Academy videos
+
+# Manual dispatch only. One video per matrix job on a GitHub-hosted
+# runner (4 vCPU) — up to 20 videos in parallel — running the
+# IDENTICAL scene pipeline and quality gates as the local fleet:
+# build_scene.py + build_prod.py audio chain, per-model duration
+# gate, production QA, A7 loudness (-16 +/-1 LUFS) and the
+# independent HF-spike scan (must be 0).
+
+on:
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: "Comma-separated video keys (e.g. 07-ar,12-en). Empty = next 20 from queue.json"
+        required: false
+        default: ""
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env:
+          INPUT_KEYS: ${{ inputs.keys }}
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          raw = (os.environ.get("INPUT_KEYS") or "").strip()
+          if raw:
+              keys = [k.strip() for k in raw.split(",") if k.strip()]
+          else:
+              keys = json.load(open("queue.json"))["queue"][:20]
+          norm = []
+          for k in keys[:20]:
+              num, lang = k.split("-")
+              assert lang in ("ar", "en") and num.isdigit(), f"bad key: {k}"
+              norm.append(f"{int(num):02d}-{lang}")
+          assert norm, "no video keys selected"
+          matrix = {"include": [{"key": k} for k in norm]}
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(matrix) + "\n")
+          print("matrix:", norm)
+          EOF
+
+  produce:
+    needs: setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.setup.outputs.matrix) }}
+    name: produce (${{ matrix.key }})
+    env:
+      BUILD_MAX_CONCURRENT: "0"
+      TTS_BIN: ${{ github.workspace }}/pipeline/synth_direct.py
+      GEMINI_KEY_1: ${{ secrets.GEMINI_KEY_1 }}
+      GEMINI_KEY_2: ${{ secrets.GEMINI_KEY_2 }}
+      GEMINI_KEY_3: ${{ secrets.GEMINI_KEY_3 }}
+      GEMINI_KEY_4: ${{ secrets.GEMINI_KEY_4 }}
+      GEMINI_KEY_5: ${{ secrets.GEMINI_KEY_5 }}
+      GEMINI_KEY_6: ${{ secrets.GEMINI_KEY_6 }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install system packages (ffmpeg, slide fonts)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-extra fonts-dejavu-core
+
+      - name: Install Python dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Install Chromium headless shell for slide rendering
+        run: |
+          # build_prod.encode() hardcodes the ms-playwright
+          # chromium_headless_shell-1255 path; install the shell and
+          # symlink whatever revision Playwright ships to that path.
+          python3 -m playwright install --only-shell chromium || python3 -m playwright install chromium
+          BIN=$(find ~/.cache/ms-playwright -type f -name "chrome-headless-shell" | head -1)
+          if [ -z "$BIN" ]; then BIN=$(find ~/.cache/ms-playwright -type f -name "chrome" | head -1); fi
+          echo "chromium binary: $BIN"
+          test -n "$BIN"
+          TARGET=~/.cache/ms-playwright/chromium_headless_shell-1255/chrome-headless-shell-linux64
+          mkdir -p "$TARGET"
+          ln -sf "$BIN" "$TARGET/chrome-headless-shell"
+          "$TARGET/chrome-headless-shell" --version || true
+
+      - name: Build video (scene pipeline — duration gate + production QA inside)
+        env:
+          KEY: ${{ matrix.key }}
+        run: |
+          NUM="${KEY%%-*}"
+          LANG="${KEY##*-}"
+          cd pipeline
+          python3 build_scene.py "$NUM" "$LANG"
+
+      - name: A7 loudness gate (-16 ±1 LUFS)
+        env:
+          KEY: ${{ matrix.key }}
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          key = os.environ["KEY"]
+          s = json.load(open(f"pipeline/work-scene/{key}/qa_summary.json"))
+          lufs = float(s["loudness"]["input_i"])
+          tp = float(s["loudness"]["input_tp"])
+          print(f"loudness: {lufs} LUFS integrated, true peak {tp} dBTP")
+          assert -17.0 <= lufs <= -15.0, f"A7 FAIL: {lufs} LUFS outside -16 +/-1"
+          print("A7 loudness gate: PASS")
+          EOF
+
+      - name: Independent HF-spike scan (must be 0)
+        env:
+          KEY: ${{ matrix.key }}
+        run: |
+          python3 audit/run_spike_scan.py "pipeline/out/${KEY}.mp4" \
+            --label "$KEY" \
+            --timing "pipeline/work-scene/${KEY}/timing.json" \
+            --report spike_report.json
+
+      - name: Upload video artifact (all gates passed)
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.key }}
+          path: |
+            pipeline/out/${{ matrix.key }}.mp4
+            pipeline/work-scene/${{ matrix.key }}/qa_summary.json
+            pipeline/work-scene/${{ matrix.key }}/duration_gate.json
+            pipeline/work-scene/${{ matrix.key }}/scene_summary.json
+            spike_report.json
+          if-no-files-found: error
+
+      - name: Upload reports only (a gate failed — no MP4 published)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.key }}-reports
+          path: |
+            pipeline/work-scene/${{ matrix.key }}/qa_summary.json
+            pipeline/work-scene/${{ matrix.key }}/duration_gate.json
+            pipeline/work-scene/${{ matrix.key }}/scene_summary.json
+            spike_report.json
+          if-no-files-found: ignore

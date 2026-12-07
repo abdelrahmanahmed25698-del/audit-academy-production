@@ -1,0 +1,20 @@
+1. International Standard on Auditing 265 asks a question that sounds simple and is not: is this deficiency you found in internal control serious enough to deserve the attention of those charged with governance?
+2. Because not every deficiency is a significant deficiency, and not every control observation deserves to travel upward. Between the two sits a professional evaluation that has to be done properly.
+3. And the most common mistake is measuring severity by what actually happened. The standard measures it by something quite different — and we will get to it.
+4. Step one: gather the deficiencies from all their sources, because deficiencies surface in different places.
+5. You will find deficiencies from walkthroughs and tests of controls themselves: a control not applied, applied late, or applied by someone not competent to perform it.
+6. And you will find deficiencies revealed by your substantive work: when you keep finding misstatements in one account, ask yourself — where was the control that was supposed to prevent them?
+7. Add sources beyond your team: component auditors' findings, internal audit's work, and prior-period deficiencies still uncorrected. All of these feed one evaluation.
+8. Now evaluate severity — and this is the heart of the standard.
+9. Severity is measured by two factors: the likelihood that the deficiency could allow a misstatement, and the potential magnitude of that misstatement if it occurred.
+10. And watch the word potential: you measure what could have happened, not the misstatement you actually found. A deficiency that exposed millions but produced one small error is still a serious deficiency.
+11. Aggregate the deficiencies that share the same account, assertion or root cause before you judge: three small ones from the same root can be one significant deficiency.
+12. And before you soften the severity, examine compensating controls for real: another control covering the same risk, with proven operating effectiveness? If yes, severity comes down. If it merely exists on paper, it does not.
+13. After evaluation comes discussion and communication — and they have an order.
+14. Discuss each deficiency with management first, and get their response and plan — unless the discussion would be with the very person whose integrity you doubt in relation to that deficiency.
+15. Significant deficiencies are communicated in writing to those charged with governance, because writing proves the information arrived and gives it its formal weight.
+16. They are also communicated to the appropriate level of management, in time to allow correction, and the discussion, the response and the effect on your work are documented in the file.
+17. Let us see a quick example that catches many people:
+18. The control over approving contractor payment certificates stopped working halfway through the year — and you examined the payments and found no actual misstatement. The temptation is to close the point at the words 'no misstatement'.
+19. But the right response: calculate the potential magnitude — the value of payments that passed unapproved — evaluate the likelihood, document your evaluation and communicate it. The absence of a misstatement was luck, not control.
+20. The takeaway: severity is measured by likelihood and potential magnitude, not the actual misstatement — a deficiency with no misstatement can still be significant.

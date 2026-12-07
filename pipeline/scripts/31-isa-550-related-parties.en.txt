@@ -1,0 +1,20 @@
+1. International Standard on Auditing 550 addresses a special kind of risk file: related parties and their transactions with the entity.
+2. These relationships are not wrong in themselves, but their nature allows non-market terms and incomplete disclosure, and lets transactions look normal while managed for one party's benefit.
+3. The biggest risk is not in the declared party you test — it is in the party that exists but is not declared, because it escapes all your procedures.
+4. Your work starts by building a complete picture of your client's parties.
+5. Enquire of management and those charged with governance about the identity of related parties, the nature of the relationships, and any transactions with them — and document the list you work from.
+6. Review relatively independent sources yourself: meeting minutes, shareholder and ownership registers, conflict-of-interest declarations, and bank and lawyer correspondence.
+7. Keep the whole engagement team alert throughout the work to indicators of new parties: a recurring name, a shared address, a former director suddenly appearing as a major customer or supplier.
+8. After identification, focus on significant unusual transactions with those parties — or with any party.
+9. Any significant transaction outside the entity's normal course of business is a risk flag in itself, and the standard links it to fraud risks as well.
+10. Ask for the transaction's business rationale: why was it done, why now, and why with this particular party? A transaction without an understandable business logic needs a deeper explanation.
+11. Review its documentation: the contracts, approvals at the appropriate level, and pricing compared with similar transactions with independent parties.
+12. Watch especially for large year-end transactions: their timing alone is a question, because that window is the most famous for dressing up results or shifting profits between parties.
+13. In the end, disclosure and pricing are the test of the whole file.
+14. The required disclosure covers the relationship's nature, the transactions, balances, terms and guarantees — disclosure missing any material element makes the picture misleading even if the numbers are right.
+15. If management claims the transactions were on terms equivalent to market terms, that claim is not information: it is an assertion needing corroborating evidence, unacceptable without an actual comparison with independent prices and terms.
+16. If incomplete disclosure or a suspicious transaction is not corrected, evaluate its effect on your opinion — materially incomplete related-party disclosure is a classic cause of a qualified opinion.
+17. Let us see a quick example tying the threads:
+18. In the last two weeks of the year, the company sold goods for a large amount to a new company appearing as a customer for the first time, at a price above the usual selling price.
+19. Verification reveals the company is owned by a former director of the entity: it has become an undeclared related-party transaction. Now you examine the pricing, the sale's reality, the later collection of the receivable — and you demand full disclosure, or you modify your opinion.
+20. The takeaway: the risk in related parties is not the number — it is what is not said: hunt for the hidden party, ask the reason behind any unusual transaction, and never accept an arm's-length claim without evidence.

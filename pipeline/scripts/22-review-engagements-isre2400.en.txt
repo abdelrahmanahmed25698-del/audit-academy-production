@@ -1,0 +1,20 @@
+1. Today's lesson is about an engagement type different from a full audit: the review of historical financial statements, governed by International Standard on Review Engagements 2400.
+2. The fundamental difference is the level of assurance: an audit gives reasonable assurance expressed positively — the opinion that the statements are fair. A review gives limited assurance.
+3. And limited assurance is expressed negatively: nothing has come to our attention that causes us to believe the statements are materially misstated. A much weaker wording, because its procedures are much narrower.
+4. A review's core procedures revolve around two main tools.
+5. Tool one: enquiries — of management and of those responsible for financial and accounting matters — about policies, estimates, unusual events and balances that look strange.
+6. Tool two: analytical procedures — building expectations and comparing periods, ratios and relationships — to catch balances inconsistent with your understanding of the entity.
+7. They are completed by reading meeting minutes and reviewing subsequent events and commitments — without the detailed tests and wide document inspection of an audit.
+8. For enquiry and analysis to be effective, your understanding of the entity directs all the work.
+9. Understand the entity's business, its accounting system and its visible risks early — because your analytical expectations are built on that understanding, and management's answers are evaluated against it.
+10. Set materiality for the review: balances and differences above it deserve follow-up; those below pass within the bounds of limited assurance.
+11. Focus your effort on the unusual balances: a sudden margin movement, a balance frozen while the business changed, a broken relationship between two linked accounts.
+12. Document your enquiries and the answers you received — because in a review, that paper is the backbone of your evidence; there are no detailed tests behind it to support it.
+13. Of course, a review does not mean passing anything strange that crosses your path.
+14. If something comes to your attention as a possible misstatement indicator: widen the enquiry and analytical procedures immediately around that specific point.
+15. If doubt remains after widening, perform appropriate additional procedures — inspecting a specific document or a re-calculation — because your conclusion must rest on a reasonable basis.
+16. And if the possible material misstatement is neither resolved nor corrected: modify your conclusion in the report, and in severe cases withdraw from the engagement, as circumstances require.
+17. Let us see a quick example from a quarterly review:
+18. Reviewing quarterly statements, you find the gross margin has jumped sharply against the same quarter last year, while the business itself has not changed.
+19. Your work: analyse the margin monthly and product by product, and enquire of management. The analysis points to one specific month, and the enquiry reaches the cause: a misposted entry moved cost out of this quarter into another — uncovered without a single detailed test.
+20. The takeaway: a review says 'nothing has come to our attention', not a positive opinion — its procedures are mainly enquiry and analysis, and any sign of error widens your work immediately.

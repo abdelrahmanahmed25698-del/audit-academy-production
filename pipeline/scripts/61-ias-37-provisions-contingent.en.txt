@@ -1,0 +1,20 @@
+1. International Accounting Standard 37 governs provisions, contingent liabilities and contingent assets: the zone of uncertainty between a certain obligation and a remote risk.
+2. At its heart is the concept of a provision: a present obligation arising from a past event, whose settlement timing or amount is uncertain.
+3. A provision differs from accruals and trade payables: those are liabilities too, but with far less uncertainty — a supplier's invoice of known amount and date is not a provision.
+4. Recognising a provision needs three cumulative conditions.
+5. Condition one: a present obligation — legal, from a contract or legislation, or constructive, from the entity's conduct that created a valid expectation in others that it will bear a responsibility — arising from a past event that has actually occurred.
+6. Condition two: settlement of the obligation is probable — more likely than not — to require an outflow of economic resources.
+7. Condition three: a reliable estimate of the obligation's amount can be made. The case where no reliable estimate is possible is extremely rare — and then the liability is classified as contingent and disclosed instead of recognised.
+8. Measurement after recognition follows the logic of best estimate.
+9. The recognised amount is the best estimate of the expenditure required to settle at the reporting date: for many similar items it is computed as a probability-weighted expected value; for a single obligation it is the most likely outcome, having regard to alternatives.
+10. The risks and uncertainties around the estimate are taken into account without excessive prudence, and if the time value effect is material, the amount is discounted at a pre-tax rate reflecting the obligation's risks.
+11. Expected reimbursements from a third party — insurance, for example — are not deducted from the provision: they are recognised as a separate asset only when receipt is virtually certain, though the expense may be presented net in profit or loss.
+12. The provision is reviewed at every reporting date and adjusted to the current best estimate, and if an outflow is no longer probable, the provision is reversed.
+13. The standard sets explicit prohibitions and special cases.
+14. Provisions for future operating losses are strictly prohibited: there is no present obligation, however expected and certain the loss — that is treated as an indicator of asset impairment, not a provision.
+15. Onerous contracts — where the unavoidable cost of meeting them exceeds their expected benefit — are provided for at their present obligation, measured at the least cost of exiting the contract.
+16. Contingent liabilities — possible obligations, or present ones lacking probability or estimability — are never recognised: they are disclosed unless the outflow is remote. Contingent assets likewise: disclosed when an inflow is probable, recognised only when virtually certain, when they cease to be contingent at all.
+17. Let us see a quick example of a constructive obligation:
+18. Management approved a detailed restructuring plan and announced it to the affected employees before year-end, naming the sites to close and the positions to be eliminated.
+19. The detailed announcement created a valid expectation — a constructive obligation arose from a past event: a provision is made for the directly necessary exit costs such as termination benefits, while the costs of retraining transferred staff and marketing the new activity stay outside the provision, being future operations.
+20. The takeaway: a provision is recognised when a present obligation from a past event makes an outflow probable and a reliable estimate exists: the best estimate of the expenditure, discounted if time is material — without those conditions, it is contingent disclosure, not recognition.

@@ -1,0 +1,225 @@
+{
+ "num": 61,
+ "slug": "ias-37-provisions-contingent",
+ "file": "61-المخصصات والالتزامات والأصول المحتملة (IAS 37).mp4",
+ "code_full": "IAS 37",
+ "chip": "IAS 37",
+ "ar": {
+  "title": "المخصصات والالتزامات والأصول المحتملة — الاعتراف والقياس",
+  "take_text": "المخصص بيتعرف بيه لما التزام حالي من حدث ماضي يخلي خروج موارد مرجح والتقدير موثوق: أفضل تقدير منفق، ومخصصوم لو الزمن جوهري — ومن غير الشروط دي إفصاح محتمل مش اعتراف",
+  "scenes": [
+   {
+    "head": "المخصص بيختلف عن إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "التزام غير مؤكد التوقيت أو المبلغ"
+     ],
+     [
+      "✓",
+      "بيتميز عن المستحقات والدائنين التجاريين الأقل عدم تأكد"
+     ]
+    ]
+   },
+   {
+    "head": "الاعتراف — تلات شروط متراكمة",
+    "bullets": [
+     [
+      "١",
+      "التزام حالي قانوني أو ضمني من حدث ماضي"
+     ],
+     [
+      "٢",
+      "خروج موارد مرجح — أكتر من خمسين في المية"
+     ],
+     [
+      "٣",
+      "تقدير موثوق للمبلغ ممكن"
+     ]
+    ]
+   },
+   {
+    "head": "القياس بأفضل تقدير",
+    "bullets": [
+     [
+      "١",
+      "قيمة متوقعة للحالات الكتير وترجيح للفردي"
+     ],
+     [
+      "٢",
+      "خصم بمعدل قبل الضريبة لو أثر الزمن جوهري"
+     ],
+     [
+      "٣",
+      "التعويضات: أصل منفصل بس عند التأكد شبه الكامل"
+     ],
+     [
+      "٤",
+      "مراجعة في كل تاريخ تقرير وعكس عند زوال الترجيح"
+     ]
+    ]
+   },
+   {
+    "head": "محظورات وحالات خاصة",
+    "bullets": [
+     [
+      "١",
+      "ممنوع مخصص لخسائر تشغيل مستقبلية"
+     ],
+     [
+      "٢",
+      "عقود مثقلة: مخصص بأقل تكلفة للخروج"
+     ],
+     [
+      "٣",
+      "المحتمل ما بيتعرفش بيه: إفصاح أو لا شيء"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "خطة إعادة هيكلة معلنة بالتفصيل للمتأثرين"
+     ],
+     [
+      "٢",
+      "التزام ضمني قام: مخصص للتكاليف المباشرة بس"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Provisions, Contingent Liabilities and Contingent Assets",
+  "take_text": "A provision is recognised when a present obligation from a past event makes an outflow probable and a reliable estimate exists: the best estimate of the expenditure, discounted if time is material — without those conditions, it is contingent disclosure, not recognition",
+  "scenes": [
+   {
+    "head": "What Does a Provision Differ From?",
+    "bullets": [
+     [
+      "✓",
+      "A liability of uncertain timing or amount"
+     ],
+     [
+      "✓",
+      "Distinct from accruals and trade payables, with less uncertainty"
+     ]
+    ]
+   },
+   {
+    "head": "Recognition — Three Cumulative Conditions",
+    "bullets": [
+     [
+      "1",
+      "A present legal or constructive obligation from a past event"
+     ],
+     [
+      "2",
+      "A probable outflow — more likely than not"
+     ],
+     [
+      "3",
+      "A reliable estimate of the amount is possible"
+     ]
+    ]
+   },
+   {
+    "head": "Measurement at Best Estimate",
+    "bullets": [
+     [
+      "1",
+      "Expected value for large populations; most likely for a single item"
+     ],
+     [
+      "2",
+      "Discounting at a pre-tax rate when the time effect is material"
+     ],
+     [
+      "3",
+      "Reimbursements: a separate asset only when virtually certain"
+     ],
+     [
+      "4",
+      "Reviewed at every reporting date; reversed when no longer probable"
+     ]
+    ]
+   },
+   {
+    "head": "Prohibitions and Special Cases",
+    "bullets": [
+     [
+      "1",
+      "No provision for future operating losses"
+     ],
+     [
+      "2",
+      "Onerous contracts: a provision at the least exit cost"
+     ],
+     [
+      "3",
+      "Contingents are never recognised: disclosure or nothing"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A restructuring plan announced in detail to those affected"
+     ],
+     [
+      "2",
+      "A constructive obligation arose: a provision for direct costs only"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي سبعة وتلاتين بيحكم المخصصات والالتزامات المحتملة والأصول المحتملة: منطقة عدم التأكد اللي بين الالتزام المؤكد والخطر البعيد.",
+  "في قلبه مفهوم المخصص: التزام حالي ناتج عن حدث ماضي، لكن توقيت تسويته أو مبلغه غير مؤكد.",
+  "والمخصص بيتميز عن المستحقات والدائنين التجاريين: دول التزامات برضه، لكن درجة عدم التأكد فيهم أقل بكتير — فاتورة مورد معروفة المبلغ والتاريخ مش مخصص.",
+  "الاعتراف بالمخصص محتاج تلات شروط متراكمة.",
+  "الشرط الأول: التزام حالي — قانوني من عقد أو تشريع، أو ضمني من سلوك المنشأة اللي خلق توقع مبرر عند الآخرين إنها هتتحمل مسؤولية — ناتج عن حدث ماضي حصل فعلًا.",
+  "والتاني: إن تسوية الالتزام يرجح — يعني احتمال أكتر من عدمه — إنها تتطلب خروج موارد اقتصادية.",
+  "والتالت: إن تقدير موثوق لمبلغ الالتزام يكون ممكنًا. والحالة اللي ما ينفعش فيها تقدير موثوق نادرة جدًا — وساعتها الالتزام بيتصنف محتمل وبيتفصح عنه بدل الاعتراف.",
+  "القياس بعد الاعتراف بيتم بمنطق أفضل تقدير.",
+  "المبلغ المعترف بيه هو أفضل تقدير للنفقات المطلوبة للتسوية في تاريخ التقرير: لحالات كتير متشابهة بيتحسب بالقيمة المتوقعة مرجحة بالاحتمالات، ولالتزام فردي بيكون الناتج الأرجح مع مراعاة البدائل.",
+  "والمخاطر وعدم التأكد المحيطين بالتقدير بيتاخدوا في الاعتبار من غير مبالغة احترازية، ولو أثر القيمة الزمنية جوهري، المبلغ بيتخصم بمعدل قبل الضريبة بيعكس مخاطر الالتزام.",
+  "والتعويضات المنتظرة من طرف تالت — تأمين مثلًا — ما بتتخصمش من المخصص: بتتعرف أصل منفصل بس لما الاستلام يبقى شبه مؤكد، والمصروف ممكن يتعرض صافي في قائمة الدخل.",
+  "والمخصص بيتراجع في كل تاريخ تقرير وبيتعدل لأفضل تقدير حالي، ولو خروج الموارد ما بقاش مرجح، المخصص بيتعكس.",
+  "والمعيار بيحط محظورات وحالات خاصة صريحة.",
+  "ممنوع منعًا باتًا مخصصات لخسائر التشغيل المستقبلية: مفيش التزام حالي، مهما كانت الخسارة متوقعة ومؤكدة — دي بتتعالج كمؤشر هبوط أصول مش كمخصص.",
+  "والعقود المثقلة — اللي تكلفة الوفاء بيها الحتمية أعلى من المنفعة المتوقعة منها — بيتم الاعتراف بمخصص بالتزامها الحالي، مقاس بأقل تكلفة للخروج من العقد.",
+  "والالتزامات المحتملة — التزامات ممكنة أو حالية ناقصها الترجيح أو التقدير — ما بيتعرفش بيها أبدًا: بتتفصح إلا لو احتمال الخروج بعيد. والأصول المحتملة بالمثل: إفصاح لما التدفق مرجح، واعتراف بس لما يبقى شبه مؤكد فيبطل يكون محتمل أصلًا.",
+  "خلينا نشوف مثال سريع على الالتزام الضمني:",
+  "إدارة اعتمدت خطة إعادة هيكلة مفصلة وأعلنتها للموظفين المتأثرين قبل نهاية السنة، بمواقع هتتقفل وعدد مناصب هتتلغي.",
+  "الإعلان المفصل خلق توقع مبرر — التزام ضمني قام بحدث ماضي: بيتعمل مخصص بتكاليف الخروج المباشرة الضرورية زي تعويضات الإنهاء، أما تكاليف تدريب المنقولين وتسويق النشاط الجديد فبره المخصص لأنها عمليات مستقبلية.",
+  "والخلاصة اللي تفتكرها: المخصص بيتعرف بيه لما التزام حالي من حدث ماضي يخلي خروج موارد مرجح والتقدير موثوق: أفضل تقدير منفق، ومخصصوم لو الزمن جوهري — ومن غير الشروط دي إفصاح محتمل مش اعتراف."
+ ],
+ "segs_en": [
+  "International Accounting Standard 37 governs provisions, contingent liabilities and contingent assets: the zone of uncertainty between a certain obligation and a remote risk.",
+  "At its heart is the concept of a provision: a present obligation arising from a past event, whose settlement timing or amount is uncertain.",
+  "A provision differs from accruals and trade payables: those are liabilities too, but with far less uncertainty — a supplier's invoice of known amount and date is not a provision.",
+  "Recognising a provision needs three cumulative conditions.",
+  "Condition one: a present obligation — legal, from a contract or legislation, or constructive, from the entity's conduct that created a valid expectation in others that it will bear a responsibility — arising from a past event that has actually occurred.",
+  "Condition two: settlement of the obligation is probable — more likely than not — to require an outflow of economic resources.",
+  "Condition three: a reliable estimate of the obligation's amount can be made. The case where no reliable estimate is possible is extremely rare — and then the liability is classified as contingent and disclosed instead of recognised.",
+  "Measurement after recognition follows the logic of best estimate.",
+  "The recognised amount is the best estimate of the expenditure required to settle at the reporting date: for many similar items it is computed as a probability-weighted expected value; for a single obligation it is the most likely outcome, having regard to alternatives.",
+  "The risks and uncertainties around the estimate are taken into account without excessive prudence, and if the time value effect is material, the amount is discounted at a pre-tax rate reflecting the obligation's risks.",
+  "Expected reimbursements from a third party — insurance, for example — are not deducted from the provision: they are recognised as a separate asset only when receipt is virtually certain, though the expense may be presented net in profit or loss.",
+  "The provision is reviewed at every reporting date and adjusted to the current best estimate, and if an outflow is no longer probable, the provision is reversed.",
+  "The standard sets explicit prohibitions and special cases.",
+  "Provisions for future operating losses are strictly prohibited: there is no present obligation, however expected and certain the loss — that is treated as an indicator of asset impairment, not a provision.",
+  "Onerous contracts — where the unavoidable cost of meeting them exceeds their expected benefit — are provided for at their present obligation, measured at the least cost of exiting the contract.",
+  "Contingent liabilities — possible obligations, or present ones lacking probability or estimability — are never recognised: they are disclosed unless the outflow is remote. Contingent assets likewise: disclosed when an inflow is probable, recognised only when virtually certain, when they cease to be contingent at all.",
+  "Let us see a quick example of a constructive obligation:",
+  "Management approved a detailed restructuring plan and announced it to the affected employees before year-end, naming the sites to close and the positions to be eliminated.",
+  "The detailed announcement created a valid expectation — a constructive obligation arose from a past event: a provision is made for the directly necessary exit costs such as termination benefits, while the costs of retraining transferred staff and marketing the new activity stay outside the provision, being future operations.",
+  "The takeaway: a provision is recognised when a present obligation from a past event makes an outflow probable and a reliable estimate exists: the best estimate of the expenditure, discounted if time is material — without those conditions, it is contingent disclosure, not recognition."
+ ]
+}

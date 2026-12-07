@@ -1,0 +1,20 @@
+1. Today's lesson is about an engagement often confused with an audit, although it is its opposite in assurance: the compilation engagement, governed by International Standard on Related Services 4410.
+2. In a compilation, you assist management, using your accounting expertise, in preparing and presenting financial information — you collect, classify and summarise.
+3. And the point that must be clear to all parties from the start: a compilation gives no assurance. No opinion, no conclusion, and no verification of the figures' accuracy as the engagement's purpose.
+4. Before you start, certain agreements and understanding must precede the work.
+5. Agree the engagement terms in writing: the nature of the service, management's responsibility for the information and its integrity, and exactly where your own responsibility ends.
+6. Understand the entity's business, its accounting system and its records — because you cannot compile information properly without understanding what lies behind it.
+7. Determine the financial reporting framework on the basis of which the information will be presented, because the compilation's form and presentation follow that framework.
+8. During the work, the absence of assurance does not mean the absence of a critical eye.
+9. Read the compiled information with a general critical eye: is the form complete? Are the relationships between items logical? Is there a balance that looks wrong at first sight?
+10. If a figure or relationship looks illogical, enquire of management about it: in a compilation your question is not an assurance procedure, but it is a professional duty before your name goes on the work.
+11. Propose the amendments you consider necessary for proper presentation, and document management's response to them — acceptance or refusal — in your papers.
+12. And the red line: never compile or assist in presenting information you know to be materially false or misleading. No assurance is not a licence for silent complicity.
+13. Finally, the compilation report must state the truth about your role, plainly.
+14. The report describes that management is responsible for the information, that your role was assisting in its preparation under the standard, and that the engagement was performed on the agreed basis.
+15. It states clearly that a compilation is neither an audit nor a review, and that you express no opinion and no assurance conclusion on the information.
+16. And if management refuses a material amendment you consider necessary and the information remains misleading: do not sign and attach your name — withdrawing from the engagement is the right professional response.
+17. Let us see a quick example showing the red line:
+18. While compiling a small company's statements, you notice that the inventory in the theoretical listing includes items you know, from earlier work, were sold and left long ago.
+19. The right response: raise the matter with management and propose removing the items and correcting the figure. If they insist on keeping them: do not complete the compilation in that misleading form — withdraw, and document the reason.
+20. The takeaway: a compilation is accounting work with no assurance at all: your job is accuracy, completeness and presentation form — and information you know is wrong may never pass in silence.

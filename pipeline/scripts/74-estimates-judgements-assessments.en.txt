@@ -1,0 +1,20 @@
+1. In every audit file you will meet three words that look alike: accounting estimate, accounting judgement, and management assessment — and many people use them as if they were synonyms.
+2. They are not synonyms at all: each word carries a different meaning, and the right classification changes the disclosure required in the statements and the nature of the auditor's work itself.
+3. This video gives you a simple sorting rule that lets you classify any matter you meet within seconds.
+4. Ask three questions in order. Question one: is the output a monetary amount that will appear in the statements and is subject to measurement uncertainty? If yes, it is an accounting estimate.
+5. Question two: is the matter a decision or an interpretation when applying an accounting policy to specific facts — does it apply or not, is it recognised or not? If yes, it is an accounting judgement.
+6. Question three: is the matter an analysis broader than a single number — one that supports a decision about the statements themselves or feeds other estimates with inputs? If yes, it is a management assessment.
+7. Fix the definitions: an accounting estimate is a monetary amount subject to measurement uncertainty, such as the expected-credit-loss allowance or the net realisable value of inventory.
+8. An accounting judgement is a decision taken when applying a policy to the facts, such as judging whether the conditions for recognising revenue over time are met for a particular contract.
+9. And a management assessment is a broader analysis, such as assessing liquidity and the entity's ability to continue as a going concern; it feeds the assumptions of other estimates and supports the basis of preparation.
+10. Disclosure confirms the difference: IAS 1 requires disclosure of the judgements with the most significant effect on recognised amounts in paragraph 122, and of the sources of estimation uncertainty in paragraph 125.
+11. Now the most important warning: the three are not sealed boxes, and a single matter can combine them in sequence.
+12. The judgement on recognising revenue over time opens the door to estimating the progress percentage and the cost to complete, while management's assessment of liquidity and completion costs feeds that estimate with its inputs.
+13. Also separate the inputs of an estimate from the estimated amount itself: the useful life of an asset is an input; the resulting depreciation expense is the estimated amount.
+14. Why does classification matter to the auditor? Because an estimate is audited with the logic of ISA 540: the method, the assumptions, the data, the uncertainty and the bias.
+15. A judgement is audited with a different logic: is management's interpretation of the standard and its application to the facts sound and supported by evidence, and is it consistent from one period to the next?
+16. And a management assessment is reviewed as supporting analysis: are its internal assumptions consistent with the other estimates and the approved plans, or is each analysis living in a world of its own?
+17. Let us apply this to one real-estate development file that contains all three:
+18. The judgement: do the IFRS 15 conditions for recognising revenue over time apply to an off-plan sales contract? That is a policy decision applied to the facts of the contract.
+19. The estimate: what is the net realisable value of finished units not yet sold? A number whose fate rests on a future selling price and selling costs not yet incurred. And the management assessment: the analysis of the entity's ability to complete its projects and pay its contractors over the next twelve months.
+20. The takeaway: classify before you measure — an amount under uncertainty is an estimate, a decision in applying a policy is a judgement, and an analysis supporting a decision is a management assessment; the classification drives the disclosure and the evidence.

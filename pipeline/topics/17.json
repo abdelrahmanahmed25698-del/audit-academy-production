@@ -1,0 +1,225 @@
+{
+ "num": 17,
+ "slug": "experts-internal-audit",
+ "file": "17-استخدام الخبراء والمراجعة الداخلية- التقييم والحدود.mp4",
+ "code_full": "ISA 620 · ISA 610",
+ "chip": "ISA 620",
+ "ar": {
+  "title": "استخدام الخبراء والمراجعة الداخلية — التقييم والحدود",
+  "take_text": "الخبير بيضيف خبرة بره مجالك، بس رأيك بيفضل بتاعك — قيّم الكفاءة والموضوعية الأول، وكل ما الحكم والخطر أعلى، اعتمادك أقل",
+  "scenes": [
+   {
+    "head": "الخبير بيضيف إيه بالظبط؟",
+    "bullets": [
+     [
+      "✓",
+      "خبرة في مجال بره المحاسبة والمراجعة"
+     ],
+     [
+      "✓",
+      "ومسؤولية الرأي ما بتتنقلش معاه"
+     ]
+    ]
+   },
+   {
+    "head": "قيّم الخبير قبل ما تعتمد عليه",
+    "bullets": [
+     [
+      "١",
+      "الكفاءة والقدرة والموضوعية"
+     ],
+     [
+      "٢",
+      "اتفق على النطاق وطبيعة الشغل والتوقيت"
+     ],
+     [
+      "٣",
+      "افهم مجاله على قد ما تقدر تحكم على شغله"
+     ]
+    ]
+   },
+   {
+    "head": "المراجعة الداخلية — ISA 610",
+    "bullets": [
+     [
+      "١",
+      "قيّم موضوعيتها وكفاءتها ومنهجيتها"
+     ],
+     [
+      "٢",
+      "العمل المباشر من الداخليين ليه حدود صارمة"
+     ],
+     [
+      "٣",
+      "حكم أعلى وخطر أعلى = اعتماد أقل"
+     ],
+     [
+      "٤",
+      "الشغل الدوري بيحتاج إعادة تنفيذ جزئية"
+     ]
+    ]
+   },
+   {
+    "head": "قيّم كفاية الناتج",
+    "bullets": [
+     [
+      "١",
+      "الناتج كافي لغرضك؟ ولا بداية بس؟"
+     ],
+     [
+      "٢",
+      "افتراضات وبيانات الخبير قابلة لاختبارك"
+     ],
+     [
+      "٣",
+      "ناتج مش كافي: وسّع، أو غيّر الخبير"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مقيّم قال العروض تبرر العائد من غير تفصيل"
+     ],
+     [
+      "٢",
+      "اطلب المقارنات والافتراضات أو عيّن خبيرك"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Using Experts and Internal Audit — Evaluation and Limits",
+  "take_text": "An expert adds expertise outside your field, but your opinion stays yours — evaluate competence and objectivity first, and the higher the judgement and the risk, the less you rely",
+  "scenes": [
+   {
+    "head": "What Exactly Does an Expert Add?",
+    "bullets": [
+     [
+      "✓",
+      "Expertise in a field outside accounting and auditing"
+     ],
+     [
+      "✓",
+      "And the opinion's responsibility does not move with him"
+     ]
+    ]
+   },
+   {
+    "head": "Evaluate the Expert Before Relying",
+    "bullets": [
+     [
+      "1",
+      "Competence, capability and objectivity"
+     ],
+     [
+      "2",
+      "Agree the scope, nature and timing of the work"
+     ],
+     [
+      "3",
+      "Understand his field enough to judge his work"
+     ]
+    ]
+   },
+   {
+    "head": "Internal Audit — ISA 610",
+    "bullets": [
+     [
+      "1",
+      "Evaluate its objectivity, competence and approach"
+     ],
+     [
+      "2",
+      "Direct assistance from internal auditors has strict limits"
+     ],
+     [
+      "3",
+      "Higher judgement and risk mean less reliance"
+     ],
+     [
+      "4",
+      "Their work needs partial re-performance"
+     ]
+    ]
+   },
+   {
+    "head": "Evaluate the Output's Sufficiency",
+    "bullets": [
+     [
+      "1",
+      "Is the output enough for your purpose, or a start?"
+     ],
+     [
+      "2",
+      "The expert's assumptions and data are open to your testing"
+     ],
+     [
+      "3",
+      "Insufficient output: extend, or change the expert"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A valuer said offers justify the yield, undetailed"
+     ],
+     [
+      "2",
+      "Demand the comparables and assumptions, or appoint yours"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "درس النهاردة عن معيارين بيجمعهم سؤال واحد: إمتى تعتمد على شغل حد تاني — خبير بره مجالك، أو فريق المراجعة الداخلية عند العميل؟",
+  "الخبير بيضيف خبرة في مجال بره المحاسبة والمراجعة: تقييم عقارات، حسابات اكتوارية، تقييم أدوات معقدة. دي خبرة انت مش مطالب تكون عندك.",
+  "بس خليك فاكر من الأول: مسؤولية الرأي ما بتتنقلش للخبير. انت بتستخدم شغله كدليل، والحكم النهائي بتاعك انت.",
+  "قبل ما تعتمد على أي خبير، قيّم تلات حاجات أساسية.",
+  "الأولى الكفاءة والقدرة: مؤهلاته وخبرته في النوع ده بالذات من الشغل وسمعته. والتانية الموضوعية: هل عنده مصلحة في النتيجة اللي هيوصلها؟",
+  "واتفق معاه كتابة على النطاق: طبيعة الشغل المطلوب وتوقيته ودوره بالظبط وصيغة التقرير اللي هيوصلك — اتفاق غامض بيطلع ناتج غامض.",
+  "ولازم تفهم مجال الخبير بدرجة تكفي إنك تحكم على شغله: مش هتبقى مقيّم عقارات، بس لازم تفهم منطق التقييم عشان تقدر تسأل الأسئلة الصح.",
+  "النص التاني من الدرس: استخدام شغل المراجعة الداخلية عند العميل، وده معيار المراجعة الدولي ستمية وعشرة.",
+  "قبل ما تستخدم شغلهم، قيّم وضعهم التنظيمي وموضوعيتهم وكفاءتهم وهل شغلهم منظم ومنهجي ولا ارتجالي. تقييم ضعيف يعني اعتماد صفر مهما كان الشغل شكله كويس.",
+  "وخلي بالك إن العمل المباشر — إن المراجعين الداخليين ينفذوا إجراءات تحت إشرافك كأنهم فريقك — ليه حدود صارمة وممنوع أصلًا في بعض الدول والجهات.",
+  "والقاعدة الحاكمة: كل ما الإجراء احتاج حكم مهني أعلى والخطر أعلى، اعتمادك على شغل الداخلية بيقل. الشغل الحكمي الحساس ده بتاعك انت.",
+  "ولما تستخدم شغلهم الدوري، نفذ إعادة تنفيذ على عينة منه بنفسك عشان تتأكد إنه بيستحق الاعتماد فعلًا مش نظريًا.",
+  "وفي آخر أي اعتماد — خبير أو مراجعة داخلية — فيه تقييم ختامي ما بيتهربش منه.",
+  "اسأل نفسك: الناتج اللي وصلني كافي وكمناسب لغرضي، ولا هو مجرد نقطة بداية محتاجة شغل مني فوقه؟",
+  "وافتراضات الخبير وبياناته مش صندوق مقفول: دي أدلة قابلة لاختبارك، ولو الافتراض الجوهري ما بيتأيدش، ناتج الخبير كله بيهتز.",
+  "ولو الناتج مش كافي: وسّع إجراءاتك، أو اطلب شغل إضافي، أو غيّر الخبير. اللي ما ينفعش أبدًا إنك تبني رأيك على ناتج انت نفسك مش مقتنع بكفايته.",
+  "خلينا نشوف مثال سريع من تقييم العقارات:",
+  "مقيّم عقاري بعتلك تقرير بيقول إن عروض السوق بتبرر العائد المستخدم في تقييم عقار استثماري، من غير ما يعرض المقارنات ولا الافتراضات.",
+  "الرد الصح: التقرير ده كده مش دليل كافي. اطلب بيانات المقارنات والافتراضات التفصيلية وافحصها، أو ضيّق مداك المستقل، أو عيّن خبير مراجع من طرفك — قبل ما تعتمد على الرقم.",
+  "والخلاصة اللي تفتكرها: الخبير بيضيف خبرة بره مجالك، بس رأيك بيفضل بتاعك — قيّم الكفاءة والموضوعية الأول، وكل ما الحكم والخطر أعلى، اعتمادك أقل."
+ ],
+ "segs_en": [
+  "Today's lesson covers two standards joined by one question: when do you rely on someone else's work — an expert outside your field, or the client's internal audit function?",
+  "An expert adds expertise in a field other than accounting and auditing: property valuation, actuarial calculations, valuing complex instruments. Expertise you are not required to have yourself.",
+  "But remember from the start: responsibility for the opinion does not transfer to the expert. You use his work as evidence, and the final judgement remains yours.",
+  "Before relying on any expert, evaluate three fundamentals.",
+  "First, competence and capability: his qualifications, his experience in this exact type of work, and his reputation. Second, objectivity: does he have an interest in the conclusion he will reach?",
+  "Agree with him in writing on the scope: the nature and timing of the work required, his exact role, and the form of the report you will receive. A vague agreement produces a vague output.",
+  "And you must understand the expert's field well enough to judge his work: you will not become a property valuer, but you must understand the valuation logic to ask the right questions.",
+  "The second half of the lesson: using the work of the client's internal audit function — International Standard on Auditing 610.",
+  "Before using their work, evaluate their organisational status and objectivity, their competence, and whether their work is systematic and disciplined or improvised. A weak evaluation means zero reliance, however good the work looks.",
+  "Note that direct assistance — internal auditors performing procedures under your direction as if they were your team — has strict limits, and is prohibited outright in some countries and firms.",
+  "And the governing rule: the more a procedure needs professional judgement and the higher the risk, the less you rely on internal audit's work. Sensitive judgement work belongs to you.",
+  "When you use their routine work, re-perform a sample of it yourself, to confirm it genuinely deserves reliance rather than deserving it only in theory.",
+  "At the end of any reliance — expert or internal audit — there is a closing evaluation that cannot be escaped.",
+  "Ask yourself: is the output I received sufficient and appropriate for my purpose, or merely a starting point that needs my own work on top of it?",
+  "The expert's assumptions and data are not a sealed box: they are evidence open to your testing, and if a key assumption is unsupported, the expert's whole output shakes.",
+  "If the output is insufficient: extend your procedures, request additional work, or change the expert. What you can never do is build your opinion on output you yourself are not convinced is sufficient.",
+  "Let us see a quick example from property valuation:",
+  "A property valuer sends you a report saying that market offers justify the yield used in valuing an investment property — without showing the comparables or the assumptions.",
+  "The right response: that report, as it stands, is not sufficient evidence. Demand the detailed comparables and assumptions and examine them, tighten your independent range, or appoint your own reviewing expert — before relying on the number.",
+  "The takeaway: an expert adds expertise outside your field, but your opinion stays yours — evaluate competence and objectivity first, and the higher the judgement and the risk, the less you rely."
+ ]
+}

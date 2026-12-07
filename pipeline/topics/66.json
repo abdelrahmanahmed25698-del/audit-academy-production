@@ -1,0 +1,225 @@
+{
+ "num": 66,
+ "slug": "ifrs-9-financial-instruments",
+ "file": "66-الأدوات المالية (IFRS 9).mp4",
+ "code_full": "IFRS 9",
+ "chip": "IFRS 9",
+ "ar": {
+  "title": "الأدوات المالية — التصنيف والقياس وخسائر الائتمان المتوقعة",
+  "take_text": "التصنيف بيتبع نموذج الأعمال وطبيعة التدفقات: تكلفة مستهلكة أو عادلة بدخل شامل أو عادلة بربح وخسارة — والهبوط بقى خسائر ائتمان متوقعة مستقبلية النظر بتلات مراحل",
+  "scenes": [
+   {
+    "head": "معيار تسعة بيجمع تلات ملفات",
+    "bullets": [
+     [
+      "✓",
+      "تصنيف وقياس الأصول والالتزامات المالية"
+     ],
+     [
+      "✓",
+      "وخسائر ائتمان متوقعة ومحاسبة تحوط أبسط"
+     ]
+    ]
+   },
+   {
+    "head": "التصنيف بيتحسم بسؤالين",
+    "bullets": [
+     [
+      "١",
+      "تكلفة مستهلكة: احتفاظ للتحصيل وتدفقات أصل وفايدة بس"
+     ],
+     [
+      "٢",
+      "عادلة بدخل شامل: احتفاظ وبيع للدين، واختيار للملكية"
+     ],
+     [
+      "٣",
+      "عادلة بربح وخسارة: الباقي والمشتقات"
+     ]
+    ]
+   },
+   {
+    "head": "نموذج الخسائر الائتمانية المتوقعة",
+    "bullets": [
+     [
+      "١",
+      "مرحلة أولى: خسارة اتناشر شهر"
+     ],
+     [
+      "٢",
+      "مرحلة تانية: خسارة عمر كامل بعد زيادة جوهرية في الخطر"
+     ],
+     [
+      "٣",
+      "مرحلة تالتة: أصل متعثر والفايدة على الصافي"
+     ],
+     [
+      "٤",
+      "مديونيات تجارية: نهج مبسط بعمر كامل دايمًا"
+     ]
+    ]
+   },
+   {
+    "head": "محاسبة التحوط بمنطق إدارة المخاطر",
+    "bullets": [
+     [
+      "١",
+      "تلات أنواع: عادلة وتدفقات نقدية وصافي استثمار"
+     ],
+     [
+      "٢",
+      "فعالية: علاقة اقتصادية وتوثيق من البداية"
+     ],
+     [
+      "٣",
+      "احتياطي تحوط التدفقات في الدخل الشامل وبيتعد تبويبه"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مديونيات تسعين يوم بمصفوفة أعمار"
+     ],
+     [
+      "٢",
+      "عميل اتدهور: نقل لمرحلة تانية وخسارة عمر كامل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial Instruments — Classification, Measurement and Expected Credit Losses",
+  "take_text": "Classification follows the business model and the cash-flow character: amortised cost, fair value through OCI, or fair value through profit or loss — and impairment became forward-looking expected credit losses in three stages",
+  "scenes": [
+   {
+    "head": "Standard 9 Gathers Three Files",
+    "bullets": [
+     [
+      "✓",
+      "Classification and measurement of financial assets and liabilities"
+     ],
+     [
+      "✓",
+      "Plus expected credit losses and simpler hedge accounting"
+     ]
+    ]
+   },
+   {
+    "head": "Classification Is Decided by Two Questions",
+    "bullets": [
+     [
+      "1",
+      "Amortised cost: hold to collect, cash flows solely principal and interest"
+     ],
+     [
+      "2",
+      "FVOCI: hold and sell for debt; an election for equity"
+     ],
+     [
+      "3",
+      "FVTPL: the residual, and derivatives"
+     ]
+    ]
+   },
+   {
+    "head": "The Expected Credit Loss Model",
+    "bullets": [
+     [
+      "1",
+      "Stage 1: twelve-month losses"
+     ],
+     [
+      "2",
+      "Stage 2: lifetime losses after a significant risk increase"
+     ],
+     [
+      "3",
+      "Stage 3: a credit-impaired asset, interest on the net amount"
+     ],
+     [
+      "4",
+      "Trade receivables: a simplified lifetime approach always"
+     ]
+    ]
+   },
+   {
+    "head": "Hedge Accounting in Risk-Management Logic",
+    "bullets": [
+     [
+      "1",
+      "Three types: fair value, cash flow, net investment"
+     ],
+     [
+      "2",
+      "Effectiveness: an economic relationship, documented from inception"
+     ],
+     [
+      "3",
+      "The cash-flow hedge reserve sits in OCI and recycles"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Ninety-day receivables on an aging matrix"
+     ],
+     [
+      "2",
+      "A customer deteriorated: moved to Stage 2, lifetime loss"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التقارير المالية الدولي تسعة هو معيار الأدوات المالية الشامل: حل محل معيار تسعة وتلاتين القديم وأعاد بناء ملفات التصنيف والهبوط والتحوط.",
+  "المعيار بيجمع تلات ملفات كبار في وثيقة واحدة: تصنيف وقياس الأصول والالتزامات المالية، ونموذج هبوط جديد بالكامل، ومحاسبة تحوط أقرب لمنطق إدارة المخاطر.",
+  "وفي قلب ملف التصنيف فكرة بسيطة: قياس الأصل المالي لازم يعكس إزاي المنشأة بتديره وإيه طبيعة تدفقاته التعاقدية.",
+  "تصنيف الأصول المالية بيتحسم بسؤالين مع بعض.",
+  "السؤال الأول نموذج الأعمال: هل المنشأة محتفظة بالأصل عشان تحصل تدفقاته التعاقدية، ولا عشان تحصيل وبيع مع بعض، ولا للمتاجرة؟ والتاني اختبار خصائص التدفقات: هل التدفقات مجرد دفعات أصل وفايدة على الأصل القائم؟",
+  "لو نموذج الأعمال احتفاظ للتحصيل والتدفقات أصل وفايدة بس، القياس بالتكلفة المستهلكة بمعدل الفايدة الفعلي. ولو احتفاظ وبيع للدين، فالقيمة العادلة بالدخل الشامل مع إعادة تبويب الأرباح عند البيع؛ ولأدوات الملكية فيه اختيار غير قابل للإلغاء بالدخل الشامل من غير إعادة تبويب أبدًا.",
+  "والباقي كله — متاجرة ومشتقات وأصول فشلت في اختبار التدفقات — بالقيمة العادلة في الربح أو الخسارة. والالتزامات المالية غالبًا بالتكلفة المستهلكة، وبندها الخاص إن التزامات معينة بالقيمة العادلة بيروح تغير خطر ائتمان المنشأة نفسه للدخل الشامل.",
+  "الملف التاني — والثورة الحقيقية في المعيار — هو نموذج الخسائر الائتمانية المتوقعة: بدل نموذج الخسارة المتكبدة القديم اللي كان بيستنى التعثر الفعلي، النموذج الجديد بيعترف بخسائر متوقعة من أول يوم، وبيتدرج مع تدهور الجودة الائتمانية في تلات مراحل.",
+  "المرحلة الأولى: الأصل السليم اللي خطر ائتمانه ما زادش جوهريًا من الاعتراف الأولي — مخصصه خسائر ائتمانية متوقعة لاتناشر شهر بس، وفايدته بتتحسب على إجمالي قيمته الدفترية.",
+  "المرحلة التانية: لو خطر الائتمان زاد زيادة جوهرية من الاعتراف الأولي — تأخر ملحوظ أو تدهور تصنيف — المخصص بيقفز لخسائر العمر الكامل للأصل، رغم إنه لسه مش متعثر. دي نقطة الالتقاط المبكر اللي المعيار اتعمل عشانها.",
+  "والمرحلة التالتة: الأصل المتعثر ائتمانيًا فعليًا — مخصصه خسائر عمر كامل، ودخل فايدته بيتحسب على القيمة الدفترية الصافية بعد المخصص مش الإجمالية.",
+  "وللمديونيات التجارية قصيرة الأجل فيه نهج مبسط: مخصص بخسائر العمر الكامل دايمًا من غير تتبع مراحل، وبيتنفذ عمليًا بمصفوفة مخصصات حسب أعمار الأرصدة معدلة بمعلومات مستقبلية.",
+  "الملف التالت هو محاسبة التحوط بمنطق أوسع وأقرب للواقع.",
+  "أنواع التحوط تلاتة: تحوط قيمة عادلة بيحمي من تغير قيمة أصل أو التزام قائم، وتحوط تدفقات نقدية بيحمي من تقلب تدفقات مستقبلية متوقعة، وتحوط صافي استثمار في عملية أجنبية.",
+  "والتأهل للتحوط بيحتاج: أداة تحوط وبند محوط مؤهلين، وتوثيق رسمي من البداية لعلاقة التحوط وهدف إدارة المخاطر، وعلاقة اقتصادية حقيقية بين البند والأداة بحيث خطر الائتمان ما يسيطرش على تغيرات القيمة، ونسبة تحوط متسقة مع الإدارة الفعلية.",
+  "وفي تحوط التدفقات النقدية، الجزء الفعال من تغير قيمة الأداة بيتراكم في احتياطي داخل الدخل الشامل الآخر، وبيتعد تبويبه للربح أو الخسارة لما التدفق المحوط يأثر على النتيجة — أو بيضاف لتكلفة أصل غير مالي.",
+  "خلينا نشوف مثال سريع على نموذج الخسائر:",
+  "شركة عندها مديونيات عملاء بتستحق بعد تسعين يوم. بالنهج المبسط، بتبني مصفوفة: نسب خسارة متوقعة لكل شريحة عمر — حالية، متأخرة شهر، متأخرة تلاتة — مبنية على خبرتها التاريخية ومعدلة بتوقعات اقتصادية مستقبلية.",
+  "وعميل كبير دخل في صعوبات مالية موثقة: أرصدته بتتنقل لتقييم أعمق وخسارة متوقعة أكبر فورًا — من غير انتظار تعثر فعلي في السداد. الاعتراف المبكر ده هو جوهر الفرق عن النموذج القديم.",
+  "والخلاصة اللي تفتكرها: التصنيف بيتبع نموذج الأعمال وطبيعة التدفقات: تكلفة مستهلكة أو عادلة بدخل شامل أو عادلة بربح وخسارة — والهبوط بقى خسائر ائتمان متوقعة مستقبلية النظر بتلات مراحل."
+ ],
+ "segs_en": [
+  "International Financial Reporting Standard 9 is the comprehensive financial instruments standard: it replaced the old Standard 39 and rebuilt the files of classification, impairment and hedging.",
+  "The standard gathers three large files in one document: classification and measurement of financial assets and liabilities, an entirely new impairment model, and hedge accounting closer to risk-management logic.",
+  "At the heart of the classification file is a simple idea: a financial asset's measurement must reflect how the entity manages it and what its contractual cash flows are.",
+  "Classification of financial assets is decided by two questions together.",
+  "Question one is the business model: does the entity hold the asset to collect its contractual cash flows, to collect and sell together, or for trading? Question two is the cash-flow characteristics test: are the flows solely payments of principal and interest on the outstanding principal?",
+  "If the business model is hold-to-collect and the flows are solely principal and interest, measurement is amortised cost using the effective interest rate. If hold-and-sell for debt, it is fair value through other comprehensive income, with gains recycled on sale; for equity instruments there is an irrevocable OCI election with no recycling ever.",
+  "Everything else — trading, derivatives, and assets failing the cash-flow test — is at fair value through profit or loss. Financial liabilities are mostly at amortised cost, with the special point that for certain fair-value liabilities, changes from the entity's own credit risk go to other comprehensive income.",
+  "The second file — the standard's real revolution — is the expected credit loss model: instead of the old incurred-loss model that waited for actual default, the new model recognises expected losses from day one, and steps up as credit quality deteriorates, in three stages.",
+  "Stage one: the healthy asset whose credit risk has not increased significantly since initial recognition — its allowance is twelve-month expected credit losses only, and its interest is computed on its gross carrying amount.",
+  "Stage two: if credit risk has increased significantly since initial recognition — notable arrears or a rating deterioration — the allowance jumps to the asset's full lifetime expected losses, although it is not yet impaired. This early capture point is what the standard was made for.",
+  "Stage three: the asset actually credit-impaired — its allowance is lifetime losses, and its interest income is computed on the net carrying amount after the allowance, not the gross.",
+  "For short-term trade receivables there is a simplified approach: an allowance at lifetime expected losses always, with no stage tracking, implemented in practice through a provision matrix by balance aging, adjusted for forward-looking information.",
+  "The third file is hedge accounting, broader and closer to reality.",
+  "There are three hedge types: a fair value hedge protecting against value changes of an existing asset or liability, a cash flow hedge protecting against variability of expected future flows, and a hedge of a net investment in a foreign operation.",
+  "Qualifying for hedging requires: eligible hedging instrument and hedged item, formal documentation from inception of the hedging relationship and the risk-management objective, a genuine economic relationship between item and instrument such that credit risk does not dominate value changes, and a hedge ratio consistent with actual management.",
+  "In a cash flow hedge, the effective portion of the instrument's value change accumulates in a reserve within other comprehensive income, and is reclassified to profit or loss when the hedged flow affects the result — or added to the cost of a non-financial asset.",
+  "Let us see a quick example of the loss model:",
+  "A company has customer receivables due in ninety days. Under the simplified approach, it builds a matrix: expected loss rates for each aging band — current, one month overdue, three months overdue — built on its historical experience and adjusted for forward-looking economic expectations.",
+  "A major customer entered documented financial difficulties: its balances move to a deeper assessment and a larger expected loss immediately — without waiting for an actual payment default. That early recognition is the essence of the difference from the old model.",
+  "The takeaway: classification follows the business model and the cash-flow character: amortised cost, fair value through OCI, or fair value through profit or loss — and impairment became forward-looking expected credit losses in three stages."
+ ]
+}

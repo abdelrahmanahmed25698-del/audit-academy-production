@@ -1,0 +1,225 @@
+{
+ "num": 28,
+ "slug": "isa-510-opening-balances",
+ "file": "28-معيار المراجعة الدولي 510- ارتباطات المراجعة لأول مرة- الأرصدة الافتتاحية.mp4",
+ "code_full": "ISA 510",
+ "chip": "ISA 510",
+ "ar": {
+  "title": "الأرصدة الافتتاحية في المراجعة لأول مرة",
+  "take_text": "الأرصدة الافتتاحية بتدخل في نتيجة السنة من غير ما تكون اتراجعت عندك — اتأكد من ترحيلها، واقرأ تقرير سلفك، ولو ما قدرتش تتأكد عدّل رأيك في النتيجة والتدفقات",
+  "scenes": [
+   {
+    "head": "ليه الأرصدة الافتتاحية خطر خاص؟",
+    "bullets": [
+     [
+      "✓",
+      "بتأثر على نتيجة السنة الحالية مباشرة"
+     ],
+     [
+      "✓",
+      "واتعملت قبل ما انت توصل"
+     ]
+    ]
+   },
+   {
+    "head": "الخطوات الأولى في الارتباط الأول",
+    "bullets": [
+     [
+      "١",
+      "اقرأ آخر قوائم وتقرير المراجع السابق"
+     ],
+     [
+      "٢",
+      "اتأكد إن الافتتاحي اترحل صح من الختامي"
+     ],
+     [
+      "٣",
+      "تحقق إن السياسات مطبقة باتساق"
+     ]
+    ]
+   },
+   {
+    "head": "أدلة على سلامة الافتتاحي",
+    "bullets": [
+     [
+      "١",
+      "أدلة من مراجعة السنة الحالية على الحسابات"
+     ],
+     [
+      "٢",
+      "إجراءات مخصوصة: تحصيلات ومدفوعات لاحقة"
+     ],
+     [
+      "٣",
+      "مراجعة أوراق سلفك لو متاحة ومسوح بيها"
+     ],
+     [
+      "٤",
+      "ركّز على الحسابات المؤثرة على النتيجة"
+     ]
+    ]
+   },
+   {
+    "head": "لما ما تقدرش تتأكد",
+    "bullets": [
+     [
+      "١",
+      "رأي متحفظ أو ممتنع على النتيجة والتدفقات"
+     ],
+     [
+      "٢",
+      "رأي غير معدل ممكن على المركز المالي"
+     ],
+     [
+      "٣",
+      "بلّغ الإدارة والمكلفين بالحوكمة بدري"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مخزون افتتاحي ما تقدرش تتحقق منه"
+     ],
+     [
+      "٢",
+      "أثره على تكلفة المبيعات بيعدّل رأي النتيجة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Opening Balances in an Initial Audit",
+  "take_text": "Opening balances enter this year's result without ever having been audited by you — confirm their carry-forward, read your predecessor's report, and if you cannot be satisfied, modify your opinion on the result and cash flows",
+  "scenes": [
+   {
+    "head": "Why Are Opening Balances a Special Risk?",
+    "bullets": [
+     [
+      "✓",
+      "They directly affect the current year's result"
+     ],
+     [
+      "✓",
+      "And they were created before you arrived"
+     ]
+    ]
+   },
+   {
+    "head": "First Steps in an Initial Engagement",
+    "bullets": [
+     [
+      "1",
+      "Read the latest statements and the predecessor's report"
+     ],
+     [
+      "2",
+      "Confirm the opening was carried forward correctly"
+     ],
+     [
+      "3",
+      "Verify the policies are applied consistently"
+     ]
+    ]
+   },
+   {
+    "head": "Evidence over the Opening Balances",
+    "bullets": [
+     [
+      "1",
+      "Evidence from the current-year audit of the accounts"
+     ],
+     [
+      "2",
+      "Specific procedures: later receipts and payments"
+     ],
+     [
+      "3",
+      "Reviewing the predecessor's papers, if available and permitted"
+     ],
+     [
+      "4",
+      "Focus on the accounts affecting the result"
+     ]
+    ]
+   },
+   {
+    "head": "When You Cannot Be Satisfied",
+    "bullets": [
+     [
+      "1",
+      "Qualified opinion or disclaimer on result and cash flows"
+     ],
+     [
+      "2",
+      "An unmodified opinion may still stand on financial position"
+     ],
+     [
+      "3",
+      "Inform management and governance early"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Opening inventory you cannot verify"
+     ],
+     [
+      "2",
+      "Its effect on cost of sales modifies the result opinion"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وعشرة بيحكم موقف بيقابل أي مراجع بيستلم عميل لأول مرة: الأرصدة الافتتاحية في بداية الفترة الحالية.",
+  "خطورة الأرصدة دي إنها بتدخل في نتيجة السنة الحالية وتدفقاتها — مخزون افتتاحي بيأثر على تكلفة المبيعات، ومديونيات افتتاحية بتتحصل أو بتتهالك في سنتك.",
+  "والمشكلة إنها اتكونت واتقفلت قبل ما انت توصل، وغالبًا اتراجعت عند مراجع غيرك أو ما اتراجعتش أصلًا.",
+  "شغلك بيبدأ بتلات خطوات تأسيسية قبل أي اختبار.",
+  "اقرأ آخر قوائم مالية معتمدة وتقرير المراجع السابق عليها، ولو الرأي كان معدل اسأل نفسك: سبب التعديل لسه بيأثر على سنتك ولا انتهى؟",
+  "واتأكد إن الأرصدة الافتتاحية اترحلت صح من أرصدة إقفال السنة اللي فاتت: لا بنود سقطت ولا قيود افتتاحية غريبة دخلت في النص.",
+  "وتحقق إن السياسات المحاسبية مطبقة باتساق بين الافتتاحي والسنة الحالية، وأي تغيير فيها اتعامل معاه واتعرض صح بأثر رجعي لو مطلوب.",
+  "بعد التأسيس، بتدور على أدلة كافية على إن الافتتاحي خالٍ من تحريف بيأثر على السنة الحالية.",
+  "جزء كبير من الدليل بييجي من شغل السنة الحالية نفسه: تحصيل مديونية افتتاحية بيأكد وجودها وقيمتها، وسداد دائنية افتتاحية بيأكد الالتزام.",
+  "ونفذ إجراءات مخصوصة للحسابات اللي طبيعتها ما بتتحلش بالتحصيل والسداد، خصوصًا المخزون الافتتاحي: راجع قيود التكلفة وحركة السنة وازاي الافتتاحي دخل في تكلفة المبيعات.",
+  "ولو متاح ومسموح أخلاقيًا ومهنيًا، راجع أوراق عمل المراجع السابق ذات الصلة — بموافقة العميل وبعد التواصل المهني المطلوب — بس المسؤولية عن استنتاجك بتفضل عندك.",
+  "وركّز جهدك على الحسابات الافتتاحية المؤثرة على نتيجة السنة الحالية وتدفقاتها، لأن دي اللي رأيك عليها بيتبني فعلًا.",
+  "وأحيانًا رغم كل الشغل، الدليل الكافي على بند افتتاحي جوهري مش بيبقى متاح.",
+  "في الحالة دي رأيك على نتيجة العمليات والتدفقات النقدية بيبقى متحفظ أو ممتنع حسب انتشار الأثر، لأن النتيجة مبنية على الافتتاحي المشكوك فيه.",
+  "بس رأيك على المركز المالي في نهاية السنة ممكن يفضل غير معدل لو أرصدة الختام اتأكدت بشغل السنة الحالية — التقرير هنا بيتقسم حسب الأثر.",
+  "وبلّغ الإدارة والمكلفين بالحوكمة بالمشكلة بدري، مش في آخر الارتباط، لأن ممكن يكون عندهم أدلة أو حلول تغير الصورة قبل ما توصل لتعديل الرأي.",
+  "خلينا نشوف مثال سريع على أشهر حالة:",
+  "استلمت عميل جديد، والمخزون الافتتاحي جوهري، بس جرد السنة اللي فاتت ما حضروش حد من مكتبك ولا توثيقه مقنع عند المراجع السابق.",
+  "الافتتاحي ده بيخش في تكلفة مبيعات سنتك مباشرة: لو ما قدرتش تبني دليل بديل كافي على سلامته، رأيك على نتيجة العمليات والتدفقات بيتحفظ أو يمتنع، بينما رأي المركز المالي ممكن يفضل نضيف لو مخزون الختام اتأكد بجردك الحالي.",
+  "والخلاصة اللي تفتكرها: الأرصدة الافتتاحية بتدخل في نتيجة السنة من غير ما تكون اتراجعت عندك — اتأكد من ترحيلها، واقرأ تقرير سلفك، ولو ما قدرتش تتأكد عدّل رأيك في النتيجة والتدفقات."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 510 governs a situation every auditor meets when taking on a client for the first time: the opening balances at the start of the current period.",
+  "The danger of these balances is that they flow into the current year's result and cash flows — opening inventory affects cost of sales, and opening receivables are collected or written off in your year.",
+  "The problem is that they were formed and closed before you arrived, and were usually audited by someone else — or not audited at all.",
+  "Your work begins with three foundation steps before any testing.",
+  "Read the latest approved financial statements and the predecessor auditor's report on them — and if the opinion was modified, ask yourself: does the reason for modification still affect your year, or has it ended?",
+  "Confirm that the opening balances were carried forward correctly from the prior year's closing balances: no items dropped, and no strange opening entries slipped in between.",
+  "Verify that the accounting policies are applied consistently between the opening balances and the current year, and that any change was dealt with and presented properly, retrospectively where required.",
+  "After the foundations, you look for sufficient evidence that the opening balances are free of misstatement affecting the current year.",
+  "Much of the evidence comes from the current year's own work: collecting an opening receivable confirms its existence and value; paying an opening payable confirms the obligation.",
+  "Perform specific procedures for accounts whose nature is not resolved by receipts and payments — above all opening inventory: review the costing entries and the year's movements, and how the opening balance entered cost of sales.",
+  "Where available and ethically and professionally permitted, review the predecessor auditor's relevant working papers — with the client's consent and after the required professional communication — while responsibility for your conclusion stays with you.",
+  "Focus your effort on the opening accounts that affect the current year's result and cash flows, because those are what your opinion is actually built on.",
+  "Sometimes, despite all the work, sufficient evidence over a material opening item is simply not available.",
+  "In that case your opinion on the results of operations and cash flows is qualified or disclaimed, according to the pervasiveness of the effect, because the result is built on the doubtful opening balance.",
+  "But your opinion on the financial position at year end may remain unmodified if the closing balances were confirmed by the current year's work — here the report splits according to the effect.",
+  "Inform management and those charged with governance of the problem early — not at the engagement's end — because they may hold evidence or solutions that change the picture before you reach a modified opinion.",
+  "Let us see a quick example of the most famous case:",
+  "You took on a new client, opening inventory is material, but last year's count was attended by no one from your firm and its documentation by the predecessor is unconvincing.",
+  "That opening balance flows directly into your year's cost of sales: if you cannot build sufficient alternative evidence over it, your opinion on the results of operations and cash flows is qualified or disclaimed — while the financial position opinion may stay clean if closing inventory was confirmed by your current count.",
+  "The takeaway: opening balances enter this year's result without ever having been audited by you — confirm their carry-forward, read your predecessor's report, and if you cannot be satisfied, modify your opinion on the result and cash flows."
+ ]
+}

@@ -1,0 +1,20 @@
+1. International Standard on Auditing 560 governs the sensitive period between the date of the statements and the date of your report, and defines your responsibility in it precisely.
+2. That period is not a time void: its events can change the statements' figures or deserve disclosure, and some can shake the going-concern assumption itself.
+3. Your responsibility for it is an active one: you are required to perform procedures designed to catch those events — not merely to wait for someone to inform you.
+4. The period's procedures begin with understanding the client's own system.
+5. Understand management's procedures in place to identify and capture subsequent events: who follows claims, commitments and decisions after closing, and how they reach you.
+6. Read the minutes of shareholders', board and committee meetings after the statements' date, and the latest available management accounts and operating reports.
+7. Enquire of management and legal counsel about any new claims, commitments, assets sold or destroyed, or unusual decisions after the date.
+8. When you catch an event, your work reduces to classification and response.
+9. If the event provides evidence of a condition that existed at the statements' date — like settling a lawsuit that was pending — the statements are adjusted by the new amount.
+10. If the event indicates a condition that arose after the date — like a fire or a new acquisition — the response is disclosure in the notes if the effect is material, without adjusting the period's figures.
+11. Evaluate any material event's effect on the going-concern assessment: losing a major customer after the date can transform your whole assessment, even if its classification is disclosure, not adjustment.
+12. Conclude with written representations from management, dated at your report date, that all events requiring adjustment or disclosure have been dealt with and presented properly.
+13. And what if an important fact reaches you after you have signed and delivered the report? The standard governs that too.
+14. Discuss the matter with management immediately and determine: had this fact been known before signing, would the statements or your opinion have differed? If the answer is no, document and stop.
+15. If the answer is yes and management amends the statements: perform procedures on the amendment, issue a new report, and extend the subsequent-events procedures to the new report date.
+16. If management refuses to amend statements you now consider misleading: inform those charged with governance, take legal advice, and take the appropriate steps to prevent future reliance on your report under local law.
+17. Let us see a quick example from the heart of the period:
+18. After the year end and days before you sign your report, a lawsuit that was pending at the statements' date is settled for an amount larger than the recorded provision.
+19. That settlement is evidence of the size of an obligation that existed at the statements' date: an adjusting event — the provision is adjusted to the settlement amount, and your report is not issued until the adjustment and proper disclosure are made.
+20. The takeaway: your active responsibility extends to your report date: active procedures in that window, and after signing your duty becomes responding to facts that reach you — and your response differs between adjustment and disclosure.

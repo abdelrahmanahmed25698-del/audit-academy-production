@@ -1,0 +1,225 @@
+{
+ "num": 56,
+ "slug": "ias-21-fx-rates",
+ "file": "56-أسعار صرف العملات الأجنبية (IAS 21).mp4",
+ "code_full": "IAS 21",
+ "chip": "IAS 21",
+ "ar": {
+  "title": "آثار تغيرات أسعار صرف العملات الأجنبية — العملة الوظيفية والترجمة",
+  "take_text": "كل حاجة بتبدأ من تحديد العملة الوظيفية صح: بنود نقدية بتترجم بسعر الإقفال وفروقها في الربح والخسارة، وغير النقدية بتفضل بتاريخها — وترجمة عملية أجنبية فروقها بتروح للدخل الشامل",
+  "scenes": [
+   {
+    "head": "العملة الوظيفية هي نقطة البداية",
+    "bullets": [
+     [
+      "✓",
+      "عملة البيئة الاقتصادية الأساسية للمنشأة"
+     ],
+     [
+      "✓",
+      "بتتحدد بمؤشرات أولية وثانوية، مش بالاختيار الحر"
+     ]
+    ]
+   },
+   {
+    "head": "قياس العمليات بالعملة الأجنبية",
+    "bullets": [
+     [
+      "١",
+      "الاعتراف الأولي بسعر تاريخ العملية"
+     ],
+     [
+      "٢",
+      "البنود النقدية في الإقفال بسعر الإقفال"
+     ],
+     [
+      "٣",
+      "غير النقدية بالتكلفة: بسعر تاريخها وتفضل"
+     ]
+    ]
+   },
+   {
+    "head": "فروق الصرف ومكانها",
+    "bullets": [
+     [
+      "١",
+      "فروق البنود النقدية في الربح أو الخسارة"
+     ],
+     [
+      "٢",
+      "استثناء: صافي استثمار في عملية أجنبية للدخل الشامل"
+     ],
+     [
+      "٣",
+      "غير النقدية بالقيمة العادلة: الفرق بيتبع التقييم"
+     ],
+     [
+      "٤",
+      "تغير العملة الوظيفية بيتم مستقبليًا من تاريخ التغير"
+     ]
+    ]
+   },
+   {
+    "head": "ترجمة عملية أجنبية للعرض",
+    "bullets": [
+     [
+      "١",
+      "أصول والتزامات بسعر الإقفال"
+     ],
+     [
+      "٢",
+      "دخل ومصروف بأسعار تواريخ العمليات"
+     ],
+     [
+      "٣",
+      "الفروق الناتجة في الدخل الشامل الآخر"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مديونية بالدولار والدولار ارتفع قبل الإقفال"
+     ],
+     [
+      "٢",
+      "الفرق ربح صرف في الربح أو الخسارة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "The Effects of Changes in Foreign Exchange Rates — Functional Currency and Translation",
+  "take_text": "Everything starts with determining the functional currency correctly: monetary items translate at the closing rate with differences in profit or loss, non-monetary items stay at their dates — and translating a foreign operation sends its differences to comprehensive income",
+  "scenes": [
+   {
+    "head": "The Functional Currency Is the Starting Point",
+    "bullets": [
+     [
+      "✓",
+      "The currency of the entity's primary economic environment"
+     ],
+     [
+      "✓",
+      "Determined by primary and secondary indicators, not free choice"
+     ]
+    ]
+   },
+   {
+    "head": "Measuring Foreign Currency Transactions",
+    "bullets": [
+     [
+      "1",
+      "Initial recognition at the transaction-date rate"
+     ],
+     [
+      "2",
+      "Monetary items at closing at the closing rate"
+     ],
+     [
+      "3",
+      "Non-monetary at cost: at their date's rate, and they stay"
+     ]
+    ]
+   },
+   {
+    "head": "Exchange Differences and Their Place",
+    "bullets": [
+     [
+      "1",
+      "Monetary differences in profit or loss"
+     ],
+     [
+      "2",
+      "Exception: a net investment in a foreign operation, to OCI"
+     ],
+     [
+      "3",
+      "Non-monetary at fair value: the difference follows the valuation"
+     ],
+     [
+      "4",
+      "A functional currency change applies prospectively"
+     ]
+    ]
+   },
+   {
+    "head": "Translating a Foreign Operation for Presentation",
+    "bullets": [
+     [
+      "1",
+      "Assets and liabilities at the closing rate"
+     ],
+     [
+      "2",
+      "Income and expenses at transaction-date rates"
+     ],
+     [
+      "3",
+      "The resulting differences in other comprehensive income"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A dollar receivable, and the dollar rose before closing"
+     ],
+     [
+      "2",
+      "The difference is an exchange gain in profit or loss"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي واحد وعشرين بيحكم آثار تغيرات أسعار الصرف: إزاي العمليات بالعملات الأجنبية بتتسجل، وإزاي القوائم بعملة وظيفية مختلفة بتترجم لعرضها. وحجر الأساس اللي كل حاجة بتتبني عليه هو تحديد العملة الوظيفية لكل منشأة.",
+  "العملة الوظيفية هي عملة البيئة الاقتصادية الأساسية اللي المنشأة بتشتغل فيها: العملة اللي بتأثر أساسًا على أسعار بيعها وتكاليفها.",
+  "وبتتحدد بمؤشرات أولية — عملة التسعير والبيع، وعملة التكاليف الأساسية، وعملة التمويل والاحتفاظ بالمتحصلات كمؤشرات مساعدة — وبتتغير بس لو الحقائق الأساسية اتغيرت، مش بقرار إداري.",
+  "على أساس العملة الوظيفية دي، العمليات بالعملات الأجنبية بتتقاس بقواعد واضحة.",
+  "العملية الأجنبية بتتسجل أول مرة بالعملة الوظيفية بسعر الصرف الفوري في تاريخ العملية — وعمليًا بيستخدم متوسط فترة لو الأسعار مستقرة نسبيًا.",
+  "وفي تاريخ كل إقفال: البنود النقدية بالعملة الأجنبية — نقد ومديونيات ودائنيات — بتترجم بسعر الإقفال، لأنها مبالغ هتتحصل أو تتدفع بالعملة دي فعلًا.",
+  "أما البنود غير النقدية المقاسة بالتكلفة التاريخية — مخزون وأصول ثابتة — بتفضل بسعر تاريخ الحصول عليها وما بتتعدلش مع تحرك السعر.",
+  "وفروق الصرف الناتجة عن الترجمة والتسوية ليها أماكن محددة.",
+  "فروق تسوية البنود النقدية وترجمتها بتتسجل في الربح أو الخسارة في فترة نشوئها — دي قاعدة المعيار العامة.",
+  "والاستثناء المشهور: فرق بند نقدي بيعتبر جزء من صافي استثمار المنشأة في عملية أجنبية — قرض طويل لأجنبية بنية عدم التسوية — فروقه في القوائم الموحدة بتروح للدخل الشامل الآخر لحد الاستبعاد.",
+  "والبنود غير النقدية المقاسة بالقيمة العادلة: فرق الصرف فيها بيمشي مع معالجة ربح أو خسارة إعادة التقييم نفسه — للدخل الشامل لو التقييم هناك، وللربح والخسارة لو هو هناك.",
+  "ولو العملة الوظيفية اتغيرت فعلًا لتغير الحقائق، التغيير بيتم مستقبليًا من تاريخ التغير: كل البنود بتترجم للجديدة بسعر تاريخ التغير، والقيم المترجمة بتبقى هي التكلفة التاريخية الجديدة.",
+  "المحور التاني للمعيار: ترجمة قوائم عملية أجنبية لعملة عرض مختلفة للتجميع أو العرض.",
+  "أصول والتزامات العملية الأجنبية بتترجم بسعر الإقفال في تاريخ كل ميزانية معروضة.",
+  "وبنود الدخل والمصروف بتترجم بأسعار تواريخ العمليات — وعمليًا بمتوسط الفترة لما يكون تقريب معقول.",
+  "وفروق الصرف الناتجة من الترجمة دي كلها بتتسجل في الدخل الشامل الآخر وبتتراكم في حقوق الملكية، وبتتعد تبويبها للربح أو الخسارة عند استبعاد العملية الأجنبية.",
+  "خلينا نشوف مثال سريع على القاعدة الأساسية:",
+  "شركة عملتها الوظيفية الريال، وباعت بضاعة بالدولار بمديونية تستحق بعد الإقفال. بين تاريخ البيع وتاريخ الإقفال، الدولار ارتفع قدام الريال.",
+  "المديونية بند نقدي: بتترجم بسعر إقفال أعلى، والفرق ربح صرف بيتسجل في الربح أو الخسارة — رغم إن العميل لسه ما دفعش، لأن الالتزام الدولاري نفسه زادت قيمته بالريال.",
+  "والخلاصة اللي تفتكرها: كل حاجة بتبدأ من تحديد العملة الوظيفية صح: بنود نقدية بتترجم بسعر الإقفال وفروقها في الربح والخسارة، وغير النقدية بتفضل بتاريخها — وترجمة عملية أجنبية فروقها بتروح للدخل الشامل."
+ ],
+ "segs_en": [
+  "International Accounting Standard 21 governs the effects of changes in foreign exchange rates: how foreign currency transactions are recorded, and how statements in a different functional currency are translated for presentation. The foundation stone everything is built on is determining each entity's functional currency.",
+  "The functional currency is the currency of the primary economic environment in which the entity operates: the currency that mainly influences its selling prices and its costs.",
+  "It is determined by primary indicators — the currency of pricing and sales, and the currency of main costs — with financing currency and the currency in which receipts are retained as supporting indicators; it changes only if the underlying facts change, not by management decision.",
+  "On the basis of that functional currency, foreign currency transactions are measured by clear rules.",
+  "A foreign transaction is first recorded in the functional currency at the spot exchange rate at the transaction date — in practice, a period average is used when rates are relatively stable.",
+  "At each closing date: monetary items in foreign currency — cash, receivables and payables — are translated at the closing rate, because they are amounts that will actually be received or paid in that currency.",
+  "Non-monetary items measured at historical cost — inventory and fixed assets — stay at the rate of the date they were acquired and are not adjusted as rates move.",
+  "The exchange differences arising from translation and settlement have defined places.",
+  "Differences on settling and translating monetary items are recorded in profit or loss in the period they arise — that is the standard's general rule.",
+  "The famous exception: the difference on a monetary item forming part of the entity's net investment in a foreign operation — a long-term loan to the foreign operation with no intention of settlement — goes, in the consolidated statements, to other comprehensive income until disposal.",
+  "For non-monetary items measured at fair value: the exchange difference follows the treatment of the revaluation gain or loss itself — to comprehensive income if the valuation is there, to profit or loss if it is there.",
+  "If the functional currency genuinely changes because the facts changed, the change is applied prospectively from the change date: all items translate into the new currency at the change-date rate, and the translated amounts become the new historical cost.",
+  "The standard's second axis: translating a foreign operation's statements into a different presentation currency for consolidation or presentation.",
+  "The foreign operation's assets and liabilities are translated at the closing rate at each balance sheet date presented.",
+  "Income and expense items are translated at the rates at the dates of the transactions — in practice at a period average when that is a reasonable approximation.",
+  "All exchange differences resulting from that translation are recorded in other comprehensive income and accumulated in equity, and are reclassified to profit or loss on disposal of the foreign operation.",
+  "Let us see a quick example of the basic rule:",
+  "A company whose functional currency is the riyal sold goods in dollars, with a receivable due after closing. Between the sale date and the closing date, the dollar rose against the riyal.",
+  "The receivable is a monetary item: it translates at a higher closing rate, and the difference is an exchange gain recorded in profit or loss — even though the customer has not yet paid, because the dollar claim itself grew in riyal value.",
+  "The takeaway: everything starts with determining the functional currency correctly: monetary items translate at the closing rate with differences in profit or loss, non-monetary items stay at their dates — and translating a foreign operation sends its differences to comprehensive income."
+ ]
+}

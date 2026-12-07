@@ -1,0 +1,20 @@
+1. International Standard on Auditing 710 governs your responsibility for comparative information: last year's figures presented beside your year's figures in the same statements.
+2. The standard distinguishes two forms of comparative, and the responsibility and the opinion differ between them fundamentally.
+3. Form one is corresponding figures: a single prior-year column that is part of the current year's statements. Form two is comparative financial statements: complete statements for a prior period presented for comparison.
+4. We start with corresponding figures — the more common form in our work.
+5. Evaluate that the corresponding figures agree with the figures in last year's approved statements, and that any reclassification was made properly and presented correctly.
+6. Verify that the accounting policies in the comparatives are consistent with the current year, or that any policy change was dealt with and presented with its retrospective effect under the accounting standard.
+7. Your opinion here is a single opinion on the statements as a whole: it does not distinguish between the current year's figures and the comparatives, so any material problem in the comparatives touches your whole opinion.
+8. What if the prior year itself has a problem that has now come to light?
+9. If a misstatement in last year's statements still materially affects the current year's figures or its comparatives and remains uncorrected: your opinion on the current statements is modified.
+10. If the old misstatement was corrected and properly presented and disclosed, you may add an emphasis of matter paragraph pointing to it, if you judge it fundamental to the reader's understanding.
+11. If last year's statements were never audited at all, state that in an other matter paragraph in your report, so the reader knows the limits of assurance over the comparatives.
+12. If a predecessor auditor audited them and his opinion was modified for a reason that still stands and affects your year, read the matter and evaluate its effect on your current opinion — an old modification neither carries over automatically nor is forgotten automatically.
+13. The second form — complete comparative statements — has a different opinion logic.
+14. Here you express a separate opinion on each period presented: an opinion on the current year and an opinion on the comparative year, each in its own wording.
+15. Each period is evaluated at its own materiality, and on the evidence of its own audit — not at the other year's materiality.
+16. Accordingly, a modified opinion on one period does not impose a modification on the other, unless the cause is common and genuinely affects both.
+17. Let us see a quick example of the most common case:
+18. During the current year's audit you discover that last year's closing inventory was overstated by a pricing error, and the wrong figure sits in the comparative column, affecting comparative cost of sales and your year's opening balance.
+19. Management refuses to correct the comparative: your current opinion is modified because of the uncorrected comparative — because corresponding figures are part of the statements you are opining on, not a closed old file.
+20. The takeaway: your responsibility for the comparative depends on its form: corresponding figures are part of this year's statements and your opinion covers them, comparative statements carry a separate opinion per period — and in both, a prior-year misstatement still present is your business.

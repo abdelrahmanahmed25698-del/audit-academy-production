@@ -1,0 +1,20 @@
+1. International Financial Reporting Standard 3 governs business combinations: the moment an acquirer obtains control of an existing business and brings it into its statements.
+2. The starting point: the acquiree must be a 'business' — an integrated set of activities and assets capable of being conducted as a business: it has inputs and processes applied to them, capable of producing outputs. Without a substantive process element, what happens is an asset purchase, not a business combination.
+3. Outside the standard's scope: forming joint arrangements, acquiring asset groups that are not a business, and combinations of entities under the same common control — the last are treated by alternative policies since no genuine change of control occurs.
+4. Every combination in scope is accounted for by the acquisition method alone.
+5. Step one: identify the acquirer — the party obtaining control — and the acquisition date: the date control actually passes, usually the legal closing date.
+6. Step two: at the acquisition date, the acquirer recognises the identifiable assets acquired and liabilities assumed, separately from goodwill, and measures them at their fair values at that date — even if the acquiree had never recognised them before, such as an internal brand.
+7. Step three: the consideration transferred is measured at its fair value — cash, shares, assets and contingent consideration — and it is the basis for computing the famous difference.
+8. That difference is goodwill or a bargain purchase gain.
+9. Goodwill is computed as: the consideration transferred, plus the amount of non-controlling interest, plus the fair value of any previously held equity interest, less the net identifiable assets recognised. Goodwill is an asset tested for impairment annually and never amortised.
+10. Non-controlling interest is measured by a choice per transaction: either at its full fair value — so its goodwill is computed in full — or at its proportionate share of the identifiable net assets.
+11. If the consideration turns out below the net assets — a bargain purchase — the standard requires reassessing and verifying all the initial measurements, and if the difference remains, it is recognised immediately as a gain in profit or loss.
+12. A point many get wrong: acquisition completion costs — legal and advisory fees — are a period expense, not part of the consideration and not added to goodwill. Costs of issuing shares or debt are treated under their own standards.
+13. There are special items recurring in real transactions.
+14. Contingent consideration — payments conditional on future performance — is measured at fair value at acquisition and enters the goodwill computation; its subsequent measurement follows its classification as equity or liability.
+15. In a step acquisition — control obtained over a company in which an associate interest was held — the previous interest is remeasured to fair value at the acquisition date, the difference being a gain or loss, as if it were sold and repurchased.
+16. If acquisition-date measurements are incomplete, there is a measurement period of up to twelve months to adjust provisional amounts retrospectively for information about facts existing at that time — not for new events.
+17. Let us see a quick example with numbers:
+18. An acquirer paid cash consideration of 100 million for full control of a company. The company's identifiable assets and liabilities were measured at fair values netting 82 million.
+19. Goodwill is therefore 18 million — the price of synergies, reputation and market position above the identifiable assets. And the deal's advisory and legal fees of 3 million were recorded as an expense of the year and did not enter the goodwill computation.
+20. The takeaway: the acquisition method: identify the acquirer and the control date, recognise the identifiable assets and liabilities at their fair values — the difference is goodwill, and if the consideration is less, it is a bargain purchase gain after re-verification.

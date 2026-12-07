@@ -1,0 +1,225 @@
+{
+ "num": 51,
+ "slug": "ias-8-policies-estimates-errors",
+ "file": "51-السياسات والتقديرات والأخطاء (IAS 8).mp4",
+ "code_full": "IAS 8",
+ "chip": "IAS 8",
+ "ar": {
+  "title": "السياسات المحاسبية والتقديرات والأخطاء — التغيير والتصحيح",
+  "take_text": "تلات أحداث بتلات معالجات: تغيير سياسة بأثر رجعي، وتغيير تقدير بأثر مستقبلي، وتصحيح خطأ جوهري بإعادة عرض — والخلط بين التقدير والخطأ هو أشهر لعبة تجميل",
+  "scenes": [
+   {
+    "head": "تلاتة بيتلخبطوا وكل واحد له حكم",
+    "bullets": [
+     [
+      "✓",
+      "سياسة: قاعدة قياس واعتراف مختارة"
+     ],
+     [
+      "✓",
+      "تقدير: حكم على مبلغ غير مؤكد، وخطأ: إغفال أو سوء استخدام معلومة"
+     ]
+    ]
+   },
+   {
+    "head": "اختيار السياسات وتغييرها",
+    "bullets": [
+     [
+      "١",
+      "في غياب معيار محدد: حكم بصفات المعلومات"
+     ],
+     [
+      "٢",
+      "التغيير بس لمعيار جديد أو لمعلومة أوثق"
+     ],
+     [
+      "٣",
+      "التغيير الاختياري بيحتاج مبرر جوهري"
+     ]
+    ]
+   },
+   {
+    "head": "المعالجات التلاتة",
+    "bullets": [
+     [
+      "١",
+      "تغيير سياسة: أثر رجعي وإعادة عرض المقارن"
+     ],
+     [
+      "٢",
+      "تغيير تقدير: أثر مستقبلي في الفترة والجاية"
+     ],
+     [
+      "٣",
+      "خطأ جوهري سابق: تصحيح رجعي بإعادة عرض"
+     ],
+     [
+      "٤",
+      "عدم العملية بيتعامل بأقرب فترة ممكنة"
+     ]
+    ]
+   },
+   {
+    "head": "الإفصاح بيحمي القارئ",
+    "bullets": [
+     [
+      "١",
+      "طبيعة التغيير وسببه ومبلغ أثره لكل بند"
+     ],
+     [
+      "٢",
+      "للأخطاء: طبيعتها ومبلغ التصحيح لكل فترة"
+     ],
+     [
+      "٣",
+      "ميزانية افتتاحية تالتة عند إعادة العرض الجوهرية"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "شركة سمت خطأ تسعير مخزون «تغيير تقدير»"
+     ],
+     [
+      "٢",
+      "المعلومة كانت متاحة: ده خطأ، وإعادة عرض واجبة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Accounting Policies, Estimates and Errors — Change and Correction",
+  "take_text": "Three events with three treatments: a policy change retrospectively, an estimate change prospectively, and a material error corrected by restatement — and confusing an estimate with an error is the most famous dressing-up game",
+  "scenes": [
+   {
+    "head": "Three That Get Confused, Each with Its Own Rule",
+    "bullets": [
+     [
+      "✓",
+      "A policy: a chosen recognition and measurement basis"
+     ],
+     [
+      "✓",
+      "An estimate: judgement on an uncertain amount; an error: omitted or misused information"
+     ]
+    ]
+   },
+   {
+    "head": "Selecting and Changing Policies",
+    "bullets": [
+     [
+      "1",
+      "Absent a specific standard: judgement by information qualities"
+     ],
+     [
+      "2",
+      "Change only for a new standard or more relevant information"
+     ],
+     [
+      "3",
+      "A voluntary change needs real justification"
+     ]
+    ]
+   },
+   {
+    "head": "The Three Treatments",
+    "bullets": [
+     [
+      "1",
+      "Policy change: retrospective, restating comparatives"
+     ],
+     [
+      "2",
+      "Estimate change: prospective, in the period and the next"
+     ],
+     [
+      "3",
+      "A material prior error: retrospective correction by restatement"
+     ],
+     [
+      "4",
+      "Impracticability is handled at the earliest possible period"
+     ]
+    ]
+   },
+   {
+    "head": "Disclosure Protects the Reader",
+    "bullets": [
+     [
+      "1",
+      "The change's nature, reason and effect amount per line"
+     ],
+     [
+      "2",
+      "For errors: their nature and the correction amount per period"
+     ],
+     [
+      "3",
+      "A third opening balance sheet on material restatement"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A company calling an inventory pricing error an 'estimate change'"
+     ],
+     [
+      "2",
+      "The information was available: it is an error, restatement required"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي تمانية بيحكم تلات أحداث محاسبية بيتلخبطوا على بعض: تغيير السياسات المحاسبية، وتغيير التقديرات، وتصحيح الأخطاء.",
+  "التمييز بينهم مش تسمية: السياسة هي أساس الاعتراف والقياس المختار، والتقدير حكم على مبلغ بطبيعته غير مؤكد، والخطأ إغفال أو سوء استخدام معلومة كانت متاحة وقت إعداد القوائم.",
+  "وكل حدث من التلاتة له معالجة زمنية مختلفة تمامًا، فالتسمية الغلط بتغير الأرقام فعلًا.",
+  "نبدأ بالسياسات: اختيارها وتغييرها.",
+  "لما معيار محدد بيحكم معاملة، سياسته بتتطبق كما هي. وفي غياب معيار محدد، الإدارة بتستخدم حكمها لاختيار سياسة بتنتج معلومة ملائمة وموثوقة، بمرجعية المعايير المشابهة وإطار المفاهيم.",
+  "والسياسة ما بتتغيرش بمزاج الإدارة: التغيير بيحصل بس لو فرضه معيار جديد، أو لو التغيير هينتج معلومات أوثق وأكثر ملاءمة عن أثر العمليات.",
+  "وحتى التغيير الاختياري المشروع بيحتاج مبرر حقيقي موثق، لأن تغيير السياسات أداة معروفة لتجميل الاتجاهات لو اتساب من غير انضباط.",
+  "ودلوقتي المعالجات التلاتة جنب بعض عشان الفرق يثبت.",
+  "تغيير السياسة بيتم بأثر رجعي: بتتعدل المقارنات والأرصدة الافتتاحية كأن السياسة الجديدة كانت مطبقة دايمًا، عشان القارئ يقارن فترتين على أساس واحد.",
+  "وتغيير التقدير بيتم بأثر مستقبلي: أثره بيظهر في فترة التغيير والفترات الجاية اللي بيأثر عليها، من غير لمس الفترات اللي فاتت — لأن التقدير القديم كان سليم على معلومات وقته.",
+  "وتصحيح خطأ جوهري من فترة سابقة بيتم رجعيًا بإعادة عرض المقارنات وتصحيح الأرصدة الافتتاحية، كأن الخطأ لم يحدث أصلًا في العرض المقارن.",
+  "ولو التطبيق الرجعي غير عملي لفترة معينة لسبب حقيقي موثق، التصحيح بيتم من أقرب فترة ممكنة عمليًا وبيتفصح عن الظروف — الاستثناء ضيق ومش باب خلفي.",
+  "والإفصاح هو اللي بيخلي المعالجات دي شفافة للقارئ.",
+  "لتغيير السياسة: افصح عن طبيعته وسببه ومبلغ التعديل لكل بند متأثر في كل فترة معروضة وللأرصدة الافتتاحية.",
+  "وللأخطاء: افصح عن طبيعة الخطأ ومبلغ التصحيح لكل بند ولكل فترة سابقة معروضة، وتصحيح ربحية السهم لو منطبقة.",
+  "وعند إعادة عرض جوهرية، بتتعرض قائمة مركز مالي افتتاحية تالتة في بداية أقدم فترة مقارنة عشان أثر التصحيح يبقى ظاهر بالكامل.",
+  "خلينا نشوف مثال سريع على أشهر خلط مقصود:",
+  "شركة اكتشفت إن مخزون السنة اللي فاتت كان مسعر بأسعار شراء قديمة رغم توفر الفواتير الصحيحة وقت الإقفال، وسمت التصحيح «تغيير في التقدير» عشان تعديه بأثر مستقبلي.",
+  "التسمية دي غلط: المعلومة كانت متاحة واتساء استخدامها، فده خطأ مش تغيير تقدير. المعالجة الصح تصحيح رجعي بإعادة عرض المقارنات والإفصاح الكامل — والتفريق ده من أهم أدوارك كمراجع.",
+  "والخلاصة اللي تفتكرها: تلات أحداث بتلات معالجات: تغيير سياسة بأثر رجعي، وتغيير تقدير بأثر مستقبلي، وتصحيح خطأ جوهري بإعادة عرض — والخلط بين التقدير والخطأ هو أشهر لعبة تجميل."
+ ],
+ "segs_en": [
+  "International Accounting Standard 8 governs three accounting events that get confused with each other: changes in accounting policies, changes in estimates, and the correction of errors.",
+  "The distinction is not naming: a policy is the chosen basis of recognition and measurement; an estimate is judgement on an amount uncertain by nature; an error is the omission or misuse of information that was available when the statements were prepared.",
+  "Each of the three has a completely different time treatment — so a wrong label actually changes the numbers.",
+  "We start with policies: selecting and changing them.",
+  "When a specific standard governs a transaction, its policy applies as it stands. Absent a specific standard, management uses its judgement to select a policy producing relevant and reliable information, referring to similar standards and the Conceptual Framework.",
+  "A policy is not changed at management's whim: change happens only if a new standard requires it, or if the change will produce more reliable and more relevant information about the transactions' effects.",
+  "Even a legitimate voluntary change needs real documented justification — because changing policies is a known tool for dressing up trends if left undisciplined.",
+  "Now the three treatments side by side, so the difference sticks.",
+  "A policy change is applied retrospectively: comparatives and opening balances are adjusted as if the new policy had always applied, so the reader compares two periods on one basis.",
+  "An estimate change is applied prospectively: its effect appears in the period of change and the future periods it affects, without touching past periods — because the old estimate was sound on the information of its time.",
+  "Correcting a material prior-period error is retrospective, by restating the comparatives and correcting the opening balances, as if the error had never occurred in the comparative presentation.",
+  "If retrospective application is impracticable for a particular period for a genuine documented reason, the correction is made from the earliest period practicable, with disclosure of the circumstances — a narrow exception, not a back door.",
+  "Disclosure is what makes these treatments transparent to the reader.",
+  "For a policy change: disclose its nature, its reason, and the adjustment amount for each affected line in each period presented and for the opening balances.",
+  "For errors: disclose the error's nature, the correction amount for each line and for each prior period presented, and the correction to earnings per share where applicable.",
+  "On a material restatement, a third opening statement of financial position is presented at the beginning of the earliest comparative period, so the correction's effect is fully visible.",
+  "Let us see a quick example of the most famous deliberate confusion:",
+  "A company discovered last year's inventory was priced at outdated purchase prices although the correct invoices were available at closing, and labelled the correction an 'estimate change' to pass it prospectively.",
+  "That label is wrong: the information was available and was misused, so it is an error, not an estimate change. The right treatment is retrospective correction restating the comparatives with full disclosure — and this distinction is among your most important roles as auditor.",
+  "The takeaway: three events with three treatments: a policy change retrospectively, an estimate change prospectively, and a material error corrected by restatement — and confusing an estimate with an error is the most famous dressing-up game."
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "num": 45,
+ "slug": "isae-3402-service-organisation",
+ "file": "45-الرقابة لدى المنشأة الخدمية (ISAE 3402).mp4",
+ "code_full": "ISAE 3402",
+ "chip": "ISAE 3402",
+ "ar": {
+  "title": "الرقابة لدى المنشأة الخدمية — تقارير النوع الأول والتاني",
+  "take_text": "لما عميلك بيعهّد عملياته لمنشأة خدمية، ضوابطها بقت جزء من رقابته: تقرير النوع التاني بيختبر الفعالية التشغيلية، وفهمك ليه بيحدد اعتمادك — ومسؤولية دليل عميلك بتفضل عندك",
+  "scenes": [
+   {
+    "head": "المشكلة اللي المعيار بيحلها",
+    "bullets": [
+     [
+      "✓",
+      "عميلك بيعتمد على أنظمة منشأة خدمية بره"
+     ],
+     [
+      "✓",
+      "وضوابطها بتأثر على قوائمه ورقابته الداخلية"
+     ]
+    ]
+   },
+   {
+    "head": "نوعين من التقارير",
+    "bullets": [
+     [
+      "١",
+      "النوع الأول: تصميم الضوابط في تاريخ محدد"
+     ],
+     [
+      "٢",
+      "النوع التاني: تصميم + فعالية تشغيلية عبر فترة"
+     ],
+     [
+      "٣",
+      "الوصف العادل لنظام المنشأة أساس التقريرين"
+     ]
+    ]
+   },
+   {
+    "head": "إيه اللي مراجع الخدمة بيختبره؟",
+    "bullets": [
+     [
+      "١",
+      "أهداف الرقابة المعلنة من إدارة المنشأة"
+     ],
+     [
+      "٢",
+      "ملاءمة تصميم الضوابط لتحقيق الأهداف"
+     ],
+     [
+      "٣",
+      "في النوع التاني: اختبارات فعالية بعيّنات عبر الفترة"
+     ],
+     [
+      "٤",
+      "الانحرافات المكتشفة بتتفصح بطبيعتها وأثرها"
+     ]
+    ]
+   },
+   {
+    "head": "انت كمراجع مستخدم بتعمل إيه؟",
+    "bullets": [
+     [
+      "١",
+      "اقرأ التقرير وقيّم نطاقه وفترته وكفاءة مصدره"
+     ],
+     [
+      "٢",
+      "حدد الضوابط التكميلية المطلوبة عند عميلك"
+     ],
+     [
+      "٣",
+      "تقرير ناقص أو قديم: إجراءات بديلة أو زيارة"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "عميل بيعهّد الرواتب لمكتب خارجي"
+     ],
+     [
+      "٢",
+      "النوع التاني غطى تسعة شهور: سد الفجوة بإجراءات"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Controls at a Service Organisation — Type 1 and Type 2 Reports",
+  "take_text": "When your client outsources its processes to a service organisation, its controls become part of your client's control system: a type 2 report tests operating effectiveness, your understanding of it sets your reliance — and responsibility for your client's evidence stays with you",
+  "scenes": [
+   {
+    "head": "The Problem the Standard Solves",
+    "bullets": [
+     [
+      "✓",
+      "Your client relies on an outside service organisation's systems"
+     ],
+     [
+      "✓",
+      "And its controls affect the client's statements and controls"
+     ]
+    ]
+   },
+   {
+    "head": "Two Types of Reports",
+    "bullets": [
+     [
+      "1",
+      "Type 1: design of controls at a specified date"
+     ],
+     [
+      "2",
+      "Type 2: design plus operating effectiveness over a period"
+     ],
+     [
+      "3",
+      "A fair description of the organisation's system underlies both"
+     ]
+    ]
+   },
+   {
+    "head": "What Does the Service Auditor Test?",
+    "bullets": [
+     [
+      "1",
+      "The control objectives stated by the organisation's management"
+     ],
+     [
+      "2",
+      "The suitability of the controls' design to meet them"
+     ],
+     [
+      "3",
+      "In type 2: effectiveness tests on samples across the period"
+     ],
+     [
+      "4",
+      "Deviations found are disclosed with their nature and effect"
+     ]
+    ]
+   },
+   {
+    "head": "What Do You Do as the User Auditor?",
+    "bullets": [
+     [
+      "1",
+      "Read the report; assess its scope, period and source's competence"
+     ],
+     [
+      "2",
+      "Identify the complementary controls required at your client"
+     ],
+     [
+      "3",
+      "A deficient or dated report: alternative procedures, or a visit"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A client outsourcing payroll to an outside bureau"
+     ],
+     [
+      "2",
+      "Type 2 covered nine months: bridge the gap with procedures"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التأكيد الدولي تلاتة آلاف وأربعمية واتنين بيحكم تقارير التأكيد عن الضوابط لدى المنشآت الخدمية: شركات بتقدم خدمات معالجة لمنشآت تانية.",
+  "المشكلة العملية: عميلك بيعهّد جزء من عملياته — رواتب، معالجة معاملات، استضافة أنظمة — لمنشأة خدمية، فجزء من رقابته الداخلية الفعالة بقى بره جدرانه.",
+  "وانت كمراجع عميلك محتاج دليل على ضوابط المنشأة الخدمية دي، لأن أخطاءها بتتسرب لقوائم عميلك مباشرة.",
+  "المعيار بينظم نوعين من التقارير بيصدرهم مراجع المنشأة الخدمية.",
+  "تقرير النوع الأول بيغطي عدالة وصف النظام وملاءمة تصميم الضوابط لتحقيق أهداف الرقابة، في تاريخ محدد — بيجاوب: التصميم سليم؟",
+  "وتقرير النوع التاني بيضيف اختبار الفعالية التشغيلية للضوابط عبر فترة محددة — بيجاوب كمان: الضوابط اشتغلت فعلًا طول الفترة؟ وعشان كده هو الأقوى والأكثر استخدامًا في المراجعة.",
+  "والاتنين بيتبنوا على وصف إدارة المنشأة الخدمية لنظامها: الخدمات والضوابط وأهداف الرقابة — والوصف المضلل بيهدم التقرير كله.",
+  "مراجع المنشأة الخدمية بيشتغل على محاور محددة.",
+  "بيقيّم عدالة وصف النظام: هل بيحكي الخدمات والضوابط زي ما هي في الواقع، بما فيها الضوابط التكميلية المطلوبة عند المنشآت المستخدمة؟",
+  "وبيقيّم ملاءمة تصميم الضوابط: لو اتنفذت زي ما هي مصممة، هل هتحقق أهداف الرقابة المعلنة بضمان معقول؟",
+  "وفي النوع التاني، بيختبر الفعالية التشغيلية بعينات عبر الفترة كلها: الضابط اتطبق باتساق وبأشخاص مخولين؟",
+  "وأي انحرافات بتظهر في الاختبارات بتتفصح في التقرير بطبيعتها وسببها وأثرها — الانحراف الموثق مش فشل للتقرير، إخفاؤه هو الفشل.",
+  "ودورك انت كمراجع مستخدم بيبدأ لما التقرير يوصلك.",
+  "اقرأ التقرير بعين ناقدة: فترة تغطيته بتغطي سنة عميلك؟ نطاقه بيشمل الخدمات اللي عميلك بيستخدمها فعلًا؟ ومراجع الخدمة كفء ومستقل؟ وفترة الفجوة بين نهاية التقرير ونهاية سنة عميلك بتتعالج إزاي؟",
+  "وحدد الضوابط التكميلية اللي التقرير افترض وجودها عند المنشأة المستخدمة — عند عميلك — واتأكد إنها موجودة وشغالة فعلًا، لأن غيابها بيفرغ ضوابط الخدمة من معناها.",
+  "ولو التقرير مش متاح أو ناقص أو فيه انحرافات جوهرية على خدمات عميلك: نفذ إجراءات بديلة — تواصل مع المنشأة الخدمية، أو زورها، أو اختبر مخرجاتها عند عميلك بعمق أكبر.",
+  "خلينا نشوف مثال سريع:",
+  "عميلك بيعهّد معالجة الرواتب لمكتب خارجي، والمكتب عنده تقرير نوع تاني نضيف — بس فترته بتغطي تسعة شهور بس من سنة عميلك المالية.",
+  "التقرير مفيد بس مش كافي لوحده: للتلات شهور الباقية هتحتاج إجراءات جسرية — استفسارات وتأكيدات عن عدم تغير الضوابط، وفحص كشوف رواتب الشهور دي عند عميلك — قبل ما تعتمد على الضوابط في تخطيطك.",
+  "والخلاصة اللي تفتكرها: لما عميلك بيعهّد عملياته لمنشأة خدمية، ضوابطها بقت جزء من رقابته: تقرير النوع التاني بيختبر الفعالية التشغيلية، وفهمك ليه بيحدد اعتمادك — ومسؤولية دليل عميلك بتفضل عندك."
+ ],
+ "segs_en": [
+  "International Standard on Assurance Engagements 3402 governs assurance reports on controls at service organisations: companies providing processing services to other entities.",
+  "The practical problem: your client outsources part of its operations — payroll, transaction processing, systems hosting — to a service organisation, so part of its effective internal control now sits outside its walls.",
+  "As your client's auditor you need evidence over that service organisation's controls, because its errors flow directly into your client's statements.",
+  "The standard organises two types of reports, issued by the service organisation's auditor.",
+  "A type 1 report covers the fairness of the system's description and the suitability of the controls' design to achieve the control objectives, at a specified date — it answers: is the design sound?",
+  "A type 2 report adds testing of the controls' operating effectiveness over a specified period — it also answers: did the controls actually work throughout the period? That is why it is the stronger and the more used in audits.",
+  "Both are built on the service organisation management's description of its system: the services, the controls and the control objectives — and a misleading description demolishes the whole report.",
+  "The service auditor works on defined axes.",
+  "He evaluates the fairness of the system's description: does it portray the services and controls as they are in reality, including the complementary controls required at user entities?",
+  "He evaluates the suitability of the controls' design: if operated as designed, would they achieve the stated control objectives with reasonable assurance?",
+  "In type 2, he tests operating effectiveness on samples across the whole period: was the control applied consistently, by authorised persons?",
+  "Any deviations appearing in the tests are disclosed in the report with their nature, cause and effect — a documented deviation is not a failure of the report; hiding it is the failure.",
+  "Your role as the user auditor begins when the report reaches you.",
+  "Read the report critically: does its period cover your client's year? Does its scope include the services your client actually uses? Is the service auditor competent and independent? And how is the gap between the report's end and your client's year end bridged?",
+  "Identify the complementary user-entity controls the report assumed to exist at your client, and confirm they actually exist and operate — because their absence empties the service controls of meaning.",
+  "If the report is unavailable, deficient, or carries material deviations over your client's services: perform alternative procedures — contact the service organisation, visit it, or test its outputs at your client in greater depth.",
+  "Let us see a quick example:",
+  "Your client outsources payroll processing to an outside bureau, and the bureau holds a clean type 2 report — but its period covers only nine months of your client's financial year.",
+  "The report is useful but not sufficient alone: for the remaining three months you need bridging procedures — enquiries and confirmations that controls did not change, and examination of those months' payroll reports at your client — before relying on the controls in your planning.",
+  "The takeaway: when your client outsources its processes to a service organisation, its controls become part of your client's control system: a type 2 report tests operating effectiveness, your understanding of it sets your reliance — and responsibility for your client's evidence stays with you."
+ ]
+}

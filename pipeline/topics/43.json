@@ -1,0 +1,225 @@
+{
+ "num": 43,
+ "slug": "isa-810-summary-statements",
+ "file": "43-القوائم الملخصة (ISA 810).mp4",
+ "code_full": "ISA 810 (Revised)",
+ "chip": "ISA 810",
+ "ar": {
+  "title": "القوائم المالية الملخصة — اشتقاق من قوائم مراجعة",
+  "take_text": "الملخصة مش قوائم جديدة: هي اشتقاق من قوائم مراجعة فعلًا، وشغلك إن الملخص أمين لأصله وما بيضللش بحذفه — ورأيك عليها بيقول بالظبط كده",
+  "scenes": [
+   {
+    "head": "القوائم الملخصة دي إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "معلومات تاريخية مشتقة من قوائم كاملة مراجعة"
+     ],
+     [
+      "✓",
+      "بتفاصيل أقل، وبمعايير تلخيص معلنة"
+     ]
+    ]
+   },
+   {
+    "head": "شروط قبل ما تشتغل",
+    "bullets": [
+     [
+      "١",
+      "القوائم الأصلية مراجعة وانت مراجعها"
+     ],
+     [
+      "٢",
+      "اتفق على معايير التلخيص المستخدمة"
+     ],
+     [
+      "٣",
+      "قيّم مقبولية المعايير للغرض والمستخدمين"
+     ]
+    ]
+   },
+   {
+    "head": "إجراءاتك على الملخص",
+    "bullets": [
+     [
+      "١",
+      "قارن الملخص بالأصل بند بند"
+     ],
+     [
+      "٢",
+      "أعد حساب الأرقام المجمعة والمختصرة"
+     ],
+     [
+      "٣",
+      "قيّم إن الحذف ما خلّاش الملخص مضلل"
+     ],
+     [
+      "٤",
+      "اتأكد إن الملخص بيحيل للأصل وبيصرح بطبيعته"
+     ]
+    ]
+   },
+   {
+    "head": "رأيك وتقريرك",
+    "bullets": [
+     [
+      "١",
+      "رأي: الملخص متسق جوهريًا مع الأصل؟"
+     ],
+     [
+      "٢",
+      "لو رأيك على الأصل كان معدل: بينعكس هنا"
+     ],
+     [
+      "٣",
+      "صرّح إن قراءة الملخص مش بديل عن الأصل"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "ملخص حذف إيضاح دعوى جوهرية من العرض"
+     ],
+     [
+      "٢",
+      "الحذف مضلل: الإدارة تعدّل أو رأيك يتعدل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Summary Financial Statements — Derived from Audited Statements",
+  "take_text": "Summary statements are not new statements: they are derived from statements actually audited, and your work is that the summary is faithful to its source and does not mislead by what it omits — and your opinion on them says exactly that",
+  "scenes": [
+   {
+    "head": "What Are Summary Financial Statements?",
+    "bullets": [
+     [
+      "✓",
+      "Historical information derived from audited complete statements"
+     ],
+     [
+      "✓",
+      "In less detail, under stated summarisation criteria"
+     ]
+    ]
+   },
+   {
+    "head": "Conditions Before You Work",
+    "bullets": [
+     [
+      "1",
+      "The source statements are audited — by you"
+     ],
+     [
+      "2",
+      "Agree the summarisation criteria used"
+     ],
+     [
+      "3",
+      "Evaluate the criteria's acceptability for purpose and users"
+     ]
+    ]
+   },
+   {
+    "head": "Your Procedures on the Summary",
+    "bullets": [
+     [
+      "1",
+      "Compare the summary with the source, item by item"
+     ],
+     [
+      "2",
+      "Recompute the aggregated and condensed figures"
+     ],
+     [
+      "3",
+      "Evaluate that omissions did not make it misleading"
+     ],
+     [
+      "4",
+      "Confirm the summary refers to the source and states its nature"
+     ]
+    ]
+   },
+   {
+    "head": "Your Opinion and Report",
+    "bullets": [
+     [
+      "1",
+      "An opinion: is the summary materially consistent with the source?"
+     ],
+     [
+      "2",
+      "A modified opinion on the source reflects here"
+     ],
+     [
+      "3",
+      "State that reading the summary is no substitute for the source"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A summary omitting a material litigation note"
+     ],
+     [
+      "2",
+      "Misleading omission: management amends, or your opinion changes"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي تمنمية وعشرة بيحكم ارتباط الرأي على القوائم المالية الملخصة: نسخ مختصرة من قوائم كاملة اتراجعت فعلًا.",
+  "الملخصة معلومات تاريخية مشتقة من القوائم الكاملة، معروضة بتفاصيل أقل عشان توصل لقارئ أوسع أو غرض أسرع — زي ملخص في نشرة أو تقرير سنوي شعبي.",
+  "ونقطة البداية اللي المعيار بيصر عليها: الملخص ما بيتبنيش غير على قوائم مراجعة، والمراجع اللي بيبدي الرأي على الملخص هو نفسه مراجع الأصل.",
+  "قبل الشغل، فيه شروط تأسيسية لازم تتوفر.",
+  "الأول: إنك تكون راجعت القوائم المالية الكاملة اللي الملخص مشتق منها، وأصدرت تقريرك عليها — من غير أصل مراجع مفيش ارتباط ملخص.",
+  "والتاني: الاتفاق على معايير التلخيص اللي الإدارة طبقتها: إيه بيتلخص وإزاي، وإيه بيتحذف، لأن حكمك على الملخص بيتبني على المعايير المعلنة دي.",
+  "والتالت: تقييم مقبولية المعايير دي: هل ناتجها هيبقى مفهوم ومش مضلل للمستخدمين المقصودين بالملخص؟",
+  "إجراءاتك على الملخص نفسه مركزة ومقارنة بطبيعتها.",
+  "قارن القوائم الملخصة بالقوائم الأصلية المراجعة بندًا بند: كل رقم في الملخص لازم يرجع لمصدره في الأصل من غير تحريف.",
+  "وأعد حساب عمليات التجميع والاختصار الحسابية: مجاميع البنود المدمجة ونسبها وترحيلها.",
+  "وقيّم أثر الحذف: الملخص بطبيعته بيحذف إيضاحات وتفاصيل — السؤال هل الحذف ده، في مجموعه، خلى الملخص مضلل أو ناقص لفهم مركز المنشأة ونتيجتها؟",
+  "واتأكد إن الملخص بيحدد هويته بوضوح: إنه ملخص، وإنه مشتق من القوائم الكاملة المراجعة المتاحة في مكان محدد، وإن قراءته مش بديل عن قراءة الأصل.",
+  "وبعدين بييجي رأيك، وصياغته مختلفة عن رأي المراجعة العادي.",
+  "رأيك بيقول إن القوائم الملخصة متسقة — في جميع الجوانب الجوهرية — مع القوائم الكاملة المراجعة، وفق معايير التلخيص المتفق عليها. هو رأي اتساق مع أصل، مش رأي عرض عادل مستقل.",
+  "ولو رأيك على القوائم الأصلية كان معدل أو ممتنع، أو تقريرك كان مقيد التوزيع، فده بينعكس على ارتباط الملخص وتقريره — الملخص ما بيغسلش مشاكل أصله.",
+  "وتقريرك بيصرح إن الملخص لا يحتوي كل الإفصاحات اللي الإطار بيطلبها، وإن قراءته لا تغني عن قراءة القوائم الكاملة وتقريرك عليها.",
+  "خلينا نشوف مثال سريع على حذف مضلل:",
+  "إدارة أعدت ملخص قوائم لنشرة توعية، وحذفت منه أي إشارة لدعوى قضائية جوهرية مفصح عنها في إيضاحات الأصل، فطلع الملخص بصورة وردية عن المركز المالي.",
+  "الحذف ده خلى الملخص مضلل رغم إن كل رقم فيه منقول صح: بتطلب تعديل الملخص بإشارة مناسبة للدعوى وتوفر الأصل — ولو اترفض، رأيك على الملخص بيبقى معدل.",
+  "والخلاصة اللي تفتكرها: الملخصة مش قوائم جديدة: هي اشتقاق من قوائم مراجعة فعلًا، وشغلك إن الملخص أمين لأصله وما بيضللش بحذفه — ورأيك عليها بيقول بالظبط كده."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 810 governs the engagement to report on summary financial statements: condensed versions of complete statements that have actually been audited.",
+  "Summaries are historical information derived from the complete statements, presented in less detail to reach a wider reader or a faster purpose — like a summary in a prospectus or a popular annual report.",
+  "The starting point the standard insists on: a summary is built only on audited statements, and the auditor opining on the summary is the same auditor of the source.",
+  "Before the work, foundational conditions must be in place.",
+  "First: that you audited the complete financial statements from which the summary is derived, and issued your report on them — without an audited source there is no summary engagement.",
+  "Second: agreement on the summarisation criteria management applied: what is summarised and how, and what is omitted — because your judgement on the summary is built on those stated criteria.",
+  "Third: evaluating the acceptability of those criteria: will their output be understandable and not misleading for the summary's intended users?",
+  "Your procedures on the summary itself are focused and comparative by nature.",
+  "Compare the summary statements with the audited source statements, item by item: every figure in the summary must trace back to its source without distortion.",
+  "Recompute the arithmetic aggregation and condensation: the totals of combined items, their proportions and their carry-over.",
+  "Evaluate the effect of omission: a summary by nature omits notes and detail — the question is whether those omissions, in total, made the summary misleading or deficient for understanding the entity's position and result.",
+  "Confirm the summary identifies itself clearly: that it is a summary, derived from the complete audited statements available at a stated place, and that reading it is no substitute for reading the source.",
+  "Then comes your opinion, whose wording differs from an ordinary audit opinion.",
+  "Your opinion states that the summary statements are consistent, in all material respects, with the audited complete statements, in accordance with the agreed summarisation criteria. It is an opinion of consistency with a source, not an independent fair-presentation opinion.",
+  "If your opinion on the source statements was modified or a disclaimer, or your report was restricted in distribution, that reflects onto the summary engagement and its report — a summary does not wash away its source's problems.",
+  "Your report states that the summary does not contain all the disclosures the framework requires, and that reading it is not a substitute for reading the complete statements and your report on them.",
+  "Let us see a quick example of a misleading omission:",
+  "Management prepared summary statements for an awareness publication, omitting any reference to a material lawsuit disclosed in the source's notes, so the summary painted a rosy picture of the financial position.",
+  "That omission made the summary misleading even though every figure in it was copied correctly: you require amending the summary with an appropriate reference to the lawsuit and the source's availability — and if refused, your opinion on the summary is modified.",
+  "The takeaway: summary statements are not new statements: they are derived from statements actually audited, and your work is that the summary is faithful to its source and does not mislead by what it omits — and your opinion on them says exactly that."
+ ]
+}

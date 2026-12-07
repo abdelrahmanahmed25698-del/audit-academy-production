@@ -1,0 +1,225 @@
+{
+ "num": 26,
+ "slug": "isa-505-confirmations",
+ "file": "26-معيار المراجعة الدولي 505- المصادقات الخارجية.mp4",
+ "code_full": "ISA 505",
+ "chip": "ISA 505",
+ "ar": {
+  "title": "المصادقات الخارجية — السيطرة والمتابعة",
+  "take_text": "المصادقة قوتها في سيطرتك انت على إرسالها واستلامها — اختر البنود صح، وتابع عدم الرد بإجراءات بديلة، وقيّم الاستثناءات كأخطاء محتملة",
+  "scenes": [
+   {
+    "head": "المصادقة دليل قوي — بشروط",
+    "bullets": [
+     [
+      "✓",
+      "دليل من طرف تالت مستقل"
+     ],
+     [
+      "✓",
+      "قوته بتتوقف على سيطرتك على العملية"
+     ]
+    ]
+   },
+   {
+    "head": "صمم الطلب صح",
+    "bullets": [
+     [
+      "١",
+      "اختر البنود والأطراف بعناية"
+     ],
+     [
+      "٢",
+      "طلب إيجابي ولا سلبي؟ الإيجابي أقوى"
+     ],
+     [
+      "٣",
+      "اتأكد من عنوان المستلم واستقلاله"
+     ]
+    ]
+   },
+   {
+    "head": "سيطر على الإرسال والاستلام",
+    "bullets": [
+     [
+      "١",
+      "انت اللي تبعت، مش العميل"
+     ],
+     [
+      "٢",
+      "الرد يرجع لك مباشرة على عنوانك"
+     ],
+     [
+      "٣",
+      "تابع عدم الرد بتذكير ثم بدائل"
+     ],
+     [
+      "٤",
+      "تحقق من صحة الردود المشبوهة"
+     ]
+    ]
+   },
+   {
+    "head": "قيّم النتائج والاستثناءات",
+    "bullets": [
+     [
+      "١",
+      "أي فرق في الرد = استثناء يحتاج تحقيق"
+     ],
+     [
+      "٢",
+      "عدم الرد مش دليل على صحة الرصيد"
+     ],
+     [
+      "٣",
+      "قيّم أثر الاستثناءات على باقي الشغل"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "رد بنكي وصل عن طريق العميل"
+     ],
+     [
+      "٢",
+      "الرد ده ما يتعتمدش: أعد الإرسال بنفسك"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "External Confirmations — Control and Follow-Up",
+  "take_text": "A confirmation's strength lies in your control over sending and receiving it — select the items well, follow non-responses with alternative procedures, and evaluate exceptions as possible errors",
+  "scenes": [
+   {
+    "head": "A Confirmation Is Strong Evidence — on Conditions",
+    "bullets": [
+     [
+      "✓",
+      "Evidence from an independent third party"
+     ],
+     [
+      "✓",
+      "Its strength depends on your control of the process"
+     ]
+    ]
+   },
+   {
+    "head": "Design the Request Properly",
+    "bullets": [
+     [
+      "1",
+      "Select the items and parties with care"
+     ],
+     [
+      "2",
+      "Positive or negative request? Positive is stronger"
+     ],
+     [
+      "3",
+      "Verify the respondent's address and independence"
+     ]
+    ]
+   },
+   {
+    "head": "Control Sending and Receiving",
+    "bullets": [
+     [
+      "1",
+      "You send it — not the client"
+     ],
+     [
+      "2",
+      "The reply returns directly to your address"
+     ],
+     [
+      "3",
+      "Follow non-response with reminders, then alternatives"
+     ],
+     [
+      "4",
+      "Verify the authenticity of doubtful replies"
+     ]
+    ]
+   },
+   {
+    "head": "Evaluate Results and Exceptions",
+    "bullets": [
+     [
+      "1",
+      "Any difference in a reply is an exception to investigate"
+     ],
+     [
+      "2",
+      "Non-response is not evidence the balance is right"
+     ],
+     [
+      "3",
+      "Evaluate the exceptions' effect on the rest of the work"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A bank reply that arrived through the client"
+     ],
+     [
+      "2",
+      "That reply cannot be relied on: resend it yourself"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي خمسمية وخمسة بيحكم واحد من أقوى أنواع الأدلة: المصادقات الخارجية — تأكيد مكتوب بيجيلك من طرف تالت مستقل.",
+  "قوة الدليل ده جاية من مصدره: بنك أو عميل أو محامي بيأكد لك الرصيد أو الشروط مباشرة، بره سيطرة إدارة عميلك.",
+  "بس القوة دي مش تلقائية: هي معلقة بالكامل على سيطرتك انت على عملية الإرسال والاستلام. فقدت السيطرة، فقد الدليل قيمته.",
+  "العملية بتبدأ بتصميم الطلب نفسه.",
+  "اختر البنود والأطراف اللي هتصادق عليها بعناية: الأرصدة الكبيرة والقديمة والمتنازع عليها والشروط غير العادية أولى من الأرصدة الصغيرة المتحركة.",
+  "وحدد نوع الطلب: الإيجابي بيطلب الرد في كل الأحوال وبيعطي دليل أقوى، والسلبي بيطلب الرد عند الاختلاف بس وبيستخدم في ظروف ضيقة منخفضة الخطر.",
+  "واتأكد إن اللي هيرد هو الطرف الصح فعلًا: العنوان من مصدر مستقل مش من العميل، والموقّع له صلاحية التأكيد.",
+  "بعد التصميم، تيجي القاعدة اللي الدرس كله واقف عليها: السيطرة.",
+  "انت اللي تبعت الطلب بنفسك وتحتفظ بدليل الإرسال. العميل ما يلمسش الطلب رايح ولا جاي.",
+  "والرد لازم يرجع لك مباشرة على عنوان مكتبك أو منصتك المؤمنة — رد بيعدي على إيد العميل الأول فقد استقلاله مهما كان شكله سليم.",
+  "ولو الرد ما وصلش: ابعت تذكير، ولو فضل الصمت، نفذ إجراءات بديلة — فحص تحصيلات لاحقة وفواتير وشحنات — لأن الصمت مش معلومة.",
+  "ولو رد وصل بس شكله مشبوه — توقيع غريب، بريد شخصي، صياغة منسوخة من الطلب — تحقق من صحته بوسيلة مستقلة قبل ما تعتمد عليه.",
+  "وفي آخر العملية، تقييم النتائج هو اللي بيحول الردود لأدلة.",
+  "أي فرق بين رد المصادقة وسجلات العميل هو استثناء: حقق فيه لآخره، لأنه ممكن يكون خطأ توقيت بسيط أو تحريف مقصود بيخفي نفسه.",
+  "وعدم الرد في الطلبات الإيجابية مش دليل على إن الرصيد صح: هو غياب دليل، وبيتعالج بالإجراءات البديلة وتقييم كفايتها.",
+  "واجمع صورة الاستثناءات كلها: نمط متكرر في اتجاه واحد ممكن يبقى مؤشر مشكلة أوسع في الحساب كله وبيغير تقييمك للخطر وباقي الشغل.",
+  "خلينا نشوف مثال سريع على قاعدة السيطرة:",
+  "طلبت مصادقة بنكية، وبعد أسبوع العميل سلّمك الرد بنفسه في ظرف وقال إنه وصله بالغلط على عنوانهم.",
+  "الرد ده ما يتعتمدش مهما كان شكله رسمي، لأنه خرج من سيطرتك في حلقة الاستلام. التصرف الصح: أعد إرسال الطلب بنفسك للبنك وخلي الرد يرجع لك مباشرة، وقارن.",
+  "والخلاصة اللي تفتكرها: المصادقة قوتها في سيطرتك انت على إرسالها واستلامها — اختر البنود صح، وتابع عدم الرد بإجراءات بديلة، وقيّم الاستثناءات كأخطاء محتملة."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 505 governs one of the strongest forms of evidence: external confirmations — written confirmation reaching you from an independent third party.",
+  "This evidence's strength comes from its source: a bank, a customer or a lawyer confirming the balance or the terms to you directly, outside your client's management control.",
+  "But that strength is not automatic: it depends entirely on your control over the sending and receiving process. Lose control, and the evidence loses its value.",
+  "The process begins with designing the request itself.",
+  "Select the items and parties to confirm with care: large, old, disputed balances and unusual terms deserve priority over small, fast-moving balances.",
+  "Decide the request type: a positive request asks for a reply in all cases and gives stronger evidence; a negative request asks for a reply only on disagreement, and is used in narrow, low-risk conditions.",
+  "Make sure the respondent is genuinely the right party: the address from an independent source, not from the client, and the signatory authorised to confirm.",
+  "After design comes the rule the whole lesson stands on: control.",
+  "You send the request yourself and keep evidence of sending. The client touches the request neither going out nor coming back.",
+  "The reply must return directly to your office address or your secure platform — a reply that passes through the client's hands first has lost its independence, however proper it looks.",
+  "If no reply arrives: send a reminder, and if silence continues, perform alternative procedures — examining subsequent receipts, invoices and shipping documents — because silence is not information.",
+  "If a reply arrives but looks doubtful — a strange signature, a personal email, wording copied from the request — verify its authenticity through an independent channel before relying on it.",
+  "At the end of the process, evaluating the results is what turns replies into evidence.",
+  "Any difference between a confirmation reply and the client's records is an exception: investigate it to the end, because it may be a simple timing difference or a deliberate misstatement hiding itself.",
+  "Non-response to positive requests is not evidence that the balance is correct: it is an absence of evidence, treated through alternative procedures and an evaluation of their sufficiency.",
+  "Assemble the whole picture of exceptions: a repeated pattern in one direction may indicate a wider problem in the account, changing your risk assessment and the remaining work.",
+  "Let us see a quick example of the control rule:",
+  "You requested a bank confirmation, and a week later the client handed you the reply himself in an envelope, saying it had reached their address by mistake.",
+  "That reply cannot be relied on, however official it looks, because it left your control in the receiving loop. The right response: resend the request to the bank yourself, have the reply return directly to you, and compare.",
+  "The takeaway: a confirmation's strength lies in your control over sending and receiving it — select the items well, follow non-responses with alternative procedures, and evaluate exceptions as possible errors."
+ ]
+}

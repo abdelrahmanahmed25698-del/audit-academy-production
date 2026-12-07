@@ -1,0 +1,225 @@
+{
+ "num": 34,
+ "slug": "isa-701-key-audit-matters",
+ "file": "34-الأمور الرئيسة للمراجعة (ISA 701).mp4",
+ "code_full": "ISA 701",
+ "chip": "ISA 701",
+ "ar": {
+  "title": "الأمور الرئيسة للمراجعة — تحديدها والإبلاغ عنها",
+  "take_text": "أمور المراجعة الرئيسة هي أكتر ما شغلك أهمية في مراجعة السنة: بتتختار من اللي ناقشته مع الحوكمة، وبتتوصف ليه مهمة وازاي اتعاملت معاها — من غير ما تبقى بديل عن تعديل الرأي",
+  "scenes": [
+   {
+    "head": "أمور المراجعة الرئيسة دي إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "الأمور الأعلى أهمية في مراجعة الفترة"
+     ],
+     [
+      "✓",
+      "بتتبلغ في التقرير للمنشآت المدرجة أساسًا"
+     ]
+    ]
+   },
+   {
+    "head": "بتتحدد إزاي؟ خطوة بخطوة",
+    "bullets": [
+     [
+      "١",
+      "ابدأ من الأمور المتواصلة مع الحوكمة"
+     ],
+     [
+      "٢",
+      "رشّح اللي احتاج اهتمام جوهري منك"
+     ],
+     [
+      "٣",
+      "واختار الأعلى أهمية: دي هي الرئيسة"
+     ]
+    ]
+   },
+   {
+    "head": "وصف كل أمر في التقرير",
+    "bullets": [
+     [
+      "١",
+      "ليه الأمر ده اعتبر جوهري؟"
+     ],
+     [
+      "٢",
+      "وازاي المراجعة اتعاملت معاه؟"
+     ],
+     [
+      "٣",
+      "إحالة لإفصاحات القوائم ذات الصلة"
+     ],
+     [
+      "٤",
+      "ممنوع معلومات أصلية الإدارة ما أفصحتش عنها"
+     ]
+    ]
+   },
+   {
+    "head": "حدود واستثناءات",
+    "bullets": [
+     [
+      "١",
+      "مش بديل عن رأي معدل ولا عن إفصاح الإدارة"
+     ],
+     [
+      "٢",
+      "سبب الرأي المعدل مكانه فقرة الأساس مش هنا"
+     ],
+     [
+      "٣",
+      "عدم التأكد الجوهري للاستمرارية مش أمر رئيسي"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "إيراد عقود إنشاءات بنسبة إنجاز تقديرية"
+     ],
+     [
+      "٢",
+      "الوصف: عدم التأكد + إجراءاتك على التكلفة للإتمام"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Key Audit Matters — Determining and Communicating Them",
+  "take_text": "Key audit matters are what occupied you most in this year's audit: chosen from what you discussed with governance, described by why they matter and how they were addressed — never a substitute for modifying the opinion",
+  "scenes": [
+   {
+    "head": "What Are Key Audit Matters?",
+    "bullets": [
+     [
+      "✓",
+      "The matters of most significance in the period's audit"
+     ],
+     [
+      "✓",
+      "Communicated in the report, mainly for listed entities"
+     ]
+    ]
+   },
+   {
+    "head": "How Are They Determined? Step by Step",
+    "bullets": [
+     [
+      "1",
+      "Start from matters communicated with governance"
+     ],
+     [
+      "2",
+      "Filter those that needed your significant attention"
+     ],
+     [
+      "3",
+      "Select the most significant: those are the key matters"
+     ]
+    ]
+   },
+   {
+    "head": "Describing Each Matter in the Report",
+    "bullets": [
+     [
+      "1",
+      "Why was this matter considered significant?"
+     ],
+     [
+      "2",
+      "And how did the audit address it?"
+     ],
+     [
+      "3",
+      "A reference to the related disclosures"
+     ],
+     [
+      "4",
+      "No original information management has not disclosed"
+     ]
+    ]
+   },
+   {
+    "head": "Limits and Exceptions",
+    "bullets": [
+     [
+      "1",
+      "Not a substitute for a modified opinion or disclosure"
+     ],
+     [
+      "2",
+      "A modification's cause belongs in the basis section"
+     ],
+     [
+      "3",
+      "Going-concern material uncertainty is not a key matter"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Construction revenue on estimated completion"
+     ],
+     [
+      "2",
+      "The description: uncertainty plus your cost-to-complete work"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المراجعة الدولي سبعمية وواحد جاب قسم جديد لتقارير المنشآت المدرجة: الأمور الرئيسة للمراجعة، وهي ببساطة أكتر أمور شغلت أهمية في مراجعة الفترة الحالية من وجهة نظرك المهنية.",
+  "الهدف إن القارئ يعرف فين المراجعة حطت أثقل جهدها وليه، بدل ما التقرير يبقى قالب ثابت ما بيفرقش بين عميل وعميل.",
+  "وخلي حدودها واضحة من الأول: القسم ده جزء من تقريرك في مراجعات القوائم الكاملة للمنشآت المدرجة أساسًا، وبيتطبق في حالات تانية بقرار أو بقانون.",
+  "تحديد الأمور الرئيسة بيمر بتلات خطوات متسلسلة، مش بييجي بالانطباع.",
+  "الخطوة الأولى: ابدأ من كل الأمور اللي تواصلت بيها مع المكلفين بالحوكمة خلال المراجعة — دي هي الكون اللي بتختار منه، مش أي حاجة تانية.",
+  "التانية: من الكون ده، رشّح الأمور اللي احتاجت اهتمام جوهري منك: مناطق الخطر الأعلى، والأحكام الجوهرية للإدارة، والأحداث أو العمليات الجوهرية في الفترة.",
+  "والتالتة: من المرشحين دول اختار الأعلى أهمية نسبيًا — ودول هما الأمور الرئيسة اللي هتتبلغ. العدد مش ثابت، والحكم المهني هو اللي بيحسم.",
+  "بعد الاختيار، كل أمر رئيسي بياخد وصف خاص بيه في قسم لوحده في التقرير.",
+  "الوصف بيجاوب سؤالين: ليه الأمر ده اعتُبر من الأعلى أهمية في المراجعة؟",
+  "وازاي المراجعة اتعاملت معاه: ملخص إجراءاتك والنتائج الأساسية اللي وصلت لها، من غير ما يتحول لشرح تقني مطول.",
+  "وبيتحال فيه لإفصاحات القوائم ذات الصلة عشان القارئ يربط بين وصفك ومعالجة الإدارة المحاسبية.",
+  "وحاسب: ما تقدمش في الوصف معلومات أصلية عن المنشأة الإدارة نفسها ما أفصحتش عنها — دورك تلفت النظر للي موجود، مش تبقى مصدر إفصاح بديل.",
+  "وللقسم ده حدود واستثناءات مهمة ما ينفعش تتعدى.",
+  "الأمور الرئيسة مش بديل عن أي حاجة: مش بديل عن إفصاح الإدارة، ولا عن تعديل رأيك لما التعديل مطلوب، ولا عن فقرة عدم التأكد الجوهري للاستمرارية.",
+  "وأي أمر هو سبب رأي معدل مكانه الطبيعي فقرة أساس الرأي المعدل، ما بيتوصفش هنا كأمر رئيسي — عشان القارئ ما يتلخبطش بين شرح الشغل وسبب التحفظ.",
+  "وبالمثل، عدم التأكيد الجوهري حوالين الاستمرارية له قسمه المخصوص في التقرير، فما بيتعرضش كأمر رئيسي حتى لو كان أثقل ملف في المراجعة.",
+  "خلينا نشوف مثال سريع على أمر رئيسي كلاسيكي:",
+  "شركة مقاولات بتعترف بالإيراد بنسبة الإنجاز، ونسبة الإنجاز واقفة على تقدير التكلفة المتبقية للإتمام — افتراض واحد بيحرك إيراد وربح السنة كلها.",
+  "الأمر ده رئيسي بجدارة: وصفك هيشرح عدم التأكد التقديري، وإجراءاتك: اختبار تقديرات التكلفة للإتمام، وزيارات مواقع، ومقارنة تقديرات مشاريع سابقة بنتائجها الفعلية، وإحالة لإفصاح الإيراد في القوائم.",
+  "والخلاصة اللي تفتكرها: أمور المراجعة الرئيسة هي أكتر ما شغلك أهمية في مراجعة السنة: بتتختار من اللي ناقشته مع الحوكمة، وبتتوصف ليه مهمة وازاي اتعاملت معاها — من غير ما تبقى بديل عن تعديل الرأي."
+ ],
+ "segs_en": [
+  "International Standard on Auditing 701 brought a new section to the reports of listed entities: key audit matters — simply, the matters of most significance in the audit of the current period, in your professional judgement.",
+  "The aim is for the reader to know where the audit placed its heaviest effort, and why, instead of the report being a fixed template that does not differ from one client to another.",
+  "Keep its boundaries clear from the start: this section is part of your report mainly in audits of complete statements of listed entities, and applies in other cases by decision or by law.",
+  "Determining key audit matters passes through three sequential steps — it does not come by impression.",
+  "Step one: start from all the matters you communicated with those charged with governance during the audit — that is the universe you select from, nothing else.",
+  "Step two: from that universe, filter the matters that required your significant attention: higher-risk areas, management's significant judgements, and significant events or transactions in the period.",
+  "Step three: from those candidates, select the most significant — those are the key audit matters to communicate. The number is not fixed; professional judgement decides.",
+  "After selection, each key matter receives its own description in a separate section of the report.",
+  "The description answers two questions: why was this matter considered among the most significant in the audit?",
+  "And how did the audit address it: a summary of your procedures and the key results you reached, without turning into a lengthy technical explanation.",
+  "It refers to the related disclosures in the statements, so the reader connects your description with management's accounting treatment.",
+  "Careful: do not provide in the description original information about the entity that management itself has not disclosed — your role is to draw attention to what exists, not to become an alternative source of disclosure.",
+  "This section has important limits and exceptions that cannot be crossed.",
+  "Key audit matters are not a substitute for anything: not for management's disclosure, not for modifying your opinion when modification is required, and not for the going-concern material uncertainty section.",
+  "Any matter that is the cause of a modified opinion belongs naturally in the basis-for-modification section; it is not described here as a key matter — so the reader does not confuse explaining the work with the reason for reservation.",
+  "Similarly, a material uncertainty about going concern has its own dedicated section in the report, so it is not presented as a key matter even if it was the heaviest file in the audit.",
+  "Let us see a quick example of a classic key matter:",
+  "A construction company recognises revenue by percentage of completion, and that percentage stands on the estimated cost to complete — a single assumption moving the whole year's revenue and profit.",
+  "That matter is key by merit: your description will explain the estimation uncertainty, and your procedures: testing cost-to-complete estimates, site visits, comparing past projects' estimates with their actual outcomes, and a reference to the revenue disclosure in the statements.",
+  "The takeaway: key audit matters are what occupied you most in this year's audit: chosen from what you discussed with governance, described by why they matter and how they were addressed — never a substitute for modifying the opinion."
+ ]
+}

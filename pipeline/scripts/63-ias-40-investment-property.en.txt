@@ -1,0 +1,20 @@
+1. International Accounting Standard 40 governs investment property: property held for an economic purpose different from the company's own use.
+2. Investment property is land or a building — or part of a building — held to earn rentals or for capital appreciation, or both, not for use in production or administration and not for sale in the ordinary course.
+3. Examples: a building leased to third parties, and land held for long-term value growth. Outside the scope: owner-occupied property — that is Standard 16 — and property held for ordinary sale, which is inventory.
+4. Recognition and initial measurement are relatively simple.
+5. Investment property is recognised when its future economic benefits are probable and its cost can be measured reliably — the general recognition gateway.
+6. Initial measurement is at cost including transaction costs: the purchase price and directly related legal and professional fees.
+7. For mixed-use property — part leased, part head office — the parts are accounted for separately if they can be sold or leased separately; if not, the whole property is investment property only if the owner-occupied part is insignificant.
+8. The standard's heart is the subsequent measurement policy choice.
+9. The fair value model: the property is measured at fair value at each reporting date, and gains and losses from changes go to profit or loss in the period they arise — with no depreciation at all, because the value is continuously updated.
+10. The cost model: the property is treated as under Standard 16 — cost less accumulated depreciation and impairment — but the standard requires fair value to be disclosed in the notes whichever model is chosen.
+11. The choice between the models is an accounting policy applied consistently to all investment property, and changing it follows the strict policy-change rules.
+12. Transfers to or from the investment property classification occur only when there is an evidenced actual change in use — owner occupation beginning, or an operating lease starting — not by a mere change in management's intention.
+13. Transfer rules differ by model and direction.
+14. Under the fair value model, a transfer to owner-occupied property or inventory is made at fair value at the transfer date, which becomes the deemed cost for the new classification.
+15. A transfer from inventory to fair-value investment property: any difference between fair value at transfer and the previous carrying amount goes to profit or loss — the transfer moment is a real measurement moment.
+16. On disposal, by sale or termination, the gain or loss — net disposal proceeds less the carrying amount — is recorded in profit or loss in the disposal period.
+17. Let us see a quick example joining classification and transfer:
+18. A company moved its headquarters to a new building, and the old owned building was leased in full to outside companies under operating leases.
+19. From the lease start date, the building transferred from owner-occupied property under Standard 16 to investment property under Standard 40. Under the fair value model: rental income and market value gains both appear in profit or loss, and there is no depreciation after the transfer.
+20. The takeaway: investment property is held for rentals or capital appreciation, not for use or ordinary sale: the fair value model puts its gains and losses in profit or loss with no depreciation; the cost model depreciates but discloses fair value.

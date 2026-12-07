@@ -1,0 +1,20 @@
+1. International Standard on Auditing 505 governs one of the strongest forms of evidence: external confirmations — written confirmation reaching you from an independent third party.
+2. This evidence's strength comes from its source: a bank, a customer or a lawyer confirming the balance or the terms to you directly, outside your client's management control.
+3. But that strength is not automatic: it depends entirely on your control over the sending and receiving process. Lose control, and the evidence loses its value.
+4. The process begins with designing the request itself.
+5. Select the items and parties to confirm with care: large, old, disputed balances and unusual terms deserve priority over small, fast-moving balances.
+6. Decide the request type: a positive request asks for a reply in all cases and gives stronger evidence; a negative request asks for a reply only on disagreement, and is used in narrow, low-risk conditions.
+7. Make sure the respondent is genuinely the right party: the address from an independent source, not from the client, and the signatory authorised to confirm.
+8. After design comes the rule the whole lesson stands on: control.
+9. You send the request yourself and keep evidence of sending. The client touches the request neither going out nor coming back.
+10. The reply must return directly to your office address or your secure platform — a reply that passes through the client's hands first has lost its independence, however proper it looks.
+11. If no reply arrives: send a reminder, and if silence continues, perform alternative procedures — examining subsequent receipts, invoices and shipping documents — because silence is not information.
+12. If a reply arrives but looks doubtful — a strange signature, a personal email, wording copied from the request — verify its authenticity through an independent channel before relying on it.
+13. At the end of the process, evaluating the results is what turns replies into evidence.
+14. Any difference between a confirmation reply and the client's records is an exception: investigate it to the end, because it may be a simple timing difference or a deliberate misstatement hiding itself.
+15. Non-response to positive requests is not evidence that the balance is correct: it is an absence of evidence, treated through alternative procedures and an evaluation of their sufficiency.
+16. Assemble the whole picture of exceptions: a repeated pattern in one direction may indicate a wider problem in the account, changing your risk assessment and the remaining work.
+17. Let us see a quick example of the control rule:
+18. You requested a bank confirmation, and a week later the client handed you the reply himself in an envelope, saying it had reached their address by mistake.
+19. That reply cannot be relied on, however official it looks, because it left your control in the receiving loop. The right response: resend the request to the bank yourself, have the reply return directly to you, and compare.
+20. The takeaway: a confirmation's strength lies in your control over sending and receiving it — select the items well, follow non-responses with alternative procedures, and evaluate exceptions as possible errors.

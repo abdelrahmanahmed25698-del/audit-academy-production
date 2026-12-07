@@ -1,0 +1,225 @@
+{
+ "num": 63,
+ "slug": "ias-40-investment-property",
+ "file": "63-العقارات الاستثمارية (IAS 40).mp4",
+ "code_full": "IAS 40",
+ "chip": "IAS 40",
+ "ar": {
+  "title": "العقارات الاستثمارية — نموذج القيمة العادلة أو التكلفة",
+  "take_text": "العقار الاستثماري محتفظ بيه للإيجار أو لارتفاع قيمته مش للاستخدام أو البيع العادي: نموذج قيمة عادلة أرباحه وخسايره في قائمة الدخل ومن غير إهلاك، أو نموذج تكلفة مع إفصاح عن العادلة",
+  "scenes": [
+   {
+    "head": "العقار الاستثماري هو إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "أرض أو مبنى للإيجار أو لتنمية رأس المال"
+     ],
+     [
+      "✓",
+      "مش للاستخدام في النشاط ولا للبيع الاعتيادي"
+     ]
+    ]
+   },
+   {
+    "head": "الاعتراف والقياس الأولي",
+    "bullets": [
+     [
+      "١",
+      "منافع مرجحة وتكلفة قابلة للقياس"
+     ],
+     [
+      "٢",
+      "أوليًا بالتكلفة شاملة تكاليف المعاملة"
+     ],
+     [
+      "٣",
+      "الاستخدام المختلط بيتفصل لو الأجزاء قابلة للفصل"
+     ]
+    ]
+   },
+   {
+    "head": "القياس اللاحق — اختيار سياسة",
+    "bullets": [
+     [
+      "١",
+      "قيمة عادلة: التغير في الربح أو الخسارة ولا إهلاك"
+     ],
+     [
+      "٢",
+      "تكلفة: إهلاك وهبوط مع إفصاح عن القيمة العادلة"
+     ],
+     [
+      "٣",
+      "الاختيار بيعم كل العقارات الاستثمارية"
+     ],
+     [
+      "٤",
+      "التحويلات بس عند تغير استخدام مثبت"
+     ]
+    ]
+   },
+   {
+    "head": "التحويلات والاستبعاد",
+    "bullets": [
+     [
+      "١",
+      "لنوع المشغول بالمالك: العادلة عند التحويل تكلفة مفترضة"
+     ],
+     [
+      "٢",
+      "من مخزون لاستثماري بالقيمة العادلة: الفرق في الدخل"
+     ],
+     [
+      "٣",
+      "الاستبعاد: الفرق بين المتحصلات والدفتري في الدخل"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مبنى مقر اتخلى واتأجر لمستأجرين"
+     ],
+     [
+      "٢",
+      "تحول لاستثماري: إيجار ومكاسب عادلة في الدخل"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Investment Property — The Fair Value or Cost Model",
+  "take_text": "Investment property is held for rentals or capital appreciation, not for use or ordinary sale: the fair value model puts its gains and losses in profit or loss with no depreciation; the cost model depreciates but discloses fair value",
+  "scenes": [
+   {
+    "head": "What Is Investment Property?",
+    "bullets": [
+     [
+      "✓",
+      "Land or a building for rentals or capital growth"
+     ],
+     [
+      "✓",
+      "Not for use in operations or ordinary sale"
+     ]
+    ]
+   },
+   {
+    "head": "Recognition and Initial Measurement",
+    "bullets": [
+     [
+      "1",
+      "Probable benefits and a measurable cost"
+     ],
+     [
+      "2",
+      "Initially at cost including transaction costs"
+     ],
+     [
+      "3",
+      "Mixed use is split if the parts are separable"
+     ]
+    ]
+   },
+   {
+    "head": "Subsequent Measurement — A Policy Choice",
+    "bullets": [
+     [
+      "1",
+      "Fair value: changes in profit or loss, no depreciation"
+     ],
+     [
+      "2",
+      "Cost: depreciation and impairment, fair value disclosed"
+     ],
+     [
+      "3",
+      "The choice covers all investment property"
+     ],
+     [
+      "4",
+      "Transfers only on evidenced change in use"
+     ]
+    ]
+   },
+   {
+    "head": "Transfers and Disposal",
+    "bullets": [
+     [
+      "1",
+      "To owner-occupied: fair value at transfer is deemed cost"
+     ],
+     [
+      "2",
+      "From inventory to investment at fair value: difference in profit"
+     ],
+     [
+      "3",
+      "Disposal: proceeds less carrying amount in profit"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A headquarters building vacated and leased to tenants"
+     ],
+     [
+      "2",
+      "It became investment property: rent and fair gains in profit"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي أربعين بيحكم العقارات الاستثمارية: العقارات المحتفظ بيها بهدف اقتصادي مختلف عن استخدام الشركة نفسه.",
+  "العقار الاستثماري أرض أو مبنى — أو جزء من مبنى — محتفظ بيه عشان يحقق دخل إيجار أو تنمية في رأس المال أو الاتنين، مش عشان يستخدم في إنتاج أو إدارة ولا عشان يتباع في النشاط الاعتيادي.",
+  "أمثلة: مبنى مؤجر لأطراف تالتة، وأرض محتفظ بيها لارتفاع قيمتها طويل الأجل. وخارج النطاق: العقار المشغول بالمالك — ده معيار ستاشر — والعقار المعد للبيع الاعتيادي فهو مخزون.",
+  "الاعتراف والقياس الأولي بسيطين نسبيًا.",
+  "بيتعرف بالعقار الاستثماري لما المنافع الاقتصادية المستقبلية منه تبقى مرجحة وتكلفته قابلة للقياس بموثوقية — نفس بوابة الاعتراف العامة.",
+  "والقياس الأولي بالتكلفة شاملة تكاليف المعاملة: سعر الشراء والرسوم القانونية والمهنية المرتبطة مباشرة بالاقتناء.",
+  "ولو العقار مختلط الاستخدام — جزء مؤجر وجزء مقر إدارة — الأجزاء بتتحاسب منفصلة لو قابلة للبيع أو التأجير منفصلة؛ ولو لأ، العقار كله استثماري بس لو جزء الاستخدام الذاتي غير جوهري.",
+  "قلب المعيار هو اختيار سياسة القياس اللاحق.",
+  "نموذج القيمة العادلة: العقار بيقاس بالعادلة في كل تاريخ تقرير، وأرباح وخسائر التغير بتتسجل في الربح أو الخسارة في فترة نشوئها — ومن غير أي إهلاك، لأن القيمة بتتحدث باستمرار.",
+  "ونموذج التكلفة: العقار بيتعالج زي معيار ستاشر — تكلفة ناقص إهلاك متراكم وهبوط — لكن المعيار بيفرض الإفصاح عن القيمة العادلة في الإيضاحات مهما كان النموذج.",
+  "والاختيار بين النموذجين سياسة محاسبية بتتطبق على كل العقارات الاستثمارية باتساق، وتغييرها بيخضع لقواعد تغيير السياسات الصارمة.",
+  "والتحويلات من وإلى تصنيف العقار الاستثماري بتتم بس لما يكون فيه تغير فعلي مثبت في الاستخدام — بدء إشغال مالك أو بدء تأجير تشغيلي — مش بمجرد تغير نية الإدارة.",
+  "قواعد التحويل بتختلف حسب النموذج والاتجاه.",
+  "في نموذج القيمة العادلة، التحويل لعقار مشغول بالمالك أو لمخزون بيتم بالقيمة العادلة في تاريخ التحويل، وبتصبح هي التكلفة المفترضة للتصنيف الجديد.",
+  "والتحويل من مخزون لعقار استثماري بالقيمة العادلة: أي فرق بين العادلة عند التحويل والقيمة الدفترية السابقة بيتسجل في الربح أو الخسارة — لحظة التحويل لحظة قياس حقيقية.",
+  "وعند الاستبعاد بيعًا أو إنهاءً، الربح أو الخسارة — متحصلات الاستبعاد الصافية ناقص القيمة الدفترية — بتتسجل في الربح أو الخسارة في فترة الاستبعاد.",
+  "خلينا نشوف مثال سريع بيجمع التصنيف والتحويل:",
+  "شركة نقلت مقرها الرئيسي لمبنى جديد، والمبنى القديم المملوك اتأجر بالكامل لشركات خارجية بعقود تشغيلية.",
+  "من تاريخ بدء التأجير، المبنى تحول من عقار مشغول بالمالك تحت معيار ستاشر لعقار استثماري تحت معيار أربعين. وبنموذج القيمة العادلة: إيراد الإيجار ومكاسب ارتفاع القيمة السوقية الاتنين بيظهروا في الربح أو الخسارة، ومفيش إهلاك بعد التحويل.",
+  "والخلاصة اللي تفتكرها: العقار الاستثماري محتفظ بيه للإيجار أو لارتفاع قيمته مش للاستخدام أو البيع العادي: نموذج قيمة عادلة أرباحه وخسايره في قائمة الدخل ومن غير إهلاك، أو نموذج تكلفة مع إفصاح عن العادلة."
+ ],
+ "segs_en": [
+  "International Accounting Standard 40 governs investment property: property held for an economic purpose different from the company's own use.",
+  "Investment property is land or a building — or part of a building — held to earn rentals or for capital appreciation, or both, not for use in production or administration and not for sale in the ordinary course.",
+  "Examples: a building leased to third parties, and land held for long-term value growth. Outside the scope: owner-occupied property — that is Standard 16 — and property held for ordinary sale, which is inventory.",
+  "Recognition and initial measurement are relatively simple.",
+  "Investment property is recognised when its future economic benefits are probable and its cost can be measured reliably — the general recognition gateway.",
+  "Initial measurement is at cost including transaction costs: the purchase price and directly related legal and professional fees.",
+  "For mixed-use property — part leased, part head office — the parts are accounted for separately if they can be sold or leased separately; if not, the whole property is investment property only if the owner-occupied part is insignificant.",
+  "The standard's heart is the subsequent measurement policy choice.",
+  "The fair value model: the property is measured at fair value at each reporting date, and gains and losses from changes go to profit or loss in the period they arise — with no depreciation at all, because the value is continuously updated.",
+  "The cost model: the property is treated as under Standard 16 — cost less accumulated depreciation and impairment — but the standard requires fair value to be disclosed in the notes whichever model is chosen.",
+  "The choice between the models is an accounting policy applied consistently to all investment property, and changing it follows the strict policy-change rules.",
+  "Transfers to or from the investment property classification occur only when there is an evidenced actual change in use — owner occupation beginning, or an operating lease starting — not by a mere change in management's intention.",
+  "Transfer rules differ by model and direction.",
+  "Under the fair value model, a transfer to owner-occupied property or inventory is made at fair value at the transfer date, which becomes the deemed cost for the new classification.",
+  "A transfer from inventory to fair-value investment property: any difference between fair value at transfer and the previous carrying amount goes to profit or loss — the transfer moment is a real measurement moment.",
+  "On disposal, by sale or termination, the gain or loss — net disposal proceeds less the carrying amount — is recorded in profit or loss in the disposal period.",
+  "Let us see a quick example joining classification and transfer:",
+  "A company moved its headquarters to a new building, and the old owned building was leased in full to outside companies under operating leases.",
+  "From the lease start date, the building transferred from owner-occupied property under Standard 16 to investment property under Standard 40. Under the fair value model: rental income and market value gains both appear in profit or loss, and there is no depreciation after the transfer.",
+  "The takeaway: investment property is held for rentals or capital appreciation, not for use or ordinary sale: the fair value model puts its gains and losses in profit or loss with no depreciation; the cost model depreciates but discloses fair value."
+ ]
+}

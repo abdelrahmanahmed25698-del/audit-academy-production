@@ -1,0 +1,225 @@
+{
+ "num": 65,
+ "slug": "ifrs-7-disclosures",
+ "file": "65-الإفصاحات عن الأدوات المالية (IFRS 7).mp4",
+ "code_full": "IFRS 7",
+ "chip": "IFRS 7",
+ "ar": {
+  "title": "الإفصاحات عن الأدوات المالية — الأهمية والمخاطر",
+  "take_text": "هدف الإفصاح مزدوج: أهمية الأدوات المالية لمركز المنشأة وأدائها، وطبيعة ومدى مخاطرها — ائتمان وسيولة وسوق — وازاي بتدار، بأرقام مبنية على تقارير الإدارة الداخلية",
+  "scenes": [
+   {
+    "head": "معيار إفصاح بس — هدفه إيه؟",
+    "bullets": [
+     [
+      "✓",
+      "تقييم أهمية الأدوات المالية للمركز والأداء"
+     ],
+     [
+      "✓",
+      "وطبيعة ومدى المخاطر الناشئة عنها وإدارتها"
+     ]
+    ]
+   },
+   {
+    "head": "إفصاحات الأهمية",
+    "bullets": [
+     [
+      "١",
+      "قيم دفترية حسب فئات معيار تسعة"
+     ],
+     [
+      "٢",
+      "أرباح وخسائر ودخل فايدة ورسوم حسب الفئة"
+     ],
+     [
+      "٣",
+      "تعثر وإخلال وضمانات محتجزة ومرهونة"
+     ]
+    ]
+   },
+   {
+    "head": "إفصاحات المخاطر — نوعي وكمي",
+    "bullets": [
+     [
+      "١",
+      "نوعي: تعرضات وأهداف وسياسات إدارة كل خطر"
+     ],
+     [
+      "٢",
+      "خطر ائتمان: أقصى تعرض وجودة وخسائر متوقعة وتركزات"
+     ],
+     [
+      "٣",
+      "خطر سيولة: تحليل استحقاقات الالتزامات المالية"
+     ],
+     [
+      "٤",
+      "خطر سوق: تحليل حساسية للفايدة والعملة والسعر"
+     ]
+    ]
+   },
+   {
+    "head": "موضوعات تكميلية",
+    "bullets": [
+     [
+      "١",
+      "أصول محولة لم تستبعد أو باستمرار ارتباط"
+     ],
+     [
+      "٢",
+      "إفصاحات المقاصة وترتيبات التسوية الصافية"
+     ],
+     [
+      "٣",
+      "منهج «بعيون الإدارة»: بيانات الإدارة الرئيسية الداخلية"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مصدر بمديونيات دولارية وقروض بفايدة متغيرة"
+     ],
+     [
+      "٢",
+      "حساسية عملة وفايدة وجدول استحقاقات واضح"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Financial Instruments: Disclosures — Significance and Risks",
+  "take_text": "The disclosure objective is dual: the significance of financial instruments to the entity's position and performance, and the nature and extent of their risks — credit, liquidity and market — and how they are managed, with figures based on internal management reporting",
+  "scenes": [
+   {
+    "head": "A Disclosure-Only Standard — What Is Its Aim?",
+    "bullets": [
+     [
+      "✓",
+      "Evaluating the instruments' significance for position and performance"
+     ],
+     [
+      "✓",
+      "And the nature and extent of the risks arising from them"
+     ]
+    ]
+   },
+   {
+    "head": "Significance Disclosures",
+    "bullets": [
+     [
+      "1",
+      "Carrying amounts by Standard 9 categories"
+     ],
+     [
+      "2",
+      "Gains, losses, interest and fee income by category"
+     ],
+     [
+      "3",
+      "Defaults, breaches, collateral held and pledged"
+     ]
+    ]
+   },
+   {
+    "head": "Risk Disclosures — Qualitative and Quantitative",
+    "bullets": [
+     [
+      "1",
+      "Qualitative: exposures, objectives and policies per risk"
+     ],
+     [
+      "2",
+      "Credit risk: maximum exposure, quality, expected losses, concentrations"
+     ],
+     [
+      "3",
+      "Liquidity risk: a maturity analysis of financial liabilities"
+     ],
+     [
+      "4",
+      "Market risk: sensitivity analysis for rates, currency and price"
+     ]
+    ]
+   },
+   {
+    "head": "Supplementary Topics",
+    "bullets": [
+     [
+      "1",
+      "Transferred assets not derecognised, or with continuing involvement"
+     ],
+     [
+      "2",
+      "Offsetting and net settlement arrangement disclosures"
+     ],
+     [
+      "3",
+      "The 'through the eyes of management' approach"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "An exporter with dollar receivables and floating-rate loans"
+     ],
+     [
+      "2",
+      "Currency and rate sensitivities and a clear maturity table"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التقارير المالية الدولي سبعة هو معيار الإفصاحات عن الأدوات المالية: ما بيقيسش حاجة بنفسه، لكنه بيحدد إيه اللي القارئ لازم يعرفه عن أدوات اتقاست بمعايير تانية — وهدفه مزدوج وصريح في أول فقراته.",
+  "الهدف الأول: إفصاحات تمكن المستخدمين من تقييم أهمية الأدوات المالية لمركز المنشأة المالي وأدائها — وزن الأدوات في الصورة الكلية.",
+  "والهدف التاني: طبيعة ومدى المخاطر الناشئة عن الأدوات دي — وخصوصًا الائتمان والسيولة والسوق — وازاي المنشأة بتديرها. من غير الهدفين، أرقام الأدوات في القوائم صامتة.",
+  "إفصاحات الأهمية بتبدأ من القوائم نفسها.",
+  "القيم الدفترية لكل فئة من فئات معيار تسعة — تكلفة مستهلكة، وقيمة عادلة بأنواعها — بتتفصح في القوائم أو الإيضاحات، عشان القارئ يربط القياس بالتصنيف.",
+  "وصافي الأرباح والخسائر لكل فئة، ودخل الفوائد والرسوم والعمولات، وإيراد توزيعات الأرباح — بيانات بتوري الأداء الفعلي لكل محفظة تصنيف.",
+  "وبيتفصح عن حالات التعثر والإخلال بشروط القروض، وعن الضمانات المحتجزة القابلة للبيع أو إعادة الرهن، والأصول المالية المرهونة ضمانًا لالتزامات.",
+  "وإفصاحات المخاطر هي الجزء الأثقل في المعيار.",
+  "لكل نوع خطر فيه إفصاح نوعي: التعرضات وازاي نشأت، وأهداف الإدارة وسياساتها وعملياتها لقياس الخطر وإدارته، وأي تغيير فيها عن الفترة اللي فاتت.",
+  "وخطر الائتمان كميًا: أقصى تعرض للخطر من غير خصم ضمانات، ومعلومات الجودة الائتمانية، وتحليل الخسائر الائتمانية المتوقعة ومخصصاتها، وتركزات الخطر عند أطراف أو قطاعات معينة.",
+  "وخطر السيولة: تحليل استحقاقات للالتزامات المالية غير المشتقة بيوري الفترات المتبقية للسداد التعاقدي — الجدول اللي بيكشف ضغوط التمويل قبل ما تحصل.",
+  "وخطر السوق: تحليل حساسية لكل نوع — فايدة وعملة وسعر — بيوري أثر تغير معقول محتمل في متغير الخطر على الربح وحقوق الملكية، مع الطرق والافتراضات المستخدمة.",
+  "وفيه موضوعات تكميلية بتتكرر أهميتها عمليًا.",
+  "الأصول المالية المحولة: لو أصول اتحولت وما استبعدتش بالكامل، أو الاستبعاد تم مع استمرار ارتباط المنشأة بيها، بيتفصح عن طبيعة الارتباط ومخاطره — التوريق مثالها الأشهر.",
+  "وترتيبات المقاصة: الأصول والالتزامات المالية الخاضعة لاتفاقيات تسوية صافية قابلة للتنفيذ بتتفصح مبالغها الإجمالية والمقاصة والصافية، حتى لو العرض في الميزانية إجمالي.",
+  "ومن أهم منهجيات المعيار: الإفصاحات الكمية عن المخاطر بتتبني على المعلومات المقدمة داخليًا لأفراد الإدارة الرئيسية — بعين الإدارة نفسها — لأن دي الصورة اللي القرارات بتتاخد بيها فعلًا.",
+  "خلينا نشوف مثال سريع على الإفصاح المفيد:",
+  "مصدر صناعي عنده مديونيات عملاء بالدولار وقروض بنكية بفايدة متغيرة. قوائمه بتفصح عن حساسية: ارتفاع الدولار عشرة في المية أثره كذا على الربح، ونقطة مئوية فايدة أثرها كذا.",
+  "وجدول استحقاقات بيوري دفعات القروض سنة بسنة، وتركز ائتماني بيوري إن تلات عملاء بيمثلوا نص المديونيات. القارئ بقى شايف المخاطر الحقيقية مش مجرد أرصدة — وده بالظبط هدف المعيار.",
+  "والخلاصة اللي تفتكرها: هدف الإفصاح مزدوج: أهمية الأدوات المالية لمركز المنشأة وأدائها، وطبيعة ومدى مخاطرها — ائتمان وسيولة وسوق — وازاي بتدار، بأرقام مبنية على تقارير الإدارة الداخلية."
+ ],
+ "segs_en": [
+  "International Financial Reporting Standard 7 is the disclosure standard for financial instruments: it measures nothing itself, but defines what the reader must know about instruments measured under other standards — and its objective is dual, stated in its opening paragraphs.",
+  "Objective one: disclosures enabling users to evaluate the significance of financial instruments for the entity's financial position and performance — the instruments' weight in the overall picture.",
+  "Objective two: the nature and extent of the risks arising from those instruments — especially credit, liquidity and market — and how the entity manages them. Without both objectives, the instrument figures in the statements are silent.",
+  "Significance disclosures start from the statements themselves.",
+  "The carrying amounts of each of Standard 9's categories — amortised cost, and fair value in its types — are disclosed in the statements or the notes, so the reader links measurement to classification.",
+  "Net gains and losses for each category, interest and fee and commission income, and dividend income — data showing the actual performance of each classification portfolio.",
+  "Defaults and breaches of loan terms are disclosed, as are collateral held that may be sold or repledged, and financial assets pledged as security for liabilities.",
+  "Risk disclosures are the standard's heaviest part.",
+  "For each risk type there is qualitative disclosure: the exposures and how they arose, management's objectives, policies and processes for measuring and managing the risk, and any change from the prior period.",
+  "Credit risk, quantitatively: the maximum exposure to risk without deducting collateral, credit quality information, the analysis of expected credit losses and their allowances, and concentrations of risk with particular parties or sectors.",
+  "Liquidity risk: a maturity analysis for non-derivative financial liabilities showing the remaining contractual repayment periods — the table that reveals funding pressures before they happen.",
+  "Market risk: a sensitivity analysis for each type — interest rate, currency and price — showing the effect of a reasonably possible change in the risk variable on profit and equity, with the methods and assumptions used.",
+  "There are supplementary topics of recurring practical importance.",
+  "Transferred financial assets: if assets were transferred but not fully derecognised, or derecognised with the entity's continuing involvement, the nature of the involvement and its risks are disclosed — securitisation is their most famous example.",
+  "Offsetting arrangements: financial assets and liabilities under enforceable net settlement agreements are disclosed at their gross, offset and net amounts, even where balance-sheet presentation is gross.",
+  "One of the standard's key approaches: quantitative risk disclosures are based on the information provided internally to key management personnel — through management's own eyes — because that is the picture on which decisions are actually made.",
+  "Let us see a quick example of useful disclosure:",
+  "An industrial exporter holds customer receivables in dollars and bank loans at floating rates. Its statements disclose sensitivities: a ten percent dollar rise affects profit by this much; a one-percentage-point rate move by that much.",
+  "A maturity table shows the loan repayments year by year, and a credit concentration shows three customers representing half the receivables. The reader now sees the real risks, not mere balances — and that is exactly the standard's objective.",
+  "The takeaway: the disclosure objective is dual: the significance of financial instruments to the entity's position and performance, and the nature and extent of their risks — credit, liquidity and market — and how they are managed, with figures based on internal management reporting."
+ ]
+}

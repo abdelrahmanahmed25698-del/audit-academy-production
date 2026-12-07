@@ -1,0 +1,20 @@
+1. International Standard on Review Engagements 2410 governs the review of interim financial information — quarterly and half-yearly — and it has a special feature separating it from any other review.
+2. The special feature is that the reviewer is the auditor of the entity's annual statements himself, not any outside accountant.
+3. The review therefore builds on deep accumulated understanding from the annual audit: the entity's systems, risks and weak points are known to you before you begin.
+4. Your work starts by updating that understanding for the interim period.
+5. Read the interim financial information and compare it with the corresponding and preceding periods, with your eye from the first moment on any unexpected movement.
+6. Update your grasp of the entity's business, its accounting policies, and any changes since the last annual audit: a new structure, a new system, new management.
+7. Set materiality specifically for the interim information — ordinarily based on the interim period's own results — because your conclusion stands on it, not on the annual statements.
+8. After updating, your main tools are enquiry and analysis, precisely directed.
+9. Enquire about any changes in accounting policies, unusual or complex transactions in the period, and any material adjustments made in the interim closing.
+10. Perform analytical procedures: compare relationships and ratios with prior interim periods and with the full year, and hunt for relationships that broke without explanation.
+11. Read the period's meeting minutes, and review events subsequent to the interim information's date and matters that may need adjustment or disclosure.
+12. Enquire specifically about updates to litigation and claims, related-party transactions, and any going-concern problem indicators that appeared in the period.
+13. The review's close is governed by fast communication and a disciplined conclusion.
+14. If something comes to your attention suggesting a possible material misstatement, inform management immediately and request investigation and correction — in an interim review speed matters, because the report is issued against tight market deadlines.
+15. If the material misstatement is not corrected, inform those charged with governance and modify your conclusion in the review report, or refrain from issuing it, as the case requires.
+16. Document the significant matters you communicated and their outcomes — they are part of the basis of your negative conclusion, and important inputs to the coming year-end audit.
+17. Let us see a quick example from a quarterly review:
+18. Reviewing the second quarter of a retail company, your analysis showed a nearly flat gross margin despite announced rises in inventory cost in the market and falling selling prices.
+19. Deeper enquiry and analysis reached the cause: a write-down of slow-moving inventory that should have been recorded in the quarter, deferred to year end. Management refused the quarterly correction — so your review conclusion was modified, and the matter documented into the annual audit file.
+20. The takeaway: an interim review builds on your understanding from the annual audit: update that understanding, enquire and analyse around the changes, and any material misstatement you meet moves immediately to management and governance.

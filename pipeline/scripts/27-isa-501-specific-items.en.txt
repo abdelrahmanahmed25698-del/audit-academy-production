@@ -1,0 +1,20 @@
+1. International Standard on Auditing 501 addresses selected items that ordinary procedures struggle to prove, so the standard specifies particular evidence and procedures for them.
+2. These items are mainly: inventory, litigation and claims, and segment information — each with a different risk nature.
+3. The general rule joining them: when an item cannot easily be seen in the ledgers, you must go to its physical, legal or managerial source yourself.
+4. We start with inventory — the standard's most famous item.
+5. If inventory is material, attend the physical count: evaluate management's counting instructions and their control over the process, and observe the execution with your own eyes, not through their reports.
+6. Perform your test counts in both directions: from the floor to the count sheets for completeness, and from the sheets to the floor for existence. One direction covers only one assertion.
+7. Record the last goods-received and issue document numbers before and after the count — they are the key to testing cut-off of inventory, purchases and sales around the closing date.
+8. The second item: litigation and claims, whose main evidence sits outside the company.
+9. Review management's correspondence with lawyers and legal counsel, and request a direct letter from the lawyer about existing cases and his assessment of their possible outcomes.
+10. Discuss with management the completeness of the case list: are there possible claims or threatened actions that were not mentioned? Compare their account with legal expenses and minutes.
+11. On the basis of the lawyers' replies, evaluate the soundness of provision recognition and contingent-liability disclosure under Accounting Standard 37.
+12. Note: if management refuses to allow you to communicate with their lawyer on a material case, that is a limitation on your scope, whose effect can reach a modified opinion.
+13. The third item is lighter but needs understanding: segment information.
+14. Understand the method by which management identifies and aggregates segments, because segment disclosure is built on management's internal reporting approach.
+15. Compare the segment figures with consistent internal sources — board reports and budgets — and look for any divergence between what is reviewed internally and what is disclosed.
+16. Test the logic of allocations and eliminations between segments, because the common error is segment totals that do not reconcile back to the statements' totals without unexplained differences.
+17. Let us see a quick example from the heart of the count:
+18. While attending the count, your test count of one item comes out lower than the client's team count for the same location.
+19. Do not just record the difference and walk away: recount immediately with both parties present, determine the cause — an item duplicated across two locations, or a different unit of measure — and document the result and its spread before the count ends and the evidence moves.
+20. The takeaway: certain items have certain evidence: attend the count and test both directions, read the lawyers' correspondence, and trace segment information back to its source.

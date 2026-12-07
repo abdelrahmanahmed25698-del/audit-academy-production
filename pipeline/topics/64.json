@@ -1,0 +1,225 @@
+{
+ "num": 64,
+ "slug": "ifrs-3-business-combinations",
+ "file": "64-اندماج الأعمال (IFRS 3).mp4",
+ "code_full": "IFRS 3",
+ "chip": "IFRS 3",
+ "ar": {
+  "title": "اندماج الأعمال — طريقة الاستحواذ والشهرة",
+  "take_text": "طريقة الاستحواذ: حدد المستحوذ وتاريخ السيطرة، واعترف بالأصول والالتزامات القابلة للتحديد بقيمها العادلة — والفرق شهرة، ولو المقابل أقل فهو ربح صفقة بعد إعادة التحقق",
+  "scenes": [
+   {
+    "head": "اندماج الأعمال بيبدأ من تعريف «نشاط»",
+    "bullets": [
+     [
+      "✓",
+      "مجموعة متكاملة قادرة تدار كنشاط: مدخلات وعمليات ومخرجات"
+     ],
+     [
+      "✓",
+      "خارج النطاق: شراء أصول مش نشاط وسيطرة مشتركة"
+     ]
+    ]
+   },
+   {
+    "head": "طريقة الاستحواذ — الخطوات",
+    "bullets": [
+     [
+      "١",
+      "تحديد المستحوذ وتاريخ الاستحواذ"
+     ],
+     [
+      "٢",
+      "الاعتراف بالأصول والالتزامات القابلة للتحديد بالعادلة"
+     ],
+     [
+      "٣",
+      "قياس المقابل المحول بالقيمة العادلة"
+     ]
+    ]
+   },
+   {
+    "head": "الشهرة وربح الصفقة",
+    "bullets": [
+     [
+      "١",
+      "الشهرة: المقابل + غير المسيطرة + حصة سابقة − صافي الأصول"
+     ],
+     [
+      "٢",
+      "الحقوق غير المسيطرة: عادلة أو نسبة من صافي الأصول"
+     ],
+     [
+      "٣",
+      "المقابل أقل من صافي الأصول: ربح بعد إعادة التقييم"
+     ],
+     [
+      "٤",
+      "تكاليف الاستحواذ مصروف مش جزء من المقابل"
+     ]
+    ]
+   },
+   {
+    "head": "بنود خاصة",
+    "bullets": [
+     [
+      "١",
+      "المقابل المحتمل بالقيمة العادلة عند الاستحواذ"
+     ],
+     [
+      "٢",
+      "الاستحواذ على مراحل: الحصة السابقة بتتعاد قياسها"
+     ],
+     [
+      "٣",
+      "فترة قياس لحد اتناشر شهر للمبالغ المؤقتة"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مقابل مية وصافي أصول عادلة اتنين وتمانين"
+     ],
+     [
+      "٢",
+      "شهرة تمنتاشر وأتعاب الصفقة مصروف"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Business Combinations — The Acquisition Method and Goodwill",
+  "take_text": "The acquisition method: identify the acquirer and the control date, recognise the identifiable assets and liabilities at their fair values — the difference is goodwill, and if the consideration is less, it is a bargain purchase gain after re-verification",
+  "scenes": [
+   {
+    "head": "A Business Combination Starts with Defining a 'Business'",
+    "bullets": [
+     [
+      "✓",
+      "An integrated set capable of being run as a business: inputs, processes, outputs"
+     ],
+     [
+      "✓",
+      "Out of scope: buying assets that are not a business; common control"
+     ]
+    ]
+   },
+   {
+    "head": "The Acquisition Method — The Steps",
+    "bullets": [
+     [
+      "1",
+      "Identify the acquirer and the acquisition date"
+     ],
+     [
+      "2",
+      "Recognise identifiable assets and liabilities at fair value"
+     ],
+     [
+      "3",
+      "Measure the consideration transferred at fair value"
+     ]
+    ]
+   },
+   {
+    "head": "Goodwill and Bargain Purchase",
+    "bullets": [
+     [
+      "1",
+      "Goodwill: consideration + NCI + previously held − net assets"
+     ],
+     [
+      "2",
+      "Non-controlling interest: fair value or share of net assets"
+     ],
+     [
+      "3",
+      "Consideration below net assets: a gain after reassessment"
+     ],
+     [
+      "4",
+      "Acquisition costs are expensed, not part of consideration"
+     ]
+    ]
+   },
+   {
+    "head": "Special Items",
+    "bullets": [
+     [
+      "1",
+      "Contingent consideration at fair value at acquisition"
+     ],
+     [
+      "2",
+      "Step acquisitions: the previous interest is remeasured"
+     ],
+     [
+      "3",
+      "A measurement period of up to twelve months"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "Consideration of 100 and fair net assets of 82"
+     ],
+     [
+      "2",
+      "Goodwill of 18, and deal fees expensed"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار التقارير المالية الدولي تلاتة بيحكم اندماج الأعمال: اللحظة اللي مستحوذ بيسيطر فيها على نشاط قائم وبيضمه لقوائمه.",
+  "نقطة البداية: لازم المقتنى يكون «نشاط» — مجموعة متكاملة من الأنشطة والأصول قادرة تدار كنشاط: عندها مدخلات وعمليات بتطبق عليها وقادرة تنتج مخرجات. من غير عنصر العمليات الجوهرية، اللي بيحصل شراء أصول مش اندماج أعمال.",
+  "وبره نطاق المعيار: تأسيس ترتيبات مشتركة، واقتناء مجموعات أصول مش نشاط، واندماجات المنشآت تحت السيطرة المشتركة نفسها — الأخيرة بتتعالج بسياسات بديلة لعدم وجود تغير سيطرة حقيقي.",
+  "وكل اندماج داخل النطاق بيتحاسب بطريقة الاستحواذ وحدها.",
+  "الخطوة الأولى: تحديد المستحوذ — الطرف اللي بياخد السيطرة — وتاريخ الاستحواذ: التاريخ اللي السيطرة بتنتقل فيه فعلًا، غالبًا تاريخ الإتمام القانوني.",
+  "والخطوة التانية: في تاريخ الاستحواذ، المستحوذ بيعترف بالأصول المقتناة والالتزامات المتحملة القابلة للتحديد منفصلة عن الشهرة، وبيقيسها بقيمها العادلة في التاريخ ده — حتى لو المستحوذ عليه ما كانش معترف بيها قبل كده، زي علامة داخلية.",
+  "والخطوة التالتة: المقابل المحول بيتقاس بقيمته العادلة — نقد وأسهم وأصول ومقابل محتمل — وهو أساس حساب الفرق الشهير.",
+  "الفرق ده هو الشهرة أو ربح الصفقة الرابحة.",
+  "الشهرة بتتحسب: المقابل المحول، زائد مبلغ الحقوق غير المسيطرة، زائد القيمة العادلة لأي حصة ملكية سابقة، ناقص صافي الأصول القابلة للتحديد المعترف بيها. والشهرة أصل بيتختبر للهبوط سنويًا وما بيطفاش.",
+  "والحقوق غير المسيطرة بتتقاس باختيار لكل صفقة: إما بقيمتها العادلة الكاملة — فشهرتها بتتحسب كاملة — أو بنسبة حصتها من صافي الأصول القابلة للتحديد.",
+  "ولو المقابل طلع أقل من صافي الأصول — صفقة رابحة — المعيار بيفرض إعادة تقييم وتدقيق كل القياسات الأول، ولو الفرق فضل، بيتعرف بيه ربح في الربح أو الخسارة فورًا.",
+  "ونقطة بيغلط فيها كتير: تكاليف إتمام الاستحواذ — أتعاب قانونية واستشارية — مصروف فترة، مش جزء من المقابل ولا بتزود الشهرة. أما تكاليف إصدار أسهم أو دين فبتتعالج بمعاييرها الخاصة.",
+  "وفيه بنود خاصة بتتكرر في الصفقات الحقيقية.",
+  "المقابل المحتمل — دفعات مشروطة بأداء مستقبلي — بيتقاس بقيمته العادلة عند الاستحواذ ويدخل في حساب الشهرة، وقياسه اللاحق بيتبع تصنيفه حق ملكية أو التزام.",
+  "والاستحواذ على مراحل — سيطرة بتتاخد على شركة كان فيها حصة زميلة — الحصة السابقة بتتعاد قياسها لقيمتها العادلة في تاريخ الاستحواذ والفرق ربح أو خسارة، كأنها اتباعت واتشرت تاني.",
+  "ولو قياسات تاريخ الاستحواذ غير مكتملة، فيه فترة قياس لحد اتناشر شهر لتعديل المبالغ المؤقتة بأثر رجعي بمعلومات عن حقائق كانت قائمة وقتها — مش بأحداث جديدة.",
+  "خلينا نشوف مثال سريع بالأرقام:",
+  "مستحوذ دفع مقابل نقدي مية مليون مقابل السيطرة الكاملة على شركة. الأصول والالتزامات القابلة للتحديد للشركة اتقاست بقيم عادلة صافيها اتنين وتمانين مليون.",
+  "الشهرة إذن تمنتاشر مليون — تمن التآزر والسمعة والموقع السوقي اللي فوق الأصول المحددة. وأتعاب المستشارين والقانونيين للصفقة، تلاتة مليون، اتسجلت مصروف في السنة وما دخلتش في حساب الشهرة.",
+  "والخلاصة اللي تفتكرها: طريقة الاستحواذ: حدد المستحوذ وتاريخ السيطرة، واعترف بالأصول والالتزامات القابلة للتحديد بقيمها العادلة — والفرق شهرة، ولو المقابل أقل فهو ربح صفقة بعد إعادة التحقق."
+ ],
+ "segs_en": [
+  "International Financial Reporting Standard 3 governs business combinations: the moment an acquirer obtains control of an existing business and brings it into its statements.",
+  "The starting point: the acquiree must be a 'business' — an integrated set of activities and assets capable of being conducted as a business: it has inputs and processes applied to them, capable of producing outputs. Without a substantive process element, what happens is an asset purchase, not a business combination.",
+  "Outside the standard's scope: forming joint arrangements, acquiring asset groups that are not a business, and combinations of entities under the same common control — the last are treated by alternative policies since no genuine change of control occurs.",
+  "Every combination in scope is accounted for by the acquisition method alone.",
+  "Step one: identify the acquirer — the party obtaining control — and the acquisition date: the date control actually passes, usually the legal closing date.",
+  "Step two: at the acquisition date, the acquirer recognises the identifiable assets acquired and liabilities assumed, separately from goodwill, and measures them at their fair values at that date — even if the acquiree had never recognised them before, such as an internal brand.",
+  "Step three: the consideration transferred is measured at its fair value — cash, shares, assets and contingent consideration — and it is the basis for computing the famous difference.",
+  "That difference is goodwill or a bargain purchase gain.",
+  "Goodwill is computed as: the consideration transferred, plus the amount of non-controlling interest, plus the fair value of any previously held equity interest, less the net identifiable assets recognised. Goodwill is an asset tested for impairment annually and never amortised.",
+  "Non-controlling interest is measured by a choice per transaction: either at its full fair value — so its goodwill is computed in full — or at its proportionate share of the identifiable net assets.",
+  "If the consideration turns out below the net assets — a bargain purchase — the standard requires reassessing and verifying all the initial measurements, and if the difference remains, it is recognised immediately as a gain in profit or loss.",
+  "A point many get wrong: acquisition completion costs — legal and advisory fees — are a period expense, not part of the consideration and not added to goodwill. Costs of issuing shares or debt are treated under their own standards.",
+  "There are special items recurring in real transactions.",
+  "Contingent consideration — payments conditional on future performance — is measured at fair value at acquisition and enters the goodwill computation; its subsequent measurement follows its classification as equity or liability.",
+  "In a step acquisition — control obtained over a company in which an associate interest was held — the previous interest is remeasured to fair value at the acquisition date, the difference being a gain or loss, as if it were sold and repurchased.",
+  "If acquisition-date measurements are incomplete, there is a measurement period of up to twelve months to adjust provisional amounts retrospectively for information about facts existing at that time — not for new events.",
+  "Let us see a quick example with numbers:",
+  "An acquirer paid cash consideration of 100 million for full control of a company. The company's identifiable assets and liabilities were measured at fair values netting 82 million.",
+  "Goodwill is therefore 18 million — the price of synergies, reputation and market position above the identifiable assets. And the deal's advisory and legal fees of 3 million were recorded as an expense of the year and did not enter the goodwill computation.",
+  "The takeaway: the acquisition method: identify the acquirer and the control date, recognise the identifiable assets and liabilities at their fair values — the difference is goodwill, and if the consideration is less, it is a bargain purchase gain after re-verification."
+ ]
+}

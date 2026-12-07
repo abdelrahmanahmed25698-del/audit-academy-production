@@ -1,0 +1,225 @@
+{
+ "num": 57,
+ "slug": "ias-23-borrowing-costs",
+ "file": "57-تكاليف الاقتراض (IAS 23).mp4",
+ "code_full": "IAS 23",
+ "chip": "IAS 23",
+ "ar": {
+  "title": "تكاليف الاقتراض — الرسملة على الأصول المؤهلة",
+  "take_text": "تكاليف الاقتراض المرتبطة مباشرة بأصل مؤهل بياخد وقت جوهري عشان يجهز بتترسمل في تكلفته، وغير كده مصروف فترة — والرسملة بتبدأ بشروط وبتتعلق وبتقف لما الأصل يجهز",
+  "scenes": [
+   {
+    "head": "القاعدة العامة والاستثناء",
+    "bullets": [
+     [
+      "✓",
+      "الأصل: كل تكاليف الاقتراض مصروف فترة"
+     ],
+     [
+      "✓",
+      "والرسملة واجبة للأصل المؤهل بس"
+     ]
+    ]
+   },
+   {
+    "head": "الأصل المؤهل وتكاليفه القابلة",
+    "bullets": [
+     [
+      "١",
+      "أصل بياخد بالضرورة وقت جوهري للتجهيز"
+     ],
+     [
+      "٢",
+      "اقتراض مخصص: تكلفته الفعلية ناقص عائد الاستثمار المؤقت"
+     ],
+     [
+      "٣",
+      "اقتراض عام: بمعدل رسملة متوسط مرجح"
+     ]
+    ]
+   },
+   {
+    "head": "بدء الرسملة — تلات شروط مع بعض",
+    "bullets": [
+     [
+      "١",
+      "نفقات على الأصل اتكبدت"
+     ],
+     [
+      "٢",
+      "تكاليف اقتراض اتكبدت"
+     ],
+     [
+      "٣",
+      "أنشطة تجهيز الأصل جارية"
+     ],
+     [
+      "٤",
+      "الرسملة مش بتبدأ قبل اجتماع التلاتة"
+     ]
+    ]
+   },
+   {
+    "head": "التعليق والإيقاف",
+    "bullets": [
+     [
+      "١",
+      "بتتعلق في فترات توقف التطوير النشط الممتدة"
+     ],
+     [
+      "٢",
+      "وبتقف لما الأصل يبقى جاهز جوهريًا لاستخدامه"
+     ],
+     [
+      "٣",
+      "إتمام أجزاء مستقلة بيوقف رسملة أجزائها"
+     ]
+    ]
+   },
+   {
+    "head": "مثال سريع",
+    "bullets": [
+     [
+      "١",
+      "مصنع بيتبني بقرض مخصص في سنتين"
+     ],
+     [
+      "٢",
+      "فوائد فترة توقف طويل بلا عمل: مصروف مش رسملة"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Borrowing Costs — Capitalisation on Qualifying Assets",
+  "take_text": "Borrowing costs directly attributable to a qualifying asset — one taking substantial time to get ready — are capitalised into its cost; everything else is a period expense — and capitalisation starts on conditions, suspends, and stops when the asset is ready",
+  "scenes": [
+   {
+    "head": "The General Rule and the Exception",
+    "bullets": [
+     [
+      "✓",
+      "The basis: all borrowing costs are a period expense"
+     ],
+     [
+      "✓",
+      "And capitalisation is mandatory for qualifying assets only"
+     ]
+    ]
+   },
+   {
+    "head": "The Qualifying Asset and Its Eligible Costs",
+    "bullets": [
+     [
+      "1",
+      "An asset necessarily taking substantial time to get ready"
+     ],
+     [
+      "2",
+      "Specific borrowing: its actual cost less temporary investment income"
+     ],
+     [
+      "3",
+      "General borrowings: at a weighted-average capitalisation rate"
+     ]
+    ]
+   },
+   {
+    "head": "Starting Capitalisation — Three Conditions Together",
+    "bullets": [
+     [
+      "1",
+      "Expenditures on the asset have been incurred"
+     ],
+     [
+      "2",
+      "Borrowing costs have been incurred"
+     ],
+     [
+      "3",
+      "Activities to prepare the asset are in progress"
+     ],
+     [
+      "4",
+      "Capitalisation does not start before all three meet"
+     ]
+    ]
+   },
+   {
+    "head": "Suspension and Cessation",
+    "bullets": [
+     [
+      "1",
+      "It suspends during extended periods of stopped active development"
+     ],
+     [
+      "2",
+      "And stops when the asset is substantially ready for use"
+     ],
+     [
+      "3",
+      "Completing independent parts stops their capitalisation"
+     ]
+    ]
+   },
+   {
+    "head": "A Quick Example",
+    "bullets": [
+     [
+      "1",
+      "A plant built over two years with a specific loan"
+     ],
+     [
+      "2",
+      "Interest in a long no-work stoppage: expense, not capitalisation"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "معيار المحاسبة الدولي تلاتة وعشرين بيحكم تكاليف الاقتراض: الفوائد والتكاليف المشابهة اللي المنشأة بتتكبدها عشان تقترض.",
+  "والقاعدة العامة فيه إن تكاليف الاقتراض مصروف في الفترة اللي بتتكبد فيها — والرسملة استثناء محكوم بشروط ضيقة، مش اختيار محاسبي.",
+  "يعني البداية دايمًا مصروف، والرسملة لازم تثبت حقها حالة حالة.",
+  "مفتاح الرسملة هو مفهوم الأصل المؤهل.",
+  "الأصل المؤهل هو أصل بياخد بالضرورة فترة زمنية جوهرية عشان يجهز لاستخدامه أو بيعه المقصود: مصنع بيتبني، أو مشروع عقاري بيطور، أو مخزون بياخد وقت طويل لإنتاجه.",
+  "ولو الاقتراض مخصص للأصل ده بعينه، التكلفة القابلة للرسملة هي التكلفة الفعلية للاقتراض في الفترة، ناقص أي عائد من الاستثمار المؤقت لمبالغ القرض لسه ما اتصرفتش.",
+  "ولو التمويل من مجمع اقتراض عام، الرسملة بتتحسب بمعدل رسملة: المتوسط المرجح لتكاليف اقتراض المنشأة القائم، مطبق على نفقات الأصل — وبسقف التكاليف الفعلية المتكبدة.",
+  "وبدء الرسملة مش من تاريخ القرض: بيبدأ لما تلات شروط تجتمع.",
+  "الشرط الأول: إن نفقات على الأصل تكون اتكبدت فعلًا — دفعات أو التزامات حقيقية في مشروع الأصل.",
+  "والتاني: إن تكاليف اقتراض تكون اتكبدت — الاقتراض شغال وبيكلف.",
+  "والتالت: إن الأنشطة اللازمة لتجهيز الأصل لاستخدامه أو بيعه تكون جارية — شغل فعلي أو فني وإداري متصل بالتجهيز، مش مجرد امتلاك أرض وانتظار.",
+  "والرسملة ما بتبدأش قبل التاريخ اللي التلاتة يجتمعوا فيه: أي تكلفة اقتراض قبل التاريخ ده مصروف فترة، حتى لو القرض نفسه مأخوذ من بدري.",
+  "الرسملة بتفضل شغالة طول التجهيز النشط، بس ليها محطات تعليق وإيقاف.",
+  "بتتعلق الرسملة خلال الفترات الممتدة اللي بيقف فيها التطوير النشط — توقف طويل بلا عمل جوهري — وبتستأنف لما الشغل يرجع. أما التوقفات المؤقتة الضرورية لطبيعة التجهيز فمش بتعلقها.",
+  "وبتقف الرسملة نهائيًا لما كل الأنشطة اللازمة لتجهيز الأصل تكتمل جوهريًا ويبقى جاهز لاستخدامه أو بيعه المقصود — حتى لو الإجراءات الإدارية الختامية لسه شغالة.",
+  "ولو الأصل بيتعمل على أجزاء وكل جزء قابل للاستخدام مستقلًا والباقي لسه بيتبني، رسملة الجزء المكتمل بتقف عند اكتماله وباقي الأجزاء بتكمل رسملتها.",
+  "خلينا نشوف مثال سريع بيجمع القواعد:",
+  "شركة بتبني مصنع على سنتين بقرض مخصص للمشروع. في النص، الإنشاء وقف تمانية شهور كاملة بسبب نزاع تراخيص، من غير أي نشاط تجهيز.",
+  "فوائد فترة البناء النشط بتترسمل في تكلفة المصنع، أما فوائد شهور التوقف الممتد من غير تطوير نشط فبتتحمل مصروف فترة — والفصل بين الفترتين ده هو قلب تطبيق المعيار.",
+  "والخلاصة اللي تفتكرها: تكاليف الاقتراض المرتبطة مباشرة بأصل مؤهل بياخد وقت جوهري عشان يجهز بتترسمل في تكلفته، وغير كده مصروف فترة — والرسملة بتبدأ بشروط وبتتعلق وبتقف لما الأصل يجهز."
+ ],
+ "segs_en": [
+  "International Accounting Standard 23 governs borrowing costs: the interest and similar costs an entity incurs in order to borrow.",
+  "Its general rule is that borrowing costs are an expense in the period they are incurred — capitalisation is an exception governed by narrow conditions, not an accounting choice.",
+  "So the starting point is always expense, and capitalisation must prove its right case by case.",
+  "The key to capitalisation is the concept of the qualifying asset.",
+  "A qualifying asset is one that necessarily takes a substantial period of time to get ready for its intended use or sale: a plant under construction, a property project under development, or inventories taking a long time to produce.",
+  "If the borrowing is specific to that asset, the capitalisable cost is the actual borrowing cost for the period, less any income from temporarily investing the loan amounts not yet spent.",
+  "If the funding comes from a general borrowing pool, capitalisation is computed at a capitalisation rate: the weighted average of the entity's outstanding borrowing costs, applied to the asset's expenditures — capped at the actual costs incurred.",
+  "Capitalisation does not start from the loan's date: it starts when three conditions meet together.",
+  "Condition one: expenditures on the asset have actually been incurred — real payments or obligations on the asset project.",
+  "Condition two: borrowing costs have been incurred — the borrowing is running and costing.",
+  "Condition three: the activities necessary to prepare the asset for its use or sale are in progress — actual physical, technical or administrative work connected with preparation, not merely holding land and waiting.",
+  "And capitalisation does not start before the date all three meet: any borrowing cost before that date is a period expense, even if the loan itself was taken out long before.",
+  "Capitalisation continues throughout active preparation, but it has suspension and cessation stations.",
+  "It suspends during extended periods in which active development is stopped — a long halt with no substantial work — and resumes when work returns. Temporary stoppages necessary to the nature of preparation do not suspend it.",
+  "It ceases entirely when substantially all the activities necessary to prepare the asset are complete and it is ready for its intended use or sale — even if closing administrative procedures are still running.",
+  "If the asset is built in parts, each part capable of independent use while the rest is still under construction, capitalisation on the completed part ceases at its completion while the other parts continue.",
+  "Let us see a quick example joining the rules:",
+  "A company is building a plant over two years with a loan specific to the project. Midway, construction stopped for a full eight months over a licensing dispute, with no preparation activity at all.",
+  "Interest during the active construction period is capitalised into the plant's cost, while interest for the months of extended stoppage without active development is charged as a period expense — and separating those two periods is the heart of applying the standard.",
+  "The takeaway: borrowing costs directly attributable to a qualifying asset — one taking substantial time to get ready — are capitalised into its cost; everything else is a period expense — and capitalisation starts on conditions, suspends, and stops when the asset is ready."
+ ]
+}

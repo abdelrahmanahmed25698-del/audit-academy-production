@@ -1,0 +1,20 @@
+1. The internal control lesson starts with two questions people constantly mix up — and mixing them ruins whole pieces of work.
+2. Question one: is the control well designed and actually implemented? Question two: did it operate effectively throughout the period you plan to rely on it? The first is understanding and design evaluation; the second is testing operation.
+3. Many audit errors come from answering the first and treating it as an answer to the second. Let us separate them.
+4. Step one, always: understand the process and document its flow.
+5. Document the transaction flow from source — request, approval, receipt — all the way to the general ledger, and mark at each stage where a misstatement could enter.
+6. Then walk a single transaction through with your own eyes, end to end: that is the walkthrough, and it confirms your understanding is right and the controls you recorded actually exist and are implemented.
+7. Then evaluate the design: if this control were applied exactly as designed, by the right person, would it prevent a material misstatement or detect it in time? If not, you have a design deficiency however well it operates.
+8. If the design is sound and you plan to rely, you move to testing operating effectiveness.
+9. Test effectiveness in two situations: when you plan to rely on the control and reduce substantive work, or when substantive procedures alone cannot give you sufficient evidence.
+10. Testing looks for evidence the control was applied consistently throughout the period, by the competent person, on time: a sample across the year, inspecting evidence of performance, and reperformance where needed.
+11. And if you find a deviation — the control was not applied once — do not wave it through: understand its nature, cause and frequency. A systematic deviation is one thing; an isolated slip is another.
+12. Based on that understanding, reassess your reliance: you may expand the sample, reduce the reliance, or abandon it entirely and increase your substantive work.
+13. And there is a layer many forget, standing behind everything above: the data and reports your own work is built on.
+14. Any report or data extract from the client's system that you use in your procedures is information produced by the entity — and you must test its accuracy and completeness before relying on it.
+15. That means agreeing the report back to its source and testing the extraction logic and filters, because an incomplete report makes your sample and your conclusions rest on a wrong base.
+16. Behind all of it sit IT general controls: access, changes and operations. If those are weak, even an application control that looks like it works cannot give you comfort.
+17. Let us see a quick example:
+18. You want to rely on the control over approving contractor payments before payment. Seeing a signature on a sample is not enough.
+19. Examine the system access rights, the log of overrides and their reviews, the quality of the extraction of the payments-due report, and the evidence of approval before each payment — only then is your reliance decision built on evidence.
+20. The takeaway: tracing one transaction shows you the design — effectiveness needs evidence the control operated consistently, all period, by the right hands.
