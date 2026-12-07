@@ -84,7 +84,7 @@
   },
   "gemini-3.8-flash-lite-tts": {
    "ar": {
-    "rate_s_per_word": 0.4969,
+    "rate_s_per_word": 0.4514,
     "wpm": 120.7,
     "videos": 3,
     "segments": 22,
@@ -104,7 +104,7 @@
   },
   "gemini-3.8-flash-tts": {
    "ar": {
-    "rate_s_per_word": 0.4673,
+    "rate_s_per_word": 0.4641,
     "wpm": 128.4,
     "videos": 5,
     "segments": 63,
