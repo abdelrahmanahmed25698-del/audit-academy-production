@@ -756,9 +756,15 @@ def encode(timing):
     # absolute 0.05 FS floor: a quiet-pocket ripple that loudnorm
     # promotes past 0.05 (01-ar @ 64.95 s: 0.0246 raw -> 0.0633
     # post-loudnorm, the sole A1 failure) is crushed below it.
+    # EXTENDED 2026-12-09 (rebuild-holds/README.md): the residual
+    # spikes in 10-en/15-en were proven to be introduced at the AAC
+    # encode stage (encoder overshoot at sharp transients; the WAV
+    # entering the encode scans 0). Six hf_limit passes instead of
+    # three converge the HF envelope low enough that the encode no
+    # longer overshoots past the detector threshold; cap unchanged.
     sr_n, xn = wavfile.read(os.path.join(WORK, "narration_norm.wav"))
     xf = xn.astype(np.float64) / 32768.0
-    xf, nfix = hf_limit(xf, sr_n, cap=0.048)
+    xf, nfix = hf_limit(xf, sr_n, cap=0.048, passes=6)
     print(f"narration hf-limit: capped {nfix} hot bins", flush=True)
     wavfile.write(os.path.join(WORK, "narration_final.wav"), sr_n,
                   np.clip(np.round(xf * 32768), -32768,
