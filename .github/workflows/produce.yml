@@ -1,17 +1,20 @@
 name: Produce Audit Academy videos
 
 # Manual dispatch only. One video per matrix job on a GitHub-hosted
-# runner (4 vCPU) — up to 20 videos in parallel — running the
+# runner (4 vCPU) — up to 40 videos in parallel — running the
 # IDENTICAL scene pipeline and quality gates as the local fleet:
 # build_scene.py + build_prod.py audio chain, per-model duration
 # gate, production QA, A7 loudness (-16 +/-1 LUFS) and the
 # independent HF-spike scan (must be 0).
 
 on:
+  schedule:
+    # 08:05 UTC = 11:05 Asia/Riyadh — right after the Gemini quota reset
+    - cron: "5 8 * * *"
   workflow_dispatch:
     inputs:
       keys:
-        description: "Comma-separated video keys (e.g. 07-ar,12-en). Empty = next 20 from queue.json"
+        description: "Comma-separated video keys (e.g. 07-ar,12-en). Empty = next 40 from queue.json"
         required: false
         default: ""
 
@@ -32,9 +35,9 @@ jobs:
           if raw:
               keys = [k.strip() for k in raw.split(",") if k.strip()]
           else:
-              keys = json.load(open("queue.json"))["queue"][:20]
+              keys = json.load(open("queue.json"))["queue"][:40]
           norm = []
-          for k in keys[:20]:
+          for k in keys[:40]:
               num, lang = k.split("-")
               assert lang in ("ar", "en") and num.isdigit(), f"bad key: {k}"
               norm.append(f"{int(num):02d}-{lang}")
@@ -51,7 +54,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 20
+      max-parallel: 40
       matrix: ${{ fromJson(needs.setup.outputs.matrix) }}
     name: produce (${{ matrix.key }})
     env:
@@ -63,6 +66,16 @@ jobs:
       GEMINI_KEY_4: ${{ secrets.GEMINI_KEY_4 }}
       GEMINI_KEY_5: ${{ secrets.GEMINI_KEY_5 }}
       GEMINI_KEY_6: ${{ secrets.GEMINI_KEY_6 }}
+      GEMINI_KEY_7: ${{ secrets.GEMINI_KEY_7 }}
+      GEMINI_KEY_8: ${{ secrets.GEMINI_KEY_8 }}
+      GEMINI_KEY_9: ${{ secrets.GEMINI_KEY_9 }}
+      GEMINI_KEY_10: ${{ secrets.GEMINI_KEY_10 }}
+      GEMINI_KEY_11: ${{ secrets.GEMINI_KEY_11 }}
+      GEMINI_KEY_12: ${{ secrets.GEMINI_KEY_12 }}
+      GEMINI_KEY_13: ${{ secrets.GEMINI_KEY_13 }}
+      GEMINI_KEY_14: ${{ secrets.GEMINI_KEY_14 }}
+      GEMINI_KEY_15: ${{ secrets.GEMINI_KEY_15 }}
+      GEMINI_KEY_16: ${{ secrets.GEMINI_KEY_16 }}
     steps:
       - uses: actions/checkout@v4
 
