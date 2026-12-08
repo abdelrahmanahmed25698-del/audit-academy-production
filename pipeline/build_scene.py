@@ -117,8 +117,12 @@ def setup(num, lang):
 
 
 def chunks_of(segs):
-    """Group segment indexes (1-based) into scene chunks; the takeaway
-    segment rides in the last scene's chunk (5 chunks per video)."""
+    """PILOT 3-CHUNK VARIANT (pilot-3chunk/ only — fleet build_scene.py
+    is untouched): build the fleet's 5 scene groups exactly as
+    production does (takeaway riding in the last group), then merge
+    them into 3 TTS chunks: (scenes 1+2), (scenes 3+4), (scene 5 +
+    takeaway). Everything else — synthesis, conditioning, duration
+    gate, QA — is the fleet code unmodified."""
     spec = bp.TOPIC[LANG]
     groups, seg = [], 0
     for sc in spec["scenes"]:
@@ -127,7 +131,10 @@ def chunks_of(segs):
         seg += n
     groups[-1].append(seg + 1)  # takeaway
     assert [s for g in groups for s in g] == list(range(1, len(segs) + 1))
-    return groups
+    assert len(groups) == 5, f"pilot expects 5 scenes, got {len(groups)}"
+    merged = [groups[0] + groups[1], groups[2] + groups[3], groups[4]]
+    assert [s for g in merged for s in g] == list(range(1, len(segs) + 1))
+    return merged
 
 
 # ---------------------------------------------------------------- synth
