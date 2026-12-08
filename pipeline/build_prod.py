@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Production builder — Audit Academy expanded teaching videos (Decision:
+"""Production builder — Audit Dose expanded teaching videos (Decision:
 owner-approved Sample D format). Generalised from regen-samples/build_d.py
 with the Step-0 start-noise fix applied to EVERY video:
 
@@ -133,17 +133,35 @@ SEG_SLEEP_S = int(os.environ.get("TTS_SEG_SLEEP_S", str(SEG_SLEEP_S)))
 LANG_CONF = {
     "ar": {"lang": "ar", "dir": "rtl",
            "font": '"Noto Sans Arabic","Noto Kufi Arabic",sans-serif',
-           "brand": "أكاديمية المراجعة والمحاسبة",
+           "brand": "جرعة مراجعة",
            "end_url": "abdelrahman-audit-academy.pages.dev",
            "take_chip": "الخلاصة",
            "nums": ["١", "٢", "٣", "٤", "٥"]},
     "en": {"lang": "en", "dir": "ltr",
            "font": '"Inter","Noto Sans","DejaVu Sans",sans-serif',
-           "brand": "Audit Academy",
+           "brand": "Audit Dose",
            "end_url": "audit-academy-en.pages.dev",
            "take_chip": "The Takeaway",
            "nums": ["1", "2", "3", "4", "5"]},
 }
+
+# Audit Dose "Open File refined" symbol (gold variant — made for dark
+# navy backgrounds; brand package 03_Symbols_PNG/OpenFile_refined/gold,
+# 512 px transparent PNG). Embedded into slides.html as a data URI so
+# the headless-Chrome screenshots render it regardless of where the
+# work dir lives.
+LOGO_PNG = os.path.join(BASE, "logo_openfile_gold_512.png")
+_LOGO_URI = None
+
+
+def logo_uri():
+    global _LOGO_URI
+    if _LOGO_URI is None:
+        import base64
+        with open(LOGO_PNG, "rb") as f:
+            _LOGO_URI = ("data:image/png;base64,"
+                         + base64.b64encode(f.read()).decode("ascii"))
+    return _LOGO_URI
 
 TOPIC = None      # loaded topic json
 LANG = None
@@ -528,8 +546,8 @@ CSS_COMMON = """
   * { margin:0; padding:0; box-sizing:border-box; }
   html,body { width:1920px; height:1080px; overflow:hidden; }
   body { background:
-      radial-gradient(1200px 700px at 85% -10%, rgba(242,206,130,.10), rgba(0,0,0,0) 60%),
-      linear-gradient(150deg, #0a3527 0%, #06231c 55%, #04170f 100%);
+      radial-gradient(1200px 700px at 85% -10%, rgba(232,183,75,.10), rgba(0,0,0,0) 60%),
+      linear-gradient(150deg, #0e2247 0%, #0A1A36 55%, #06122A 100%);
     color:#f7f4ea; }
   .grid { position:absolute; inset:0;
     background-image:
@@ -540,27 +558,26 @@ CSS_COMMON = """
   .state.active { display:flex; }
   .topbar { display:flex; justify-content:space-between; align-items:center; }
   .brand { display:flex; align-items:center; gap:18px; font-size:30px; color:#e9e2cd; }
-  .logo { width:64px; height:64px; border-radius:16px; background:#0d4530; border:1.5px solid rgba(242,206,130,.55);
+  .logo { width:64px; height:64px;
           display:flex; align-items:center; justify-content:center; }
-  .logo span { font-weight:800; font-size:34px; color:#f2ce82; letter-spacing:-3px; transform:translateX(-2px); }
-  .chip { font-size:27px; color:#0a3527; background:#f2ce82; border-radius:999px; padding:10px 30px; font-weight:700; }
+  .logo img { width:100%; height:100%; object-fit:contain; display:block; }
+  .chip { font-size:27px; color:#0A1A36; background:#E8B74B; border-radius:999px; padding:10px 30px; font-weight:700; }
   .title-wrap { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:34px; }
-  .title-wrap .logo { width:110px; height:110px; border-radius:26px; }
-  .title-wrap .logo span { font-size:58px; }
+  .title-wrap .logo { width:176px; height:176px; }
   h1.title { font-size:96px; font-weight:800; line-height:1.35; color:#f7f4ea; }
-  .title-sub { font-size:40px; color:#f2ce82; }
-  .rule { width:340px; height:3px; background:linear-gradient(90deg,transparent,#f2ce82,transparent); border-radius:2px; }
-  .title-code { font-size:34px; color:#0a3527; background:#f2ce82; border-radius:999px; padding:10px 36px; font-weight:700; }
+  .title-sub { font-size:40px; color:#E8B74B; }
+  .rule { width:340px; height:3px; background:linear-gradient(90deg,transparent,#E8B74B,transparent); border-radius:2px; }
+  .title-code { font-size:34px; color:#0A1A36; background:#E8B74B; border-radius:999px; padding:10px 36px; font-weight:700; }
   .scene-head { margin-top:64px; display:flex; align-items:center; gap:26px; }
-  .scene-num { font-size:34px; font-weight:800; color:#0a3527; background:#a8c256;
+  .scene-num { font-size:34px; font-weight:800; color:#0A1A36; background:#E8B74B;
                width:76px; height:76px; border-radius:50%; display:flex; align-items:center; justify-content:center; flex:0 0 auto; }
   h2.scene { font-size:66px; font-weight:800; color:#f7f4ea; line-height:1.3; }
-  .scene-rule { margin-top:30px; height:3px; background:linear-gradient(90deg,#f2ce82,rgba(242,206,130,0)); border-radius:2px; }
+  .scene-rule { margin-top:30px; height:3px; background:linear-gradient(90deg,#E8B74B,rgba(232,183,75,0)); border-radius:2px; }
   .bullets { margin-top:56px; display:flex; flex-direction:column; gap:30px; }
   .bullet { display:flex; align-items:center; gap:24px; background:rgba(247,244,234,.05);
-            border:1.5px solid rgba(242,206,130,.28); border-radius:22px; padding:34px 40px; }
-  .bullet .mark { font-size:36px; font-weight:800; color:#f2ce82;
-                  width:58px; height:58px; border-radius:16px; background:rgba(242,206,130,.12);
+            border:1.5px solid rgba(232,183,75,.28); border-radius:22px; padding:34px 40px; }
+  .bullet .mark { font-size:36px; font-weight:800; color:#E8B74B;
+                  width:58px; height:58px; border-radius:16px; background:rgba(232,183,75,.12);
                   display:flex; align-items:center; justify-content:center; flex:0 0 auto; }
   .bullet p { font-size:45px; line-height:1.5; color:#f7f4ea; font-weight:500; }
   .compact .scene-head { margin-top:36px; }
@@ -568,12 +585,12 @@ CSS_COMMON = """
   .compact .bullet { padding:25px 40px; }
   .compact .bullet p { font-size:43px; }
   .take-wrap { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:34px; }
-  .take-chip { font-size:30px; color:#0a3527; background:#a8c256; border-radius:999px; padding:10px 36px; font-weight:800; }
+  .take-chip { font-size:30px; color:#0A1A36; background:#E8B74B; border-radius:999px; padding:10px 36px; font-weight:800; }
   .take-text { font-size:57px; font-weight:700; line-height:1.6; color:#f7f4ea; max-width:1460px; }
   .end-wrap { flex:1; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; gap:30px; }
   .end-name { font-size:76px; font-weight:800; color:#f7f4ea; }
   .end-acad { font-size:44px; color:#e9e2cd; }
-  .end-url { font-size:42px; font-weight:700; color:#f2ce82; }
+  .end-url { font-size:42px; font-weight:700; color:#E8B74B; }
 """
 
 
@@ -587,6 +604,7 @@ def gen_slides():
           "take_chip": lc["take_chip"], "take_text": spec["take_text"],
           "chip": TOPIC["chip"]}
     rtl = sp["dir"] == "rtl"
+    logo = logo_uri()
     prog_side = "right" if rtl else "left"
     css = CSS_COMMON + f"""
   body {{ font-family:{sp['font']}; }}
@@ -594,7 +612,7 @@ def gen_slides():
   .bullet .mark, .end-name, .end-acad, .end-url, .take-chip
   {{ font-family:{sp['font']}; }}
   .progress {{ position:absolute; bottom:0; {prog_side}:0; height:8px;
-    background:linear-gradient(90deg,#a8c256,#f2ce82); }}
+    background:linear-gradient(90deg,#85641C,#E8B74B); }}
   .chip, .title-code, .end-name, .end-url {{ direction:ltr; }}
 """
     out = [f'<!DOCTYPE html><html lang="{sp["lang"]}" dir="{sp["dir"]}">'
@@ -603,7 +621,7 @@ def gen_slides():
     out.append(f"""
 <section class="state" data-state="title">
   <div class="title-wrap">
-    <div class="logo"><span>//</span></div>
+    <div class="logo"><img src="{logo}" alt="Audit Dose"></div>
     <h1 class="title">{sp['title']}</h1>
     <div class="title-code">{sp['code']}</div>
     <div class="rule"></div>
@@ -612,7 +630,7 @@ def gen_slides():
 </section>""")
     for si, sc in enumerate(spec["scenes"], start=1):
         topbar = (f'<div class="topbar"><div class="brand">'
-                  f'<div class="logo"><span>//</span></div>{sp["brand"]}</div>'
+                  f'<div class="logo"><img src="{logo}" alt=""></div>{sp["brand"]}</div>'
                   f'<div class="chip">{sp["chip"]}</div></div>')
         head = (f'<div class="scene-head"><div class="scene-num">'
                 f'{lc["nums"][si - 1]}</div><h2 class="scene">'
@@ -630,14 +648,14 @@ def gen_slides():
     out.append(f"""
 <section class="state" data-state="takeaway">
   <div class="take-wrap">
-    <div class="logo" style="width:96px;height:96px;border-radius:24px;"><span style="font-size:50px;">//</span></div>
+    <div class="logo" style="width:120px;height:120px;"><img src="{logo}" alt=""></div>
     <div class="take-chip">{sp['take_chip']}</div>
     <div class="take-text">{sp['take_text']}</div>
   </div>
 </section>
 <section class="state" data-state="endcard">
   <div class="end-wrap">
-    <div class="logo" style="width:110px;height:110px;border-radius:26px;"><span style="font-size:58px;">//</span></div>
+    <div class="logo" style="width:150px;height:150px;"><img src="{logo}" alt=""></div>
     <div class="end-name">Abdelrahman Ahmed</div>
     <div class="end-acad">{sp['end_acad']}</div>
     <div class="rule"></div>
