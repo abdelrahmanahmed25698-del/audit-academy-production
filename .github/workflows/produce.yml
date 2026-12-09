@@ -17,6 +17,14 @@ on:
         description: "Comma-separated video keys (e.g. 07-ar,12-en). Empty = next 40 from queue.json"
         required: false
         default: ""
+      source:
+        description: "TTS source: gemini = AI Studio keys via synth_direct.py (default); openrouter = Protocol v2 CI driver via OpenRouter"
+        required: false
+        default: "gemini"
+        type: choice
+        options:
+          - gemini
+          - openrouter
 
 jobs:
   setup:
@@ -76,6 +84,7 @@ jobs:
       GEMINI_KEY_14: ${{ secrets.GEMINI_KEY_14 }}
       GEMINI_KEY_15: ${{ secrets.GEMINI_KEY_15 }}
       GEMINI_KEY_16: ${{ secrets.GEMINI_KEY_16 }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
     steps:
       - uses: actions/checkout@v4
 
@@ -118,6 +127,7 @@ jobs:
           "$DEST" --version || true
 
       - name: Build video (scene pipeline — duration gate + production QA inside)
+        if: ${{ inputs.source != 'openrouter' }}
         env:
           KEY: ${{ matrix.key }}
         run: |
@@ -125,6 +135,15 @@ jobs:
           LANG="${KEY##*-}"
           cd pipeline
           python3 build_scene.py "$NUM" "$LANG"
+
+      - name: Build video via OpenRouter (Protocol v2 CI driver — all gates inside)
+        if: ${{ inputs.source == 'openrouter' }}
+        env:
+          KEY: ${{ matrix.key }}
+        run: |
+          NUM="${KEY%%-*}"
+          LANG="${KEY##*-}"
+          python3 pipeline/ci_driver.py "$NUM" "$LANG"
 
       - name: A7 loudness gate (-16 ±1 LUFS)
         env:
@@ -173,4 +192,14 @@ jobs:
             pipeline/work-scene/${{ matrix.key }}/duration_gate.json
             pipeline/work-scene/${{ matrix.key }}/scene_summary.json
             spike_report.json
+          if-no-files-found: ignore
+
+      - name: Upload CI draw log (openrouter mode only)
+        if: ${{ always() && inputs.source == 'openrouter' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.key }}-ci-draws
+          path: |
+            pipeline/work-scene/${{ matrix.key }}/ci_draws.json
+            pipeline/work-scene/${{ matrix.key }}/ci_result.json
           if-no-files-found: ignore
