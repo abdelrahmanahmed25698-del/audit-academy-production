@@ -1,20 +1,20 @@
 1. International Standard on Auditing 450 governs a question you meet in every engagement: are the misstatements you found — individually and in aggregate — material or not?
 2. Evaluation does not begin at the end of the work: from the first misstatement you find, it is accumulated and evaluated, because your final decision is built on the complete picture, not on the last item.
-3. But distinguish the types: factual misstatements with no doubt, judgemental ones from your judgement differing from management's, and projected ones from extrapolating sample results to a population.
+3. But distinguish the types: factual misstatements with no doubt, judgemental misstatements arising from management's judgments on estimates or accounting policies that the auditor considers unreasonable or inappropriate, and projected misstatements from extrapolating sample results to a population.
 4. The practical workflow begins with organised accumulation and documentation.
-5. Set a 'clearly trivial' threshold: anything above it is recorded and accumulated even if small; anything below it passes without accumulating.
-6. Communicate every misstatement to management when found and request its correction — early correction changes the risk assessment itself and the remaining work.
-7. Misstatements management refuses to correct are not forgotten: they accumulate in one schedule and are evaluated together at the end, never each in isolation.
+5. Set a clearly trivial threshold as a practical accumulation benchmark. However, an item below that amount is not automatically clearly trivial; if its nature or circumstances make it significant, it must still be accumulated. Clearly trivial does not simply mean immaterial.
+6. Communicate all misstatements accumulated during the audit to the appropriate level of management on a timely basis and request their correction. The nature and circumstances of an identified misstatement may also indicate additional risks and require a reassessment of the audit strategy and plan.
+7. Misstatements management refuses to correct are not forgotten. Understand management's reasons for refusing and take them into account. Record the items in the uncorrected misstatements schedule and evaluate each misstatement individually and all uncorrected misstatements in aggregate, including the effect of prior-period misstatements.
 8. The real heart of the standard is the evaluation, and it has two sides: quantitative and qualitative.
 9. The quantitative side: compare the total of uncorrected misstatements with materiality. Close to it? That raises the risk that further misstatements remain undetected, and sharpens your evaluation.
-10. The qualitative side matters more in many cases: a small misstatement that turns a reported loss into a profit, breaches a bank covenant, or achieves a bonus target is material by its nature, however small its number.
+10. The qualitative side is also critical: a small misstatement that turns a reported loss into a profit, affects a bank covenant, or increases management compensation may be material even if it is below overall materiality. The auditor must assess its nature, circumstances and effect on users' decisions.
 11. Look at the misstatement's effect on result trends and the ratios users watch: a misstatement hiding a continuing deterioration is more dangerous than the same figure in a marginal line.
 12. And do not forget uncorrected prior-period misstatements whose effect still sits in this year's balances: the evaluation looks at the current effect, however old the error.
 13. From that evaluation flow specific outcomes and communications.
 14. If the picture has changed, re-evaluate materiality, the audit strategy and the nature of your remaining work — evaluation is not only a final station; it feeds back into the plan.
 15. Report the uncorrected misstatements and their effect — individually and in aggregate — to those charged with governance, and document the discussion and the decision.
-16. Request a written representation from management that they consider the effect of the uncorrected items immaterial — a representation that supports your evaluation but does not replace it.
+16. Request a written representation from management and, where appropriate, those charged with governance, confirming that they consider the effects of uncorrected misstatements immaterial, individually and in aggregate. Include or attach a summary of those items to the representation. This supports your evaluation but does not replace it.
 17. Let us see a quick example showing the power of the qualitative side:
 18. You found a misstatement that is tiny compared with materiality — correcting it turns the year's result from a small reported profit into a loss.
-19. The right judgement: the figure is small quantitatively, but its qualitative effect — reversing the direction of the result the market reads — makes it material, and it must be corrected or reflected in your opinion.
+19. The appropriate judgement is that the figure is small quantitatively, but its qualitative effect, such as reversing the direction of the result reported to the market, may make it material depending on the circumstances. If it is material and management refuses to correct it, the matter must be reflected in the auditor's opinion in accordance with the applicable requirements.
 20. The takeaway: a small misstatement can be material by its nature, not its size — accumulate, evaluate quantitatively and qualitatively, and let accumulation and direction be part of your judgement.
