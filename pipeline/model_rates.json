@@ -1,6 +1,6 @@
 {
- "generated_from": "manifest.json done videos (15) at derivation time; rerun derive_model_rates.py to refresh",
- "method": "rate = sum(conditioned speech durations of segments served by the model) / sum(script words of those segments); durations from work/<key>/segments_trimmed.json, words from topics/<NN>.json segs_<lang>, serving model from work/<key>/tts_log.json (last ok entry per segment)",
+ "generated_from": "RECALIBRATION 2026-12-10 12:28 Riyadh: pooled scene-chunk duration_gate evidence, 118 dedup videos/390 chunks (pipeline+regen+CI collect artifacts), trimmed chunk dev [-15%,+20%] vs prior table, standard-length videos <=750 words (excl 81/82 long-form); rate=sum(measured speech)/sum(words) per model+lang. Gate tolerances unchanged (+-5% agg, +-20% tripwire).",
+ "method": "rate = sum(conditioned chunk speech durations)/sum(chunk words) per serving model+language from duration_gate.json artifacts; see generated_from",
  "min_videos_per_rate": 3,
  "source_videos": [
   "01-ar",
@@ -22,28 +22,28 @@
  "models": {
   "gemini-2.5-flash-preview-tts": {
    "ar": {
-    "rate_s_per_word": 0.4724,
-    "wpm": 127.0,
-    "videos": 4,
-    "segments": 24,
-    "words": 467,
-    "speech_s": 220.6,
+    "rate_s_per_word": 0.4479,
+    "wpm": 134.0,
+    "videos": 8,
+    "segments": 17,
+    "words": 1637,
+    "speech_s": 733.2,
     "status": "ok"
    },
    "en": {
-    "rate_s_per_word": 0.3499,
-    "wpm": 158.8,
-    "videos": 4,
-    "segments": 26,
-    "words": 684,
-    "speech_s": 258.4,
+    "rate_s_per_word": 0.3505,
+    "wpm": 171.2,
+    "videos": 15,
+    "segments": 34,
+    "words": 4770,
+    "speech_s": 1672.0,
     "status": "ok"
    }
   },
   "gemini-2.5-pro-preview-tts": {
    "ar": {
-    "rate_s_per_word": 0.4829,
-    "wpm": 124.2,
+    "rate_s_per_word": 0.4523,
+    "wpm": 132.7,
     "videos": 8,
     "segments": 160,
     "words": 3086,
@@ -52,8 +52,8 @@
     "note": "model served <3 ar videos in the done fleet; pooled ar rate used"
    },
    "en": {
-    "rate_s_per_word": 0.3794,
-    "wpm": 158.2,
+    "rate_s_per_word": 0.3645,
+    "wpm": 164.6,
     "videos": 7,
     "segments": 140,
     "words": 3610,
@@ -64,77 +64,77 @@
   },
   "gemini-3.1-flash-tts-preview": {
    "ar": {
-    "rate_s_per_word": 0.5018,
-    "wpm": 117.8,
-    "videos": 4,
+    "rate_s_per_word": 0.4974,
+    "wpm": 120.6,
+    "videos": 13,
     "segments": 30,
-    "words": 616,
-    "speech_s": 313.9,
+    "words": 3292,
+    "speech_s": 1637.5,
     "status": "ok"
    },
    "en": {
-    "rate_s_per_word": 0.375,
-    "wpm": 155.1,
-    "videos": 4,
-    "segments": 40,
-    "words": 998,
-    "speech_s": 386.1,
+    "rate_s_per_word": 0.3735,
+    "wpm": 160.6,
+    "videos": 9,
+    "segments": 18,
+    "words": 2925,
+    "speech_s": 1092.4,
     "status": "ok"
    }
   },
   "gemini-3.8-flash-lite-tts": {
    "ar": {
-    "rate_s_per_word": 0.4453,
-    "wpm": 120.7,
-    "videos": 3,
-    "segments": 22,
-    "words": 384,
-    "speech_s": 190.8,
+    "rate_s_per_word": 0.4366,
+    "wpm": 137.4,
+    "videos": 13,
+    "segments": 35,
+    "words": 4462,
+    "speech_s": 1948.2,
     "status": "ok"
    },
    "en": {
-    "rate_s_per_word": 0.3724,
-    "wpm": 158.4,
-    "videos": 5,
-    "segments": 57,
-    "words": 1445,
-    "speech_s": 547.4,
+    "rate_s_per_word": 0.363,
+    "wpm": 165.3,
+    "videos": 19,
+    "segments": 38,
+    "words": 6160,
+    "speech_s": 2235.8,
     "status": "ok"
    }
   },
   "gemini-3.8-flash-tts": {
    "ar": {
-    "rate_s_per_word": 0.4626,
-    "wpm": 128.4,
-    "videos": 5,
-    "segments": 63,
-    "words": 1196,
-    "speech_s": 558.9,
+    "rate_s_per_word": 0.4478,
+    "wpm": 134.0,
+    "videos": 34,
+    "segments": 116,
+    "words": 15825,
+    "speech_s": 7086.1,
     "status": "ok"
    },
    "en": {
-    "rate_s_per_word": 0.3719,
-    "wpm": 164.8,
-    "videos": 5,
-    "segments": 16,
-    "words": 450,
-    "speech_s": 163.8,
+    "rate_s_per_word": 0.3695,
+    "wpm": 162.4,
+    "videos": 17,
+    "segments": 50,
+    "words": 10104,
+    "speech_s": 3733.7,
     "status": "ok"
    }
   }
  },
  "pooled_by_lang": {
   "ar": {
-   "rate_s_per_word": 0.4829,
-   "wpm": 124.2,
+   "rate_s_per_word": 0.4523,
+   "wpm": 132.7,
    "videos": 8,
    "segments": 160,
    "words": 3086,
    "speech_s": 1490.3
   },
   "en": {
-   "rate_s_per_word": 0.3794,
-   "wpm": 158.2,
+   "rate_s_per_word": 0.3645,
+   "wpm": 164.6,
    "videos": 7,
    "segments": 140,
    "words": 3610,
