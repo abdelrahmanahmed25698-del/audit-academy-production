@@ -1,0 +1,77 @@
+name: AV-sync ASR alignment (word timestamps)
+
+# Manual dispatch only, explicit keys. For each key: download the LIVE
+# mp4, extract 16kHz mono wav, run faster-whisper small with word
+# timestamps, align script segments to actual narration starts.
+# Artifact: asr-<key> with asr.json + seg_starts.json. No TTS, no keys.
+
+on:
+  workflow_dispatch:
+    inputs:
+      keys:
+        description: "Comma-separated video keys (e.g. 01-ar,01-en)"
+        required: true
+        default: ""
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - id: plan
+        env:
+          INPUT_KEYS: ${{ inputs.keys }}
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          raw = (os.environ.get("INPUT_KEYS") or "").strip()
+          keys = [k.strip() for k in raw.split(",") if k.strip()]
+          assert keys, "no video keys given"
+          norm = []
+          for k in keys[:20]:
+              num, lang = k.split("-")
+              assert lang in ("ar", "en") and num.isdigit(), f"bad key: {k}"
+              norm.append(f"{int(num):02d}-{lang}")
+          matrix = {"include": [{"key": k} for k in norm]}
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps(matrix) + "\n")
+          print("matrix:", norm)
+          EOF
+
+  asr:
+    needs: setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJson(needs.setup.outputs.matrix) }}
+    name: asr (${{ matrix.key }})
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg + faster-whisper
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q faster-whisper numpy
+      - name: Cache whisper small model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
+      - name: Download live mp4, ASR, align segments
+        env:
+          KEY: ${{ matrix.key }}
+        run: |
+          python3 pipeline/av_asr.py "$KEY"
+      - name: Upload ASR artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: asr-${{ matrix.key }}
+          path: |
+            pipeline/av_work/${{ matrix.key }}/asr.json
+            pipeline/av_work/${{ matrix.key }}/seg_starts.json
+            pipeline/av_work/${{ matrix.key }}/live_file.txt
