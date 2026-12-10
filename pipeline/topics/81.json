@@ -1,0 +1,225 @@
+{
+  "num": 81,
+  "slug": "practice-management",
+  "chip": "Practice Management",
+  "code_full": "ISQM 1 · ISA 210 · IESBA §§320, 330, 410",
+  "file": "81-إدارة المكتب: المناقصات والأتعاب والاستمرار.mp4",
+  "ar": {
+    "title": "إدارة المكتب: المناقصات والأتعاب وقرار الاستمرار",
+    "take_text": "الأتعاب رقم تجاري، لكن القرار رقم أخلاقي: سعّر الشغل بصدق، واحمِ استقلالك، واقبل بس الشغل اللي تقدر تعمله صح.",
+    "scenes": [
+      {
+        "head": "المناقصة: هل نقدر نعمل الشغل صح؟",
+        "bullets": [
+          [
+            "✓",
+            "المناقصة: نطاق وفريق وأتعاب"
+          ],
+          [
+            "✓",
+            "القبول أولًا — ISQM 1.30"
+          ],
+          [
+            "✓",
+            "التواصل مع المراجع الحالي — IESBA §320"
+          ]
+        ]
+      },
+      {
+        "head": "المثال: أمواج — أتعاب 180 ألف",
+        "bullets": [
+          [
+            "١",
+            "الأم وحدها: 180 ألف / 3 ملايين = 6%"
+          ],
+          [
+            "٢",
+            "المجموعة: 540 ألف / 3 ملايين = 18%"
+          ],
+          [
+            "٣",
+            "PIE: إبلاغ، مراجعة خارجية، ثم وقف بعد خمس سنوات"
+          ]
+        ]
+      },
+      {
+        "head": "القرار قبل العرض",
+        "bullets": [
+          [
+            "١",
+            "منافس: 95 ألف ضد تكلفة 140 ألف"
+          ],
+          [
+            "٢",
+            "68% من التكلفة — 475 ساعة ممولة"
+          ],
+          [
+            "!",
+            "أتعاب مشروطة بالرأي ممنوعة — R410.9"
+          ]
+        ]
+      },
+      {
+        "head": "60 ألف مستحقة للمراجع الحالي",
+        "bullets": [
+          [
+            "!",
+            "«مضمون» و«الأسرع» — R115.2"
+          ],
+          [
+            "✓",
+            "ادعاءات قابلة للتحقق فقط"
+          ],
+          [
+            "✓",
+            "خطاب ارتباط قبل المراجعة — ISA 210"
+          ]
+        ]
+      },
+      {
+        "head": "قرار الاستمرار في السنة الثانية",
+        "bullets": [
+          [
+            "✓",
+            "إعادة تقييم موثقة وتصعيد عند الحاجة"
+          ],
+          [
+            "!",
+            "أخطاء شائعة: السعر المنخفض، 15%، المراجع السابق"
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "title": "Practice Management — Tendering, Fees and the Continuance Decision",
+    "take_text": "The fee is a commercial number, but the decision is an ethics number: price the work honestly, protect independence and accept only work you can perform properly.",
+    "scenes": [
+      {
+        "head": "The Tender: Can We Do This Properly?",
+        "bullets": [
+          [
+            "✓",
+            "A tender: scope, team, fee"
+          ],
+          [
+            "✓",
+            "Acceptance first — ISQM 1.30"
+          ],
+          [
+            "✓",
+            "Talk to the incumbent — IESBA §320"
+          ]
+        ]
+      },
+      {
+        "head": "The Example: Amwaj — SAR 180k Fee",
+        "bullets": [
+          [
+            "1",
+            "Parent alone: 180k / 3m = 6%"
+          ],
+          [
+            "2",
+            "Group: 540k / 3m = 18%"
+          ],
+          [
+            "3",
+            "PIE: communicate, external review, cease after five years"
+          ]
+        ]
+      },
+      {
+        "head": "The Decision Before the Bid",
+        "bullets": [
+          [
+            "1",
+            "Rival: 95k against 140k cost"
+          ],
+          [
+            "2",
+            "68% of cost — 475 hours funded"
+          ],
+          [
+            "!",
+            "Opinion-contingent fees prohibited — R410.9"
+          ]
+        ]
+      },
+      {
+        "head": "SAR 60k Owed to the Incumbent",
+        "bullets": [
+          [
+            "!",
+            "“Guaranteed” and “fastest” — R115.2"
+          ],
+          [
+            "✓",
+            "Verifiable claims only"
+          ],
+          [
+            "✓",
+            "Engagement letter before the audit — ISA 210"
+          ]
+        ]
+      },
+      {
+        "head": "The Year-Two Continuance Decision",
+        "bullets": [
+          [
+            "✓",
+            "Documented reassessment and escalation"
+          ],
+          [
+            "!",
+            "Common errors: low fees, 15%, predecessor"
+          ]
+        ]
+      }
+    ]
+  },
+  "segs_ar": [
+    "جاتك دعوة مناقصة لمراجعة شركة مدرجة — قبل ما تفرح بالعقد الجديد، اسأل نفسك سؤال واحد: هل نقدر نعمل الشغل ده صح؟ لأن الفوز بالعميل مش إنجاز لو الشغل نفسه مش هيتعمل صح.",
+    "المناقصة يعني الشركة بتدعو كذا مكتب يقدموا عرضهم: النطاق، والفريق، والأتعاب. والعميل ممكن يوزن السعر والسجل والفريق؛ وقرارنا الأول: هل نقدر نعمل المراجعة صح وباستقلال؟",
+    "أول خطوة قبل ما تقدّم عرضك أصلًا: تقييم القبول على مستوى المكتب — ISQM 1.30: معلومات كافية عن طبيعة الارتباط ونزاهة العميل وقيمه الأخلاقية، وعندنا فعلًا الفريق والوقت والخبرة عشان نعمل المراجعة وفق المعايير والمتطلبات النظامية، والاستقلال متحقق، وحكم مناسب عن القبول أو الاستمرار، وأولوياتك المالية والتشغيلية ما تدفعكش لقرار قبول أو استمرار غلط. وده فحص مسبق كسياسة للمكتب، مش خطوة بيفرضها المعيار نفسه.",
+    "الخطوة التانية: التواصل مع المراجع الحالي، اللي هيبقى المراجع السابق لو التعيين تم — بإذن العميل، ويفضَّل كتابةً — قبل ما تقرر. اسأله: ليه اتغيّر المراجع؟ فيه خلافات؟ فيه أتعاب متأخرة؟ ده واجب مهني — IESBA §320 — مش مجاملة. ولو الإذن اترفض، قيّم الرفض قبل القرار؛ ولو التواصل ما تمّش، اعمل استفسارات معقولة تانية عن التهديدات.",
+    "المثال بتاعنا: شركة أمواج للاستزراع البحري — شركة افتراضية لأغراض تعليمية — شركة مدرجة، يعني منشأة ذات اهتمام عام في المثال ده، دعت مكاتب للمناقصة على مراجعة سنتها المنتهية في 31 ديسمبر 2026. عرضنا: 180 ألف ريال أتعاب مراجعة.",
+    "أول حساب: في المثال ده، نفترض إن إجمالي أتعاب مكتبنا في السنة 3 ملايين ريال في كل سيناريو من سيناريوهات العرض، شاملةً كل أتعاب أمواج في السيناريو ده. 180 ألف على 3 ملايين يعني 6% — أقل من حد الـ 15% في المثال، ولسه لازم نقيّم الاعتماد على العميل. الاعتماد على عميل واحد بيتقيَّم حتى تحت الحد.",
+    "بس أمواج عندها طلب تاني: خد معاها مراجعة تلات شركات تابعة، كل واحدة بـ 120 ألف. يعني 180 ألف + 360 ألف = 540 ألف ريال من مجموعة أمواج. والـ 180 ألف دي أتعاب مراجعة الشركة الأم وحدها، والـ 120 ألف لكل شركة تابعة أتعاب مراجعتها النظامية المنفصلة — أتعاب الشركات التابعة الخاضعة لسيطرة أمواج بتتضاف لأنها من الكيانات ذات الصلة بالعميل، وكل مبلغ بيتعدّ مرة واحدة بس.",
+    "540 ألف على 3 ملايين = 18%. أمواج منشأة ذات اهتمام عام لأنها متداولة في المثال، ولو أتعاب عميل من المنشآت ذات الاهتمام العام زادت، أو متوقع تزيد، عن 15% من إجمالي أتعاب المكتب، نبلّغ المكلفين بالحوكمة — IESBA §410. ولو ده حصل أو اتوقّع في كل سنة من سنتين متتاليتين، نقيّم قبل رأي السنة التانية هل مراجعة خارجية قبل الإصدار هتنزّل التهديد لمستوى مقبول؛ لو هتنفع، نطبّقها. ولو استمر فوق الـ 15% خمس سنين متتالية، نتوقف بعد رأي السنة الخامسة إلا لسبب مقنع يتعلق بالمصلحة العامة.",
+    "يعني القرار مش «ناخد الفلوس ولا لأ» — القرار: ناخد الشركة الأم بس بـ 6% ونكمّل فحوص القبول العادية، ولا ناخد المجموعة كلها؟ لو المجموعة، نصعّد توقّع الأتعاب ونقيّم الاستجابات، ونكمّل بس لو الاستقلال والموارد يسمحوا بالقبول، ونبلّغ المكلفين بالحوكمة لو انطبق R410.28. والقرار ده يتاخد قبل العرض، مش بعد التوقيع.",
+    "المفاجأة التانية: منافس قدّم عرض بـ 95 ألف ريال لنفس المراجعة. تكلفتنا التقديرية احنا للشغل الصح: 700 ساعة × 200 ريال = 140 ألف ريال. عرضه أقل من تقدير تكلفتنا بـ 45 ألف.",
+    "95 ألف على 140 ألف يعني حوالي 68% من تكلفتنا التقديرية — على افتراض إن كل ساعة تكلف 200 ريال، الـ 95 ألف تغطي 475 ساعة بس، ويفضل 225 ساعة مش مغطاة. عندنا إحنا، ده تعادل تقريبًا عند ساعات أقل بـ 32%. السعر المنخفض نفسه مش ممنوع — IESBA §330 — لكن لو السعر منخفض لدرجة يصعب معاها أداء العمل وفق المعايير، بينشأ تهديد للكفاءة والعناية الواجبة: الشغل الناقص ممنوع، والكفاءة والعناية الواجبة مش للبيع. ولو الـ 700 ساعة لازمة، نحافظ على الشغل ونعيد التسعير أو نرفض لو التهديد ما اتعالجش.",
+    "والفخ التالت: المدير المالي بيقترح «120 ألف دلوقتي، و60 ألف زيادة لو الرأي كان غير معدّل». أتعاب مشروطة بنتيجة المراجعة — ممنوعة تمامًا في المراجعة — IESBA R410.9. الحد الأقصى 180 ألف لو تحقق الشرط، والقاعدة 120 ألف من غير المكافأة. نرفض ربط أي جزء من الأتعاب بالرأي ونقترح أتعاب ثابتة أو على أساس وقت متفق عليه، تستحق بغض النظر عن نتيجة المراجعة.",
+    "والفخ الرابع: أمواج لسه عليها 60 ألف ريال أتعاب متأخرة للمراجع الحالي، اللي هيبقى المراجع السابق لو التعيين تم، من السنة اللي فاتت. الـ 60 ألف دي مستحقة للمراجع الحالي مش لمكتبنا — نسأل عن عمر الرصيد وليه ما اتدفعش وهل فيه نزاع، ونستخدم المعلومة دي في قرار القبول. ولو الأتعاب دي كانت مستحقة لمكتبنا من فترة طويلة وتمثل جزء مهم من الأتعاب المستحقة، نقيّم هل وضعها بقى زي قرض وهل ينفع نستمر — IESBA §410 و§511.",
+    "التسويق كمان عليه قواعد: كتيّب المناقصة بتاعنا كتب «أسرع مراجعة في المملكة، ورأي غير معدّل مضمون». ادعاءين، ومخالفتين — R115.2: الأول مقارنة غير مسندة وادعاء ممكن يكون مبالغ فيه، والتاني وعد بنتيجة لسه ما اتحددتش. المراجعة مش منتج مضمون النتيجة.",
+    "الصح: ادعاءات قابلة للتحقق بس — خبرتنا في القطاع، وعدد الساعات المخططة كتقدير، واسم الشريك المسؤول — ومن غير انتقاص من شغل المكاتب التانية. التسويق الصادق مش ضعف؛ ده اللي بيخلي العميل يثق فيك قبل ما يوقّع.",
+    "كسبنا المناقصة؟ قبل ما نبدأ المراجعة: نتفق على الشروط مع الإدارة أو المكلفين بالحوكمة حسب الحال، ونسجّلها في خطاب ارتباط — ISA 210 — أو صورة أخرى مناسبة من الاتفاق المكتوب: الهدف والنطاق ومسؤوليات الطرفين والإطار والشكل والمضمون المتوقَّعان للتقارير، وإن التقرير الصادر ممكن يختلف عنهما. وأساس الأتعاب وترتيبات الفوترة بنسجّلها كمان حسب سياسة المكتب. مفيش مراجعة قبل اتفاق مكتوب.",
+    "سنة تانية: أمواج بتطلب تخفيض 20% في الأتعاب مع إضافة شركة تابعة جديدة. هنا حدّث تقييم الاستمرار: حدّد التخفيض هيتحسب على إيه، وسعّر نطاق الشركة الجديدة، وأعد حساب الساعات والموارد والاستقلال ونسبة الأتعاب قبل ما توافق — ISQM 1.30(b). ولو الأتعاب المستحقة لمكتبنا تراكمت، قيّمها قبل قرار الاستمرار، ووثّق قرار الاستمرار. ولو الشروط اتغيرت، حدّث خطاب الارتباط.",
+    "قائمة فحص الاستمرار: شك في نزاهة الإدارة؟ ضغط أتعاب يقلّص النطاق؟ أتعاب متأخرة متراكمة؟ قيود على النطاق؟ ضغط على الرأي؟ أي إجابة بـ «أيوه» يعني إعادة تقييم موثَّقة وتصعيد لشريك الارتباط أو مسؤولي الأخلاقيات والجودة في المكتب: نلغي سبب التهديد، أو نطبّق إجراءً وقائيًا فعّالًا ينزّل التهديد لمستوى مقبول، ولو مفيش حل، نرفض أو ننهي الارتباط متى سمح النظام بذلك.",
+    "والأخطاء اللي بتتكرر في الامتحان: تقول السعر المنخفض ممنوع — غلط، هو مسموح بس بتهديد لو صعّب الشغل الصح. تقول حد الـ 15% على كل العملاء — غلط، للمنشآت ذات الاهتمام العام بس، والإبلاغ عند التجاوز الفعلي أو المتوقع، والمراجعة الخارجية بتتقيَّم عند سنتين متتاليتين. تقول التواصل مع السابق اختياري — غلط، ده جزء من القبول.",
+    "الخلاصة: الأتعاب رقم تجاري، لكن القرار رقم أخلاقي. سعّر الشغل بصدق، واحمِ استقلالك، واقبل بس الشغل اللي تقدر تعمله صح؛ ولو التهديدات ما تتعالجش، صعّد وقيّم، وانهِ الارتباط متى سمح النظام بذلك. ده اللي بيفرّق بين مكتب بيكسب مناقصة ومكتب بيحافظ على سمعته."
+  ],
+  "segs_en": [
+    "A listed company has invited your firm to tender for its audit — before you celebrate the new engagement, ask one question: can we do this work properly? Winning the client is no achievement if the work itself cannot be done right.",
+    "A tender is a company inviting several firms to bid: scope, team, fee. The client may weigh price, track record and team. Our first decision is whether we can do the audit properly and independently.",
+    "Step one, before you even bid: the firm's acceptance evaluation — ISQM 1.30: enough information about the engagement, the client's integrity and ethical values; the ability to perform the engagement with the right skills, people and time, independently of sales pressure; a proper judgement on acceptance or continuance; and financial and operating priorities must not drive an inappropriate acceptance or continuance judgement. This pre-bid screen is firm policy, not a milestone the standard prescribes.",
+    "Step two: communicate with the incumbent auditor, who would become the predecessor if the appointment goes ahead — with the client's permission, preferably in writing — before deciding. Ask: why did the auditor change? Any disagreements? Any unpaid fees? That is a professional duty — IESBA §320 — not a courtesy. If permission is refused, weigh the refusal carefully before deciding; and if communication is unavailable, take reasonable alternative steps to identify threats.",
+    "Our worked example: Amwaj Aquaculture Co. — a fictional company used for teaching purposes — a publicly traded company, so a public interest entity in this example, that invited firms to tender for the audit of its year ended 31 December 2026. Our proposal: SAR 180,000 audit fee.",
+    "First calculation: for this illustration, assume total projected annual fees of the firm are SAR 3 million in each bid scenario, including all Amwaj fees for that scenario. 180,000 out of 3,000,000 is 6% — below the 15% marker in this example, but fee dependence is still assessed. Reliance on one client is assessed even below the marker.",
+    "But Amwaj has a second request: take on the audits of three subsidiaries too, at SAR 120,000 each. That is 180,000 plus 360,000 — SAR 540,000 from the Amwaj group. The SAR 180,000 is the parent's standalone audit fee, and each SAR 120,000 is a separate statutory audit fee for a controlled subsidiary — incremental, billed by the same firm and counted once, with no other relevant fees from Amwaj or its related entities.",
+    "540,000 out of 3,000,000 is 18%. Amwaj is a PIE because it is publicly traded in this example: if a PIE client's fees exceed, or are likely to exceed, 15% of the firm's total fees, we tell those charged with governance — IESBA §410. If that happens or is expected in each of two consecutive years, we assess before the second-year opinion whether an external pre-issuance review would bring the threat to an acceptable level; if it would, we apply it. And if it continues above 15% for five consecutive years, we cease to be the auditor after the fifth-year opinion, except for a compelling public-interest reason.",
+    "So the decision is not \"take the money or not\" — it is: bid for the parent alone at 6% and proceed to the ordinary acceptance checks, or take the whole group? For the group, escalate the fee forecast and assess the responses, and proceed only if independence and resources support acceptance — and communicate under R410.28 if applicable. That decision is made before the bid, not after signing.",
+    "The second surprise: a rival has quoted SAR 95,000 for the same audit. Our estimated cost for the proper work: 700 hours at SAR 200 — SAR 140,000. Their quote is SAR 45,000 below our estimated cost.",
+    "95,000 out of 140,000 is about 68% of our estimated cost — at SAR 200 per hour, SAR 95,000 funds 475 hours, leaving 225 hours unfunded. On our simplified model that is roughly break-even at 32% fewer hours. The low price itself is not banned — IESBA §330 — but a fee so low that compliant work may become difficult creates a self-interest threat to professional competence and due care: under-auditing is not for sale. If the 700 hours are needed, keep the work, reprice or decline if the threat cannot be addressed.",
+    "The third trap: the finance director suggests \"SAR 120,000 now, and SAR 60,000 more if the opinion is unmodified.\" A fee contingent on the audit result — prohibited outright for an audit — IESBA R410.9. The maximum is SAR 180,000 if the condition is met; the base is SAR 120,000. Reject any link between the fee and the opinion, and propose a fixed fee or an agreed time-based fee, payable regardless of the audit result.",
+    "The fourth trap: Amwaj still owes its incumbent auditor — who would become the predecessor if we are appointed — SAR 60,000 in fees from last year. That SAR 60,000 is owed to the incumbent, not to us: ask about the age of the balance, why it is unpaid and whether there is a dispute, and use that information in acceptance. If a significant portion of our own fees stayed unpaid for a long time, we would assess whether it might be equivalent to a loan and whether reappointment or continuance is appropriate — IESBA §410 and §511.",
+    "Marketing has rules too: our tender brochure says \"the fastest audit in the Kingdom, unmodified opinion guaranteed.\" Two claims, two breaches — R115.2: the first is an unsubstantiated comparison and a possibly exaggerated claim, the second a promise of an outcome not yet determined. An audit is not a product with a guaranteed result.",
+    "The right way: verifiable claims only — our experience in the sector, the planned hours as an estimate, the responsible partner's name — and no disparaging of other firms' work. Honest marketing is not weakness; it is what makes the client trust you before signing.",
+    "We won the tender? Before the audit starts: agree the terms with management or those charged with governance, as appropriate, and record them in an engagement letter — ISA 210 — or other suitable written agreement: objective, scope, both parties' responsibilities, framework, expected form and content of reports, and that reports may differ. Our firm records the fee basis and billing arrangements too. No audit before a written agreement.",
+    "Year two: Amwaj asks for a 20% fee cut while adding a new subsidiary. Now update the continuance assessment: state what the cut applies to, price the new subsidiary's scope, and recompute hours, resources, independence and the fee ratio before agreeing — ISQM 1.30(b). Settle any fees owed to this firm, and document the continuance decision. If the terms have changed, update the engagement letter.",
+    "The continuance checklist: doubts about management's integrity? Fee pressure shrinking the scope? Overdue fees piling up? Scope restrictions? Pressure on the opinion? Any \"yes\" means a documented re-evaluation, escalated to the engagement partner or the firm's ethics and quality leads: eliminate the cause of the threat, or apply an effective safeguard that reduces the threat to an acceptable level, and if no safeguard is enough, decline or discontinue where the legal framework permits.",
+    "And the mistakes that keep recurring in exams: saying a low fee is banned — wrong, it is permitted, with a threat when it makes proper work difficult. Saying the 15% marker applies to every client — wrong, public interest entities only, with communication at an actual or likely exceedance and the external review assessed at two consecutive years. Saying talking to the predecessor is optional — wrong, it is part of acceptance.",
+    "The takeaway: the fee is a commercial number, but the decision is an ethics number. Price the work honestly, protect independence and accept only work you can perform properly; and when threats cannot be addressed, escalate, reassess, and end the engagement where the law allows. That is what separates a firm that wins a tender from a firm that keeps its reputation."
+  ]
+}

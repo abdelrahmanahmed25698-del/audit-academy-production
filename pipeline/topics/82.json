@@ -1,0 +1,225 @@
+{
+  "num": 82,
+  "slug": "data-analytics",
+  "chip": "Data Analytics",
+  "code_full": "ISA 500 · ISA 520 · ISA 530",
+  "file": "82-تحليلات البيانات: من العينة للمجتمع كله.mp4",
+  "ar": {
+    "title": "تحليلات البيانات: من العينة للمجتمع كله",
+    "take_text": "حدد التأكيد، واتأكد من المجتمع والبيانات، واختار مدى الفحص اللي يحقق هدفك — والحكم ليك.",
+    "scenes": [
+      {
+        "head": "من عينة 60 إلى 48,000 فاتورة",
+        "bullets": [
+          [
+            "✓",
+            "تحليلات البيانات كإجراء مراجعة — ISA 500 · ISA 520"
+          ],
+          [
+            "✓",
+            "الفحص الكامل يلغي خطر المعاينة لهذا الاختبار"
+          ],
+          [
+            "!",
+            "ثلاثة استخدامات تحليلية — والمطابقة اختبار تفاصيل"
+          ]
+        ]
+      },
+      {
+        "head": "المثال: ينابيع — 96 مليون ريال",
+        "bullets": [
+          [
+            "١",
+            "اتحقق من المجتمع والبيانات في الاتجاهين"
+          ],
+          [
+            "٢",
+            "47,520 مطابقة مبدئيًا — 99%"
+          ],
+          [
+            "!",
+            "480 مؤشرًا للمتابعة — مش حكمًا"
+          ]
+        ]
+      },
+      {
+        "head": "متابعة الـ480 استثناء",
+        "bullets": [
+          [
+            "١",
+            "84 فاتورة: إتاحة في يناير — تعديل 168 ألف"
+          ],
+          [
+            "٢",
+            "فوق الحد الواضح التفاهة 95 ألف"
+          ],
+          [
+            "٣",
+            "توقع سليم: 47,916 × 2,000 = 95,832,000"
+          ]
+        ]
+      },
+      {
+        "head": "فخ البيانات الداعمة",
+        "bullets": [
+          [
+            "✓",
+            "موثوقية البيانات — ISA 500"
+          ],
+          [
+            "!",
+            "المطابقة لا تقرأ العقود ولا تحل محل الحكم"
+          ],
+          [
+            "✓",
+            "مقترحات ISA 330 · 500 · 520 — تعليقات حتى 15 ديسمبر 2026"
+          ]
+        ]
+      },
+      {
+        "head": "أخطاء شائعة في الامتحان",
+        "bullets": [
+          [
+            "✓",
+            "التحليلات تغيّر أين يقضي المراجع وقته"
+          ],
+          [
+            "✓",
+            "بيانات غير موثوقة؟ أصلحها أو غيّر الاختبار"
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "title": "Data Analytics as an Audit Procedure — From Sample to Full Population",
+    "take_text": "Define the assertion, validate the population and data, choose the extent of testing that meets your objective — judgement stays yours.",
+    "scenes": [
+      {
+        "head": "From a Sample of 60 to 48,000 Invoices",
+        "bullets": [
+          [
+            "✓",
+            "Data analytics as an audit procedure — ISA 500 · ISA 520"
+          ],
+          [
+            "✓",
+            "Full examination removes sampling risk for that test"
+          ],
+          [
+            "!",
+            "Three analytical uses — the match is a test of details"
+          ]
+        ]
+      },
+      {
+        "head": "The Example: Yanabee — SAR 96m",
+        "bullets": [
+          [
+            "1",
+            "Validate population and data both ways"
+          ],
+          [
+            "2",
+            "47,520 initial matches — 99%"
+          ],
+          [
+            "!",
+            "480 flags to follow up — not a verdict"
+          ]
+        ]
+      },
+      {
+        "head": "Following Up the 480 Exceptions",
+        "bullets": [
+          [
+            "1",
+            "84 invoices: January availability — SAR 168k adjustment"
+          ],
+          [
+            "2",
+            "Above clearly trivial SAR 95k"
+          ],
+          [
+            "3",
+            "Sound expectation: 47,916 × 2,000 = SAR 95,832,000"
+          ]
+        ]
+      },
+      {
+        "head": "The Supporting-Data Trap",
+        "bullets": [
+          [
+            "✓",
+            "Data reliability — ISA 500"
+          ],
+          [
+            "!",
+            "A match does not read contracts or replace judgement"
+          ],
+          [
+            "✓",
+            "Proposed ISA 330 · 500 · 520 — comments due 15 Dec 2026"
+          ]
+        ]
+      },
+      {
+        "head": "Common Exam Mistakes",
+        "bullets": [
+          [
+            "✓",
+            "Analytics change where the auditor spends time"
+          ],
+          [
+            "✓",
+            "Unreliable data? Repair it or change the test"
+          ]
+        ]
+      }
+    ]
+  },
+  "segs_ar": [
+    "افترض عينة 60 فاتورة من 48,000 — ده رقم توضيحي، مش قاعدة. النهاردة أداة آلية تقدر تشغّل نفس الفحص على الـ 48,000 سطر كلهم لو البيانات والتصميم يسمحوا. السؤال: إيه اللي بيتغير لما الفحص يغطي المجتمع المحدد كله بدل عينة منه؟",
+    "تحليلات البيانات كإجراء مراجعة يعني تستخدم أداة آلية تحلل البيانات — مجتمع كامل أو جزء محدد منه أو عينة — عشان تحصل على أدلة مراجعة. المرساة ISA 500 للأدلة و ISA 520 للإجراءات التحليلية. بس التغطية سؤال والهدف سؤال تاني: اللي هنعرضه النهاردة اختبار تفاصيل آلي على مجتمع الفواتير المسجلة، مش توقع تحليلي.",
+    "الفرق الجوهري: المعاينة (ISA 530) بتختبر عينة، وفي اختبارات التفاصيل بتسقط النتيجة على المجتمع — ففي خطر معاينة. لما نفس الاختبار يتطبق على كل عنصر في المجتمع المحدد، خطر المعاينة ما ينطبقش على الاختبار ده. بس بيانات ناقصة أو قاعدة مطابقة غلط أو متابعة بعينة ممكن لسه تحدّ الاستنتاج.",
+    "الإجراءات التحليلية ليها تلات استخدامات — ومتخلطش بينهم: تقييم المخاطر (ISA 315)، وإجراء جوهري لتأكيد معين (ISA 520)، والمراجعة الشاملة قرب نهاية المراجعة اللي بتساعدك تكوّن استنتاج عام (ISA 520.6). مطابقة الفواتير بتاعتنا مش واحدة من التلاتة: دي اختبار تفاصيل، فاتورة فاتورة. ومطابقة واحدة ما بتكملش شغلك الجوهري — كل فئة جوهرية لسه محتاجة إجراءات جوهرية مهما كان الخطر المقدّر.",
+    "المثال بتاعنا: شركة ينابيع للتقنية — شركة افتراضية لأغراض تعليمية — بتبيع تراخيص برمجيات مميزة من نوع حق الاستخدام، وسنتها المنتهية في 31 ديسمبر 2026. الإيراد المسجل، قبل أي تصحيح، 96 مليون ريال من 48,000 فاتورة مسجلة، وكل فاتورة في المثال ده بـ 2,000 ريال حسب عقدها، من غير ضريبة القيمة المضافة، والدفع غير مشروط عند الفوترة وفترة الترخيص بتبدأ لما الترخيص يتاح لأول مرة — فالمتوسط 2,000 ريال برضه.",
+    "قبل أي مطابقة، اتحقق من المجتمعات. مستخرج الفواتير لازم يتطابق مع دفتر المبيعات الفرعي والدفتر العام عند 96 مليون ريال، بعد ما تحسب النطاق والتواريخ والإشعارات الدائنة والتكرارات وقيود الإيراد اليدوية. وسجل إتاحة التراخيص بيتم اختباره لوحده للدقة والاكتمال والقطع: بيبيّن 47,916 ترخيص أتيح لأول مرة في 2026، وتتبّع الإتاحات المؤهلة دي للفوترة بيبيّن إنها كلها اتفوترت واتسجلت في 2026 — مفيش إتاحات غير مفوترة. قصاد 48,000 فاتورة، ده لوحده بيخلّي 84 اتفوترت ولسه ما أتيحتش. البدء من الفواتير المسجلة لوحده عمره ما هيكشف إيراد ما اتفوترش أصلًا، عشان كده بنختبر في الاتجاهين.",
+    "دلوقتي المطابقة، وخد بالك من الاتجاهات: من الفاتورة للعقد وإتاحة الترخيص بيختبر الحدوث والقطع؛ ومن الإتاحة المؤهلة للفوترة بيختبر الاكتمال؛ ومن الفاتورة للبنك بيؤيد التحصيل اللاحق — والتحصيل مش شرط للاعتراف بالإيراد. شغّلنا القاعدة على الـ 48,000 فاتورة كلها، بالربط على معرّفات العقد والترخيص والمبالغ والتواريخ، وبفلتر تحصيل عند 31 ديسمبر: 47,520 اتطابقت مبدئيًا — 99% — بقيمة 95,040,000 ريال، و480 ظهرت كاستثناءات.",
+    "قائمة الاستثناءات الأولية: 480 فاتورة بقيمة 960,000 ريال — 1% من المجتمع. التحليلات مش «بتنجّح» المجتمع؛ بتسلّمك قائمة مؤشرات. والمؤشر لسه مش تحريف — ده علامة محتاجة تقييم. وهنا بيبدأ شغل المراجع الحقيقي.",
+    "في المثال ده تابعنا الـ 480 استثناء كلهم. ده اختيار التصميم هنا، مش قاعدة عامة: عينة مصممة صح من مجتمع استثناءات محدد ممكن تدعم استنتاج في حالات مناسبة. المجموعة الأولى: 396 فاتورة بـ 792,000 ريال — التراخيص أتيحت في ديسمبر، والعقود ادّت حق دفع غير مشروط عند نهاية السنة، والتحصيلات البنكية المرتبطة بالفواتير جت في يناير. توقيت عادي: مدين مستحق صحيح.",
+    "و84 فاتورة بـ 168,000 ريال. غياب مستند لوحده كان هيبقى فجوة أدلة بس — فكملنا: العقود وسجلات الإتاحة المختبرة بتثبت إن العملاء قدروا يستخدموا التراخيص دي ويستفيدوا منها لأول مرة في يناير 2027. الإيراد اتسجل في ديسمبر قبل ما يستحق: تعديل مقترح بـ 168,000 ريال.",
+    "تقييم الـ 168,000، بحدود توضيحية للحالة دي: الأهمية الكلية 1,900,000 ريال — حوالي 2% من الإيراد المسجل، والمعيار المختار هنا لأن الربح متقلب والمستخدمين مركزين على إيراد التراخيص — وأهمية الأداء 1,425,000 والحد الواضح التفاهة 95,000، ودي افتراضات حالة. الـ 168,000 فوق الحد الواضح التفاهة، فبنراكمها ونطلب تصحيحها. لو فضلت غير مصححة، بنقيّمها لوحدها ومع باقي التحريفات غير المصححة — بالقيمة والطبيعة والظروف، قصاد الأهمية نفسها مش أهمية الأداء. وبنقيّم قصور الرقابة على القطع على أساسه هو، حتى لو القيد اتصحح.",
+    "طب والتوقع التحليلي؟ خد بالك — ده حساب دائري: 96 مليون على 48,000 فاتورة يدّيك متوسط 2,000، وضربه تاني في 48,000 يرجّع نفس الـ 96 مليون كل مرة. فرق صفر ما يثبتش حاجة. التوقع السليم بيستخدم مدخلات مستقلة: 47,916 إتاحة ترخيص موثقة في 2026 × سعر العقد 2,000 ريال = 95,832,000 ريال متوقع، قصاد 96,000,000 مسجل — فرق 168,000 ريال، فوق حد الفرق المقبول 100,000 ريال اللي حددناه قبل المقارنة. حقق فيه، هيوصّلك لنفس الـ 84 فاتورة بتاعة يناير.",
+    "وهنا الفخ: التحليلات بتختبر البيانات اللي دخلتها. الفاتورة الوهمية المفروض تظهر في الاستثناءات لو مفيش سجل إتاحة حقيقي يدعمها. ممكن تعدّي بس لو البيانات الداعمة متأثرة هي كمان، أو جاية من مصدر غلط مشترك، أو المطابقة ربطتها بسجل غلط. نظام الإتاحة لسه نظام المنشأة نفسه مهما كان التطبيق منفصل؛ ودليل البنك اللي بتاخده مباشرة بيؤيد إن الفلوس اتحصلت، مش إن السيطرة انتقلت.",
+    "موثوقية البيانات (ISA 500): قيّم الصلة والموثوقية للاختبار ده — المصدر مستقل ولا داخلي، وإيه الضوابط على إعداده، واتتحقق من دقته واكتماله والتفاصيل اللي الاختبار محتاجها؟ الاختبار بيقيّم الموثوقية؛ مش بيحوّل تقرير داخلي لمصدر مستقل. لو الموثوقية فيها شك، حلّ الشك قبل ما تعتمد على النتيجة.",
+    "إيه اللي المطابقة دي ما بتعملوش؟ مش بتقرا شروط العقود، ولا بتختبر الموافقات، ولا بتحكم على حكم محاسبي. أدوات تانية مصممة للأغراض دي ممكن تساعد في فحص بنود العقود أو سجلات التفويض. بس المراجع هو اللي بيقيّم الأدلة ويستنتج — الحكم للمراجع.",
+    "ملحوظة على المعايير، لحد 10 ديسمبر 2026: مجلس المعايير الدولية للمراجعة والتأكيد طرح مسودات تعديلات مقترحة على ISA 330 و ISA 500 و ISA 520 للبيئة الرقمية، وآخر موعد للتعليقات 15 ديسمبر 2026. المعايير الحالية بتسمح أصلًا بالفحص الكامل لما يكون مناسب؛ المقترحات هتغيّر وتوضح متطلبات، مش بتخترع الإذن. وللتطبيق في السعودية لأي تعديلات نهائية، ارجع لاعتماد SOCPA وتواريخ السريان.",
+    "الأخطاء اللي بتتكرر في الامتحان: تساوي تغطية السجلات بجودة الأدلة — فحص 100% بيزيل خطر المعاينة عن الاختبار ده، مش خطر البيانات أو التصميم. تسيب المؤشرات من غير تفسير، أو تعاينها بإهمال — المتابعة لازم تناسب الهدف، سواء عنصر عنصر أو بعينة مصممة صح. وتستنتج على تأكيد القاعدة ما اختبرتوش أصلًا. التحليلات ممكن تحل محل عينة مقترحة لنفس الهدف الضيق لما التصميم يدّي أدلة كافية ومناسبة؛ والمعاينة والاختيار المستهدف والفحص الكامل كل واحد ليه مكانه.",
+    "الخلاصة العملية: التحليلات بتغيّر مكان ما بيقضي المراجع وقته — من اختيار الفواتير للتحقق من المدخلات وتصميم المطابقة وتقييم السجلات المعلّمة.",
+    "واربط الدرس ده بدرس الأدلة والمعاينة: لو البيانات مش موثوقة، معاينة نفس المستخرج مش هتصلّح حاجة — صلّح البيانات، أو هات بيانات موثوقة من مصدر تاني، أو غيّر الاختبار. لو الفحص الكامل مش عملي، المعاينة من مجتمع سليم خيار (ISA 530): اسقط التحريفات، وبعدين قيّم هل النتائج بتدّي أساس معقول للاستنتاج. ومختبر المعاينة على الموقع هو مكان التدريب على ده بالظبط.",
+    "الخلاصة: حدد التأكيد اللي بتختبره، واتأكد من المجتمع والبيانات، واختار مدى الفحص اللي يحقق هدفك، وتابع الاستثناءات لحد ما الأدلة تكفي للاستنتاج. التحليلات مش بديل عن المراجع — دي أداة بتخليه يركز على اللي يستاهل التركيز."
+  ],
+  "segs_en": [
+    "Suppose a sample of 60 invoices out of 48,000 — an illustrative size, not a rule. Today an automated tool can run the same check over all 48,000 rows where the data and the design permit. The question is: what changes when the test covers the whole defined population instead of a sample of it?",
+    "Data analytics as an audit procedure means using an automated tool to analyse data — a full population, a defined part of it, or a sample — to obtain audit evidence. The anchors are ISA 500 for evidence and ISA 520 for analytical procedures. But coverage is one question and purpose is another: what we demonstrate today is an automated test of details over the recorded invoice population, not an analytical expectation.",
+    "The fundamental difference: sampling (ISA 530) tests a sample and, for tests of details, projects the result to the population — so there is sampling risk. When the same test is applied to every item in the defined population, sampling risk does not apply to that test. But incomplete data, a wrong match rule or a sampled follow-up can still limit the conclusion.",
+    "Analytical procedures have three uses — do not mix them up: risk assessment (ISA 315), a substantive procedure for a specific assertion (ISA 520), and the overall review near the end of the audit that helps you form a general conclusion (ISA 520.6). Our invoice match is none of those three: it is a test of details, invoice by invoice. And one match does not complete your substantive work — every material class still needs substantive procedures, whatever the assessed risk.",
+    "Our worked example: Yanabee Tech Co. — a fictional company used for teaching purposes — sells distinct right-to-use software licences; its year ended 31 December 2026. Recorded revenue, before any correction, is SAR 96,000,000 from 48,000 recorded invoices, and every invoice in this example is SAR 2,000 under its contract, excluding VAT, with payment unconditional on invoice and the licence period beginning when the licence is first made available — so the average is SAR 2,000 too.",
+    "Before any matching, validate the populations. The invoice extract must tie to the sales subledger and the general ledger at SAR 96,000,000, after accounting for scope, dates, credit notes, duplicates and manual revenue entries. The licence-availability log is tested separately for accuracy, completeness and cut-off: it shows 47,916 licences first made available in 2026, and tracing those eligible activations back to billing finds all of them billed and recognised in 2026 — no unbilled activations. Against 48,000 billed invoices, that already leaves 84 billed but not yet made available. Starting from recorded invoices alone can never reveal revenue that was never billed, which is why we test both directions.",
+    "Now the match, and watch the directions: invoice to contract and licence availability tests occurrence and cut-off; eligible activation to billing tests completeness; invoice to bank corroborates later cash — cash is not a condition for recognising revenue. We ran the rule over all 48,000 invoice records, joining on contract and licence identifiers, amounts and dates, with a cash filter at 31 December: 47,520 matched initially — 99% — worth SAR 95,040,000, and 480 were flagged.",
+    "The initial exception list: 480 invoices worth SAR 960,000 — 1% of the population. Analytics do not \"pass\" a population; they hand you a list of flags. And a flag is not a misstatement yet — it is an indicator that needs assessment. That is where the auditor's real work begins.",
+    "In this example we followed up all 480 exceptions. That is our design choice here, not a universal rule: a properly designed sample of a defined exception population can support a conclusion in suitable cases. The first group: 396 invoices for SAR 792,000 — the licences were available in December, the contracts gave an unconditional right to payment at year-end, and the linked bank receipts arrived in January. Ordinary timing: a proper receivable.",
+    "And 84 invoices for SAR 168,000. A missing document alone would only be an evidence gap — so we went further: the contracts and the tested availability records show the customers could first use and benefit from these licences in January 2027. Revenue was recorded in December, before it was earned: a proposed adjustment of SAR 168,000.",
+    "Evaluating the 168,000, with illustrative thresholds for this case: overall materiality SAR 1,900,000 — about 2% of recorded revenue, the benchmark chosen here because profit is volatile and users focus on licence revenue — performance materiality SAR 1,425,000 and clearly trivial SAR 95,000, both case assumptions. The 168,000 is above clearly trivial, so we accumulate it and request correction. If it stays uncorrected, we assess it alone and with the other uncorrected misstatements — by size, nature and circumstances, against materiality itself, not performance materiality. And we assess the cut-off control deficiency on its own merits, even if the entry is corrected.",
+    "And the analytical expectation? Careful — here is a circular check: SAR 96 million divided by 48,000 invoices gives the SAR 2,000 average, and multiplying it back by 48,000 returns the same SAR 96 million every time. A zero difference that proves nothing. A sound expectation uses independent inputs: 47,916 validated licence activations available in 2026 × the SAR 2,000 contract price = SAR 95,832,000 expected, against SAR 96,000,000 recorded — a difference of SAR 168,000, above the SAR 100,000 acceptable difference we set before comparing. Investigate it, and it leads you to the same 84 invoices.",
+    "And here is the trap: analytics test the data you feed them. A fictitious invoice should be flagged by a reliable match when no genuine availability record supports it. It can slip through only if the supporting data are affected too, share an erroneous origin, or the match joins it to the wrong record. The activation system is still the entity's own system, however separate the application; bank evidence obtained directly corroborates cash received, not transfer of control.",
+    "Data reliability (ISA 500): evaluate relevance and reliability for this test — is the source independent or internal, what controls govern its preparation, and has it been verified for accuracy, completeness and the detail the test needs? Testing evaluates reliability; it does not turn an internal report into an independent source. If reliability is in doubt, resolve the doubt before relying on the result.",
+    "What can this match not do? It does not read contract terms, test approvals, or judge an accounting judgement. Other tools, designed for those purposes, can help inspect contract fields or authorisation logs. But the auditor assesses the evidence and concludes — judgement stays with the auditor.",
+    "A note on the standards, as of 10 December 2026: the IAASB has issued proposed revisions to ISA 330, ISA 500 and ISA 520 for the digital environment, with comments due by 15 December 2026. The current standards already allow 100% examination when appropriate; the proposals would change and clarify requirements, they do not invent the permission. For Saudi application of any final revisions, check SOCPA's endorsement and effective dates.",
+    "The mistakes that keep recurring in exams: equating record coverage with evidence quality — 100% testing removes sampling risk for that test, not data or design risk. Leaving flags unexplained, or sampling them carelessly — follow-up must fit the objective, whether item by item or through a properly designed sample. And concluding on an assertion the rule never tested. Analytics can replace a proposed sample for the same narrow objective when the design yields sufficient appropriate evidence; sampling, targeted work and full tests each have their place.",
+    "The practical takeaway: analytics change where the auditor spends time — from picking invoices to validating inputs, designing the match and assessing the flagged records.",
+    "Link this lesson to the evidence and sampling lesson: if the data are not reliable, sampling the same extract fixes nothing — repair the data, obtain reliable data from another source, or change the test. If full examination is impractical, sampling from a sound population is one option (ISA 530): project the misstatements, then evaluate whether the results give a reasonable basis for concluding. The sampling lab on the site is where you practise exactly that.",
+    "The takeaway: define the assertion you are testing, validate the population and the data, choose the extent of testing that meets your objective, and follow up the exceptions until the evidence is enough to conclude. Analytics are not a substitute for the auditor — they are a tool that lets the auditor focus on what deserves focus."
+  ]
+}

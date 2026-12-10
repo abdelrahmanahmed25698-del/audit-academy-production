@@ -1,0 +1,233 @@
+{
+  "num": 80,
+  "slug": "sustainability-assurance",
+  "chip": "Sustainability Assurance",
+  "code_full": "ISSA 5000 · IFRS S1/S2 · ISAE 3000",
+  "file": "80-تأكيد معلومات الاستدامة.mp4",
+  "ar": {
+    "title": "تأكيد معلومات الاستدامة — ISSA 5000",
+    "take_text": "المعايير والحدود أولًا: أغلب أخطاء الاستدامة بتتولد في الحدود والمعايير مش في الحساب، والمستوى اللي وعدت بيه هو اللي بيصمم شغلك وصياغة استنتاجك.",
+    "scenes": [
+      {
+        "head": "ISSA 5000 — المعيار العام الجديد",
+        "bullets": [
+          [
+            "✓",
+            "ساري للفترات اللي بتبدأ في 15 ديسمبر 2026 أو بعدها"
+          ],
+          [
+            "✓",
+            "مبني على منطق ISAE 3000"
+          ],
+          [
+            "✓",
+            "تأكيد محدود أو معقول"
+          ]
+        ]
+      },
+      {
+        "head": "الشروط المسبقة والمعايير",
+        "bullets": [
+          [
+            "١",
+            "غرض عقلاني وموضوع مناسب"
+          ],
+          [
+            "٢",
+            "معايير مناسبة: IFRS S1/S2 أو GRI"
+          ],
+          [
+            "٣",
+            "الحدود تتحدد من الأول"
+          ]
+        ]
+      },
+      {
+        "head": "المثال العددي: واحة للضيافة",
+        "bullets": [
+          [
+            "١",
+            "8,400 ميجاوات ساعة / 200 ألف ليلة = 42"
+          ],
+          [
+            "٢",
+            "المنتجع المستبعد: 1,800 ميجاوات ساعة"
+          ],
+          [
+            "٣",
+            "إعادة العرض: 51 — زيادة 6.25%"
+          ]
+        ]
+      },
+      {
+        "head": "من المؤشر للاستنتاج",
+        "bullets": [
+          [
+            "١",
+            "عمّق عند المؤشر لحد ما يتحل"
+          ],
+          [
+            "٢",
+            "اطلب إعادة العرض أو عدّل الاستنتاج"
+          ],
+          [
+            "!",
+            "الـ Greenwashing: حدود انتقائية"
+          ]
+        ]
+      },
+      {
+        "head": "الفخاخ وزاوية الممارس",
+        "bullets": [
+          [
+            "!",
+            "«التأكيد على معلومات الأداء = مراجعة أداء» — غلط"
+          ],
+          [
+            "!",
+            "حذف مؤشر سلبي = تفصيلة — غلط"
+          ],
+          [
+            "✓",
+            "وثّق الحدود والأحكام وتقييم الـ Greenwashing"
+          ]
+        ]
+      }
+    ]
+  },
+  "en": {
+    "title": "Sustainability Assurance — ISSA 5000",
+    "take_text": "Criteria and boundary first: most sustainability misstatements are born in the boundary and the criteria, not in the arithmetic — and the level you promised designs your work and your conclusion's wording.",
+    "scenes": [
+      {
+        "head": "ISSA 5000 — The New General Standard",
+        "bullets": [
+          [
+            "✓",
+            "Effective for periods beginning on or after 15 December 2026"
+          ],
+          [
+            "✓",
+            "Built on the ISAE 3000 logic"
+          ],
+          [
+            "✓",
+            "Limited or reasonable assurance"
+          ]
+        ]
+      },
+      {
+        "head": "Preconditions and Criteria",
+        "bullets": [
+          [
+            "1",
+            "A rational purpose and an appropriate subject matter"
+          ],
+          [
+            "2",
+            "Suitable criteria: IFRS S1/S2 or GRI"
+          ],
+          [
+            "3",
+            "The boundary is set from the start"
+          ]
+        ]
+      },
+      {
+        "head": "The Worked Example: Oasis Hospitality",
+        "bullets": [
+          [
+            "1",
+            "8,400 MWh / 200,000 nights = 42"
+          ],
+          [
+            "2",
+            "The excluded resort: 1,800 MWh"
+          ],
+          [
+            "3",
+            "Restated: 51 — a 6.25% increase"
+          ]
+        ]
+      },
+      {
+        "head": "From Indicator to Conclusion",
+        "bullets": [
+          [
+            "1",
+            "Deepen on the indicator until it is resolved"
+          ],
+          [
+            "2",
+            "Ask for restatement or modify the conclusion"
+          ],
+          [
+            "!",
+            "Greenwashing: a selective boundary"
+          ]
+        ]
+      },
+      {
+        "head": "Traps and the Practitioner's Angle",
+        "bullets": [
+          [
+            "!",
+            "\"Assurance on performance information = performance audit\" — wrong"
+          ],
+          [
+            "!",
+            "Omitting a negative indicator is a detail — wrong"
+          ],
+          [
+            "✓",
+            "Document the boundary, the judgements and the greenwashing assessment"
+          ]
+        ]
+      }
+    ]
+  },
+  "segs_ar": [
+    "معلومات الاستدامة — انبعاثات وطاقة وميه وسلامة — بقت بتتطلب تأكيد من طرف مستقل، والمعيار اللي بيحكم الشغل ده اسمه ISSA 5000. الفيديو ده عن تأكيد الاستدامة: من المعايير للتقرير.",
+    "ISSA 5000 هو المعيار العام لارتباطات تأكيد معلومات الاستدامة، ساري للفترات اللي بتبدأ في 15 ديسمبر 2026 أو بعدها، ومبني على منطق ISAE 3000 اللي درسناه في درسين قبل كده.",
+    "اللي بيتغير عن مراجعة القوائم هو الموضوع نفسه: جزء كبير منه غير مالي ومُقدَّر، وبيتنتج بأنظمة بره الإدارة المالية، وبيانات سلسلة القيمة ممكن تيجي من أطراف المنشأة مش بتتحكم فيهم.",
+    "قبل ما تقبل أي ارتباط تأكيد، فيه شروط مسبقة لازم تتحقق — زي ما شرحنا في أساسيات التأكيد: غرض عقلاني، وموضوع مناسب، ومعايير مناسبة، وأدلة تقدر تجيبها.",
+    "المعايير المناسبة هنا ممكن تبقى IFRS S1 وS2 أو GRI — المهم إنها تبقى ملائمة وكاملة وموثوقة ومحايدة، ومتاحة للمستخدمين المقصودين عشان يفهموا أساس القياس.",
+    "وحدود الارتباط لازم تتحدد من الأول: أنهي مؤشرات داخلة وأنهي بره، وأنهي كيانات داخلة في الحدود التنظيمية — لأن أغلب أخطاء الاستدامة بتتولد في الحدود والمعايير، مش في الحساب.",
+    "الأهمية النسبية هنا غالبًا نوعية بقدر ما هي كمية: خطأ صغير في الانبعاثات ممكن يبقى جوهري لو بيغيّر هدف معلن أو ادعاء، وحذف مؤشر سلبي ممكن يضلل المستخدمين حتى لو الرقم صغير.",
+    "مستوى التأكيد بيصمم شغلك: التأكيد المعقول بيشتغل بنموذج مخاطر شبه المراجعة — مخاطر تحريف جوهري واستجابة ليها — والمحدود بيركّز على أماكن الخطأ المحتمل بإجراءات أضيق.",
+    "والاستنتاج بيتبع المستوى: إيجابي الصيغة في المعقول، وسلبي — «لم يلفت انتباهنا» — في المحدود، وبيتعدّل بنفس منطق الجوهرية والانتشار.",
+    "والخطر المركزي في الارتباطات دي هو الـ Greenwashing: حدود انتقائية، وسنوات أساس متغيرة، ومؤشرات مواتية معروضة من غير غير المواتية — والشك المهني هنا بيركّز على اكتمال الحدود واتساق المعايير سنة بعد سنة.",
+    "ناخد مثال: شركة واحة للضيافة — شركة افتراضية لأغراض تعليمية — مجموعة فنادق ومنتجعات بتبلغ عن كثافة استهلاك الطاقة لكل ليلة إشغال.",
+    "المجموعة أعلنت 8,400 ميجاوات ساعة على 200 ألف ليلة إشغال — يعني 42 كيلووات ساعة لليلة — مقابل 48 السنة اللي فاتت، وادّعت تحسّن 12.5%.",
+    "الفحص لقى إن منتجع جديد — اتفتح في مارس وبيشكّل 30% من ليالي الإشغال — مستبعد من الحدود: عدّاداته مش متوصلّة بالنظام المركزي، واستهلاكه 1,800 ميجاوات ساعة مش محسوب أصلًا — مع إن الـ200 ألف ليلة شملت لياليه، لأنها جاية من نظام الحجوزات.",
+    "بإعادة العرض: 10,200 ميجاوات ساعة على نفس الـ200 ألف ليلة — يعني 51 كيلووات ساعة لليلة — فالتحسّن المُعلن بينقلب لزيادة 6.25% عن السنة اللي فاتت.",
+    "ولقى كمان إن قراءات 3 شهور من الـ12 كانت تقديرات مش قراءات فعلية — ربع السنة من غير قياس حقيقي — وإن انبعاثات سلسلة القيمة من المغاسل المتعاقد معها مش مذكورة أصلًا.",
+    "دي مش أخطاء حسابية — دي حدود انتقائية ومؤشر مواتٍ معروض لوحده: الصورة الكلاسيكية للـ Greenwashing، والممارس لازم يعمّق إجراءاته عند المؤشر ده لحد ما يتحل.",
+    "في ارتباط التأكيد المحدود ده، الممارس بيطلب إعادة عرض المقارنات بالحدود الصحيحة، ولو الإدارة رفضت، الاستنتاج بيتعدّل — لأن تغيير الحدود خطأ جوهري محتمل، مش تفصيلة عرض.",
+    "وانتبه للفرق بين نوعين بيتخلطوا: التأكيد على معلومات الأداء — زي مؤشرات الاستدامة دي — ارتباط تأكيد بمعيار ISAE 3000، أما مراجعة الأداء (القيمة مقابل المال: الاقتصاد والكفاءة والفعالية) فمراجعة قطاع عام بمعايير ISSAI، مش ارتباط تأكيد.",
+    "والتوثيق لازم يخلي طرف تالت معقول يفهم: الحدود والمعايير والأحكام، وإجراءاتك عند كل مؤشر، وتقييمك لمخاطر الـ Greenwashing، ورد الإدارة على طلب إعادة العرض.",
+    "الخلاصة: المعايير والحدود أولًا — أغلب أخطاء الاستدامة بتتولد هناك، مش في الحساب — ودرس «تأكيد معلومات الاستدامة — ISSA 5000» على الموقع بيشرح الدرس ده بالتفصيل، وفهرس المعايير فيه صف المعيار بتاريخ سريانه 15 ديسمبر 2026."
+  ],
+  "segs_en": [
+    "Sustainability information — emissions, energy, water, safety — increasingly needs assurance from an independent party, and the standard that governs that work is ISSA 5000. This video is about sustainability assurance: from the criteria to the report.",
+    "ISSA 5000 is the general standard for sustainability assurance engagements, effective for periods beginning on or after 15 December 2026, and it builds on the ISAE 3000 logic we covered in two earlier lessons.",
+    "What changes versus a financial statement audit is the subject matter itself: much of it is non-financial and estimated, produced by systems outside the finance function, and value-chain data may come from parties the entity does not control.",
+    "Before you accept any assurance engagement, preconditions must be met — as we explained in the fundamentals of assurance: a rational purpose, an appropriate subject matter, suitable criteria, and evidence you can obtain.",
+    "The suitable criteria here may be IFRS S1 and S2, or GRI — what matters is that they are relevant, complete, reliable and neutral, and available to the intended users so they understand the measurement basis.",
+    "And the engagement's boundary must be set from the start: which indicators are in and which are out, and which entities fall inside the organisational boundary — because most sustainability errors are born in the boundary and the criteria, not in the arithmetic.",
+    "Materiality here is often qualitative as much as quantitative: a small emissions error can be material if it changes a stated target or a claim, and omitting a negative indicator can mislead users even when the number is small.",
+    "The assurance level designs your work: reasonable assurance runs on an audit-like risk model — risks of material misstatement and a response to them — while limited assurance focuses on where misstatement is likeliest, with narrower procedures.",
+    "And the conclusion follows the level: positive in reasonable assurance, and negative — \"nothing has come to our attention\" — in limited assurance, modified on the same materiality-and-pervasiveness logic.",
+    "The central risk in these engagements is greenwashing: selective boundaries, changed baselines, and favourable indicators presented without the unfavourable ones — so professional scepticism here focuses on the completeness of the boundary and the consistency of the criteria year to year.",
+    "Take an example: Oasis Hospitality Co. — a fictional company used for teaching purposes — a group of hotels and resorts reporting energy intensity per occupied room-night.",
+    "The group reported 8,400 megawatt-hours over 200,000 occupied room-nights — 42 kilowatt-hours per night — against 48 last year, and claimed a 12.5% improvement.",
+    "The work found that a new resort — opened in March and accounting for 30% of the room-nights — was left outside the boundary: its meters are not connected to the central system, and its 1,800 megawatt-hours were never counted — even though the 200,000 nights include its nights, because they come from the booking system.",
+    "Restated: 10,200 megawatt-hours over the same 200,000 nights — 51 kilowatt-hours per night — so the claimed improvement reverses into a 6.25% increase on last year.",
+    "The work also found that readings for 3 of the 12 months were estimates, not actual readings — a quarter of the year with no real measurement — and that value-chain emissions from the contracted laundries were not disclosed at all.",
+    "These are not arithmetic errors — this is a selective boundary and a favourable indicator shown on its own: the classic greenwashing picture, and the practitioner must deepen procedures on that indicator until it is resolved.",
+    "In this limited assurance engagement, the practitioner asks for the comparatives to be restated on the correct boundary, and if management refuses, the conclusion is modified — because a boundary change is a likely material misstatement, not a presentation detail.",
+    "And mind the difference between two things that get mixed up: assurance on performance information — such as these sustainability indicators — is an assurance engagement under ISAE 3000, while a performance audit (value for money: economy, efficiency and effectiveness) is a public-sector audit under the ISSAI standards, not an assurance engagement.",
+    "And the documentation must let a reasonable, informed third party understand: the boundary, the criteria and the judgements, your procedures on every indicator, your greenwashing risk assessment, and management's response to the restatement request.",
+    "The takeaway: criteria and boundary first — most sustainability misstatements are born there, not in the arithmetic — and the lesson «Assurance of Sustainability Information — ISSA 5000» on the site explains this lesson in full, while the standards index carries the standard's row with its effective date of 15 December 2026."
+  ]
+}
