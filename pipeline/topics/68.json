@@ -179,9 +179,9 @@
   ]
  },
  "segs_ar": [
-  "معيار التقارير المالية الدولي تلاتاشر بيحكم قياس القيمة العادلة: المعيار اللي بيوحد معنى القيمة العادلة وطريقة قياسها في كل المعايير اللي بتطلبها.",
+  "معيار التقارير المالية الدولي تلاتاشر بيحكم إطار قياس القيمة العادلة والإفصاح عنها لما معيار تاني يطلب أو يسمح باستخدامها، مع وجود استثناءات محددة بتخضع لمتطلبات معايير تانية.",
   "المعيار ده ما بيفرضش القيمة العادلة على أي بند: هو بيجاوب على سؤال «إزاي تقيسها» لما معيار تاني يطلبها أو يسمح بيها — في الأدوات المالية والعقارات الاستثمارية واندماج الأعمال وغيرها. ونقطة البداية هي تعريفه الشهير.",
-  "القيمة العادلة هي السعر اللي هيتقبض لبيع أصل أو يتدفع لتحويل التزام في عملية منتظمة بين مشاركين في السوق في تاريخ القياس — يعني سعر خروج، مش سعر دخول ولا قيمة تصفية قسرية. والقياس سوقي بالكامل: بيتم من منظور مشاركي السوق اللي بيحتفظوا بالبند وبافتراضاتهم هم مش بنوايا المنشأة الخاصة، وفي السوق الرئيسي للبند — صاحب أكبر حجم ونشاط — أو السوق الأفضل منفعة لو مفيش رئيسي.",
+  "والقياس سوقي بالكامل: بيتم من منظور مشاركي السوق وبافتراضاتهم، مش بنوايا المنشأة الخاصة، وفي السوق الرئيسي للبند — وهو السوق اللي فيه أكبر حجم ومستوى نشاط واللي المنشأة تقدر توصل له في تاريخ القياس — أو السوق الأفضل منفعة لو مفيش سوق رئيسي متاح.",
   "ودرجة اعتماد القياس على السوق بتتدرج في تسلسل هرمي شهير.",
   "المستوى الأول: أسعار معلنة غير معدلة في أسواق نشطة لأصول أو التزامات مطابقة تمامًا — أنقى دليل قيمة وأعلاها أولوية، وبيستخدم من غير أي تعديل.",
   "المستوى التاني: مدخلات قابلة للملاحظة غير الأسعار المعلنة المباشرة — أسعار بنود مشابهة، أو أسعار في أسواق غير نشطة، أو منحنيات فايدة وأسعار صرف قابلة للملاحظة.",
@@ -197,13 +197,13 @@
   "وقيمة الالتزام العادلة بتعكس خطر عدم الأداء — بما فيه خطر ائتمان المنشأة نفسها: التزام منشأة ضعيفة ائتمانيًا قيمته العادلة أقل، وهي مفارقة مقصودة بمنطق سعر التحويل الحقيقي.",
   "خلينا نشوف مثال سريع بيفرق بين المستويات:",
   "صندوق بيملك أسهم مدرجة في بورصة نشطة وحصة في شركة خاصة غير مدرجة. الأسهم المدرجة مستواها الأول: السعر المعلن في عدد الأسهم مباشرة.",
-  "أما الحصة الخاصة فبتتقيم بنموذج تدفقات مخصومة ومضاعفات مقارنات — مدخلاتها الجوهرية غير قابلة للملاحظة فهي مستوى تالت، وإفصاحها بيحتاج شرح للافتراضات وتحليل حساسية. نفس كلمة «قيمة عادلة» بس درجة يقين مختلفة تمامًا — والتسلسل ده هو رسالة المعيار.",
+  "أما الحصة الخاصة فبتتقيم بنموذج تدفقات مخصومة ومضاعفات مقارنات؛ ولو مدخلاتها الجوهرية غير قابلة للملاحظة فهي مستوى تالت. والإفصاح بيشمل معلومات عن المدخلات الجوهرية والافتراضات المستخدمة، ووصف حساسية القياس لما التغير في المدخلات ممكن يعمل فرق جوهري. وبالنسبة للأصول والالتزامات المالية، لازم يتوضح أثر الافتراضات البديلة المعقولة لو كانت هتغير القيمة بشكل جوهري. والمستوى التالت بيعبر عن قابلية ملاحظة المدخلات، مش بالضرورة عن درجة يقين أقل.",
   "والخلاصة اللي تفتكرها: القيمة العادلة سعر خروج في عملية منتظمة بين مشاركي سوق في السوق الرئيسي: قياس سوقي مش خاص بالمنشأة — ومدخلاته بتتصنف لتلات مستويات حسب قابليتها للملاحظة."
  ],
  "segs_en": [
-  "International Financial Reporting Standard 13 governs fair value measurement: the standard that unifies the meaning of fair value and how to measure it across every standard that requires it.",
+  "IFRS 13 establishes the framework for fair value measurement and related disclosures whenever another standard requires or permits fair value, subject to specific scope exceptions governed by other standards.",
   "This standard imposes fair value on no item: it answers the question 'how to measure it' when another standard requires or permits it — in financial instruments, investment property, business combinations and elsewhere. The starting point is its famous definition.",
-  "Fair value is the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date — an exit price, not an entry price and not a forced liquidation value. The measurement is entirely market-based: it is made from the perspective of the market participants who hold the item, using their assumptions, not the entity's own intentions, and in the item's principal market — the one with the greatest volume and activity — or the most advantageous market if there is no principal one.",
+  "The measurement is entirely market-based: it uses the assumptions of market participants, not the entity's own intentions, and assumes a transaction in the principal market — the market with the greatest volume and level of activity that the entity can access at the measurement date — or, if there is no accessible principal market, the most advantageous market accessible to the entity.",
   "The degree of reliance on the market is graded in a famous hierarchy.",
   "Level 1: unadjusted quoted prices in active markets for identical assets or liabilities — the purest evidence of value with the highest priority, used without any adjustment.",
   "Level 2: observable inputs other than direct quoted prices — prices of similar items, prices in inactive markets, or observable interest curves and exchange rates.",
@@ -219,7 +219,7 @@
   "A liability's fair value reflects non-performance risk — including the entity's own credit risk: a credit-weak entity's liability has a lower fair value, a deliberate paradox in the logic of a real transfer price.",
   "Let us see a quick example distinguishing the levels:",
   "A fund holds shares listed on an active exchange and a stake in a private unlisted company. The listed shares are Level 1: the quoted price times the number of shares, directly.",
-  "The private stake is valued with a discounted cash-flow model and comparable multiples — its significant inputs are unobservable, so it is Level 3, and its disclosure needs an explanation of the assumptions and a sensitivity analysis. The same words 'fair value', but a completely different degree of certainty — and that hierarchy is the standard's message.",
+  "The private stake is valued using discounted cash flows and comparable multiples. If its significant inputs are unobservable, it is classified as Level 3. Disclosures include information about significant unobservable inputs and the valuation assumptions, together with a narrative sensitivity description when changes in those inputs could result in a significantly different fair value. For financial assets and liabilities, the effect of reasonably possible alternative assumptions must also be disclosed when those alternatives would significantly change fair value. Level 3 reflects input observability, not necessarily a lower degree of measurement certainty.",
   "The takeaway: fair value is an exit price in an orderly transaction between market participants in the principal market: a market-based measurement, not entity-specific — and its inputs classify into three levels by observability."
  ]
 }

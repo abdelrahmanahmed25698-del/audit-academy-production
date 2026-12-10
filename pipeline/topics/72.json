@@ -181,8 +181,8 @@
  "segs_ar": [
   "«الإيراد غير المفوَّتر» من أكتر التسميات اللي هتقابلك في دفاتر الشركات، خصوصًا في المقاولات والتطوير العقاري والخدمات طويلة الأجل.",
   "وخلّي بالك من أول نقطة: التسمية دي مش موجودة في معيار خمستاشر أصلًا؛ دي تسمية عملية شغالة في الدفاتر، والمعيار بيتكلم بلغة تانية خالص.",
-  "المقصود بيها إيراد الشركة اعترفت بيه فعلًا لأنها نقلت السلعة أو الخدمة للعميل، بس حقها في الفلوس لسه ما بقاش حق غير مشروط، فلا طلعت فاتورة ولا بقى فيه مبلغ مستحق الدفع.",
-  "فالفرق بين «غير مفوَّتر» و«غير مسجَّل» فرق جوهري: الإيراد هنا متسجل وموجود في القوائم، والناقص هو شرط الفوترة مش الاعتراف نفسه.",
+  "المقصود بيها إيراد الشركة اعترفت بيه فعلًا لأنها نقلت السلعة أو الخدمة للعميل، بس حقها في المقابل لسه مش غير مشروط؛ يعني لسه فيه شرط تعاقدي غير مرور الزمن لازم يتحقق قبل ما الحق يتحول لذمم مدينة. وإصدار الفاتورة أو عدم إصدارها لوحده مش هو اللي بيحدد التصنيف.",
+  "فالفرق بين «غير مفوَّتر» و«غير مسجَّل» فرق جوهري: الإيراد هنا متسجل وموجود في القوائم، والناقص هو تحقق الشرط التعاقدي اللي يخلي الحق في المقابل غير مشروط، مش مجرد إصدار الفاتورة.",
   "وده يودّينا للسؤال اللي بيفصل بين بندين شبه بعض جدًا: الرقم ده أصل عقد ولا ذمم مدينة؟",
   "الاختبار سؤال واحد: هل فاضل حاجة — غير مرور الزمن — قبل ما المبلغ يبقى مستحق؟ لو الإجابة لأ، يبقى ذمم مدينة: حق غير مشروط، والاستحقاق بييجي بمرور الزمن بس.",
   "ولو الإجابة أيوه، يبقى أصل عقد. والشرط المتبقي ده ممكن يكون أداء لاحق في نفس العقد، أو شهادة إنجاز وقبول من العميل أو مهندسه، أو مرحلة فوترة تعاقدية لسه ما وصلناش ليها.",
@@ -190,21 +190,21 @@
   "ونيجي للوجه التاني من الميزان: التزام العقد، وهو اللي الدفاتر بتسميه غالبًا إيراد مؤجل أو دفعات مقدمة من العملاء.",
   "التزام العقد بيولد لما العميل يدفع المقابل، أو يبقى مبلغ منه مستحق كذمم مدينة، قبل ما الشركة تنقل السلعة أو الخدمة — والدفع أو الاستحقاق، أيهما أسبق.",
   "والالتزام ده مش إيراد؛ ده التزام إنك تنقل سلع أو خدمات الشركة خدت فلوسها أو استحقت لها، وبيتحول لإيراد بالقدر اللي الشركة بتؤدي بيه التزام الأداء بعد كده.",
-  "طب الرصيد ده بييجي منين أصلًا؟ غالبًا من العقود اللي إيرادها بيُعترف بيه على مدى الزمن، لما العميل يستهلك المنفعة مع الأداء، أو يسيطر على الأصل وهو بيتبني، أو يكون للشركة حق واجب النفاذ في الدفع عن الأداء المنجز.",
+  "وساعتها الرصيد ممكن يظهر في عقود الإيراد اللي بيتعترف بيه على مدى الزمن، لما العميل يستهلك المنفعة مع الأداء، أو يسيطر على الأصل وهو بيتبني، أو لما الأصل اللي بيتكوّن ما يكونش له استخدام بديل للمنشأة، وفي نفس الوقت يكون للشركة حق واجب النفاذ في مقابل عن الأداء المنجز لحد تاريخه.",
   "وساعتها الإيراد بيتحسب بقياس التقدم نحو الوفاء الكامل: بأساليب المخرجات زي شهادات الإنجاز، أو بأساليب المدخلات زي نسبة التكلفة المتكبدة لإجمالي التكلفة المقدرة.",
-  "وهنا نقطة المراجعين بيحبوها: تقدير إجمالي التكلفة هو المقام اللي بيحرك نسبة الإنجاز كلها، فتغيير صغير فيه ممكن يقلب الرصيد من أصل عقد لالتزام عقد.",
+  "وهنا نقطة المراجعين بيحبوها: لو الشركة بتستخدم مدخل التكلفة، إجمالي التكلفة المقدرة هو المقام في طريقة التكلفة إلى التكلفة، فتغييره ممكن يأثر على نسبة الإنجاز والإيراد المعترف بيه، وبالتالي على رصيد العقد حسب المبالغ اللي اتدفعت أو استحقت للعميل.",
   "وأصل العقد مش بعيد عن الاضمحلال: بيخضع لخسائر الائتمان المتوقعة وفق معيار تسعة، بالنهج المبسط غالبًا، وبيتقيم زي الذمم المدينة بالظبط.",
   "ولمسة سعودية مهمة: منظومة «فاتورة» بتوثّق حدث الفوترة بسجل منصة وتاريخ نظامي، بس الفاتورة المعتمدة بتثبت الفوترة مش الأداء — والاعتراف بيحكمه دليل الأداء وفق معيار خمستاشر.",
   "خلّينا نجمع كل ده في مثال عددي سريع:",
   "عقد مقاولات بخمسميت ألف ريال، والتقدم المقاس آخر السنة خمسة وأربعين في المية، يبقى الإيراد المعترف بيه ميتين خمسة وعشرين ألف ريال.",
-  "لو الشركة فوترت للعميل مية وتمانين ألف بس، الفرق خمسة وأربعين ألف يتعرض أصل عقد. ولو كانت فوترت متين وستين ألف، كان الفرق خمسة وتلاتين ألف التزام عقد.",
-  "والخلاصة اللي تفتكرها: «غير مفوَّتر» مش معناها مش متسجل — الإيراد اتعرف بيه، والناقص شرط الفوترة؛ واسأل دايمًا: فاضل إيه غير مرور الزمن؟"
+  "لو الشركة فوترت للعميل مية وتمانين ألف بس، الفرق خمسة وأربعين ألف يتعرض أصل عقد. ولو كانت فوترت متين وستين ألف، وكان المبلغ ده اتدفع أو بقى مستحق قبل ما الشركة تؤدي الجزء المقابل، فالفرق خمسة وتلاتين ألف يبقى التزام عقد.",
+  "والخلاصة اللي تفتكرها: «غير مفوَّتر» مش معناها مش متسجل — الإيراد اتعرف بيه، وما تفترضش إن كل إيراد غير مفوتر أصل عقد؛ اختبر الأول إذا كان حق الشركة في المقابل غير مشروط ولا لسه فاضل شرط غير مرور الزمن."
  ],
  "segs_en": [
   "\"Unbilled revenue\" is one of the labels you will meet most often in company ledgers, especially in construction, real-estate development and long-term services.",
   "And note the first point: the label does not exist in IFRS 15 at all. It is a working practice term; the standard speaks a completely different language.",
-  "It means revenue the entity has already recognised because it transferred a good or a service to the customer, but its right to the consideration is not yet unconditional — so no invoice has been issued and nothing is yet due.",
-  "The difference between \"unbilled\" and \"unrecorded\" is fundamental: here the revenue is recorded and sits in the statements; what is missing is the billing condition, not the recognition.",
+  "It means revenue the entity has recognised because it transferred a good or service to the customer, but its right to consideration remains conditional on something other than the passage of time. Whether an invoice has been issued does not, by itself, determine whether the balance is a contract asset or a receivable.",
+  "The difference between \"unbilled\" and \"unrecorded\" is fundamental: here the revenue is recorded and sits in the statements; What remains is the contractual condition required to make the right to consideration unconditional, not simply the issuance of an invoice.",
   "That leads to the question that separates two look-alike items: is this amount a contract asset or a receivable?",
   "The test is one question: is anything left — besides the passage of time — before the amount becomes due? If the answer is no, it is a receivable: an unconditional right, where only time must pass.",
   "If the answer is yes, it is a contract asset. The remaining condition may be further performance under the same contract, a completion certificate or acceptance by the customer or its engineer, or a contractual billing milestone not yet reached.",
@@ -212,14 +212,14 @@
   "Now the other side of the scale: the contract liability, which ledgers usually call deferred revenue or customer advances.",
   "A contract liability is born when the customer pays the consideration, or an amount becomes due as a receivable, before the entity transfers the good or service — whichever of payment or due date comes first.",
   "This liability is not revenue; it is an obligation to transfer goods or services for which the entity has already been paid, or is entitled to payment, and it turns into revenue as the entity satisfies the performance obligation.",
-  "So where does the balance come from? Mostly from contracts whose revenue is recognised over time — when the customer consumes the benefits as performance occurs, controls the asset as it is created, or the entity has an enforceable right to payment for performance completed.",
+  "These balances can arise in contracts whose revenue is recognised over time when the customer simultaneously consumes the benefits, controls the asset as it is created or enhanced, or when the asset has no alternative use to the entity and the entity has an enforceable right to payment for performance completed to date.",
   "Revenue is then measured by progress towards complete satisfaction: output methods such as completion certificates, or input methods such as costs incurred relative to total estimated costs.",
-  "And here is the point auditors love: the estimate of total cost is the denominator that drives the whole progress percentage, so a small change in it can flip the balance from a contract asset to a contract liability.",
+  "Here is an important audit point: when the entity uses the cost-to-cost input method, estimated total costs form the denominator of the progress calculation. Changes in this estimate can affect the progress percentage and recognised revenue, and consequently the contract balance depending on amounts paid or due.",
   "The contract asset is not beyond impairment either: it falls under the expected-credit-loss model of IFRS 9, usually under the simplified approach, and is assessed much like trade receivables.",
   "A Saudi touch worth remembering: the Fatoora e-invoicing system documents the invoicing event with a platform record and a system date, but an approved invoice proves invoicing, not performance — recognition stays governed by performance evidence under IFRS 15.",
   "Let us pull all of this together in one quick numerical example:",
   "A construction contract of five hundred thousand riyals, with measured progress of forty-five percent at year end, gives recognised revenue of two hundred and twenty-five thousand riyals.",
-  "If the entity invoiced the customer only one hundred and eighty thousand, the difference of forty-five thousand is presented as a contract asset. Had it invoiced two hundred and sixty thousand, the difference of thirty-five thousand would be a contract liability.",
-  "The takeaway: \"unbilled\" does not mean unrecorded — the revenue is recognised; what is missing is the billing condition. Always ask: what remains besides the passage of time?"
+  "If the entity invoiced the customer only one hundred and eighty thousand, the difference of forty-five thousand is presented as a contract asset. Had the entity invoiced two hundred and sixty thousand, and that amount had been paid or become due before the related performance, the difference of thirty-five thousand would be a contract liability.",
+  "The takeaway: \"unbilled\" does not mean unrecorded — the revenue is recognised; Do not assume that every unbilled revenue balance is a contract asset. First determine whether the entity has an unconditional right to consideration or whether a condition other than the passage of time remains."
  ]
 }
