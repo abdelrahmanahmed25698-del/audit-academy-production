@@ -1,12 +1,12 @@
-1. International Accounting Standard 23 governs borrowing costs: the interest and similar costs an entity incurs in order to borrow.
-2. Its general rule is that borrowing costs are an expense in the period they are incurred — capitalisation is an exception governed by narrow conditions, not an accounting choice.
-3. So the starting point is always expense, and capitalisation must prove its right case by case.
+1. International Accounting Standard 23 governs borrowing costs: the interest and similar costs an entity incurs in order to borrow, including interest on lease liabilities and foreign currency exchange differences to the extent regarded as an adjustment to interest costs.
+2. Directly attributable borrowing costs relating to a qualifying asset must be capitalised, while other borrowing costs are expensed as incurred, subject to the standard's scope exemptions.
+3. The standard does not require its application to qualifying assets measured at fair value or inventories produced in large quantities on a repetitive basis.
 4. The key to capitalisation is the concept of the qualifying asset.
 5. A qualifying asset is one that necessarily takes a substantial period of time to get ready for its intended use or sale: a plant under construction, a property project under development, or inventories taking a long time to produce.
 6. If the borrowing is specific to that asset, the capitalisable cost is the actual borrowing cost for the period, less any income from temporarily investing the loan amounts not yet spent.
-7. If the funding comes from a general borrowing pool, capitalisation is computed at a capitalisation rate: the weighted average of the entity's outstanding borrowing costs, applied to the asset's expenditures — capped at the actual costs incurred.
+7. For general borrowings, the capitalisation rate is the weighted average borrowing cost of outstanding borrowings during the period, excluding specific borrowings for qualifying assets until those assets are substantially ready for their intended use or sale. The rate is applied to eligible asset expenditures, and total capitalisation cannot exceed the borrowing costs incurred during the period.
 8. Capitalisation does not start from the loan's date: it starts when three conditions meet together.
-9. Condition one: expenditures on the asset have actually been incurred — real payments or obligations on the asset project.
+9. Condition one: eligible expenditures on the asset have been incurred through cash payments, transfers of other assets or the assumption of interest-bearing liabilities, reduced by relevant progress payments and grants received.
 10. Condition two: borrowing costs have been incurred — the borrowing is running and costing.
 11. Condition three: the activities necessary to prepare the asset for its use or sale are in progress — actual physical, technical or administrative work connected with preparation, not merely holding land and waiting.
 12. And capitalisation does not start before the date all three meet: any borrowing cost before that date is a period expense, even if the loan itself was taken out long before.
@@ -14,7 +14,7 @@
 14. It suspends during extended periods in which active development is stopped — a long halt with no substantial work — and resumes when work returns. Temporary stoppages necessary to the nature of preparation do not suspend it.
 15. It ceases entirely when substantially all the activities necessary to prepare the asset are complete and it is ready for its intended use or sale — even if closing administrative procedures are still running.
 16. If the asset is built in parts, each part capable of independent use while the rest is still under construction, capitalisation on the completed part ceases at its completion while the other parts continue.
-17. Let us see a quick example joining the rules:
+17. The notes must disclose the amount of borrowing costs capitalised during the period and the capitalisation rate used to determine eligible borrowing costs. Let us see a quick example joining the rules:
 18. A company is building a plant over two years with a loan specific to the project. Midway, construction stopped for a full eight months over a licensing dispute, with no preparation activity at all.
 19. Interest during the active construction period is capitalised into the plant's cost, while interest for the months of extended stoppage without active development is charged as a period expense — and separating those two periods is the heart of applying the standard.
-20. The takeaway: borrowing costs directly attributable to a qualifying asset — one taking substantial time to get ready — are capitalised into its cost; everything else is a period expense — and capitalisation starts on conditions, suspends, and stops when the asset is ready.
+20. The takeaway: directly attributable borrowing costs relating to a qualifying asset are capitalised, while other borrowing costs are expensed, subject to the scope exemptions and the commencement, suspension and cessation requirements.
