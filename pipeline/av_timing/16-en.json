@@ -1,0 +1,8 @@
+{
+ "key": "16-en",
+ "note": "AV-sync ASR-aligned; Live narration is older script than pipeline script, so analyze.py seg_starts for segs4-16 are false anchors (e.g. s2_b2, s3_b1/b2, s4_b2); judged vs ASR segment starts. Timing shipped/actual: s1_h 2.4/2.0, s1_b1 14.1/8.5 lag5.6->8.5 ('group opinion signed...responsibility entirely his'), s1_b2 25.07/14.86 lag10.2->14.86 ('rely on component teams...does not surrender judgement' 14.86-23.96; seg3 q",
+ "states": {
+  "s1_b1": 8.5,
+  "s1_b2": 14.86
+ }
+}

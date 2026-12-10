@@ -1,0 +1,8 @@
+{
+ "key": "18-en",
+ "note": "AV-sync ASR-aligned; Timing shipped/ASR actual: s1_h 2.4/2.2, s1_b1 16.0/18.78 lead2.8->18.78 (shown during classification intro 13.08-18.12, 'event confirms existing condition' starts 18.78), s1_b2 27.63/29.46, s2_h 38.5/38.46, s2_b1 45.9/45.98, s2_b2 54.8/54.96, s2_b3 63.7/65.16, s3_h 73.83/73.84, s3_b1 80.87/80.50, s3_b2 93.4/95.0, s3_b3 104.77/107.70 lead2.9->107.7 (shown during plan-feasibility questions; 'assess",
+ "states": {
+  "s1_b1": 18.78,
+  "s3_b3": 107.7
+ }
+}

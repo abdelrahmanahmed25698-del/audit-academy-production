@@ -1,0 +1,8 @@
+{
+ "key": "13-en",
+ "note": "AV-sync ASR-aligned; Shipped/actual ASR chunk: s1_h2.4/1.84 s1_b1 14.77/14.98(three uses) s1_b2 28.23/27.62(rule; built-first31.16 same chunk) s2_h41.83/41.48 s2_b1 45.93/46.94(relationship) s2_b2 59.0/61.58(reliable data) LEAD2.6->61.6 s2_b3 70.2/70.8(disaggregation) s3_h83.4/83.32 s3_b1 91.87/91.32(precision tightens w/risk) s3_b2 102.17/102.1(threshold/perf.mat.) s3_b3 113.2/114.18(data reliability) s3_b4 126.1/126",
+ "states": {
+  "s2_b2": 61.6,
+  "s4_b3": 167.8
+ }
+}

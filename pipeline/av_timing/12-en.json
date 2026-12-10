@@ -1,0 +1,9 @@
+{
+ "key": "12-en",
+ "note": "AV-sync ASR-aligned; Content-shift timing defects (analyze s4_b2 LAG/s4_h None are false anchors vs pipeline script; live words prove shipped=actual): s1_b2 'sample is a tool to conclude on a population' spoken 19.6-24.2 but shipped 25.03 during represents-population sentence (lag 5.4) ->19.6; s5_b1 'large cost entries examined 100%' spoken from 177.2 (isolate/test 100% 178.5-180.5) but shipped 167.2 at example setup ",
+ "states": {
+  "s1_b2": 19.6,
+  "s5_b1": 177.2,
+  "s5_b2": 182.0
+ }
+}

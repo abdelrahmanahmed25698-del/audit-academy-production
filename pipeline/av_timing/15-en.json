@@ -1,0 +1,16 @@
+{
+ "key": "15-en",
+ "note": "AV-sync ASR-aligned; Shipped/actual ASR: s1_h2.4/2.1 s1_b1 11.0/10.18(recognition before measurement) s1_b2 28.6/31.26(test scope) LEAD2.7->31.3 s2_h40.2/43.12 LEAD2.9->43.1 s2_b1 46.1/48.28(IFRS15 obligations/control) LEAD2.2->48.3 s2_b2 59.2/62.82(IFRS16 ROU/liability) LEAD3.6->62.8 s2_b3 69.7/72.48(exemptions) LEAD2.8->72.5 s3_h92.6/92.44 s3_b1 96.0/97.0(IFRS9 classification) s3_b2 108.6/109.18(ECL) s3_b3 121.7/122",
+ "states": {
+  "s1_b2": 31.3,
+  "s2_h": 43.1,
+  "s2_b1": 48.3,
+  "s2_b2": 62.8,
+  "s2_b3": 72.5,
+  "s3_b4": 139.8,
+  "s4_h": 160.5,
+  "s4_b1": 165.2,
+  "s4_b2": 180.1,
+  "s4_b3": 188.0
+ }
+}
