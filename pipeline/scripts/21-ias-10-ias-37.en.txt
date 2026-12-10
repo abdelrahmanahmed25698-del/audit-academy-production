@@ -9,7 +9,7 @@
 9. Condition one: a present obligation, legal or constructive, arising from a past event that has already happened. A future intention or a plan not yet executed creates no obligation.
 10. Condition two: it is probable — more likely than not — that settling it will require an outflow of economic resources.
 11. Condition three: a reliable estimate can be made of the obligation's amount. Without a reliable estimate there is no recognition, however real the obligation.
-12. If any of the three is missing, the matter becomes a contingent liability: not recorded in the balance sheet, but disclosed in the notes unless the outflow is remote.
+12. If a present obligation exists but the outflow is not probable, or the amount cannot be measured reliably, it becomes a contingent liability: not recorded in the balance sheet, but disclosed in the notes unless the outflow is remote. And if there is no present obligation at all, there is nothing to record or disclose.
 13. After recognition, measurement and review have their own rules.
 14. A provision is measured at the best estimate of the expenditure required to settle the obligation at the reporting date, taking account of the risks and uncertainties around the outcome.
 15. Where the time value of money is material, the amount is discounted at a suitable rate reflecting market assessments and the risks specific to the liability.

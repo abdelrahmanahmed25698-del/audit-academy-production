@@ -17,4 +17,4 @@
 17. Let us see a quick example showing the red line:
 18. While compiling a small company's statements, you notice that the inventory in the theoretical listing includes items you know, from earlier work, were sold and left long ago.
 19. The right response: raise the matter with management and propose removing the items and correcting the figure. If they insist on keeping them: do not complete the compilation in that misleading form — withdraw, and document the reason.
-20. The takeaway: a compilation is accounting work with no assurance at all: your job is accuracy, completeness and presentation form — and information you know is wrong may never pass in silence.
+20. The takeaway: a compilation is accounting work with no assurance at all. Management stays responsible for the accuracy and completeness of the information; your job is to apply your accounting expertise to its presentation and read it for anything materially misstated — and information you know is wrong may never pass in silence.

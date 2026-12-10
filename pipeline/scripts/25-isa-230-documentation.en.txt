@@ -9,7 +9,7 @@
 9. Document on a timely basis: the paper written while the work is performed is honest and precise; the one written from memory at the engagement's end is deficient however hard you try.
 10. Record the identifying characteristics of the items you tested: the specific invoice numbers, dates and contracts — 'tested a sample of invoices' without identification is not documentation.
 11. Document significant discussions with management and those charged with governance: when they happened, who was present, and what was agreed.
-12. If you depart from a standard's requirement for any reason: document the reason, the alternative procedure you performed, and how it achieved the requirement's objective. A documented, justified departure is acceptable; a silent one is not.
+12. Departing from a standard's requirement is allowed only in exceptional circumstances, where the requirement would not achieve its objective: then perform alternative procedures that do achieve it, and document the reason, the alternatives, and how they achieved the objective. A documented, justified departure is acceptable; a silent one is not.
 13. After the report, there is a final disciplined stage: assembling the final audit file.
 14. Assemble the file in its final form within the deadline set by firm policy and law — commonly a maximum of sixty days from the report date.
 15. After assembly is complete: no documentation may be deleted or discarded before the end of the retention period, and any later change must be documented with its reason, who made it, when, and its effect on the conclusions.

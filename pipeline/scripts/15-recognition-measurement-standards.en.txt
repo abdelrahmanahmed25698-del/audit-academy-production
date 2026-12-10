@@ -4,7 +4,7 @@
 4. We start with revenue and leases — the two standards you meet most in practical work.
 5. Under IFRS 15: identify the performance obligations in the contract, and determine the timing of the transfer of control to the customer — because that moment of transfer is the moment revenue is recognised.
 6. Under IFRS 16: the lessee recognises a right-of-use asset and a lease liability from the start of the lease, instead of rent simply passing through as an expense.
-7. And do not forget the two practical exemptions: leases of twelve months or less, and low-value assets — both still accounted for as a simple expense.
+7. And do not forget the two practical exemptions — they are a choice, not automatic: short-term leases of twelve months or less, provided the lease contains no purchase option, and leases of low-value assets. If you elect them, those payments are still accounted for as a simple expense.
 8. We move to financial instruments, inventories and borrowing costs.
 9. Under IFRS 9: classification of a financial asset is built on the business model and the contractual cash flow characteristics — and on that basis the measurement is decided.
 10. The same standard changed the philosophy of impairment: credit losses are now expected losses, recognised early — not incurred losses we wait to happen.
