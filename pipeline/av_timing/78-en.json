@@ -1,0 +1,21 @@
+{
+ "key": "78-en",
+ "note": "AV-sync ASR-aligned; Sequential shipped reveals lag content by one segment from s1_b3 (analyze deltas vs assigned seg <=0.7s, but bullet-vs-spoken shifted): retime to ASR first mention. s1_b3 'and a joint venture'@44.02 (shipped48.53, during step1); s2_h steps1-2@48.52 seg4 (64.5); s2_b1 'If there is no separate vehicle'@55.64 (73.87); s2_b2 legal form seg6@73.88 (93.97); s3_h terms seg7@93.78 (113.2); s3_b1 'if the c",
+ "states": {
+  "s1_b3": 44.02,
+  "s2_h": 48.52,
+  "s2_b1": 55.64,
+  "s2_b2": 73.88,
+  "s3_h": 93.78,
+  "s3_b1": 99.46,
+  "s3_b2": 113.12,
+  "s4_h": 132.42,
+  "s4_b1": 159.1,
+  "s4_b2": 172.78,
+  "s4_b3": 194.26,
+  "s5_h": 214.7,
+  "s5_b1": 216.58,
+  "s5_b2": 231.98,
+  "s5_b3": 251.34
+ }
+}

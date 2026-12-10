@@ -1,0 +1,22 @@
+{
+ "key": "79-ar",
+ "note": "AV-sync ASR-aligned; Sequential shipped reveals are one segment early/late vs bullet content (analyze deltas vs assigned seg <=1.25s): retime to ASR first mention. s1_b1 placement detail الإيداع@28.22 (shipped15.73 overview); s1_b2 layering@40.56 (28.7); s1_b3 integration@51.68 (41.27); s2_h programme seg6@59.44 (52.03, during integration); s2_b1 تقييم لمخاطر@74.56 (60.13); s2_b2 العناية الواجبة@84.48 (72.5); s2_b3 وف",
+ "states": {
+  "s1_b1": 28.22,
+  "s1_b2": 40.56,
+  "s1_b3": 51.68,
+  "s2_h": 59.44,
+  "s2_b1": 74.56,
+  "s2_b2": 84.48,
+  "s2_b3": 97.5,
+  "s3_h": 106.96,
+  "s3_b1": 118.86,
+  "s3_b2": 127.06,
+  "s4_h": 156.62,
+  "s4_b1": 169.08,
+  "s4_b2": 180.22,
+  "s4_b3": 189.1,
+  "s5_h": 201.38,
+  "s5_b1": 203.84
+ }
+}

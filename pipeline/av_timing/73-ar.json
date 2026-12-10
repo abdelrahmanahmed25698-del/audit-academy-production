@@ -1,0 +1,19 @@
+{
+ "key": "73-ar",
+ "note": "AV-sync ASR-aligned; Content-shift (analyze mapping one/two segs late from s2 on; AR anchors word-verified sequential despite ASR spelling noise, no false anchors except s3_b3 start_est102.47 overestimates true ثالث بند@101.8-102.9). S1 b2 21.0->17.4 وبتتراكم@17.4 احتياطيات@18.7 inside seg2 (b1 11.7 vs seg2 10.88 kept). S2 head30.7 vs seg4 28.8 lag1.9 kept; b1 40.7->32.3 البند يرجع@32.3-33.3; b2 46.9->36.7 ولا عمره@36",
+ "states": {
+  "s1_b2": 17.4,
+  "s2_b1": 32.3,
+  "s2_b2": 36.7,
+  "s2_b3": 39.14,
+  "s3_h": 44.32,
+  "s3_b1": 46.7,
+  "s3_b2": 75.72,
+  "s3_b3": 101.8,
+  "s3_b4": 115.81,
+  "s4_h": 145.68,
+  "s4_b1": 154.58,
+  "s4_b2": 167.98,
+  "s4_b3": 201.91
+ }
+}

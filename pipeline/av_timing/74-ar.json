@@ -1,0 +1,19 @@
+{
+ "key": "74-ar",
+ "note": "AV-sync ASR-aligned; Content-shift (analyze mapping one seg late s2-s4; AR anchors word-verified sequential despite noise/low match seg3/11, no false anchors). S1 b1 12.8 seg2 kept; b2 22.3->16.6 والتصنيف الصح@16.6-17.5 بيغيّر الإفصاح@17.9-18.5 وشغل المراجع@20.0-21.3 inside seg2 (seg3 sorting rule plays shown). S2 head28.4 vs seg4 27.42 lag1.0 kept; b1 38.4->29.9 السؤال الأول@29.3-29.9 مبلغ نقدي@31.4-31.8; b2 50.5->37",
+ "states": {
+  "s1_b2": 16.6,
+  "s2_b1": 29.9,
+  "s2_b2": 37.52,
+  "s2_b3": 48.76,
+  "s3_h": 65.12,
+  "s3_b1": 66.6,
+  "s3_b2": 77.06,
+  "s3_b3": 87.29,
+  "s3_b4": 96.4,
+  "s4_h": 129.18,
+  "s4_b1": 134.0,
+  "s4_b2": 136.7,
+  "s4_b3": 147.15
+ }
+}

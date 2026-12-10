@@ -13,11 +13,11 @@
     "bullets": [
      [
       "✓",
-      "إيراد اتعرف بيه ولسه مفيش فاتورة"
+      "مش مصطلح في المعيار — تسمية عملية"
      ],
      [
       "✓",
-      "مش مصطلح في المعيار — تسمية عملية"
+      "إيراد اتعرف بيه وحقه لسه مشروط"
      ]
     ]
    },
@@ -47,7 +47,7 @@
      ],
      [
       "٢",
-      "بيتعرض التزام عقد (IFRS 15.106)"
+      "بيتعرض التزام عقد — وللعقد موقف صافي واحد"
      ],
      [
       "٣",
@@ -55,7 +55,7 @@
      ],
      [
       "٤",
-      "للعقد الواحد موقف صافي واحد"
+      "الرصيد بيظهر مع الاعتراف على مدى الزمن (IFRS 15.35)"
      ]
     ]
    },
@@ -64,11 +64,11 @@
     "bullets": [
      [
       "١",
-      "اعتراف على مدى الزمن (IFRS 15.35)"
+      "قياس التقدم — مدخلات أو مخرجات"
      ],
      [
       "٢",
-      "قياس التقدم — مدخلات أو مخرجات"
+      "إجمالي التكلفة المقدرة مقام نسبة الإنجاز"
      ],
      [
       "٣",
@@ -100,11 +100,11 @@
     "bullets": [
      [
       "✓",
-      "Revenue recognised, with no invoice yet"
+      "Not a term in the standard — a practice label"
      ],
      [
       "✓",
-      "Not a term in the standard — a practice label"
+      "Revenue recognised, with no invoice yet"
      ]
     ]
    },
@@ -130,19 +130,19 @@
     "bullets": [
      [
       "1",
-      "Payment or due amount before performance"
+      "One contract has one net position"
      ],
      [
       "2",
-      "Presented as a contract liability (IFRS 15.106)"
+      "Payment or due amount before performance"
      ],
      [
       "3",
-      "Turns into revenue as performance happens"
+      "Presented as a contract liability (IFRS 15.106)"
      ],
      [
       "4",
-      "One contract has one net position"
+      "Turns into revenue as performance happens"
      ]
     ]
    },

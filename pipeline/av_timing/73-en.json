@@ -1,0 +1,19 @@
+{
+ "key": "73-en",
+ "note": "AV-sync ASR-aligned; Content-shift despite analyze deltas <=0.3 (seg-count mapping one/two segs late from s2 on). Anchors true: low match on seg7/8/10/13 is live condensed narration vs longer script, first words verified (When@71.3, The second@82.0, fourth@110.3, Second@143.5), no false anchors. S1 b2 25.83->23.3 accumulate in reserves@23.3-24.0 inside seg2 (b1 14.9 vs14.8 kept). S2 head38.0 kept; b1 50.3->42.3 Will t",
+ "states": {
+  "s1_b2": 23.3,
+  "s2_b1": 42.3,
+  "s2_b2": 47.1,
+  "s2_b3": 50.28,
+  "s3_h": 58.88,
+  "s3_b1": 61.7,
+  "s3_b2": 82.04,
+  "s3_b3": 96.26,
+  "s3_b4": 110.1,
+  "s4_h": 123.28,
+  "s4_b1": 131.92,
+  "s4_b2": 143.5,
+  "s4_b3": 155.7
+ }
+}

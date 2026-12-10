@@ -1,0 +1,19 @@
+{
+ "key": "72-en",
+ "note": "AV-sync ASR-aligned; Content-shift (analyze seg-count mapping misleading; ASR anchors true, matched 18-52/seg, seg18/19 numbers verified A construction@215.7/If@226.6, no false anchors). S1 swap only, times kept 11.1/21.7 vs seg2 11.7/seg3 22.1. S2: head 41.8 during seg4 unbilled-vs-unrecorded ->58.64 seg5 question; b1 56.6->65.82 seg6 test (anything left@67.9-68.7); b2 63.8->81.3 remaining condition@81.3-82.7/further",
+ "states": {
+  "s2_h": 58.64,
+  "s2_b1": 65.82,
+  "s2_b2": 81.3,
+  "s2_b3": 90.3,
+  "s3_h": 106.96,
+  "s3_b1": 108.6,
+  "s3_b2": 114.2,
+  "s3_b3": 122.8,
+  "s3_b4": 134.8,
+  "s4_h": 138.82,
+  "s4_b1": 141.0,
+  "s4_b2": 155.9,
+  "s4_b3": 184.48
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "key": "70-en",
+ "note": "AV-sync ASR-aligned; ASR anchors word-verified true (EN matched 27-73/seg retimed, no false anchors): s2_b2 50.4->48.36 Lease payments@48.4 LAG2.0; leads s3_b4 149.8->154.16 Presentation@154.2, s4_h 166.9->171.72 The lessor@171.7, s4_b1 170.8->175.72 A lessor classifies@175.7, s4_b2 184.7->189.44 A finance lease@189.4, s4_b3 203.4->205.86 In a sale-and-leaseback@205.9. Remaining |delta|<=1.6 (s1_b1-1.6, s3_b3-1.5). Bu",
+ "states": {
+  "s2_b2": 48.36,
+  "s3_b4": 154.16,
+  "s4_h": 171.72,
+  "s4_b1": 175.72,
+  "s4_b2": 189.44,
+  "s4_b3": 205.86
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "key": "70-ar",
+ "note": "AV-sync ASR-aligned; Timing: only |delta|>=2 is s3_b3 shipped143.7 vs seg11 ومدة الإيجار@141.2 (start_est141.18, matched22/words) LAG2.5 ->141.18; anchor true, no false anchors. Remaining |delta|<=1.9 (s4_h+1.9, s2_b3+1.8, s2_b2+1.7). Bullets otherwise match spoken segs (exemptions seg3, liability/payments/ROU seg5-7, interest/remeasurement/term/presentation seg9-12, lessor classify/finance-operating/sale-leaseback se",
+ "states": {
+  "s3_b3": 141.18
+ }
+}

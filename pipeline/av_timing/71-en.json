@@ -1,0 +1,19 @@
+{
+ "key": "71-en",
+ "note": "AV-sync ASR-aligned; ASR anchors word-verified true (EN matched 20-106/seg retimed, no false anchors), all leads retimed: s1_b1 10.6->13.56 Its main driver@13.6, s1_b2 23.2->25.4 The standard applies@25.4, s2_h 31.8->34.78 The standard's heart@34.8, s2_b1 72.7->75.62 The operating category@75.6, s2_b2 86.1->89.86 The investing category@89.9, s2_b3 102.4->105.22 The financing category@105.2, s3_b2 162.0->167.14 Aggrega",
+ "states": {
+  "s1_b1": 13.56,
+  "s1_b2": 25.4,
+  "s2_h": 34.78,
+  "s2_b1": 75.62,
+  "s2_b2": 89.86,
+  "s2_b3": 105.22,
+  "s3_b2": 167.14,
+  "s3_b3": 180.04,
+  "s3_b4": 190.16,
+  "s4_h": 213.38,
+  "s4_b1": 215.5,
+  "s4_b2": 223.66,
+  "s4_b3": 242.06
+ }
+}

@@ -13,11 +13,11 @@
     "bullets": [
      [
       "✓",
-      "44 ملاحظة متكررة من تقرير فحص SOCPA"
+      "تقرير SOCPA بملاحظات فحص متكررة في مكاتب وارتباطات مختلفة"
      ],
      [
       "✓",
-      "كل حالة: الفاحص لقى إيه، وليه، وعلاجها إيه"
+      "44 حالة تدريبية: الفاحص لقى إيه، وليه، وعلاجها إيه"
      ]
     ]
    },
@@ -26,15 +26,15 @@
     "bullets": [
      [
       "؟",
-      "التخطيط 10 ملاحظات والتنفيذ 14 — قلب الارتباط"
+      "التخطيط 10: من نظامية التعيين وقبول العميل لاختبارات الرقابة"
      ],
      [
       "؟",
-      "الاستنتاج والتقرير 5 وإدارة جودة المكتب 6"
+      "التنفيذ 14: إجراء اتنفذ، ولا اتوثق بما يثبت تنفيذه ونتايجه؟"
      ],
      [
       "؟",
-      "إجراءات متفق عليها 4 ومكافحة غسل أموال 5"
+      "استنتاج وتقرير 5، جودة مكتب 6، متفق عليها 4، غسل أموال 5"
      ]
     ]
    },
@@ -64,7 +64,7 @@
     "bullets": [
      [
       "١",
-      "نظامية التعيين وقبول العميل من أول ملف"
+      "نظامية تعيين مراجع الحسابات والتوثيق اللي يثبتها من أول ملف"
      ],
      [
       "٢",
@@ -100,11 +100,11 @@
     "bullets": [
      [
       "✓",
-      "44 recurring findings from SOCPA's inspection report"
+      "Recurring findings in SOCPA's inspection report, across firms"
      ],
      [
       "✓",
-      "Each case: what the inspector found, why, and the fix"
+      "44 training cases — each: what was found, why, and the fix"
      ]
     ]
    },
@@ -113,15 +113,15 @@
     "bullets": [
      [
       "?",
-      "Planning 10 and execution 14 — the heart of the engagement"
+      "Planning 10: appointment regularity and acceptance to controls tests"
      ],
      [
       "?",
-      "Conclusion and reporting 5, firm quality management 6"
+      "Execution 14: performed, or documented to prove it and its results?"
      ],
      [
       "?",
-      "Agreed-upon procedures 4 and anti-money-laundering 5"
+      "Conclusion 5, firm quality 6, agreed-upon 4, anti-money-laundering 5"
      ]
     ]
    },
@@ -151,7 +151,7 @@
     "bullets": [
      [
       "1",
-      "Appointment regularity and client acceptance from the very first file"
+      "Appointment regularity and the documentation proving it, from file one"
      ],
      [
       "2",

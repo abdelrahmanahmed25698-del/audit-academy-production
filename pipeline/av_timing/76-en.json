@@ -1,0 +1,17 @@
+{
+ "key": "76-en",
+ "note": "AV-sync ASR-aligned; Live narration is older concise script (seg2 matched 10/78 vs revised pipeline text); analyze false/misleading anchors rejected: s1_b1 est12.9 is seg2 tail, bullet headlines seg2 difference@10.24 so shipped10.03 is correct; s4_h seg11 None and s4_b1 est95.86/s5_b2 est136.97 are alignment failures, ASR words prove spoken order. Content-shift scenes2-4: bullets summarise head/detail segments but shi",
+ "states": {
+  "s2_b1": 37.98,
+  "s2_b2": 40.76,
+  "s3_h": 54.76,
+  "s3_b1": 59.12,
+  "s3_b2": 62.2,
+  "s3_b3": 66.12,
+  "s4_h": 77.82,
+  "s4_b1": 80.46,
+  "s4_b2": 81.9,
+  "s4_b3": 91.36,
+  "s5_b2": 146.38
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "key": "78-ar",
+ "note": "AV-sync ASR-aligned; Sequential shipped reveals lag content by one segment from s1_b3 (analyze deltas vs assigned seg all <2s, but bullet-vs-spoken shifted): retime to ASR first mention of bullet content. s1_b3 venture ومشروع مشترك@36.74 (shipped40.47, during step1); s2_h steps1-2@40.8 seg4 (52.47); s2_b1 لو مفيش كيان@45.5 (59.1); s2_b2 legal form seg6@57.9 (73.6); s3_h terms seg7@72.38 (87.33); s3_b1 لو العقد@76.92 (",
+ "states": {
+  "s1_b3": 36.74,
+  "s2_h": 40.8,
+  "s2_b1": 45.5,
+  "s2_b2": 57.9,
+  "s3_h": 72.38,
+  "s3_b1": 76.92,
+  "s3_b2": 86.5,
+  "s4_h": 103.68,
+  "s4_b1": 123.2,
+  "s4_b2": 134.34,
+  "s4_b3": 152.7,
+  "s5_h": 168.68,
+  "s5_b1": 170.26,
+  "s5_b2": 182.16,
+  "s5_b3": 198.76
+ }
+}

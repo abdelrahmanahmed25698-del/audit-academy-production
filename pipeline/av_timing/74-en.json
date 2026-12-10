@@ -1,0 +1,20 @@
+{
+ "key": "74-en",
+ "note": "AV-sync ASR-aligned; Content-shift (analyze mapping one seg late s2-s4; EN anchors true matched near-full, no false anchors). S1 b1 12.8 seg2 kept; b2 23.5->16.6 right classification@16.4-16.6 changes disclosure@17.2-18.1/auditor work@20.3-21.4 inside seg2 (seg3 sorting rule plays shown). S2 head29.7->27.74 seg4 Ask three questions@27.7-28.4 lag2.0; b1 40.8->30.3 Question one monetary amount@30.3-32.4; b2 53.2->39.2 s",
+ "states": {
+  "s1_b2": 16.6,
+  "s2_h": 27.74,
+  "s2_b1": 30.3,
+  "s2_b2": 39.2,
+  "s2_b3": 51.5,
+  "s3_h": 68.6,
+  "s3_b1": 70.2,
+  "s3_b2": 79.18,
+  "s3_b3": 89.94,
+  "s3_b4": 103.42,
+  "s4_h": 135.38,
+  "s4_b1": 139.4,
+  "s4_b2": 142.0,
+  "s4_b3": 154.38
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "key": "71-ar",
+ "note": "AV-sync ASR-aligned; ASR anchors word-verified true, no false anchors: leads s1_b2 22.1->24.58 المعيار بيتطبق@24.6-25.5, s2_b1 68.0->70.57 وأولها فئة التشغيل@70.4-71.2 (start_est70.57), s2_b2 81.7->85.1 وفئة الاستثمار@85.1, s3_b3 178.2->180.2 وبند أخرى@180.2. Remaining |delta|<=1.9 (s2_b3-1.9, s2_h-1.7, s1_b1-1.6 at seg2). Bullets otherwise match spoken segs (mandatory2027 seg3, operating/investing/financing seg5-7, M",
+ "states": {
+  "s1_b2": 24.58,
+  "s2_b1": 70.57,
+  "s2_b2": 85.1,
+  "s3_b3": 180.2
+ }
+}

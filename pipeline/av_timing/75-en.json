@@ -1,0 +1,10 @@
+{
+ "key": "75-en",
+ "note": "AV-sync ASR-aligned; Retime leads/lag word-verified true anchors: s1_b2 24.2 vs seg3 The@26.36 lead2.2, s2_h 39.0 vs seg4 Let@41.24 lead2.2, s2_b3 74.1 vs seg7 Then@72.14 lag2.0, s3_b4 118.7 vs seg12 And@121.10 lead2.4. Others |delta|<=1.7 left (s3_b3 -1.7, s3_b1 -1.4, s4_h -1.4). Content: scene3 patterns, s4_b2/b3, scene5 match spoken; scene1/2 bullets summarised across segments anticipating next segment and s4_b1 ad",
+ "states": {
+  "s1_b2": 26.36,
+  "s2_h": 41.24,
+  "s2_b3": 72.14,
+  "s3_b4": 121.1
+ }
+}
