@@ -1,0 +1,12 @@
+{
+ "key": "66-ar",
+ "note": "AV-sync fix 11 Dec 2026: reveals re-timed to ASR-aligned (faster-whisper small, word timestamps) actual narration points; shipped word-share reveals led/lagged up to ~17s (s2_b1 amortised-cost bullet shown at 38.7s, spoken 56.0s; s1_b2 ECL/hedge bullet shown 27.2s after spoken 22.7-27.9s). Bullet s5_b2 text corrected in topics/66.json (was Stage-2 transfer; narration is simplified approach, no stages). Outro domain fixed in build_prod.py LANG_CONF.",
+ "states": {
+  "s1_h": 2.42, "s1_b1": 19.9, "s1_b2": 22.7,
+  "s2_h": 36.5, "s2_b1": 55.96, "s2_b2": 62.64, "s2_b3": 82.2,
+  "s3_h": 112.64, "s3_b1": 134.56, "s3_b2": 153.2, "s3_b3": 173.98, "s3_b4": 199.9,
+  "s4_h": 221.62, "s4_b1": 226.7, "s4_b2": 246.4, "s4_b3": 268.54,
+  "s5_h": 293.26, "s5_b1": 296.9, "s5_b2": 317.76,
+  "takeaway": 334.56
+ }
+}

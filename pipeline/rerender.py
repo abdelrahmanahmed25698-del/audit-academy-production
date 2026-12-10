@@ -52,8 +52,8 @@ _spec = importlib.util.spec_from_file_location(
 bp = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(bp)
 
-SITES = {"ar": "https://abdelrahman-audit-academy.pages.dev",
-         "en": "https://audit-academy-en.pages.dev"}
+SITES = {"ar": "https://auditdose.pages.dev",
+         "en": "https://auditdose-en.pages.dev"}
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
       "AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/131.0 Safari/537.36")
@@ -197,6 +197,53 @@ def build_timing(states_meta, trans_frames, total_frames, seg_texts):
             "total_s": round(total_frames / FPS, 3),
             "total_frames": total_frames,
             "segments": segments, "states": states}
+
+
+def apply_av_timing_override(timing, key):
+    """AV-sync fix (owner order 10 Dec 2026 23:42): if
+    pipeline/av_timing/<key>.json exists, its {"states": {sid: start_s}}
+    map re-times those slide reveals to the ASR-aligned narration
+    points instead of the shipped word-share apportioned times.
+    Title/endcard anchors are never overridden; starts must stay
+    strictly monotonic with >= MIN_STATE_FRAMES per state."""
+    path = os.path.join(BASE, "av_timing", key + ".json")
+    if not os.path.exists(path):
+        return None
+    spec = json.load(open(path, encoding="utf-8"))
+    overrides = spec.get("states") or {}
+    states = timing["states"]
+    known = {s["state"] for s in states}
+    bad = [k for k in overrides if k not in known
+           or k in ("title", "endcard")]
+    if bad:
+        raise RuntimeError(f"av_timing override bad states: {bad}")
+    for s in states:
+        if s["state"] in overrides:
+            s["shipped_start"] = s["start"]
+            s["start"] = round(float(overrides[s["state"]]), 3)
+    total = timing["total_s"]
+    cum = 0
+    for i, s in enumerate(states):
+        s["end"] = (states[i + 1]["start"] if i + 1 < len(states)
+                    else total)
+        if s["end"] <= s["start"]:
+            raise RuntimeError(
+                f"av_timing override non-monotonic at {s['state']}: "
+                f"{s['start']}..{s['end']}")
+        s["frames"] = round((s["end"] - s["start"]) * FPS)
+        if s["frames"] < MIN_STATE_FRAMES:
+            raise RuntimeError(
+                f"av_timing override state {s['state']} only "
+                f"{s['frames']} frames (< {MIN_STATE_FRAMES})")
+        s["frame_start_s"] = round(cum / FPS, 3)
+        cum += s["frames"]
+        s["frame_end_s"] = round(cum / FPS, 3)
+    timing["total_frames"] = cum
+    print(f"av_timing override applied for {key}: "
+          f"{sorted(overrides)} (note: {spec.get('note', '')})",
+          flush=True)
+    return {"file": "pipeline/av_timing/" + key + ".json",
+            "states": overrides, "note": spec.get("note", "")}
 
 
 # -------------------------------------------------------------- encode
@@ -355,6 +402,7 @@ def rerender(num, lang, url_arg):
         print("segment texts unavailable (report only):", e, flush=True)
         seg_texts = []
     timing = build_timing(states_meta, trans, total_frames, seg_texts)
+    av_override = apply_av_timing_override(timing, KEY)
     json.dump(timing, open(os.path.join(RWORK, "timing.json"), "w",
                            encoding="utf-8"), ensure_ascii=False, indent=1)
 
@@ -429,6 +477,7 @@ def rerender(num, lang, url_arg):
               "output_duration_s": round(out_duration, 3),
               "duration_deviation_pct": round(dev * 100, 3),
               "scene_threshold": th, "transition_frames": trans,
+              "av_timing_override": av_override,
               "anchors": anchors,
               "loudness": summary["loudness"],
               "streamhash_source": src_hash,
