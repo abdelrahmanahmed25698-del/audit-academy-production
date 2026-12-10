@@ -6,7 +6,7 @@
  "chip": "ISRS 4410",
  "ar": {
   "title": "مهام التجميع — من غير تأكيد، ومن غير إخفاء للدور",
-  "take_text": "التجميع شغل محاسبي من غير أي تأكيد: مهمتك الدقة والاكتمال وشكل العرض، وأي معلومة غلط تعرفها ما ينفعش تعدي في صمت",
+  "take_text": "التجميع شغل محاسبي من غير أي تأكيد: الدقة والاكتمال مسؤولية الإدارة، ومهمتك شكل العرض — وأي معلومة غلط تعرفها ما ينفعش تعدي في صمت",
   "scenes": [
    {
     "head": "التجميع ده إيه بالظبط؟",
@@ -93,7 +93,7 @@
  },
  "en": {
   "title": "Compilation Engagements — No Assurance, No Hiding the Role",
-  "take_text": "A compilation is accounting work with no assurance at all: your job is accuracy, completeness and presentation form — and information you know is wrong may never pass in silence",
+  "take_text": "A compilation is accounting work with no assurance at all: accuracy and completeness are management’s responsibility, presentation form is yours — and information you know is wrong may never pass in silence",
   "scenes": [
    {
     "head": "What Exactly Is a Compilation?",
