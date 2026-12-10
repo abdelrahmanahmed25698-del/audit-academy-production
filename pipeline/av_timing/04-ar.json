@@ -1,0 +1,20 @@
+{
+ "key": "04-ar",
+ "note": "AV-sync ASR-aligned reveal re-timing; Bullets shifted one segment late in scenes2-4 (shipped follows sequential seg assignment, content is earlier). s1_h seg1 2.04/2.4 ok; b1 FS-level phrase seg2 @14.28 shipped11.03 lead3.3; b2 assertion-level seg2 @16.52 shipped21.1 lag4.6. s2_h link rule seg4 29.22 shipped32.13 lag2.9; b1 account/disclosure seg4 @35.36 shipped52.77 (during assertion list seg5) lag17.4; b2 assertion list seg5 49.67 s",
+ "states": {
+  "s1_b1": 14.28,
+  "s1_b2": 16.52,
+  "s2_h": 29.22,
+  "s2_b1": 35.36,
+  "s2_b2": 49.67,
+  "s2_b3": 58.62,
+  "s3_h": 67.46,
+  "s3_b1": 78.38,
+  "s3_b3": 98.26,
+  "s3_b4": 104.52,
+  "s4_h": 121.94,
+  "s4_b1": 128.14,
+  "s4_b2": 138.26,
+  "s4_b3": 147.06
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "key": "06-en",
+ "note": "AV-sync ASR-aligned reveal re-timing; Outro: live file '06-الرقابة وتقنية المعلومات.mp4' has no auditdoseNNN suffix = pre-outro-fix render, old domain expected; re-render fixes. Content-shift defect s1_b2: bullet 'Operated effectively all period?' is Question 2 spoken ASR 15.32-19.70 (word Question@15.32) inside seg2, but shipped reveal 25.67 at seg3 (mixing-error recap) = ~10.4s lag; analyze delta 0.4 misleading (maps b2->seg3). Fix ",
+ "states": {
+  "s1_b2": 15.32
+ }
+}

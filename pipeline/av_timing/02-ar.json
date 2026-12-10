@@ -1,0 +1,10 @@
+{
+ "key": "02-ar",
+ "note": "AV-sync ASR-aligned reveal re-timing; Shipped vs ASR actual: s1_b1 10.8 vs seg2 8.76 (lag 2.0); s1_b2 18.3 but its content (both keep updating) spoken mid-seg3 at ASR word 22.5 (lead 4.2); s2_b3 54.0 but direction/supervision/review content spoken mid-seg7 at 59.3 (lead 5.3); s4_h 134.3 vs seg13 124.6 (lag 9.7, scene3 held ~10s into seg13). All other states |delta|<=1.9 (s3_b2 -1.9, s3_b3 -1.6). Bullet contents otherwise match spoken ",
+ "states": {
+  "s1_b1": 8.76,
+  "s1_b2": 22.5,
+  "s2_b3": 59.3,
+  "s4_h": 124.6
+ }
+}

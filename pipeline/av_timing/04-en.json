@@ -1,0 +1,19 @@
+{
+ "key": "04-en",
+ "note": "AV-sync ASR-aligned reveal re-timing; Same one-segment-late shift as 04-ar in scenes2-4. s1_h seg1 1.78/2.4 ok; b1 FS-level seg2 @15.14 shipped10.8 lead4.3; b2 assertion-level seg2 @18.10 shipped21.87 lag3.8. s2_h seg4 33.1 shipped34.47 ok (<2); b1 account/disclosure seg4 @37.80 shipped51.23 (assertion list seg5); b2 assertion list seg5 51.38 shipped59.63 (inherent seg6); b3 inherent likelihood/magnitude seg6 61.66 shipped69.93 (facto",
+ "states": {
+  "s1_b1": 15.14,
+  "s1_b2": 18.1,
+  "s2_b1": 37.8,
+  "s2_b2": 51.38,
+  "s2_b3": 61.66,
+  "s3_h": 71.82,
+  "s3_b1": 78.29,
+  "s3_b3": 101.52,
+  "s3_b4": 107.54,
+  "s4_h": 124.68,
+  "s4_b1": 131.68,
+  "s4_b2": 143.3,
+  "s4_b3": 153.28
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "key": "01-ar",
+ "note": "AV-sync ASR-aligned reveal re-timing; Timing shipped vs ASR actual: s2_b1 47.0 vs 44.71 (lag 2.3), takeaway 228.5 vs 226.52 (lag 2.0) -> retime to actuals. All other states |delta|<=1.9 (worst s5_b2 +1.9, s4_b1 +1.7, s3_b1 -1.6). Content: scenes1,2,5 and s3_b1-b3 match their segments; s3_b4 and all scene4 bullets are shifted one segment behind narration (bullet shown while next topic is spoken) -> bullet_fixes rewrite them to the segm",
+ "states": {
+  "s2_b1": 44.71,
+  "takeaway": 226.52
+ }
+}

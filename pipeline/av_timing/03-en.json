@@ -1,0 +1,9 @@
+{
+ "key": "03-en",
+ "note": "AV-sync ASR-aligned reveal re-timing; s1_h shipped2.4/seg1 2.3 ok; s1_b1 'which misstatement could change decision' spoken seg1 @5.42 (ASR 'which') but shipped12.6 lag7.2 ->5.42; s1_b2 start-with-user seg3 24.08 shipped23.8 ok. s2_h seg4 32.56/32.2, b1 seg5 38.62/38.4, b2 seg6 49.38/49.3, b3 seg7 69.86/68.5 all <2s and content matches. s3_h seg8 78.32/78.4, b1 seg9 83.54/84.1, b2 seg10 91.62/92.7, b3 seg11 102.1/102.4, b4 specific-mat",
+ "states": {
+  "s1_b1": 5.42,
+  "s4_h": 134.48,
+  "s4_b3": 207.9
+ }
+}

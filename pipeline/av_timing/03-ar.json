@@ -1,0 +1,10 @@
+{
+ "key": "03-ar",
+ "note": "AV-sync ASR-aligned reveal re-timing; Shipped vs ASR actual: s4_h 131.4 vs seg13 128.7 (lag 2.7); s4_b1 138.4 vs seg14 136.18 (lag 2.2); s4_b3 183.2 at seg16 start but its content (evaluate uncorrected misstatements individually/in aggregate, quantitatively/qualitatively) spoken late in seg16 at ASR word 196.6 (lead 13.4, while narration covers revising materiality); s5_b2 221.2 vs seg19 219.2 (lag 2.0). All other states |delta|<=1.4.",
+ "states": {
+  "s4_h": 128.7,
+  "s4_b1": 136.18,
+  "s4_b3": 196.6,
+  "s5_b2": 219.2
+ }
+}
