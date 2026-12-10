@@ -187,9 +187,9 @@
   "والتانية تكاليف التحويل: التكاليف المباشرة للإنتاج، زائد تحميل منظم من تكاليف الإنتاج غير المباشرة الثابتة والمتغيرة اللي بتحول المواد لمنتج تام.",
   "والتالتة أي تكاليف أخرى اتكبدت فقط عشان المخزون يوصل لحالته ومكانه الحاليين — زي تصميم منتج لعميل محدد — وده باب ضيق مش مفتوح لأي مصروف.",
   "وحدود التكلفة وصيغها فيها قواعد صارمة.",
-  "بره التكلفة تمامًا: الهدر غير الطبيعي في المواد والعمالة، وتكاليف التخزين إلا لو ضرورية للإنتاج، والمصروفات الإدارية العامة، وتكاليف البيع — دي مصروفات فترة مش تكلفة مخزون.",
+  "بره التكلفة: الهدر غير الطبيعي في المواد والعمالة أو تكاليف الإنتاج الأخرى، وتكاليف التخزين إلا لو كانت ضرورية في عملية الإنتاج قبل مرحلة إنتاج تالية، والمصروفات الإدارية اللي مش بتساهم في وصول المخزون لحالته ومكانه الحاليين، وتكاليف البيع. دي بتتسجل مصروفات فترة مش تكلفة مخزون.",
   "والتحميل الثابت بيتحسب على أساس الطاقة الإنتاجية العادية: في فترات الإنتاج المنخفض التكلفة الثابتة غير المحملة بتروح مصروف، مش بتتوزع على وحدات أقل فتضخم تكلفة الوحدة.",
-  "وصيغ قياس التكلفة المسموحة: الوارد أولًا يصرف أولًا، أو المتوسط المرجح — وبتتطبق باتساق على المخزون المتشابه في الطبيعة والاستخدام.",
+  "وصيغ تحديد تكلفة المخزون المسموحة بتختلف حسب طبيعة الأصناف: الأصناف اللي مش قابلة للتبادل العادي، أو المنتجات المخصصة لمشروعات محددة، بتستخدم طريقة التحديد المحدد لتكلفة كل صنف. أما الأصناف القابلة للتبادل العادي، فبنستخدم الوارد أولًا يصرف أولًا أو المتوسط المرجح، وبتتطبق نفس الصيغة باتساق على المخزون المتشابه في الطبيعة والاستخدام.",
   "وصيغة الوارد أخيرًا يصرف أولًا ممنوعة صراحة في المعيار، لأنها بتشوه تكلفة المبيعات وأرصدة المخزون في بيئات الأسعار المتغيرة.",
   "والشق التاني من القياس هو صافي القيمة القابلة للتحقق واختبار نزول التكلفة.",
   "الصافي ده هو سعر البيع المقدر في سياق النشاط العادي، ناقص التكاليف المقدرة للإتمام والتكاليف المقدرة اللازمة لإتمام البيع.",
@@ -197,7 +197,7 @@
   "والتقييم بيتراجع كل فترة: لو الظروف اللي سببت التخفيض زالت أو سعر البيع ارتفع، التخفيض بيترد في حدود مبلغه الأصلي — التخفيض مش حكم نهائي.",
   "خلينا نشوف مثال سريع بيجمع الطرفين:",
   "منتج تام تكلفته مية، وبسبب تغير السوق سعر بيعه المتوقع بقى تسعين، وتكاليف بيعه المقدرة خمسة.",
-  "صافي القيمة القابلة للتحقق خمسة وتمانين — أقل من التكلفة — فالمخزون بيتخفض لخمسة وتمانين وبيتسجل التخفيض مصروف في الفترة، مع إفصاح عن مبلغ التخفيض وظروفه.",
+  "صافي القيمة القابلة للتحقق خمسة وتمانين — أقل من التكلفة — فالمخزون بيتخفض لخمسة وتمانين، والفرق خمسة عشر بيتسجل مصروف في الفترة، مع الإفصاح عن مبلغ التخفيض. ولو حصل رد لتخفيض سابق، لازم كمان نفصح عن مبلغ الرد والظروف أو الأحداث اللي أدت ليه.",
   "والخلاصة اللي تفتكرها: المخزون بيتقاس بالأقل من التكلفة وصافي القيمة القابلة للتحقق: تكلفة بتشمل كل ما وصّله لحالته ومكانه، وصيغة تكلفة ثابتة، وتخفيض بيتعمل بند بند وبيترد لما سببه يزول."
  ],
  "segs_en": [
@@ -209,9 +209,9 @@
   "Second, costs of conversion: the direct costs of production, plus a systematic allocation of fixed and variable production overheads that convert materials into finished goods.",
   "Third, any other costs incurred only in bringing the inventories to their present location and condition — such as designing a product for a specific customer — a narrow door, not open to any expense.",
   "Cost's boundaries and formulas carry strict rules.",
-  "Entirely outside cost: abnormal waste of materials and labour, storage costs unless necessary for production, general administrative overheads, and selling costs — those are period expenses, not inventory cost.",
+  "Excluded from inventory cost are abnormal amounts of wasted materials, labour or other production costs; storage costs unless they are necessary in the production process before a further production stage; administrative overheads that do not contribute to bringing inventories to their present location and condition; and selling costs. These are recognised as expenses in the period incurred.",
   "Fixed overhead is allocated on the basis of normal production capacity: in low-production periods, unallocated fixed overhead goes to expense rather than being spread over fewer units and inflating unit cost.",
-  "The permitted cost formulas are first-in-first-out, or weighted average cost — applied consistently to inventories similar in nature and use.",
+  "Inventory cost assignment depends on the nature of the items. Specific identification is used for items that are not ordinarily interchangeable and for goods or services produced and segregated for specific projects. For ordinarily interchangeable items, the permitted cost formulas are FIFO and weighted average, applied consistently to inventories with a similar nature and use.",
   "The last-in-first-out formula is expressly prohibited by the standard, because it distorts cost of sales and inventory balances in changing-price environments.",
   "The second side of measurement is net realisable value and the test for cost write-down.",
   "That net value is the estimated selling price in the ordinary course of business, less the estimated costs of completion and the estimated costs necessary to make the sale.",
@@ -219,7 +219,7 @@
   "The assessment is reviewed every period: if the circumstances that caused the write-down disappear or the selling price rises, the write-down is reversed, up to the amount of the original write-down — a write-down is not a final verdict.",
   "Let us see a quick example joining both sides:",
   "A finished product costs 100, and due to a market change its expected selling price is now 90, with estimated selling costs of 5.",
-  "Net realisable value is 85 — below cost — so the inventory is written down to 85, the write-down is recorded as an expense of the period, with disclosure of the write-down amount and its circumstances.",
+  "Net realisable value is 85, below the original cost of 100. Therefore, inventory is written down to 85, and the write-down of 15 is recognised as an expense in the period. The amount of the write-down is disclosed. If a previous write-down is reversed, the amount of the reversal and the circumstances or events leading to it must also be disclosed.",
   "The takeaway: inventories are measured at the lower of cost and net realisable value: a cost including everything that brought them to their condition and location, a consistent cost formula, and a write-down made item by item and reversed when its cause disappears."
  ]
 }
