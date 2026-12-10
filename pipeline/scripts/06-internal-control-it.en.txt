@@ -11,9 +11,9 @@
 11. And if you find a deviation — the control was not applied once — do not wave it through: understand its nature, cause and frequency. A systematic deviation is one thing; an isolated slip is another.
 12. Based on that understanding, reassess your reliance: you may expand the sample, reduce the reliance, or abandon it entirely and increase your substantive work.
 13. And there is a layer many forget, standing behind everything above: the data and reports your own work is built on.
-14. Any report or data extract from the client's system that you use in your procedures is information produced by the entity — and you must test its accuracy and completeness before relying on it.
+14. Any report or data extract from the client's system that you use as audit evidence must be evaluated for reliability and suitability for your purpose. This includes, as necessary in the circumstances, obtaining evidence about its accuracy and completeness and evaluating whether it is sufficiently precise and detailed for your audit procedure.
 15. That means agreeing the report back to its source and testing the extraction logic and filters, because an incomplete report makes your sample and your conclusions rest on a wrong base.
-16. Behind all of it sit IT general controls: access, changes and operations. If those are weak, even an application control that looks like it works cannot give you comfort.
+16. Behind some application controls sit IT general controls covering access, program changes and IT operations. If the general IT controls relevant to an application or its data are deficient, evaluate the impact on the reliability of the specific application control or report, consider alternative controls and design additional procedures where necessary. A weakness in one IT general control does not automatically invalidate every application control.
 17. Let us see a quick example:
 18. You want to rely on the control over approving contractor payments before payment. Seeing a signature on a sample is not enough.
 19. Examine the system access rights, the log of overrides and their reviews, the quality of the extraction of the payments-due report, and the evidence of approval before each payment — only then is your reliance decision built on evidence.
