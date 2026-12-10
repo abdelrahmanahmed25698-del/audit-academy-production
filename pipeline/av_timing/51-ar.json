@@ -1,0 +1,7 @@
+{
+ "key": "51-ar",
+ "note": "AV-sync ASR-aligned; Live AR narration is older concise version (no IFRS18 rename/estimate-disclosure; low script match is version difference, anchors verified in ASR segments/words, not false): seg starts 1.7/12.34/26.8/33.64/37.91/51.18/61.08/70.28/74.78/84.82/96.58/107.02/118.66/123.02/131.06/139.44/149.5/152.16/163.56/176.48 vs shipped, all |delta|<=1.4 (worst s5_b2 +1.4, s2_b2 -1.4) -> no seg-start retiming. Cont",
+ "states": {
+  "s1_b2": 17.48
+ }
+}

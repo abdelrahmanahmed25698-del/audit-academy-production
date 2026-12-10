@@ -1,0 +1,11 @@
+{
+ "key": "54-ar",
+ "note": "AV-sync ASR-aligned; Content-shift scene1 (analyze deltas misleading, bullets mapped one seg late): b1 definition أصل ملموس للاستخدام فوق فترة واحدة spoken inside seg1 (ASR أصول ملموسة garbled @6.9-7.6, محتفظ بها للاستخدام@8.1-8.9, أكثر من فترة واحدة@15.2-16.6) but shipped 16.8 ->6.9; b2 recognition منافع مرجحة/تكلفة موثوقة is seg2 (والاعتراف@17.4, start_est 17.47) but shipped 25.6 at seg3 (lag8.1) ->17.47; seg3 (with",
+ "states": {
+  "s1_b1": 6.9,
+  "s1_b2": 17.47,
+  "s3_b2": 116.13,
+  "s3_b3": 132.78,
+  "s3_b4": 153.06
+ }
+}

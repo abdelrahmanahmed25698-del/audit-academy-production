@@ -1,0 +1,14 @@
+{
+ "key": "57-ar",
+ "note": "AV-sync ASR-aligned; Content-shift scene1: bullets both headline seg2 clauses in reverse spoken order -> swap texts, s1_b1 16.8->19.31 seg2 start (والقاعدة@19.1), s1_b2 26.8->24.6 expense clause; seg3 scope exemptions then play with both shown. Leads: s2_h 37.1 vs seg4 39.39 (مفتاح@38.9 الرسملة@39.8) lead2.3 ->39.39, forcing s2_b1 39.8->41.64 seg5 (الأصل المؤهل@41.6, delta-1.8, also keeps >=1s gap). Lags: s4_h 130.0 v",
+ "states": {
+  "s1_b1": 19.31,
+  "s1_b2": 24.6,
+  "s2_h": 39.39,
+  "s2_b1": 41.64,
+  "s4_h": 127.56,
+  "s4_b1": 132.62,
+  "s4_b3": 155.14,
+  "s5_h": 176.0
+ }
+}

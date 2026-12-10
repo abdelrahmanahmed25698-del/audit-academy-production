@@ -1,0 +1,10 @@
+{
+ "key": "52-en",
+ "note": "AV-sync ASR-aligned; Timing vs ASR seg starts (EN matched near-full, anchors word-verified, no false anchors): s2_h 35.1 vs The@32.5 lag2.6->32.5; s2_b1 40.1 vs An@37.84 lag2.3->37.84; s4_h 125.8 vs There@123.7 lag2.1->123.7; s4_b2 139.5 vs If@136.24 lag3.3->136.24. Remaining |delta|<=1.9 (s4_b3 +1.9, s1_b2 +1.7, s2_b3 -1.5). Bullets otherwise match spoken segments. Outro: live auditdose183 predates outro-domain fix (",
+ "states": {
+  "s2_h": 32.5,
+  "s2_b1": 37.84,
+  "s4_h": 123.7,
+  "s4_b2": 136.24
+ }
+}

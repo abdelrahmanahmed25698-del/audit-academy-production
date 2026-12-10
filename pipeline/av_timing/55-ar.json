@@ -1,0 +1,10 @@
+{
+ "key": "55-ar",
+ "note": "AV-sync ASR-aligned; Content-shift s1_b2: other long-term+termination spoken in seg2 (ومنافع أخرى طويلة الأجل@17.62-19.2 ومنافع إنهاء الخدمة@19.62-20.64) but shipped20.3 at seg3 ->17.62 (analyze delta vs seg3 misleading). Timing word-verified (AR anchors checked against ASR words, no false anchors among retimed): s3_b2 shipped121.8 vs وأصول الخطة@125.64 lead3.8 ->125.64; s3_b3 134.1 vs ومعدل الخصم@136.76 (start_est137",
+ "states": {
+  "s1_b2": 17.62,
+  "s3_b2": 125.64,
+  "s3_b3": 136.76,
+  "s3_b4": 148.86
+ }
+}

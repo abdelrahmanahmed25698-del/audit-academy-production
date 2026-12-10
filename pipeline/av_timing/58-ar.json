@@ -1,0 +1,10 @@
+{
+ "key": "58-ar",
+ "note": "AV-sync ASR-aligned; ASR dropout verified: no words 23.2-53.5 (seg2 tail+seg3 unanchored, seg3 start_est None) so s1_b2 shipped 36.3 cannot be phrase-verified and is left unchanged (inside seg2/seg3 span, monotonic); seg4 anchor is real (وبعض@53.5 العلاقات@53.9). Lags: s2_h 59.0 vs seg4 53.52 lag5.5 ->53.52; s2_b1 62.0 vs seg5 56.38 من الأطراف@56.4 lag5.6 ->56.38. Content-shift scene2 (analyze mapping one seg late): b",
+ "states": {
+  "s2_h": 53.52,
+  "s2_b1": 56.38,
+  "s2_b2": 67.4,
+  "s2_b3": 84.0
+ }
+}

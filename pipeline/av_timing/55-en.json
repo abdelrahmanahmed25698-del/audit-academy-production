@@ -1,0 +1,9 @@
+{
+ "key": "55-en",
+ "note": "AV-sync ASR-aligned; False mapping, not a timing error: s1_b2 other long-term+termination shipped17.6 = other@17.54 long-term benefits@17.72-18.22 termination benefits@19.1-19.54 inside seg2, so analyze delta -3.1 vs seg3 start is misleading and s1_b2 is NOT retimed. Timing word-verified (EN matched near-full, no false anchors): s2_h shipped37.2 vs We start@40.16 lead3.0 ->40.16; s2_b1 39.8 vs Short-term benefits@42.5",
+ "states": {
+  "s2_h": 40.16,
+  "s2_b1": 42.59,
+  "s3_b2": 114.34
+ }
+}

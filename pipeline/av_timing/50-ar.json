@@ -1,0 +1,12 @@
+{
+ "key": "50-ar",
+ "note": "AV-sync ASR-aligned; Timing LAGS >=2 retimed to ASR seg starts (AR dialect low match but first words/segments verified, no false anchors): s2_h 31.0 vs نبدأ بنشاط التشغيل@28.32 lag2.7; s2_b1 34.7 vs تدفقات@32.06 التشغيل@33.14 lag2.6 (start_est 32.7 interpolated, word-verified 32.06); s4_h 136.2 vs ولأن الطريقة غير المباشرة@133.72 lag2.5; s4_b1 140.8 vs قبل تطبيق المعيار الدولي 18@138.22 lag2.6; s4_b2 154.8 vs وبعدين ب",
+ "states": {
+  "s2_h": 28.32,
+  "s2_b1": 32.06,
+  "s4_h": 133.72,
+  "s4_b1": 138.22,
+  "s4_b2": 152.3,
+  "s4_b3": 162.86
+ }
+}

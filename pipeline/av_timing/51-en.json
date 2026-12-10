@@ -1,0 +1,17 @@
+{
+ "key": "51-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene1: b1 policy definition Accounting policies@23.46-23.96 inside seg2 (shipped 20.1 headlines seg2 start 21.32, keep) but b2 estimate+error definitions also inside seg2 (Accounting estimates@31.58-32.16, Prior period errors@36.12-36.92) yet shipped 41.8, lag 10.2 vs estimate phrase and before seg3 treatments 46.88 ->31.58. Timing LEADS >=2 retimed to ASR seg starts (EN matched 8-5",
+ "states": {
+  "s1_b2": 31.58,
+  "s2_h": 57.76,
+  "s2_b1": 61.28,
+  "s2_b2": 75.4,
+  "s3_b2": 121.4,
+  "s3_b3": 137.06,
+  "s3_b4": 147.52,
+  "s4_h": 163.08,
+  "s4_b1": 175.64,
+  "s4_b2": 196.14,
+  "s4_b3": 207.8
+ }
+}

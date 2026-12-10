@@ -1,0 +1,9 @@
+{
+ "key": "56-ar",
+ "note": "AV-sync ASR-aligned; Timing word-verified (AR anchors checked): s2_b1 shipped45.5 vs العملية بالعملة الأجنبية@47.74 lead2.2 ->47.74; s4_b1 164.4 vs لو العملة الوظيفية@166.98 lead2.6 ->166.98; s4_b2 174.8 vs وبنود الدخل والمصروف@177.12 lead2.3 ->177.12. False anchor rejected: s5_b2 start_est232.47 but ASR words المديونية@231.54 المستحقة@232.92, so shipped230.4 lead is only1.1 vs true phrase start, NOT retimed. Remainin",
+ "states": {
+  "s2_b1": 47.74,
+  "s4_b1": 166.98,
+  "s4_b2": 177.12
+ }
+}

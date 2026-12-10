@@ -1,0 +1,11 @@
+{
+ "key": "50-en",
+ "note": "AV-sync ASR-aligned; Timing LEADS >=2 retimed to ASR seg starts (EN matched 7-63 words/seg, first words verified, no false anchors): s2_b2 48.6 vs Net operating@51.16 lead2.6; s3_b2 90.2 vs Financing@92.48 lead2.3; s3_b3 100.4 vs Before IFRS 18@103.9 lead3.5; s3_b4 124.2 vs Non-cash@129.39 lead5.2; s4_h 137.8 vs Because the indirect@140.24 lead2.4. Remaining |delta|<=1.9 (s4_b2 -1.9, s4_b1 -1.7). Scene1 mapping correc",
+ "states": {
+  "s2_b2": 51.16,
+  "s3_b2": 92.48,
+  "s3_b3": 103.9,
+  "s3_b4": 129.39,
+  "s4_h": 140.24
+ }
+}

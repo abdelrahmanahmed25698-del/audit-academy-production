@@ -1,0 +1,13 @@
+{
+ "key": "56-en",
+ "note": "AV-sync ASR-aligned; Timing word-verified (EN matched near-full/full, no false anchors): s1_b1 shipped17.3 vs The functional currency@19.46 lead2.2 ->19.46; s2_b2 65.2 vs At each closing date@68.52 lead3.3 ->68.52; s2_b3 77.1 vs Non-monetary@78.92 (start_est79.19) lead1.8-2.1 ->78.92; s4_h 164.0 vs The standard's second axis@160.8 lag3.2 ->160.8; s4_b2 183.8 vs Income and expenses@181.64 lag2.2 ->181.64; s5_b2 238.5 v",
+ "states": {
+  "s1_b1": 19.46,
+  "s2_b2": 68.52,
+  "s2_b3": 78.92,
+  "s4_h": 160.8,
+  "s4_b2": 181.64,
+  "s5_b2": 236.42,
+  "takeaway": 250.64
+ }
+}

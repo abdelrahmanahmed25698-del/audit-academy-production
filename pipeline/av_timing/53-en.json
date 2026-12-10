@@ -1,0 +1,13 @@
+{
+ "key": "53-en",
+ "note": "AV-sync ASR-aligned; Timing vs ASR seg starts (EN matched near-full, anchors word-verified, no false anchors): s1_b2 20.0 vs The@23.1 lead3.1->23.1; s2_h 24.2 vs A@26.5 lead2.3->26.5; s2_b1 31.7 vs The@33.98 lead2.3->33.98; s3_b3 92.7 vs There@94.86 lead2.2->94.86; s3_b4 119.0 vs Unused@121.06 lead2.1->121.06; s4_h 128.4 vs After@130.8 lead2.4->130.8; s4_b1 131.1 vs Deferred@134.26 lead3.2->134.26. Remaining |delta|<=",
+ "states": {
+  "s1_b2": 23.1,
+  "s2_h": 26.5,
+  "s2_b1": 33.98,
+  "s3_b3": 94.86,
+  "s3_b4": 121.06,
+  "s4_h": 130.8,
+  "s4_b1": 134.26
+ }
+}

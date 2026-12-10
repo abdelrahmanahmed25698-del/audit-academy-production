@@ -1,0 +1,10 @@
+{
+ "key": "54-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene1: b1 tangible/use>1 period spoken Tangible@7.7..more than one accounting period@17.0-18.18 in seg1 but shipped18.6 at seg2 (lag10.9 vs phrase) ->7.7; b2 recognition/probable/reliable is seg2 Their recognition@19.3 probable@24.16 reliably@28.9 but shipped30.2 at seg3 (lag10.9) ->19.3; seg3 then plays with both shown. Timing (EN matched 24-54/seg, word-verified, no false anchors)",
+ "states": {
+  "s1_b1": 7.7,
+  "s1_b2": 19.3,
+  "s3_b3": 131.3,
+  "s3_b4": 152.06
+ }
+}

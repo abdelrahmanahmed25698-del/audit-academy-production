@@ -1,0 +1,13 @@
+{
+ "key": "58-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene2 (analyze mapping one seg late): b2 post-employment plans spoken inside seg5 qualifying post-employment benefit plans@76.5-78.2 but shipped 85.9 at seg6 exclusions (lag9.4 vs phrase) ->76.5; b3 exclusions spoken seg6 Out by nature@86.7 but shipped 100.6 at seg7 fellow subsidiaries (lag13.9) ->86.68 seg6 start; seg7 plays with all bullets shown. Leads retimed to ASR actuals: s3_",
+ "states": {
+  "s2_b2": 76.5,
+  "s2_b3": 86.68,
+  "s3_b2": 144.22,
+  "s3_b3": 159.42,
+  "s3_b4": 170.06,
+  "s4_h": 192.26,
+  "s4_b1": 196.14
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "key": "57-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene1: swap bullet texts, s1_b1 16.8->18.18 seg2 start, s1_b2 26.4->22.7 expense clause; seg3 exemptions play with both shown. Leads retimed to ASR actuals: s2_b1 39.3->41.5 seg5 A qualifying asset@41.5 lead2.2; s3_b3 108.3->111.0 Condition three@111.0 lead2.7; s3_b4 120.4->123.26 Capitalization does not start@123.6 lead2.9; s4_h 131.7->134.07 Capitalization continues@133.9 lead2.4;",
+ "states": {
+  "s1_b1": 18.18,
+  "s1_b2": 22.7,
+  "s2_b1": 41.5,
+  "s3_b3": 111.0,
+  "s3_b4": 123.26,
+  "s4_h": 134.07,
+  "s4_b1": 139.72,
+  "s4_b2": 152.88,
+  "s4_b3": 164.38,
+  "s5_h": 184.0
+ }
+}

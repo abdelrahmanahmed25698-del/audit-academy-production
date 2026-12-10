@@ -138,7 +138,7 @@
      ],
      [
       "3",
-      "Formulas: first-in-first-out or weighted average"
+      "Formulas: specific identification, or FIFO or weighted average"
      ],
      [
       "4",
@@ -155,11 +155,11 @@
      ],
      [
       "2",
-      "The write-down is item by item, reviewed each period"
+      "The write-down is item by item, not on total inventory"
      ],
      [
       "3",
-      "It reverses if the circumstances change"
+      "Reviewed each period; it reverses if circumstances change"
      ]
     ]
    },

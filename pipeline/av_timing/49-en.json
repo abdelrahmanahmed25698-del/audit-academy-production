@@ -1,0 +1,16 @@
+{
+ "key": "49-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene1 (analyze deltas misleading, bullets mapped one seg late): b1 definition assets@6.26 held for sale@6.66-7.20 inside seg1 but shipped 17.5 at seg2 measurement (lag 11.2 vs phrase) ->6.26; b2 measurement seg2 start 17.22 (measurement@17.90, lower@20.80 of cost@21.46) but shipped 24.0 at seg3 two-questions (lag 6.8) ->17.22; seg3 then plays with both shown. Timing LEADS >=2 retime",
+ "states": {
+  "s1_b1": 6.26,
+  "s1_b2": 17.22,
+  "s2_b3": 56.6,
+  "s3_b2": 95.74,
+  "s3_b3": 108.26,
+  "s3_b4": 129.34,
+  "s4_h": 137.82,
+  "s4_b1": 143.14,
+  "s4_b2": 152.1,
+  "s4_b3": 162.31
+ }
+}
