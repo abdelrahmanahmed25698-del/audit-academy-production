@@ -1,0 +1,7 @@
+{
+ "key": "33-en",
+ "note": "AV-sync ASR-aligned; Timing: only s4_b1 >=2s - shipped140.8 vs ASR seg13 'Fifth, key audit matters'142.82 lead2.02 ->142.82 (monotonic: s4_h138.5, s4_b2 165.6). All other states |delta|<2 (worst s4_b4 -1.84, s4_h -1.82, takeaway -1.82, s2_b3 -1.66, s2_b1 +1.52) and bullets match spoken segments except bullet_fixes (s4_b4 address unspoken; s5_b2 qualified-only). Outro: live auditdose190 predates outro-domain fix (Decis",
+ "states": {
+  "s4_b1": 142.82
+ }
+}

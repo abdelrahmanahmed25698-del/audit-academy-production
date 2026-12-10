@@ -1,0 +1,12 @@
+{
+ "key": "39-en",
+ "note": "AV-sync ASR-aligned; Scene1 bullets precede their definitions: seg2 (12.28) only says two forms are distinguished; 'corresponding figures' spoken 19.7 and 'comparative financial statements' 26.0 vs shipped s1_b1 10.43 / s1_b2 16.37 (leads 9.3/9.6) -> retime to definition points. Scene2 leads vs high-match ASR anchors verified in words: s2_h 27.57 vs 'We start' 31.58 (-4.0), s2_b1 32.1 vs 'Evaluate' 35.44 (-3.3), s2_b2",
+ "states": {
+  "s1_b1": 19.7,
+  "s1_b2": 26.0,
+  "s2_h": 31.58,
+  "s2_b1": 35.44,
+  "s2_b2": 44.14,
+  "s2_b3": 54.42
+ }
+}

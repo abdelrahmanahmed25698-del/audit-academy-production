@@ -1,0 +1,9 @@
+{
+ "key": "34-en",
+ "note": "AV-sync ASR-aligned; Timing retimes >=2s to ASR content points: s2_b2 shipped53.0 vs seg6 50.26 lag2.74; s4_b2 129.97 vs seg15 133.64 lead3.67; s4_b3 145.13 vs seg16 147.66 lead2.53. Monotonic gaps >=6.6s around changes. All other states |delta|<2 (worst s4_b1 -1.97, takeaway -1.85, s2_b1 +1.81, s2_h +1.78, s4_h -1.54) and bullets match spoken segments except s1_b1 fix. Outro: live file unsuffixed/pre-fix = old domain",
+ "states": {
+  "s2_b2": 50.26,
+  "s4_b2": 133.64,
+  "s4_b3": 147.66
+ }
+}

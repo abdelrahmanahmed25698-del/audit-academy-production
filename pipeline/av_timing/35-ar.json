@@ -1,0 +1,12 @@
+{
+ "key": "35-ar",
+ "note": "AV-sync ASR-aligned; Timing retimes to ASR content points: s2_b1 shipped32.8 vs seg5 35.28 lead2.48; scene3 bullets shifted one segment - s3_b2 'important for understanding audit/responsibilities/report' spoken83.0 (2nd clause seg9) vs shipped97.4 lag14.4, s3_b3 prior-auditor example98.32 vs119.8 lag21.5, s3_b4 distribution restriction121.36 vs127.6 lag6.24 (seg12 dividing-line then holds scene); s4_h137.8 vs seg13 14",
+ "states": {
+  "s2_b1": 35.28,
+  "s3_b2": 83.0,
+  "s3_b3": 98.32,
+  "s3_b4": 121.36,
+  "s4_h": 140.06,
+  "s4_b1": 147.22
+ }
+}

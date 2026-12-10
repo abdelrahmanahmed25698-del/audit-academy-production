@@ -1,0 +1,10 @@
+{
+ "key": "38-en",
+ "note": "AV-sync ASR-aligned; Leads vs ASR actuals: s4_h 100.53 vs 103.24 (-2.7), s4_b1 105.17 vs 108.14 (-3.0), s4_b2 118.67 vs 121.88 (-3.2) -> retime to actuals; anchors verified in words despite low script match (actual narration paraphrases seg15/16: 'The review's close' 103.2, 'If something comes' 108.1, 'If the material misstatement is not corrected, inform governance' 121.9-124.6, 'Document' 131.8). Scene5: s5_b1 antic",
+ "states": {
+  "s4_h": 103.24,
+  "s4_b1": 108.14,
+  "s4_b2": 121.88,
+  "s5_b2": 163.6
+ }
+}

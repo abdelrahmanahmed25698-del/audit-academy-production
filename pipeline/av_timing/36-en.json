@@ -1,0 +1,8 @@
+{
+ "key": "36-en",
+ "note": "AV-sync ASR-aligned; LEADS retimed: s4_h 108.1->110.56 (seg13), s4_b1 112.4->115.18 (seg14). Kept |delta|<2: s1_h 2.4/2.04, s1_b1 12.1/12.32, s1_b2 21.8/22.32, s2_h 30.47/31.36, s2_b1 34.63/35.86, s2_b2 44.67/44.24, s2_b3 54.7/54.92 ASR words, s3_h 68.03/68.0, s3_b1 72.7/72.86, s3_b2 83.07/84.12, s3_b3 90.93/91.82 ASR words (start_est 90.87 is false anchor on 'management'), s3_b4 100.23/101.06, s4_b2 126.37/127.38, s4",
+ "states": {
+  "s4_h": 110.56,
+  "s4_b1": 115.18
+ }
+}

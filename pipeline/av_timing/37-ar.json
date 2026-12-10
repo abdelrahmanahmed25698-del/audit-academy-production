@@ -1,0 +1,8 @@
+{
+ "key": "37-ar",
+ "note": "AV-sync ASR-aligned; Retimed: s1_b2 24.8->26.38 (seg3, bullet rewritten, ASR word اللي at 26.38), s4_b2 125.3->127.28 (seg15 uncorrected material misstatement, lead ~2.0). Kept |delta|<2: s1_h 2.4/1.68, s1_b1 16.13/15.97, s2_h 35.47/34.9, s2_b1 39.33/39.32, s2_b2 48.07/48.81, s2_b3 55.33/56.8, s3_h 68.43/67.48, s3_b1 73.13/73.06, s3_b2 81.5/81.99, s3_b3 91.43/90.62, s3_b4 100.87/99.29, s4_h 112.87/111.96, s4_b1 116.57",
+ "states": {
+  "s1_b2": 26.38,
+  "s4_b2": 127.28
+ }
+}

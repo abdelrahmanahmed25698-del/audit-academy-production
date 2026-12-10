@@ -1,0 +1,7 @@
+{
+ "key": "38-ar",
+ "note": "AV-sync ASR-aligned; Segment-start deltas all |delta|<=1.8 (worst s5_b2 +1.8, takeaway +1.3), but content timing fails in scene5: s5_b1 anticipates the write-down (seg19) while seg18 only gives the flat margin, and s5_b2 shipped 148.17 vs management-refusal spoken 154.9 (lead 6.7) while narration explains the write-down cause. Low-match anchors verified in ASR words (seg15 بلّغ الحوكمة وعدّل استنتاجك 117.9-120.6, seg1",
+ "states": {
+  "s5_b2": 154.9
+ }
+}

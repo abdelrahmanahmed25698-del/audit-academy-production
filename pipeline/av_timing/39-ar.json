@@ -1,0 +1,8 @@
+{
+ "key": "39-ar",
+ "note": "AV-sync ASR-aligned; Scene1 bullets reveal before their content is spoken: seg2 (10.1) only says the standard distinguishes two forms; corresponding figures are defined at ASR أرقام مقارنة 17.5 and comparative statements at قوائم مقارنة 22.7, vs shipped s1_b1 11.7 / s1_b2 16.4 (leads 5.8/6.3) -> retime to definition points. Apparent s4_b1 lag 6.8 is a FALSE anchor: seg13 has no anchor and seg14 start_est 122.59 matche",
+ "states": {
+  "s1_b1": 17.5,
+  "s1_b2": 22.7
+ }
+}

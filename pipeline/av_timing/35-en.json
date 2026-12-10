@@ -1,0 +1,17 @@
+{
+ "key": "35-en",
+ "note": "AV-sync ASR-aligned; LEADS retimed to ASR content point: s1_b1 10.6->13.1 (seg2), s1_b2 22.2->27.36 (seg3, bullet rewritten), s2_h 30.3->35.22, s2_b1 33.5->38.58, s2_b2 41.9->45.64, s4_h 130.4->133.7, s4_b1 136.5->140.42, s4_b2 148.3->150.56. Scene3 bullets are shifted vs seg map (false anchors): b2 text 'relevant to understanding audit/report' is spoken 80.98 in seg9, not seg10, shipped 94.5 lag ~13.5 ->80.98; b3 pre",
+ "states": {
+  "s1_b1": 13.1,
+  "s1_b2": 27.36,
+  "s2_h": 35.22,
+  "s2_b1": 38.58,
+  "s2_b2": 45.64,
+  "s3_b2": 80.98,
+  "s3_b3": 96.44,
+  "s3_b4": 115.08,
+  "s4_h": 133.7,
+  "s4_b1": 140.42,
+  "s4_b2": 150.56
+ }
+}

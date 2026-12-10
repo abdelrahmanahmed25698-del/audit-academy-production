@@ -1,0 +1,9 @@
+{
+ "key": "31-en",
+ "note": "AV-sync ASR-aligned; Retimed |delta|>=2 to ASR content point, anchors verified in asr.json words: s1_b2 20.57->22.58 (The biggest risk@22.58, LEAD2.0), s2_b2 48.77->46.32 (Review@46.32 independent sources, LAG2.5), s5_b2 167.87->164.94 (Verification@164.94 reveals ownership, LAG2.9). All other shipped/ASR |delta|<2 keep: s1_h2.4/1.98 s1_b1 10.13/10.70 s2_h31.77/31.28 s2_b1 36.4/35.51 s2_b3 55.7/56.66 s3_h68.17/68.12 s",
+ "states": {
+  "s1_b2": 22.58,
+  "s2_b2": 46.32,
+  "s5_b2": 164.94
+ }
+}
