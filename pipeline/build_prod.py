@@ -224,7 +224,8 @@ def parse_segments():
 # ---------------------------------------------------------------- synth
 def _is_quota(err):
     s = str(err)
-    return "429" in s or "559" in s or "RESOURCE_EXHAUSTED" in s
+    return ("429" in s or "559" in s or "RESOURCE_EXHAUSTED" in s
+            or "Quota exceeded" in s or "quota" in s.lower())
 
 
 def synth(segs):

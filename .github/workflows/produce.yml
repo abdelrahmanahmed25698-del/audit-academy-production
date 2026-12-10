@@ -18,6 +18,10 @@ on:
         description: "Comma-separated explicit video keys (e.g. 07-ar,12-en). Required; empty fails safely"
         required: false
         default: ""
+      model_pin:
+        description: "Optional TTS_MODEL_PIN bucket to try first (e.g. gemini-3.8-flash-lite-tts)"
+        required: false
+        default: ""
       source:
         description: "TTS source: gemini = AI Studio keys via synth_direct.py (default); openrouter = Protocol v2 CI driver via OpenRouter"
         required: false
@@ -75,6 +79,7 @@ jobs:
       BUILD_MAX_CONCURRENT: "0"
       DRAW_STAGGER_S: ${{ matrix.slot }}
       KEY_SLOT: ${{ matrix.slot }}
+      TTS_MODEL_PIN: ${{ inputs.model_pin }}
       TTS_BIN: ${{ github.workspace }}/pipeline/synth_direct.py
       GEMINI_KEY_1: ${{ secrets.GEMINI_KEY_1 }}
       GEMINI_KEY_2: ${{ secrets.GEMINI_KEY_2 }}

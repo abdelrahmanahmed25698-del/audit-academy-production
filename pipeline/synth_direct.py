@@ -133,7 +133,13 @@ def synth(text, voice, model, style, out_path, pool):
                           "rate": rate, "mime": mime, "key": name}))
         return
     if quota_err is not None:
-        raise quota_err
+        # Compact marker FIRST: callers keep only the last 400 chars of
+        # stderr for _is_quota(); the raw provider body pushed the
+        # HTTP 429 / RESOURCE_EXHAUSTED markers out of that window and
+        # model rotation never fired (B-27 batch1, 11 Dec 2026).
+        raise RuntimeError(
+            f"HTTP 429 RESOURCE_EXHAUSTED quota exceeded on all "
+            f"{len(pool)} keys for {model}: {quota_err}")
     raise RuntimeError(last_err or "synthesis failed on all keys")
 
 

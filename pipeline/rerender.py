@@ -40,6 +40,7 @@ import importlib.util
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -98,7 +99,13 @@ def resolve_source_url(num, lang):
 def download(url, path):
     """Download with Content-Length verification and retries. (A
     silently truncated MP4 still parses — its moov sits at the front
-    with faststart — so the byte count MUST be checked explicitly.)"""
+    with faststart — so the byte count MUST be checked explicitly.)
+    A local path (B-27 pre-publish source) is copied instead."""
+    if os.path.exists(url):
+        shutil.copyfile(url, path)
+        print(f"local source: {url} -> {path} "
+              f"({os.path.getsize(path)} bytes)", flush=True)
+        return
     last = None
     for attempt in range(1, 4):
         try:
