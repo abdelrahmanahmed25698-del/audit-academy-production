@@ -1,9 +1,9 @@
 1. International Accounting Standard 10 governs events occurring after the end of the reporting period and before the financial statements are authorised for issue.
-2. That period is defined precisely: it starts at the end of the reporting period and ends at the authorisation date — the date the statements became authorised for issue outside the entity.
+2. The period begins at the end of the reporting period and ends when the financial statements are authorised for issue under the entity's governance and legal arrangements, which need not be the publication date or the date of shareholder approval.
 3. Any event after the authorisation date falls outside this standard's scope, and is dealt with under entirely different logic if the statements are to be amended or withdrawn.
 4. The first type of events is adjusting events, and its examples establish the rule.
-5. An event providing evidence of a condition that existed at the reporting date adjusts the figures: the most famous is settling a lawsuit that was pending at the date for an amount different from the provision.
-6. A customer's bankruptcy after the date confirms he was already in difficulty at the date: his balance is re-measured in the ended year's statements, not deferred to the next year.
+5. An event providing evidence of an existing reporting-date condition is reflected by adjusting recognised amounts and updating related disclosures as appropriate. Examples include settling a lawsuit confirming an existing obligation, or obtaining new evidence requiring updated disclosure even when recognised amounts remain unchanged.
+6. A customer's subsequent bankruptcy usually confirms that the receivable was credit-impaired at the reporting date, requiring an adjustment to expected credit losses. However, if the bankruptcy resulted entirely from a new post-reporting-date condition, it is a non-adjusting event, disclosed if material.
 7. Similarly, selling inventory after the date below its cost may be evidence of its net realisable value at the reporting date itself, so it adjusts the measurement.
 8. The second type is non-adjusting events: they indicate conditions that arose after the date.
 9. A fire destroying a plant or warehouse after year end: a new condition, so the ended year's figures are not adjusted — but the event is material and needs disclosure.
@@ -12,8 +12,8 @@
 12. The disclosure required for each material non-adjusting event: the event's nature, and an estimate of its financial effect — or a statement that estimation is not possible — so the reader can adjust his own reading.
 13. There are delicate special cases the standard addresses expressly.
 14. Dividends declared or proposed after the reporting date create no liability at the reporting date, so they are not recorded in the balance sheet — they are only disclosed.
-15. If deterioration after the date shows the going-concern assumption is no longer appropriate, the statements are not prepared on a going-concern basis at all — the one case where a subsequent event changes the whole basis of preparation, not a figure in it.
-16. The authorisation date of the statements for issue is disclosed, and who authorised them — because that date closes the window of subsequent-events responsibility.
+15. If management determines after the reporting date that it intends to liquidate the entity or cease trading, or has no realistic alternative, the financial statements must not be prepared on a going-concern basis. Financial deterioration or material uncertainty alone does not automatically invalidate that basis but may require significant disclosures.
+16. Disclose the date of authorisation, who authorised the financial statements, and whether owners or others can amend them after issue. Authorisation ends the IAS 10 events period, but ISA 560 requires subsequent-events audit procedures through the auditor's report date, with further responsibilities when relevant facts subsequently become known.
 17. Let us see a quick example joining classification and adjustment:
 18. A company has a lawsuit at the closing date and a partial provision. A month after closing, before the statements are authorised, a final judgement is issued for an amount far above the provision.
 19. The judgement is an adjusting event: it confirms the size of an obligation that existed at the date. The provision is adjusted to the new amount, and the statements are not authorised until the adjustment and disclosure of the case's nature and the judgement's effect are made.
