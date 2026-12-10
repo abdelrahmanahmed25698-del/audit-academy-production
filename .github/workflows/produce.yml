@@ -8,13 +8,14 @@ name: Produce Audit Academy videos
 # independent HF-spike scan (must be 0).
 
 on:
-  schedule:
-    # 08:05 UTC = 11:05 Asia/Riyadh — right after the Gemini quota reset
-    - cron: "5 8 * * *"
+  # Explicit-key manual dispatch only. The former daily schedule was
+  # removed 10 Dec 2026: queue.json is a stale snapshot and an
+  # empty-key run would rebuild already-PASS videos and collide
+  # with the coordinated production engines.
   workflow_dispatch:
     inputs:
       keys:
-        description: "Comma-separated video keys (e.g. 07-ar,12-en). Empty = next 40 from queue.json"
+        description: "Comma-separated explicit video keys (e.g. 07-ar,12-en). Required; empty fails safely"
         required: false
         default: ""
       source:
@@ -43,7 +44,7 @@ jobs:
           if raw:
               keys = [k.strip() for k in raw.split(",") if k.strip()]
           else:
-              keys = json.load(open("queue.json"))["queue"][:40]
+              raise SystemExit("explicit keys required; queue.json fallback disabled")
           norm = []
           for k in keys[:40]:
               num, lang = k.split("-")
