@@ -1,0 +1,13 @@
+{
+ "key": "82-ar",
+ "note": "AV-sync ASR-aligned; AR anchors word-verified sequential despite ASR spelling noise (matched 14-53/seg). False/offset anchor check: seg2 start_est21.88 is extrapolated over ASR word gap 21.12-29.98 (first matched عشان@29.98, 18 script words before it; ~21.9 fits speech rate) - not false, shipped s1_b1 20.23 lead ~1.65 <2 kept; seg6 start_est125.15 vs قبل@125.38 used 125.38; seg10 est232.32 vs و84@231.62, seg11 est253.",
+ "states": {
+  "s1_b2": 48.46,
+  "s1_b3": 69.64,
+  "s2_h": 97.56,
+  "s2_b1": 125.38,
+  "s4_h": 331.78,
+  "s4_b2": 376.98,
+  "s4_b3": 395.89
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "key": "80-ar",
+ "note": "AV-sync ASR-aligned; Retimed leads/lag >=2 to verified ASR first words: s1_b1 16.1->18.08 (seg2 ISSA@18.08), s1_b2 29.8->33.94 (seg3), s1_b3 43.5->45.72 (seg4), s2_b1 67.7->69.9 (seg6), s5_b2 267.2->264.06 (seg19 التوثيق@264.06; start_est 264.99 is a late anchor). Anchors verified in asr.json words, not false. All other states |delta|<=1.6 keep (s1_h 2.4/2.66, s2_h 55.8/56.72, s2_b2 80.9/81.84, s2_b3 95.5/94.9, s3_h 1",
+ "states": {
+  "s1_b1": 18.08,
+  "s1_b2": 33.94,
+  "s1_b3": 45.72,
+  "s2_b1": 69.9,
+  "s5_b2": 264.06
+ }
+}

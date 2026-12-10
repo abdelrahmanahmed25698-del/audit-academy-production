@@ -1,0 +1,12 @@
+{
+ "key": "81-ar",
+ "note": "AV-sync ASR-aligned; Retimed leads >=2 (vs start_est) to verified ASR first words: s1_b3 56.7->59.6 (seg4 الخطوة@59.6), s2_h 82.0->85.5 (seg5 المثال@85.5), s2_b1 99.3->104.02 (seg6 أول@104.02), s3_b1 205.7->207.22 (seg10 المفاجأة@207.22; start_est 208.29 late anchor, competitor 95k spoken 209.04), s5_b1 429.7->432.44 (seg18 قائمة@432.44; start_est 433.17 late), s5_b2 456.5->457.94 (seg19 والأخطاء@457.94; start_est 459",
+ "states": {
+  "s1_b3": 59.6,
+  "s2_h": 85.5,
+  "s2_b1": 104.02,
+  "s3_b1": 207.22,
+  "s5_b1": 432.44,
+  "s5_b2": 457.94
+ }
+}

@@ -17,11 +17,11 @@
      ],
      [
       "✓",
-      "مبني على منطق ISAE 3000"
+      "الموضوع: غير مالي ومُقدَّر وبيانات سلسلة قيمة"
      ],
      [
       "✓",
-      "تأكيد محدود أو معقول"
+      "شروط مسبقة: غرض عقلاني وموضوع ومعايير مناسبة وأدلة"
      ]
     ]
    },
@@ -30,15 +30,15 @@
     "bullets": [
      [
       "١",
-      "غرض عقلاني وموضوع مناسب"
+      "الحدود: أنهي مؤشرات وكيانات داخلة وأنهي بره"
      ],
      [
       "٢",
-      "معايير مناسبة: IFRS S1/S2 أو GRI"
+      "الأهمية النسبية نوعية بقدر ما هي كمية"
      ],
      [
       "٣",
-      "الحدود تتحدد من الأول"
+      "المستوى بيصمم الشغل: معقول بنموذج مخاطر، ومحدود أضيق"
      ]
     ]
    },
@@ -47,15 +47,15 @@
     "bullets": [
      [
       "١",
-      "8,400 ميجاوات ساعة / 200 ألف ليلة = 42"
+      "الـ Greenwashing: حدود انتقائية وسنوات أساس متغيرة ومؤشرات مواتية بس"
      ],
      [
       "٢",
-      "المنتجع المستبعد: 1,800 ميجاوات ساعة"
+      "واحة للضيافة: كثافة الطاقة لكل ليلة إشغال"
      ],
      [
       "٣",
-      "التصحيح: 51 — زيادة 6.25%"
+      "المعلن: 8,400 / 200 ألف = 42 وادعاء تحسّن 12.5%"
      ]
     ]
    },
@@ -64,11 +64,11 @@
     "bullets": [
      [
       "١",
-      "عمّق عند المؤشر لحد ما يتحل"
+      "التصحيح: 10,200 = 51 — زيادة 6.25%"
      ],
      [
       "٢",
-      "اطلب التصحيح أو عدّل الاستنتاج"
+      "3 شهور من 12 تقديرية وانبعاثات سلسلة القيمة غير مفصح عنها"
      ],
      [
       "!",
@@ -104,11 +104,11 @@
      ],
      [
       "✓",
-      "Built on the ISAE 3000 logic"
+      "Subject matter: non-financial, estimated, value-chain data"
      ],
      [
       "✓",
-      "Limited or reasonable assurance"
+      "Preconditions: rational purpose, appropriate subject, suitable criteria, evidence"
      ]
     ]
    },
@@ -117,15 +117,15 @@
     "bullets": [
      [
       "1",
-      "A rational purpose and an appropriate subject matter"
+      "Boundary: which indicators and entities are in or out"
      ],
      [
       "2",
-      "Suitable criteria: IFRS S1/S2 or GRI"
+      "Materiality is qualitative as well as quantitative"
      ],
      [
       "3",
-      "The boundary is set from the start"
+      "Level designs the work: reasonable = risk model, limited = narrower"
      ]
     ]
    },
@@ -134,15 +134,15 @@
     "bullets": [
      [
       "1",
-      "8,400 MWh / 200,000 nights = 42"
+      "Greenwashing: selective boundaries, changed baselines, favourable indicators only"
      ],
      [
       "2",
-      "The excluded resort: 1,800 MWh"
+      "Oasis Hospitality: energy intensity per occupied room-night"
      ],
      [
       "3",
-      "Corrected: 51 — a 6.25% increase"
+      "Reported: 8,400 MWh / 200,000 nights = 42, claimed 12.5% improvement"
      ]
     ]
    },
@@ -151,11 +151,11 @@
     "bullets": [
      [
       "1",
-      "Deepen on the indicator until it is resolved"
+      "Restated: 10,200 MWh = 51 — a 6.25% increase"
      ],
      [
       "2",
-      "Ask for correction or modify the conclusion"
+      "3 of 12 months estimated; value-chain emissions undisclosed"
      ],
      [
       "!",

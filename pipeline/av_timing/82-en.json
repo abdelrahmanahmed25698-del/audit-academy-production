@@ -1,0 +1,17 @@
+{
+ "key": "82-en",
+ "note": "AV-sync ASR-aligned; ASR anchors word-verified true, matched 24-100/seg near-total, no false anchors (seg5 ASR '48 million'@111.4 is number noise vs script/head 96m, confirmed 96m seg6 135.64/seg12; anchor Our worked example@98.52 true). Retime |delta|>=2 to seg starts: lags s1_b2 51.07->48.64 The fundamental difference/sampling seg3 (sampling risk removed 58.4); s1_b3 75.2->69.96 Analytical procedures three uses seg4",
+ "states": {
+  "s1_b2": 48.64,
+  "s1_b3": 69.96,
+  "s2_h": 98.52,
+  "s2_b1": 129.28,
+  "s2_b2": 175.16,
+  "s4_h": 366.58,
+  "s4_b1": 393.82,
+  "s4_b2": 418.76,
+  "s5_b1": 497.58,
+  "s5_b2": 506.92,
+  "takeaway": 534.0
+ }
+}

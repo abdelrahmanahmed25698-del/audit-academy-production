@@ -1,0 +1,18 @@
+{
+ "key": "80-en",
+ "note": "AV-sync ASR-aligned; Retimed leads/lag >=2 to verified ASR first words: s1_b1 15.6->17.66, s1_b2 27.7->31.18, s1_b3 41.2->44.7, s2_h 52.9->56.8, s2_b1 66.1->70.58, s2_b2 81.4->84.24, s3_b3 144.3->146.54, s4_h 153.1->159.32, s4_b1 173.5->176.82, s4_b2 183.0->188.76, s5_b1 243.3->241.28 (lag), takeaway 293.8->295.96. Anchors verified in asr.json words (ISSA/What/Before/The/And/Materiality/The/The/Restated/The/And/The), ",
+ "states": {
+  "s1_b1": 17.66,
+  "s1_b2": 31.18,
+  "s1_b3": 44.7,
+  "s2_h": 56.8,
+  "s2_b1": 70.58,
+  "s2_b2": 84.24,
+  "s3_b3": 146.54,
+  "s4_h": 159.32,
+  "s4_b1": 176.82,
+  "s4_b2": 188.76,
+  "s5_b1": 241.28,
+  "takeaway": 295.96
+ }
+}

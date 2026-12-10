@@ -1,0 +1,20 @@
+{
+ "key": "81-en",
+ "note": "AV-sync ASR-aligned; ASR anchors word-verified true, matched 33-106/seg near-total, no false anchors except seg11 start_est220.99 is 0.69 late vs spoken '95,000'@220.30 (used 220.3). Retime leads |delta|>=2 to seg starts: s1_b3 58.0->60.74 Step two/communicate incumbent seg4; s2_h 84.9->89.68 Our worked example/Amwaj seg5; s2_b1 102.5->108.32 First calculation seg6 (180k/3m=6% 118.76); s2_b2 123.9->129.16 second reque",
+ "states": {
+  "s1_b3": 60.74,
+  "s2_h": 89.68,
+  "s2_b1": 108.32,
+  "s2_b2": 129.16,
+  "s2_b3": 157.92,
+  "s3_b2": 220.3,
+  "s3_b3": 253.46,
+  "s4_h": 279.32,
+  "s4_b1": 305.78,
+  "s4_b2": 322.36,
+  "s4_b3": 334.0,
+  "s5_b1": 397.74,
+  "s5_b2": 422.44,
+  "takeaway": 444.28
+ }
+}
