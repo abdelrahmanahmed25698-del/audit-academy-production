@@ -265,19 +265,26 @@ def encode_video_only(timing):
              "--force-device-scale-factor=1", "--window-size=1920,1080",
              "--virtual-time-budget=3000", f"--screenshot={out}", url])
     print("frames rendered:", len(timing["states"]), flush=True)
+    # same 10fps veryfast+stillimage encode as build_prod (10 Dec accel)
     inputs, filters, labels = [], [], []
+    cum30 = prev10 = 0
     for i, st in enumerate(timing["states"]):
-        inputs += ["-loop", "1", "-framerate", "30", "-i",
+        cum30 += st["frames"]
+        end10 = round(cum30 / 3)
+        frames10 = max(1, end10 - prev10)
+        prev10 = end10
+        inputs += ["-loop", "1", "-framerate", "10", "-i",
                    os.path.join(frames_dir, st["state"] + ".png")]
         filters.append(f"[{i}:v]scale=1920:1080,setsar=1,"
-                       f"trim=end_frame={st['frames']},"
+                       f"trim=end_frame={frames10},"
                        f"setpts=PTS-STARTPTS[v{i}]")
         labels.append(f"[v{i}]")
     filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[outv]")
     out = os.path.join(RWORK, "video_only.mp4")
     run(["ffmpeg", "-y", "-v", "error"] + inputs +
         ["-filter_complex", ";".join(filters), "-map", "[outv]",
-         "-c:v", "libx264", "-crf", "18", "-preset", "medium",
+         "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
+         "-tune", "stillimage",
          "-pix_fmt", "yuv420p", out])
     print("video track encoded:", out, os.path.getsize(out), "bytes",
           flush=True)
@@ -375,12 +382,13 @@ def rerender(num, lang, url_arg):
                    if s["codec_type"] == "video")
     num_, den = vstream["r_frame_rate"].split("/")
     fps = int(num_) / int(den)
-    assert abs(fps - FPS) < 0.01, f"source fps {fps} != {FPS}"
+    # shipped builds are 30fps (pre-10-Dec) or 10fps (encode accel);
+    # the internal timing map stays at FPS=30 either way
+    assert fps in (10.0, 30.0), f"source fps {fps} not in (10, 30)"
     assert (vstream["width"], vstream["height"]) == (1920, 1080), \
         f"source is {vstream['width']}x{vstream['height']}, expected 1080p"
     src_duration = float(info["format"]["duration"])
-    total_frames = (int(vstream["nb_frames"]) if vstream.get("nb_frames")
-                    else int(round(src_duration * FPS)))
+    total_frames = int(round(src_duration * FPS))
     print(f"source: {src_duration:.3f}s, {total_frames} frames @ {FPS}fps",
           flush=True)
 
