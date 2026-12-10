@@ -8,7 +8,7 @@
 8. After choosing, there are three numbers that must be documented clearly in your file.
 9. Number one: overall materiality for the statements as a whole — the threshold above which a misstatement could influence users' decisions.
 10. Number two: performance materiality, set lower so as to reduce the probability that the total of undetected and uncorrected misstatements quietly exceeds overall materiality.
-11. Number three: the threshold for misstatements that are clearly trivial — below it, a misstatement does not even need to be accumulated or reported, because it is trivial beyond argument.
+11. Number three: the clearly trivial threshold. A misstatement below this amount may be excluded from accumulation only if it is clearly trivial in size, nature and circumstances. If there is any doubt, accumulate it, while also complying with any other applicable communication requirements.
 12. And for particular sensitive items — such as a bank covenant disclosure — you may need a specific materiality below the overall level, because users are more sensitive to that item.
 13. Now the second half of the lesson: International Standard on Auditing 450, and evaluating the misstatements you actually found.
 14. Throughout the audit, accumulate every misstatement you identify — except the clearly trivial — in one schedule, distinguishing factual, judgemental and projected misstatements.
