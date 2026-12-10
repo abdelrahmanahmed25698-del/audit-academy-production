@@ -1,0 +1,225 @@
+{
+ "ar": {
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "✓",
+      "مش مراجعة قوائم: الاشتباه موجود أصلًا قبل الشغل"
+     ],
+     [
+      "✓",
+      "المخرج: تقرير تحقيق، أو تكميم خسارة، أو رأي خبير"
+     ]
+    ],
+    "head": "التحقيق الجنائي ده إيه؟"
+   },
+   {
+    "bullets": [
+     [
+      "؟",
+      "إيه الادعاء؟ وإيه الفترة؟"
+     ],
+     [
+      "؟",
+      "المخرج المطلوب إيه بالظبط؟"
+     ]
+    ],
+    "head": "شروط الارتباط"
+   },
+   {
+    "bullets": [
+     [
+      "١",
+      "أمّن الأصول والبيانات"
+     ],
+     [
+      "٢",
+      "وثّق سلسلة الحفظ"
+     ],
+     [
+      "٣",
+      "المقابلات آخر خطوة"
+     ]
+    ],
+    "head": "احفظ الأدلة الأول"
+   },
+   {
+    "bullets": [
+     [
+      "١",
+      "افتراضات معلنة"
+     ],
+     [
+      "٢",
+      "كل رقم يرجع لمستند"
+     ],
+     [
+      "٣",
+      "افصل الحقيقة عن الرأي"
+     ]
+    ],
+    "head": "كمّم الخسارة"
+   },
+   {
+    "bullets": [
+     [
+      "١",
+      "14 موظف و3 حسابات بنكية"
+     ],
+     [
+      "٢",
+      "سنتين من مدفوعات وهمية"
+     ],
+     [
+      "٣",
+      "المقابلة جت آخر خطوة"
+     ],
+     [
+      "٤",
+      "جرّب بنفسك: الحالة 4 — ملف تحقيق كامل على الموقع"
+     ]
+    ],
+    "head": "مثال سريع"
+   }
+  ],
+  "take_text": "التحقيق الجنائي مش مراجعة: اتفق على السؤال بدقة، واحمِ الأدلة قبل ما تسأل أي حد، واكتب بحيث كل رقم يرجع لمستند",
+  "title": "التحقيق الجنائي — لما الاشتباه يبقى ارتباط"
+ },
+ "chip": "Forensic",
+ "code_full": "ISRS 4400 · ISA 240 (contrast) · IESBA",
+ "en": {
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "✓",
+      "Not a financial-statement audit: the suspicion already exists before the work starts"
+     ],
+     [
+      "✓",
+      "The output: an investigation report, a quantified loss, or an expert opinion"
+     ]
+    ],
+    "head": "What Is a Forensic Investigation?"
+   },
+   {
+    "bullets": [
+     [
+      "?",
+      "What is the allegation? What is the period?"
+     ],
+     [
+      "?",
+      "What output is required, exactly?"
+     ]
+    ],
+    "head": "The Engagement Terms"
+   },
+   {
+    "bullets": [
+     [
+      "1",
+      "Secure the assets and the data"
+     ],
+     [
+      "2",
+      "Document the chain of custody"
+     ],
+     [
+      "3",
+      "Interviews come last"
+     ]
+    ],
+    "head": "Protect the Evidence First"
+   },
+   {
+    "bullets": [
+     [
+      "1",
+      "Stated assumptions"
+     ],
+     [
+      "2",
+      "Every figure traces to a document"
+     ],
+     [
+      "3",
+      "Separate fact from opinion"
+     ]
+    ],
+    "head": "Quantify the Loss"
+   },
+   {
+    "bullets": [
+     [
+      "1",
+      "14 employees and 3 bank accounts"
+     ],
+     [
+      "2",
+      "Two years of ghost payments"
+     ],
+     [
+      "3",
+      "The interview came last"
+     ],
+     [
+      "4",
+      "Try it: Case 4 — a full investigation file on the site"
+     ]
+    ],
+    "head": "A Quick Example"
+   }
+  ],
+  "take_text": "A forensic investigation is not an audit: agree the question precisely, protect the evidence before asking anyone anything, and write so that every number traces to a document",
+  "title": "The Forensic Investigation — When Suspicion Becomes the Engagement"
+ },
+ "file": "76-التحقيق الجنائي.mp4",
+ "num": 76,
+ "segs_ar": [
+  "تخيل إن مجلس إدارة شركة كلّف مكتبك بالتحقيق في اشتباه سرقة — مش مراجعة قوائم مالية، تحقيق.",
+  "الفرق ده مهم، لكن مش معناه إن مراجع القوائم بيتحرك بس بعد ما يقيّم مخاطر الاحتيال، أو إن ممارس التحقيق الجنائي لازم يتكلف بعد وجود اشتباه محدد. مراجع القوائم بيحدد ويقيّم مخاطر التحريف الجوهري الناتج عن الاحتيال، ويصمم وينفذ استجابات مناسبة، وكمان بيتعامل مع أي احتيال أو اشتباه يكتشفه أثناء المراجعة. أما ممارس التحقيق الجنائي فممكن يتكلف للتحقيق في ادعاء قائم، وممكن كمان يتكلف بمهمة استباقية لتقييم مخاطر الاحتيال أو الوقاية منه واكتشافه.",
+  "الاشتباه ممكن يكون سرقة، أو رشوة، أو نتيجة متلاعب فيها — والمخرج المطلوب ممكن يكون تقرير تحقيق، أو تكميم خسارة، أو رأي خبير قدام المحكمة.",
+  "وأول قاعدة قبل أي إجراء: اتفق على السؤال بدقة — إيه الادعاء، وإيه الفترة، وإيه المخرج المطلوب.",
+  "من غير سؤال محدد، التحقيق بيتحول لصيد عشوائي، والتقرير بيطلع بلا قيمة قدام اللي كلّفك.",
+  "وتاني قاعدة — ودي اللي بتفرّق المحترف عن الهاوي: احفظ الأدلة الأول.",
+  "قبل مقابلة الشخص المشتبه فيه أو اتخاذ أي خطوة ممكن تنبّهه، قيّم بسرعة الأدلة المعرضة للفقد واحفظ الأدلة ذات الصلة بطريقة قانونية ومتناسبة. ولو فيه بيانات رقمية، اعمل نسخة جنائية عند الحاجة وبطريقة تحفظ سلامة الأصل والبيانات الوصفية، ووثّق سلسلة الحيازة من الاستلام والتعامل والتخزين والنقل. ترتيب المقابلات وحفظ الأدلة بيتحدد حسب مخاطر الحالة؛ مش قاعدة إنك تصوّر كل الأنظمة قبل ما تسأل أي حد.",
+  "ليه؟ لأن المقابلة الأولى ممكن تنبّه المتورط، والدليل اللي ما اتأمّنش ممكن يختفي أو يتلوّث — وساعتها التحقيق كله بيقع.",
+  "وتالت قاعدة: كمّم الخسارة بافتراضات معلنة.",
+  "كل رقم في التقرير لازم يكون قابل للتتبع لأدلة ومصادر بيانات موثوقة، مع توثيق الافتراضات وطريقة الحساب. واللي يراجع الحساب لازم يقدر يفهمه ويعيد تنفيذه باستخدام نفس البيانات والافتراضات؛ ولو الرقم تقديري، وضّح نطاق عدم التأكد والقيود بدل ما توحي إن فيه رقم قطعي واحد.",
+  "وفرّق بين الدليل والواقعة والاستنتاج: المستند دليل، مش حقيقة مؤكدة تلقائيًا؛ لازم تقيّم مصدره وصحته واكتماله وسياقه، وتدعمه بأدلة تانية لما يلزم. اكتب الوقائع اللي ثبتت، وافصلها عن الاستنتاجات والآراء المهنية، واعرض الأدلة المؤيدة والمعارضة للادعاء.",
+  "والإجراءات ممكن تشمل تحليل المستندات والبيانات، وفحص المجتمع بالكامل لما تكون البيانات كاملة وموثوقة وده مناسب للهدف، أو استخدام عينات لما يكون أنسب. وممكن تشمل فحص خلفيات ومقابلات منظمة. الإجراءات دي مش حصرية للتحقيق الجنائي؛ الفرق الأساسي بيكون في هدف المهمة ونطاقها وتركيزها والمخرج المطلوب.",
+  "وغالبًا بتتحرك من السجلات للناس، مش العكس — السجلات الأول، والناس آخر حاجة.",
+  "وخليك فاكر حدودك: الممارس لازم يفضل موضوعي ومحايد، وما يسبقش النتيجة أو يسمح لتحيز أو مصلحة تأثر على حكمه، ويشتغل في حدود كفاءته. ومتطلبات الاستقلال الرسمية بتتطبق لما تكون مطلوبة بموجب معيار الارتباط أو القواعد المهنية أو القانونية ذات الصلة.",
+  "خلّينا نشوف مثال سريع من شغل حقيقي — بأرقام وشركة افتراضية.",
+  "بيانات المرتبات أظهرت 14 موظف بيشاركوا 3 حسابات بنكية، كلها أنشأها مشرف المرتبات.",
+  "بعد ما الفريق يتحقق من ملكية الحسابات، ووجود الموظفين فعليًا، وصحة بيانات المرتبات والتفويضات، يحدد الحسابات اللي ثبت إنها وهمية، وبعدها يكمّم المدفوعات المرتبطة بيها خلال سنتين.",
+  "المقابلة جت آخر خطوة — والأدلة كانت في أمان.",
+  "ولو عايز تطبّق ده بنفسك، الحالة 4 في تقييمات الحكم المهني على الموقع بتديك ملف تحقيق كامل بأدلة متضاربة.",
+  "والخلاصة اللي تفتكرها: اتفق على السؤال بدقة، واحمِ الأدلة قبل ما تسأل أي حد أي حاجة، واكتب بحيث كل رقم يرجع لمستند."
+ ],
+ "segs_en": [
+  "Imagine a board of directors engaging your firm to investigate a suspected theft — not a financial-statement audit, an investigation.",
+  "The distinction is important, but it does not mean that the financial-statement auditor acts only after assessing fraud risks, or that a forensic practitioner must always be engaged after a specific suspicion arises. The auditor identifies and assesses risks of material misstatement due to fraud, designs and implements appropriate responses, and responds to fraud or suspected fraud identified during the audit. A forensic practitioner may investigate an existing allegation or undertake proactive fraud-risk assessment, prevention and detection assignments.",
+  "The suspicion could be theft, or bribery, or a manipulated result — and the required output could be an investigation report, a quantified loss, or an expert opinion before a court.",
+  "And the first rule before any procedure: agree the question precisely — what is the allegation, what is the period, and what output is required.",
+  "Without a precise question, the investigation turns into a random hunt, and the report comes out worthless to whoever engaged you.",
+  "And the second rule — the one that separates the professional from the amateur: protect the evidence first.",
+  "Before an interview or action that could alert a subject, promptly assess and preserve relevant evidence at risk of loss, within lawful authority and using proportionate methods. For digital evidence, make a forensic image where appropriate, preserving the original and its metadata, and document custody, access, transfers and storage. The sequence of interviews and evidence preservation depends on the risks of the case; imaging every system before speaking to anyone is not a universal rule.",
+  "Why? Because the first interview can alert the person involved, and evidence that was never secured can disappear or be contaminated — and then the whole investigation collapses.",
+  "And the third rule: quantify the loss on stated assumptions.",
+  "Every figure in the report must be traceable to reliable evidence and source data, with assumptions and calculation methods documented. A reviewer should be able to understand and reperform the calculation using the same data and assumptions. Where the amount is an estimate, disclose the uncertainty and limitations rather than implying that there is necessarily one definitive figure.",
+  "Separate evidence from findings and opinion: a document is evidence, not automatically an established fact. Assess its authenticity, completeness, reliability and context, and corroborate it where appropriate. State verified factual findings separately from inferences and expert opinions, including material evidence that supports or contradicts the allegation.",
+  "Procedures may include document and data analysis, full-population testing where complete and reliable data make it appropriate, or sampling where that is more suitable. They may also include background checks and structured interviews. These procedures are not exclusive to forensic investigations; the distinction lies in the engagement objective, scope, focus and reporting output.",
+  "And usually you move from the records to the people, not the reverse — the records first, the people last.",
+  "The practitioner must remain objective and impartial, avoid predetermining the outcome, and work within their competence. Formal independence requirements apply where required by the relevant engagement standards, professional requirements or applicable law.",
+  "Let us look at a quick example from real work — with invented figures and a fictional company.",
+  "Payroll data showed 14 employees sharing three bank accounts, all created by the payroll supervisor.",
+  "After verifying account ownership, employee existence, payroll records and relevant authorisations, the team identified which accounts were confirmed as fictitious and quantified the related payments over two years.",
+  "The interview came last — with the evidence already safe.",
+  "And if you want to practise this yourself, Case 4 in the Senior Judgement Assessments on the site gives you a full investigation file with conflicting evidence.",
+  "The takeaway: agree the question precisely, protect the evidence before asking anyone anything, and write so that every number traces to a document."
+ ],
+ "slug": "forensic-investigation"
+}
