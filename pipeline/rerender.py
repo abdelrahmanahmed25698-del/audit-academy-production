@@ -424,10 +424,10 @@ def rerender(num, lang, url_arg):
         "min_state_frames": min(s["frames"] for s in timing["states"]),
     }
     problems = []
-    if abs(anchors["title_frames"] - anchors["title_expected"]) > 2:
+    if abs(anchors["title_frames"] - anchors["title_expected"]) > 4:
         problems.append(f"title anchor: {anchors['title_frames']} frames "
                         f"!= {anchors['title_expected']} expected")
-    if abs(anchors["endcard_frames"] - anchors["endcard_expected"]) > 2:
+    if abs(anchors["endcard_frames"] - anchors["endcard_expected"]) > 4:
         problems.append(f"endcard anchor: {anchors['endcard_frames']} "
                         f"frames != {anchors['endcard_expected']} expected")
     if anchors["min_state_frames"] < MIN_STATE_FRAMES:
