@@ -1,15 +1,15 @@
 1. Before you start auditing any company, one question has to be answered first: can we actually accept this engagement in the first place?
 2. Acceptance is not a form you fill in and forget. It is a decision that protects you: it confirms this is a client you can work with, and that you can reach a sound professional opinion at the end.
 3. And that decision happens on two levels: the firm level, with its overall policies, and the engagement level, where you apply those policies to this particular client.
-4. We start with the preconditions in International Standard on Auditing 210 — and if any one of them fails, there is no engagement at all.
+4. We start with the preconditions in International Standard on Auditing 210. If any of them is not met, discuss the matter with management and ordinarily decline the engagement, subject to the exceptions permitted by the standard or where acceptance is required by law or regulation.
 5. Condition one: there must be an acceptable financial reporting framework — the statements will be prepared under a recognised framework that suits the entity and its users.
 6. Condition two: management must acknowledge that preparing the financial statements, and the internal control over them, is management's responsibility — not the auditor's.
-7. Condition three: management gives you unrestricted access to the information and the people you need. Without all three, you do not accept.
+7. Condition three: management agrees to provide all relevant financial reporting information, any additional information requested for the audit, and unrestricted access to the people from whom you need audit evidence. If these conditions are not met, consider the exceptions specified by the standard before accepting.
 8. Once the preconditions are met, we move to independence and ethics — a red line on every engagement.
 9. Check for conflicts of interest: does the firm provide other services to this client that could affect your judgement? Are there financial or family relationships between the team and the client?
 10. An audit team member or their immediate family must not hold a direct financial interest in the audit client, regardless of its size, or a material indirect financial interest. This is an explicit prohibition, not a threat that safeguards can make acceptable while the individual remains on the team and retains the prohibited interest.
 11. If there is an existing or predecessor auditor, you must request relevant information from them before deciding whether to accept, subject to client consent and confidentiality requirements. If communication is not possible, take reasonable alternative steps to obtain information, and carefully consider any refusal by the client to permit communication.
-12. All of this ends in a clear engagement letter and signed approvals kept on file, so the acceptance decision can be defended later.
+12. All of this ends in agreed engagement terms recorded in an engagement letter or another suitable written agreement, subject to the exceptions permitted by the standard, together with a documented acceptance decision and any approvals required by the firm's policies.
 13. At the engagement level itself, International Standard on Auditing 220 requires you to apply the firm's policies to this specific client.
 14. That means the team assigned must have the competence, the time and the resources that fit the client's size and risks — not just whoever happens to be available.
 15. And if acceptance or continuance work raises a risk flag — uncooperative management, or doubts about integrity — it is discussed and documented, and it may be reason enough to decline.
@@ -17,4 +17,4 @@
 17. Let us see a quick example that brings it together:
 18. You discover that a member of the audit team holds a direct ownership interest in the shares of the client you are about to audit. Holding that interest while remaining on the audit team is expressly prohibited, regardless of the value of the shares.
 19. The right response is to remove the individual immediately, inform the independence officer, and identify the affected parties and periods. If an independence breach has occurred, evaluate its impact on objectivity and the ability to issue an audit report, and comply with the applicable governance communication and documentation requirements. If the consequences cannot be satisfactorily addressed, decline or end the engagement, as appropriate, subject to legal requirements.
-20. The takeaway: no acceptance without an acceptable framework, clean independence and a documented decision — a wrong acceptance costs you the whole engagement.
+20. The takeaway: proper acceptance requires the audit preconditions to be met, compliance with independence requirements, and a documented decision, subject to the exceptional circumstances addressed by the standard.

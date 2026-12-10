@@ -4,17 +4,17 @@
 4. We start with the overall strategy, which shapes the whole engagement before you get into detail.
 5. The strategy sets the scope, the timing and the direction: exactly what we will audit, when, and with what focus — what is in, and what is out.
 6. It also sets the engagement resources: who will work, with what experience, and when each person comes in. A large complex group is not a small simple company.
-7. And the partner decides, based on it, how the team is directed and supervised and how the work is reviewed — driven by the members' experience and the risks of the engagement.
+7. The engagement partner must review both the overall audit strategy and the audit plan, and determine how the team is directed and supervised and how its work is reviewed, taking account of the team's experience and the engagement's circumstances and risks.
 8. After the strategy, you drop down to the detailed audit plan — the thing the team actually executes.
-9. The plan describes the nature, timing and extent of the procedures: what we will do, when, and with what sample size or coverage.
-10. It is written at assertion level for every material area: each assertion — existence, completeness, valuation — gets procedures designed for it.
-11. And the golden rule: every risk you identify must translate into a clear procedure in the plan. A risk with no procedure answering it is a risk you may as well not have seen.
-12. It gives special attention to areas of significant risk, because those need wider procedures, closer supervision and carefully chosen timing.
+9. The audit plan describes the nature, timing and extent of risk assessment procedures, further audit procedures at the assertion level, and other procedures required by the ISAs. It also sets out the planned direction, supervision and review of the team's work.
+10. Further audit procedures are designed at the assertion level in response to assessed risks, rather than requiring a separate procedure for every possible assertion. However, substantive procedures are required for every material class of transactions, account balance and disclosure, regardless of the assessed risks.
+11. The golden rule is that every assessed risk of material misstatement requires an appropriate response. Financial statement-level risks require overall responses, while assertion-level risks require responsive further audit procedures.
+12. Significant risks require substantive procedures specifically responsive to those risks. If the response consists only of substantive procedures, it must include tests of details. If you intend to rely on controls addressing a significant risk, those controls must be tested in the current period.
 13. But the plan is not carved in stone: a live engagement changes it, and you must handle change properly.
-14. If circumstances change, update the strategy and the plan together — not the plan alone. A change in reality must move the whole direction.
+14. If circumstances change, assess their impact on the strategy and the plan, and update each as necessary. Not every change to a detailed procedure requires a change to the overall audit strategy.
 15. Deepen your understanding of the client and reallocate resources and supervision: you may need a specialist, closer review, or different timing for procedures.
 16. And document why the planning changed and what effect that has on the procedures, so anyone reviewing your file understands why the plan moved.
 17. Let us see a quick example:
 18. After planning was finished, the client made a significant acquisition of another company. Suddenly there is a new component, new risks, and accounts that were never in the picture.
 19. The right response: update the strategy and the plan, expand your understanding of the new group, reallocate resources and supervision, and document why planning changed and its effect on procedures.
-20. The takeaway: a living plan changes with the engagement — the strategy sets the direction, and the plan turns every risk into a clear procedure.
+20. The takeaway: planning develops throughout the engagement, the strategy sets the overall direction, and every assessed risk of material misstatement requires an appropriate response at the level at which it was assessed.

@@ -182,15 +182,15 @@
   "قبل ما تبدأ مراجعة أي شركة، فيه سؤال لازم يتجاوب الأول: إحنا أصلًا نقدر نقبل الارتباط ده ولا لأ؟",
   "القبول مش ورقة بتتملى وخلاص، ده قرار بيحميك: بيأكد إن العميل ده ينفع نشتغل معاه، وإننا نقدر نطلع برأي مهني سليم في الآخر.",
   "والقرار ده بيتم على مستويين: مستوى الشركة ككل بسياساتها العامة، ومستوى الارتباط نفسه لما نطبق السياسات دي على العميل اللي قدامنا بالذات.",
-  "نبدأ بشروط معيار المراجعة الدولي ميتين وعشرة، ودي شروط لو واحدة منها وقعت، مفيش ارتباط أصلًا.",
+  "نبدأ بشروط معيار المراجعة الدولي ميتين وعشرة، ودي شروط لو واحدة منها مش متحققة، لازم تناقش الموضوع مع الإدارة، والأصل إنك ما تقبلش الارتباط إلا في الحالات الاستثنائية اللي المعيار بيسمح بيها أو لو القانون أو اللوائح بتلزمك بالقبول.",
   "الشرط الأول: لازم يكون فيه إطار تقرير مالي مقبول، يعني القوائم هتتعد طبقًا لإطار معروف ومناسب لطبيعة الشركة ولمستخدمي القوائم.",
   "الشرط التاني: الإدارة لازم تقر إن إعداد القوائم المالية والرقابة الداخلية عليها دي مسؤوليتها هي، مش مسؤولية المراجع.",
-  "والشرط التالت: الإدارة تديك وصول كامل للمعلومات وللناس اللي تحتاجهم، من غير حدود مخبية. من غير التلاتة دول، ما تقبلش.",
+  "والشرط التالت: الإدارة تلتزم إنها تديك كل المعلومات المرتبطة بإعداد القوائم، وأي معلومات إضافية تطلبها للمراجعة، ووصول من غير قيود للأشخاص اللي تحتاج منهم أدلة. ولو الشروط دي مش متحققة، ارجع للاستثناءات اللي بيحددها المعيار قبل قرار القبول.",
   "بعد الشروط الأساسية، ندخل على الاستقلال والأخلاقيات، وده خط أحمر في أي ارتباط.",
   "راجع تعارض المصالح: الشركة بتقدم للعميل خدمات تانية ممكن تأثر على حكمك؟ وفيه أي علاقة مالية أو عائلية بين فريق الشغل والعميل؟",
   "أي عضو في فريق المراجعة أو حد من أسرته المباشرة ممنوع يكون عنده مصلحة مالية مباشرة في عميل المراجعة مهما كان حجمها، أو مصلحة مالية غير مباشرة جوهرية. وده حظر صريح، مش مجرد تهديد ممكن تعالجه بإجراءات حماية مع استمرار العضو في الفريق واحتفاظه بالمصلحة المحظورة.",
   "ولو فيه مراجع حالي أو سابق، لازم تطلب منه قبل قرار القبول أي معلومات مهمة ممكن تأثر على القرار، مع مراعاة موافقة العميل ومتطلبات السرية. ولو التواصل مش ممكن، حاول تحصل على المعلومات بطرق بديلة معقولة، ولو العميل رفض السماح بالتواصل، خد الرفض ده في الاعتبار بجدية قبل القبول.",
-  "وكل ده بيترجم في الآخر لخطاب ارتباط واضح وموافقات موقعة ومتحفظة في الملف، عشان قرار القبول يبقى قابل للدفاع عنه.",
+  "وكل ده بيترجم في الآخر لشروط ارتباط متفق عليها ومتسجلة في خطاب ارتباط أو اتفاق مكتوب مناسب، مع مراعاة الاستثناءات اللي بيحددها المعيار، وتوثيق قرار القبول والموافقات المطلوبة طبقًا لسياسات المكتب.",
   "وعلى مستوى الارتباط نفسه، معيار المراجعة الدولي ميتين وعشرين بيطلب منك تطبق سياسات الشركة على العميل ده بالذات.",
   "يعني تتأكد إن الفريق اللي هيشتغل عنده الكفاءة والوقت والموارد المناسبة لحجم العميل ومخاطره، مش أي فريق فاضي وخلاص.",
   "ولو طلع أثناء القبول أو تقييم الاستمرارية أي مؤشر خطر — إدارة مش متعاونة أو نزاهة مشكوك فيها — ده بيتناقش وبيتوثق، وممكن يبقى سبب كافي للرفض.",
@@ -198,21 +198,21 @@
   "خلينا نشوف مثال سريع بيجمع كل ده:",
   "اكتشفت إن أحد أعضاء فريق المراجعة عنده حصة ملكية مباشرة في أسهم العميل اللي هتراجعه. الجمع بين عضويته في الفريق واحتفاظه بالحصة دي ممنوع صراحةً بموجب متطلبات الاستقلال، مهما كانت قيمة الحصة.",
   "التصرف الصح: استبعد العضو فورًا وبلغ مسؤول الاستقلال وحدد الأطراف والفترات المتأثرة. ولو حصل خرق فعلي للاستقلال، قيّم أثره على الموضوعية وإمكانية إصدار التقرير، واستوفِ متطلبات التواصل مع المسؤولين عن الحوكمة والتوثيق. ولو آثار الخرق ما ينفعش تتعالج بشكل مُرضي، ما تقبلش الارتباط أو انهيه حسب الحالة والمتطلبات القانونية.",
-  "والخلاصة اللي تفتكرها: مفيش قبول من غير إطار مقبول واستقلال نضيف وقرار موثق — القبول الغلط بيكلفك الارتباط كله."
+  "والخلاصة اللي تفتكرها: القبول السليم محتاج تحقق الشروط الأساسية، والالتزام بمتطلبات الاستقلال، وقرار موثق، مع مراعاة الحالات الاستثنائية اللي بيحددها المعيار."
  ],
  "segs_en": [
   "Before you start auditing any company, one question has to be answered first: can we actually accept this engagement in the first place?",
   "Acceptance is not a form you fill in and forget. It is a decision that protects you: it confirms this is a client you can work with, and that you can reach a sound professional opinion at the end.",
   "And that decision happens on two levels: the firm level, with its overall policies, and the engagement level, where you apply those policies to this particular client.",
-  "We start with the preconditions in International Standard on Auditing 210 — and if any one of them fails, there is no engagement at all.",
+  "We start with the preconditions in International Standard on Auditing 210. If any of them is not met, discuss the matter with management and ordinarily decline the engagement, subject to the exceptions permitted by the standard or where acceptance is required by law or regulation.",
   "Condition one: there must be an acceptable financial reporting framework — the statements will be prepared under a recognised framework that suits the entity and its users.",
   "Condition two: management must acknowledge that preparing the financial statements, and the internal control over them, is management's responsibility — not the auditor's.",
-  "Condition three: management gives you unrestricted access to the information and the people you need. Without all three, you do not accept.",
+  "Condition three: management agrees to provide all relevant financial reporting information, any additional information requested for the audit, and unrestricted access to the people from whom you need audit evidence. If these conditions are not met, consider the exceptions specified by the standard before accepting.",
   "Once the preconditions are met, we move to independence and ethics — a red line on every engagement.",
   "Check for conflicts of interest: does the firm provide other services to this client that could affect your judgement? Are there financial or family relationships between the team and the client?",
   "An audit team member or their immediate family must not hold a direct financial interest in the audit client, regardless of its size, or a material indirect financial interest. This is an explicit prohibition, not a threat that safeguards can make acceptable while the individual remains on the team and retains the prohibited interest.",
   "If there is an existing or predecessor auditor, you must request relevant information from them before deciding whether to accept, subject to client consent and confidentiality requirements. If communication is not possible, take reasonable alternative steps to obtain information, and carefully consider any refusal by the client to permit communication.",
-  "All of this ends in a clear engagement letter and signed approvals kept on file, so the acceptance decision can be defended later.",
+  "All of this ends in agreed engagement terms recorded in an engagement letter or another suitable written agreement, subject to the exceptions permitted by the standard, together with a documented acceptance decision and any approvals required by the firm's policies.",
   "At the engagement level itself, International Standard on Auditing 220 requires you to apply the firm's policies to this specific client.",
   "That means the team assigned must have the competence, the time and the resources that fit the client's size and risks — not just whoever happens to be available.",
   "And if acceptance or continuance work raises a risk flag — uncooperative management, or doubts about integrity — it is discussed and documented, and it may be reason enough to decline.",
@@ -220,6 +220,6 @@
   "Let us see a quick example that brings it together:",
   "You discover that a member of the audit team holds a direct ownership interest in the shares of the client you are about to audit. Holding that interest while remaining on the audit team is expressly prohibited, regardless of the value of the shares.",
   "The right response is to remove the individual immediately, inform the independence officer, and identify the affected parties and periods. If an independence breach has occurred, evaluate its impact on objectivity and the ability to issue an audit report, and comply with the applicable governance communication and documentation requirements. If the consequences cannot be satisfactorily addressed, decline or end the engagement, as appropriate, subject to legal requirements.",
-  "The takeaway: no acceptance without an acceptable framework, clean independence and a documented decision — a wrong acceptance costs you the whole engagement."
+  "The takeaway: proper acceptance requires the audit preconditions to be met, compliance with independence requirements, and a documented decision, subject to the exceptional circumstances addressed by the standard."
  ]
 }
