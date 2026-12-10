@@ -268,6 +268,20 @@ class Video:
 
     # ---------------------------------------------------------- flow
     def run(self):
+        # Stagger first draws across concurrent jobs (slot 0..3 ->
+        # 0/15/30/45s) so chunk-1 draws do not hit the OpenRouter
+        # in-flight budget / 20-per-min limit in the same second.
+        # Evidence 10 Dec 2026: simultaneous starts abandoned on
+        # chunk01 within ~1-25s; staggered/rolling dispatch is the
+        # adopted setting. No gate or draw-selection change.
+        try:
+            slot = int(os.environ.get("DRAW_STAGGER_S", "0"))
+        except ValueError:
+            slot = 0
+        delay = (slot % 4) * 15
+        if delay:
+            log(f"{self.key}: draw stagger {delay}s (slot {slot})")
+            time.sleep(delay)
         for c in self.chunks:
             best = self.draw_chunk(c, MAX_DRAWS_PER_CHUNK, "d")
             if best is None:
