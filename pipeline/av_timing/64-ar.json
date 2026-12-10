@@ -1,0 +1,12 @@
+{
+ "key": "64-ar",
+ "note": "AV-sync ASR-aligned; Timing LEAD >=2 retimed to ASR seg starts, first words verified, no false anchors: s3_b2 102.2 vs والحقوق غير المسيطرة@104.6 lead2.4; s3_b3 113.1 vs ولو المقابل@116.2 lead3.1; s3_b4 126.8 vs ونقطة@129.0 (est128.96) lead2.2; s4_h 140.4 vs وفيه بنود خاصة@143.1 (est142.71) lead2.3; s4_b1 143.6 vs المقابل المحتمل@145.6 lead2.0; s4_b2 155.0 vs والاستحواذ على مراحل@156.9 (est157.95) lead1.9-2.9. Remaini",
+ "states": {
+  "s3_b2": 104.62,
+  "s3_b3": 116.24,
+  "s3_b4": 128.96,
+  "s4_h": 142.71,
+  "s4_b1": 145.62,
+  "s4_b2": 156.9
+ }
+}

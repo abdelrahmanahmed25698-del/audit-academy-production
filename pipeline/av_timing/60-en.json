@@ -1,0 +1,13 @@
+{
+ "key": "60-en",
+ "note": "AV-sync ASR-aligned; Content-shift s1_b1: shorter-than-financial-year definition spoken inside seg1 (period@8.5 shorter@8.8 full financial year@9.6-10.4) but shipped 11.9 at seg1 tail/seg2 boundary (lag3.4 vs phrase) ->8.5; seg2 complete/condensed then plays with b1 shown. Leads retimed to ASR actuals: s1_b2 26.6->29.51 Note well@29.5 lead2.9; s2_h 43.7->47.7 Recognition@47.7 lead4.0; s2_b1 47.4->51.44 Rule one@51.4 l",
+ "states": {
+  "s1_b1": 8.5,
+  "s1_b2": 29.51,
+  "s2_h": 47.7,
+  "s2_b1": 51.44,
+  "s2_b2": 63.08,
+  "s3_b4": 134.9,
+  "s4_b3": 200.08
+ }
+}

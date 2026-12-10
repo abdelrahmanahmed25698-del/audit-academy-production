@@ -1,0 +1,18 @@
+{
+ "key": "69-en",
+ "note": "AV-sync ASR-aligned; ASR anchors verified true (matched near-total per segment). Retime leads |delta|>=2: s1_b1 13.7 vs16.14, s2_h 34.3 vs38.02, s2_b1 39.0 vs42.94, s2_b2 60.9 vs64.16, s2_b3 80.8 vs83.1, s3_b2 115.2 vs118.52, s3_b3 137.3 vs143.68, s3_b4 151.0 vs157.38, s4_h 173.5 vs179.58, s4_b1 177.0 vs182.44, s4_b2 198.5 vs200.9, s5_b2 265.0 vs267.16. Others |delta|<=1.9 left (s1_b2 -1.9, s4_b3 -1.3, takeaway -1.0).",
+ "states": {
+  "s1_b1": 16.14,
+  "s2_h": 38.02,
+  "s2_b1": 42.94,
+  "s2_b2": 64.16,
+  "s2_b3": 83.1,
+  "s3_b2": 118.52,
+  "s3_b3": 143.68,
+  "s3_b4": 157.38,
+  "s4_h": 179.58,
+  "s4_b1": 182.44,
+  "s4_b2": 200.9,
+  "s5_b2": 267.16
+ }
+}

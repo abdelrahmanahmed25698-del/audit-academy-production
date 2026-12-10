@@ -1,0 +1,12 @@
+{
+ "key": "64-en",
+ "note": "AV-sync ASR-aligned; Leads retimed to ASR seg starts (word-verified, matched 29-42/seg, no false anchors): s3_b2 106.2->110.83 Non-controlling@110.2 lead4.6; s3_b3 119.1->122.49 If consideration@122.5 lead3.4; s3_b4 134.3->136.74 A point many get wrong@136.7 lead2.4; s4_h 149.4->151.98 There are special items@152.0 lead2.6; s4_b1 152.5->155.4 Contingent consideration@155.4 lead2.9; s4_b2 164.2->168.42 In a step acquis",
+ "states": {
+  "s3_b2": 110.83,
+  "s3_b3": 122.49,
+  "s3_b4": 136.74,
+  "s4_h": 151.98,
+  "s4_b1": 155.4,
+  "s4_b2": 168.42
+ }
+}

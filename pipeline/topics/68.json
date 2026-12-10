@@ -34,7 +34,7 @@
      ],
      [
       "٣",
-      "مستوى تالت: مدخلات غير قابلة للملاحظة وافتراضات المنشأة"
+      "مستوى تالت: مدخلات غير قابلة للملاحظة بافتراضات مشاركي السوق"
      ]
     ]
    },
@@ -68,7 +68,7 @@
      ],
      [
       "٢",
-      "ممنوع خصم الكتلة: السعر في الكمية للوحدة"
+      "ممنوع خصم الكتلة: السعر المعلن × الكمية كاملة"
      ],
      [
       "٣",
@@ -121,7 +121,7 @@
      ],
      [
       "3",
-      "Level 3: unobservable inputs and the entity's assumptions"
+      "Level 3: unobservable inputs, framed as market participants' assumptions"
      ]
     ]
    },
@@ -155,7 +155,7 @@
      ],
      [
       "2",
-      "No blockage discount: price times quantity per unit"
+      "No blockage discount: quoted price × full quantity"
      ],
      [
       "3",

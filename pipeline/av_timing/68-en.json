@@ -1,0 +1,14 @@
+{
+ "key": "68-en",
+ "note": "AV-sync ASR-aligned; ASR anchors verified true (matched near-total per segment). Retime leads |delta|>=2: s1_b1 13.8 vs seg2 16.04, s1_b2 29.5 vs seg3 32.38 (market-participants point; exit-price phrase itself only in takeaway), s3_b2 107.6 vs110.2, s3_b3 117.6 vs121.1, s3_b4 126.5 vs130.94, s4_h 142.1 vs147.1, s4_b1 145.4 vs150.9, s4_b2 160.6 vs163.8. Others |delta|<=1.4 left (s3_b1 -1.3, s5_b2 +1.4). Other bullets m",
+ "states": {
+  "s1_b1": 16.04,
+  "s1_b2": 32.38,
+  "s3_b2": 110.2,
+  "s3_b3": 121.1,
+  "s3_b4": 130.94,
+  "s4_h": 147.1,
+  "s4_b1": 150.9,
+  "s4_b2": 163.8
+ }
+}

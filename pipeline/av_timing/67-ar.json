@@ -1,0 +1,8 @@
+{
+ "key": "67-ar",
+ "note": "AV-sync ASR-aligned; Leads retimed to ASR seg starts (first words word-verified despite AR ASR noise, no false anchors): s3_b2 108.1->110.7 والعنصر التالت الرابطة@109.9-111.6 lead2.6; s3_b4 134.5->137.39 منشأة الاستثمار المؤهلة@136.8-138.1 lead2.9. Remaining |delta|<=1.9 (s4_b1 -1.9, s2_h +1.8, s3_b3 -1.6). Bullets match spoken segs (unified control/consolidation period, power/substantive vs protective rights, variabl",
+ "states": {
+  "s3_b2": 110.7,
+  "s3_b4": 137.39
+ }
+}

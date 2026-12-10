@@ -1,0 +1,10 @@
+{
+ "key": "59-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene2 (analyze mapping one seg late): b1/b2/b3 all headline seg5 recoverable-amount definition; b2 fair value less costs of disposal spoken fair@42.3 disposal@43.7 but shipped 46.1 in seg6 logic (lag3.8 vs phrase, after value in use already spoken) ->42.3; b3 value in use spoken value@44.8 use@45.4 but shipped 56.1 at seg6 tail (lag11.3) ->44.8; seg6/seg7 then play with all bullets ",
+ "states": {
+  "s2_h": 35.74,
+  "s2_b1": 39.66,
+  "s2_b2": 42.3,
+  "s2_b3": 44.8
+ }
+}

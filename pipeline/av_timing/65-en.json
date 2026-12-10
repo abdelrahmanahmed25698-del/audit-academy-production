@@ -1,0 +1,12 @@
+{
+ "key": "65-en",
+ "note": "AV-sync ASR-aligned; Leads retimed to ASR seg starts (word-verified, matched 31-55/seg, no false anchors): s3_b4 130.9->134.76 Market risk@134.8 lead3.9; s4_h 153.0->155.32 Hedge accounting@155.3 lead2.3 (head spans hedge seg13, bullets seg14-16); s4_b1 170.3->173.14 Transferred financial assets@173.1 lead2.8; s4_b2 184.3->186.32 Offsetting@186.3 lead2.0; s4_b3 200.4->203.34 One of the standard's key approaches@203.3 ",
+ "states": {
+  "s3_b4": 134.76,
+  "s4_h": 155.32,
+  "s4_b1": 173.14,
+  "s4_b2": 186.32,
+  "s4_b3": 203.34,
+  "s5_b2": 227.1
+ }
+}

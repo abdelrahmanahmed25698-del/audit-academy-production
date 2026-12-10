@@ -1,0 +1,15 @@
+{
+ "key": "68-ar",
+ "note": "AV-sync ASR-aligned; False-lead check s1_b2: seg3 anchor 38.28 is TRUE (ASR والقياس سوقي 38.3) but bullet content 'exit price/market participants' begins in live seg2 tail definition at 25.2 (القيمة العادلة هي السعر...سعر خروج 25.2-38.3, extra vs script); shipped27.47 lags content start 2.3, retime 25.2 NOT 38.28. Live narration variants vs script seg1/seg19 verified in ASR (seg19 disclosure/sensitivity 200.8-221.9, t",
+ "states": {
+  "s1_b2": 25.2,
+  "s2_h": 53.08,
+  "s2_b1": 56.88,
+  "s2_b2": 67.78,
+  "s2_b3": 78.94,
+  "s3_b2": 111.87,
+  "s3_b3": 122.49,
+  "s3_b4": 132.17,
+  "s4_h": 145.52
+ }
+}

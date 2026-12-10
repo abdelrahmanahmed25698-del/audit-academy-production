@@ -1,0 +1,18 @@
+{
+ "key": "66-en",
+ "note": "AV-sync ASR-aligned; Content-shift scenes1-2 (analyze mapping vs phrase, as 66-ar fix): s1_b1 classification spoken classification and measurement@23.0, shipped 16.1 ->23.0; s1_b2 ECL/hedge impairment@27.3 hedge@28.6, shipped 26.9 already phrase-aligned (analyze seg3 delta is false mapping, kept); s2_h 37.7->40.28 Classification decided by two questions@40.3 lead2.6; s2_b1 amortised cost spoken seg6 If hold-to-collect",
+ "states": {
+  "s1_b1": 23.0,
+  "s2_h": 40.28,
+  "s2_b1": 58.42,
+  "s2_b2": 65.2,
+  "s3_b1": 126.68,
+  "s3_b2": 144.58,
+  "s3_b3": 161.22,
+  "s3_b4": 179.5,
+  "s4_h": 198.16,
+  "s4_b1": 202.18,
+  "s4_b2": 218.32,
+  "s4_b3": 238.82
+ }
+}

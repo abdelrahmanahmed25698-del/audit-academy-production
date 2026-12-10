@@ -1,0 +1,14 @@
+{
+ "key": "65-ar",
+ "note": "AV-sync ASR-aligned; Retimed to ASR seg starts (first words word-verified despite AR ASR noise, no false anchors): s2_b2 49.4->47.35 lag2.0 وصافي الأرباح@47.2; s3_b3 102.5->104.62 وخطر السيولة@104.6 lead2.1; s3_b4 120.3->124.7 وخطر السوق@124.7 lead4.4; s4_h 143.2->147.28 وفي إفصاحات للتحوط@147.0 lead4.1 (head spans hedge seg13, bullets seg14-16); s4_b1 162.3->166.41 الأصول المالية المحولة@165.4-167.0 lead4.1; s4_b2 17",
+ "states": {
+  "s2_b2": 47.35,
+  "s3_b3": 104.62,
+  "s3_b4": 124.7,
+  "s4_h": 147.28,
+  "s4_b1": 166.41,
+  "s4_b2": 177.81,
+  "s4_b3": 195.16,
+  "s5_b2": 216.6
+ }
+}

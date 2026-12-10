@@ -1,0 +1,15 @@
+{
+ "key": "62-en",
+ "note": "AV-sync ASR-aligned; Timing |delta|>=2 retimed to ASR seg starts, first words verified (EN match near-full), no false anchors: LEAD s2_h 41.2 vs The standard's@43.8 lead2.6; s2_b1 46.4 vs The research phase@48.4 lead2.0; s2_b3 79.6 vs And there are explicit boundaries@81.7 lead2.1. LAG s3_b3 131.8 vs An intangible asset@129.6 lag2.2; s3_b4 149.8 vs The revaluation model@147.2 lag2.6; s4_h 164.0 vs Some expenditures@15",
+ "states": {
+  "s2_h": 43.82,
+  "s2_b1": 48.44,
+  "s2_b3": 81.72,
+  "s3_b3": 129.56,
+  "s3_b4": 147.22,
+  "s4_h": 159.68,
+  "s4_b1": 163.13,
+  "s4_b2": 174.7,
+  "takeaway": 240.92
+ }
+}

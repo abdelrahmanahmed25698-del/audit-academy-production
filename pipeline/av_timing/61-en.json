@@ -1,0 +1,9 @@
+{
+ "key": "61-en",
+ "note": "AV-sync ASR-aligned; Leads retimed to ASR actuals: s1_b1 11.3->13.98 At its heart@14.0 lead2.7; s1_b2 20.7->22.92 A provision differs@22.9 lead2.2; s2_b1 35.0->37.56 Condition one@37.6 lead2.6. Remaining |delta|<=1.7 (s2_h -1.7, takeaway -1.7, s2_b2 -1.4); EN matched near-full/full every seg, flagged starts word-verified, no false anchors. Bullets match spoken segments (provision vs accruals/payables, three cumulative",
+ "states": {
+  "s1_b1": 13.98,
+  "s1_b2": 22.92,
+  "s2_b1": 37.56
+ }
+}

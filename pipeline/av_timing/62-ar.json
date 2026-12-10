@@ -1,0 +1,14 @@
+{
+ "key": "62-ar",
+ "note": "AV-sync ASR-aligned; Timing LAGS >=2 retimed to ASR seg starts, first words verified, no false anchors: s1_b2 30.9 vs وفوق التحديد@26.7 lag4.2; s2_h 43.1 vs أشهر خط فاصل@40.5 lag2.6; s2_b1 47.6 vs مرحلة البحث@45.0 (start_est45.55) lag2.6; s2_b2 59.8 vs أما تكاليف التطوير@55.8 lag4.0; s3_b4 140.4 vs ونموذج إعادة التقييم@135.8 (est136.16) lag4.6; s4_h 151.7 vs وفي نفقات@147.0 lag4.7; s4_b1 154.7 vs تكاليف التدريب@150.0 ",
+ "states": {
+  "s1_b2": 26.72,
+  "s2_h": 40.52,
+  "s2_b1": 45.0,
+  "s2_b2": 55.82,
+  "s3_b4": 135.8,
+  "s4_h": 147.02,
+  "s4_b1": 150.0,
+  "s4_b2": 160.0
+ }
+}

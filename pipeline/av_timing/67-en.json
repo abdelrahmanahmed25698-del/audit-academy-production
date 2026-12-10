@@ -1,0 +1,17 @@
+{
+ "key": "67-en",
+ "note": "AV-sync ASR-aligned; ASR anchors verified true (matched 24-64/segment, near-total; e.g. seg4 'model starts' 47.0, seg13 155.9, seg15 NCI 178.6). Retime |delta|>=2 leads: s1_b1 shipped11.9 vs seg2 14.34; s2_h 42.0 vs47.02, s2_b1 44.9 vs49.32, s2_b2 58.1 vs63.08, s2_b3 70.2 vs72.56; s3_b2 103.6 vs106.7, s3_b4 129.4 vs131.88; s4_h 150.1 vs155.94, s4_b1 153.8 vs159.64, s4_b2 173.9 vs178.63, s4_b3 184.9 vs187.1. All other ",
+ "states": {
+  "s1_b1": 14.34,
+  "s2_h": 47.02,
+  "s2_b1": 49.32,
+  "s2_b2": 63.08,
+  "s2_b3": 72.56,
+  "s3_b2": 106.7,
+  "s3_b4": 131.88,
+  "s4_h": 155.94,
+  "s4_b1": 159.64,
+  "s4_b2": 178.63,
+  "s4_b3": 187.1
+ }
+}

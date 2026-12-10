@@ -1,0 +1,12 @@
+{
+ "key": "60-ar",
+ "note": "AV-sync ASR-aligned; Content-shift s1_b1: shorter-than-financial-year definition spoken inside seg1 (فترة أقصر من السنة المالية@8.3-9.6) but shipped 13.1 at seg2 complete/condensed (lag4.8 vs phrase) ->8.3; seg2 then plays with b1 shown, b2 at seg3. Lags retimed to ASR actuals: s2_b2 58.8->56.82 والقاعدة التانية@56.8 lag2.0; s2_b3 71.7->68.46 والقاعدة التالتة@68.5 lag3.2; s4_h 138.6->134.26 محتوى التقرير@134.3 lag4.3;",
+ "states": {
+  "s1_b1": 8.3,
+  "s2_b2": 56.82,
+  "s2_b3": 68.46,
+  "s4_h": 134.26,
+  "s4_b1": 137.54,
+  "s4_b2": 155.08
+ }
+}

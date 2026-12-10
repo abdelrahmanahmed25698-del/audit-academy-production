@@ -1,0 +1,9 @@
+{
+ "key": "63-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene1: s1_b2 'Not for use in operations or ordinary sale' spoken inside seg2 rather than@20.3-24.0, but shipped 25.3 at seg3 Examples@24.3 (lag5.0 vs phrase; analyze delta +1.0 misleading) ->20.3. Timing LEAD >=2 retimed, first words verified (EN match near-full), no false anchors: s3_b4 128.6 vs Transfers@130.7 lead2.1; s4_b1 144.2 vs Under the fair value model@146.6 lead2.4. Remai",
+ "states": {
+  "s1_b2": 20.3,
+  "s3_b4": 130.68,
+  "s4_b1": 146.56
+ }
+}

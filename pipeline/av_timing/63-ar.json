@@ -1,0 +1,11 @@
+{
+ "key": "63-ar",
+ "note": "AV-sync ASR-aligned; Content-shift scene1: s1_b2 'not for use nor ordinary sale' is spoken inside seg2 مش للاستخدام@23.0-26.9, but shipped 28.3 at seg3 examples (lag5.3 vs phrase; analyze delta +0.2 misleading, maps b2->seg3) ->23.0; seg3 examples then play with both bullets shown. Timing LAG/LEAD >=2 retimed, first words verified, no false anchors: s3_b3 126.1 vs والاختيار@123.9 (est123.86) lag2.2; s4_h 156.1 vs قواع",
+ "states": {
+  "s1_b2": 23.0,
+  "s3_b3": 123.86,
+  "s4_h": 153.53,
+  "s4_b1": 156.12,
+  "takeaway": 224.1
+ }
+}
