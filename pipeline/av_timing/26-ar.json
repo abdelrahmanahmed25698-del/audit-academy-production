@@ -1,0 +1,11 @@
+{
+ "key": "26-ar",
+ "note": "AV-sync ASR-aligned; Timing shipped vs ASR seg start: s3_b3 129.3/132.4 lead3.1, s3_b4 142.7/145.22 lead2.5, s4_h 156.1/158.6 lead2.5, s4_b1 160.5/163.1 lead2.6, s4_b2 170.8/172.86 lead2.1 -> retime to ASR starts. All other states |delta|<2 (worst s3_b2 -1.9, s2_b3 -1.8). Bullets otherwise match spoken segment: s1 third-party/control, s2 select/positive-negative, s3 auditor sends/direct reply/non-response alternatives",
+ "states": {
+  "s3_b3": 132.4,
+  "s3_b4": 145.22,
+  "s4_h": 158.6,
+  "s4_b1": 163.1,
+  "s4_b2": 172.86
+ }
+}

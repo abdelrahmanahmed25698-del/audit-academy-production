@@ -1,0 +1,15 @@
+{
+ "key": "27-en",
+ "note": "AV-sync ASR-aligned; Content-shift s1: b1 'ordinary procedures struggle to prove them' spoken in seg1 (ASR ordinary@6.4, struggle@7.36) but shipped 10.7 at seg2; b2 items list is seg2 (start 12.48, inventory@13.5) but shipped 16.9 before seg3 general rule -> retime b1=6.4, b2=12.48 (analyze s1 deltas are false anchors mapping b1->seg2,b2->seg3). Other timing shipped/ASR: s2_b2 65.5/70.9 lead5.4, s2_b3 78.9/81.8 lead2.",
+ "states": {
+  "s1_b1": 6.4,
+  "s1_b2": 12.48,
+  "s2_b2": 70.9,
+  "s2_b3": 81.8,
+  "s3_b4": 146.8,
+  "s4_h": 163.4,
+  "s4_b1": 167.42,
+  "s4_b2": 180.54,
+  "s4_b3": 189.04
+ }
+}
