@@ -6,7 +6,7 @@
  "chip": "ISA 600",
  "ar": {
   "title": "مراجعة المجموعات — التخطيط والتوجيه وتجميع الأدلة",
-  "take_text": "رأي المجموعة مسؤوليتك انت — حدد المكونات الجوهرية، ووجّه شغلها بأهمية أقل من أهمية مجموعتك، واجمع الأدلة قبل ما توقع",
+  "take_text": "رأي المجموعة مسؤوليتك انت — صمّم النطاق حسب مخاطر قوائم المجموعة، ووجّه بأهمية أداء أقل، واجمع الأدلة قبل ما توقع",
   "scenes": [
    {
     "head": "فين قرارك انت كمراجع مجموعة؟",
@@ -22,19 +22,19 @@
     ]
    },
    {
-    "head": "حدد المكونات الجوهرية",
+    "head": "حدد فين هتشتغل",
     "bullets": [
      [
       "١",
-      "جوهرية ماليًا للمجموعة"
+      "الحجم المالي عامل في النطاق، مش الحاسم"
      ],
      [
       "٢",
-      "أو فيها مخاطر جوهرية مخصوصة"
+      "مكون صغير ممكن يحتاج شغل مهم لو فيه خطر"
      ],
      [
       "٣",
-      "الباقي: إجراءات تحليلية على مستوى المجموعة"
+      "النطاق حسب مخاطر قوائم المجموعة"
      ]
     ]
    },
@@ -43,7 +43,7 @@
     "bullets": [
      [
       "١",
-      "أهمية مكون أقل من أهمية المجموعة"
+      "أهمية أداء المكون أقل من أهمية أداء المجموعة"
      ],
      [
       "٢",
@@ -93,35 +93,35 @@
  },
  "en": {
   "title": "Group Audits — Planning, Direction and Gathering Evidence",
-  "take_text": "The group opinion is your responsibility — identify the significant components, direct their work at a materiality below group materiality, and gather the evidence before you sign",
+  "take_text": "The group opinion is your responsibility — scope by group-statement risks, direct at lower performance materiality, and gather the evidence before you sign",
   "scenes": [
    {
     "head": "Where Is Your Judgement as Group Auditor?",
     "bullets": [
      [
       "✓",
-      "Responsible for the group opinion in full"
+      "Use component work without surrendering judgement"
      ],
      [
       "✓",
-      "You use component work without surrendering judgement"
+      "Your decisions: from scoping to gathering evidence"
      ]
     ]
    },
    {
-    "head": "Identify the Significant Components",
+    "head": "Decide Where the Work Happens",
     "bullets": [
      [
       "1",
-      "Financially significant to the group"
+      "Financial size informs scope — it does not decide it"
      ],
      [
       "2",
-      "Or carrying specific significant risks"
+      "A small component can still need substantial work"
      ],
      [
       "3",
-      "The rest: group-level analytical procedures"
+      "Scope follows group-statement risks"
      ]
     ]
    },
@@ -130,7 +130,7 @@
     "bullets": [
      [
       "1",
-      "Component materiality below group materiality"
+      "Component performance materiality below the group's"
      ],
      [
       "2",

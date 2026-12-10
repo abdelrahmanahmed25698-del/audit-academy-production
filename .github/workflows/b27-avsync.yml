@@ -101,13 +101,12 @@ jobs:
           python3 pipeline/b27_avsync.py "$KEY" "$SRC" | tee avsync.log
           N=$(grep -o 'OVERRIDES=[0-9]*' avsync.log | tail -1 | cut -d= -f2)
           mkdir -p pipeline/out
-          if [ "$N" != "0" ]; then
-            NUM="${KEY%%-*}"; LANG="${KEY##*-}"
-            cd pipeline && python3 rerender.py "$NUM" "$LANG" "$(realpath ../$SRC)"
-          else
-            cp "$SRC" "pipeline/out/${KEY}.mp4"
-            echo "no overrides needed; CI mp4 is AV-synced as built"
-          fi
+          # Always stream-copy rerender: applies av_timing overrides
+          # AND current topics bullets/outro (bullet fixes land
+          # without a new TTS draw). Audio stays bit-identical.
+          echo "overrides=$N; rerendering with current topics"
+          NUM="${KEY%%-*}"; LANG="${KEY##*-}"
+          cd pipeline && python3 rerender.py "$NUM" "$LANG" "$(realpath ../$SRC)"
       - name: Independent HF-spike scan (must be 0) on final MP4
         run: |
           TIMING="pipeline/work-rerender/${KEY}/timing.json"
