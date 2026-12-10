@@ -8,7 +8,7 @@
 8. The recognition rules for deferred tax carry a deliberate asymmetry.
 9. A deferred tax liability is recognised for nearly all taxable temporary differences: the tax will be paid when the difference reverses, and recognising it is obligatory whatever the forecasts.
 10. A deferred tax asset, however, is recognised only to the extent that it is probable future taxable profit will be available to absorb the deduction — without probable future profit, that asset is an accounting illusion.
-11. There is the initial recognition exception: a difference arising on initial recognition of an asset or liability in a transaction that is not a business combination and affected neither accounting nor taxable profit at the time — that generates no deferred tax.
+11. There is the initial recognition exception, with its three conditions: a difference arising on initial recognition of an asset or liability in a transaction that is not a business combination, affected neither accounting nor taxable profit at the time, and did not give rise to equal taxable and deductible temporary differences — that generates no deferred tax. If the transaction does create equal differences, as a lease can, the exception does not apply and deferred tax is recognised.
 12. Unused carried-forward tax losses need strong convincing evidence of future profits, especially if the entity has a recent history of losses — the standard is consciously strict here.
 13. After recognition, measurement and review follow fixed rules.
 14. Deferred tax is measured at the tax rates — and laws — expected to apply in the period the difference reverses, based on rates enacted or substantively enacted at the reporting date.

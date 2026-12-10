@@ -193,11 +193,11 @@
   "والتوقعات لازم تكون معقولة وقابلة للدعم، مبنية على أحدث موازنات معتمدة — عادة لحد خمس سنين — وبمعدلات نمو ثابتة أو متناقصة بعدها، مع وزن أكبر للأدلة الخارجية.",
   "وكتير من الأصول ما بتولدش تدفقات مستقلة لوحدها، وهنا بييجي دور وحدة توليد النقد.",
   "الوحدة هي أصغر مجموعة أصول بتولد تدفقات نقدية داخلة مستقلة إلى حد كبير عن أصول أخرى — خط إنتاج أو فرع أو نشاط. الاختبار بيتم على مستوى الوحدة والمبلغ القابل لاستردادها بيقارن بقيمتها الدفترية الكلية.",
-  "ولو فيه خسارة هبوط على الوحدة، بتتوزع بترتيب صارم: بتتخفض الشهرة الموزعة على الوحدة الأول بالكامل، وبعدين باقي الأصول نسبيًا على قيمها — من غير ما أصل ينزل تحت أعلى قيمه الفردية المعروفة.",
+  "ولو فيه خسارة هبوط على الوحدة، بتتوزع بترتيب صارم: الشهرة الموزعة على الوحدة بتتحمل الخسارة الأول لحد رصيدها الدفتري، وبعدين باقي الخسارة تتوزع على باقي الأصول نسبيًا على قيمها — من غير ما أصل ينزل تحت أعلى قيمه الفردية المعروفة.",
   "والشهرة والأصول غير الملموسة غير محددة العمر أو غير الجاهزة للاستخدام ليها حكم خاص: بتتختبر للهبوط سنويًا إلزاميًا، سواء ظهر مؤشر أو ما ظهرش.",
   "خلينا نشوف مثال سريع بيجمع المفاهيم:",
   "خط إنتاج منتج إلكتروني انهار سوقه بسبب تقنية جديدة. ده مؤشر هبوط خارجي وداخلي مع بعض.",
-  "الخط ما بيبيعش لوحده، فهو وحدة توليد نقد: اتحسبت قيمة استخدامه من تدفقات منتجه المتراجعة مخصومة، وطلعت أقل من قيمته الدفترية بفرق جوهري — فاتسجلت خسارة هبوط واتوزعت على أصول الوحدة بعد تخفيض أي شهرة موزعة عليها الأول.",
+  "الخط ما بيبيعش لوحده، فهو وحدة توليد نقد: اتحسبت قيمة استخدامه من تدفقات منتجه المتراجعة مخصومة، واتقدرت كمان قيمته العادلة ناقص تكاليف الاستبعاد، والمبلغ القابل للاسترداد هو الأعلى بين القياسين — وطلع أقل من قيمته الدفترية بفرق جوهري، فاتسجلت خسارة هبوط واتوزعت على أصول الوحدة بعد تحميل أي شهرة موزعة عليها الأول لحد رصيدها.",
   "والخلاصة اللي تفتكرها: الأصل ما يتسابش في الدفاتر فوق مبلغه القابل للاسترداد: الأعلى من القيمة العادلة ناقص بيع وقيمة الاستخدام — ولو الأصل ما بيولدش نقد لوحده، الاختبار بينزل على وحدة توليد النقد."
  ],
  "segs_en": [
@@ -215,11 +215,11 @@
   "Projections must be reasonable and supportable, based on the latest approved budgets — ordinarily up to five years — with steady or declining growth rates beyond, giving greater weight to external evidence.",
   "Many assets do not generate independent cash flows alone — and here enters the cash-generating unit.",
   "The unit is the smallest group of assets generating cash inflows largely independent of other assets — a production line, a branch, an activity. The test is performed at the unit level, comparing its recoverable amount with its total carrying amount.",
-  "An impairment loss on the unit allocates in a strict order: goodwill allocated to the unit is reduced first, in full, then the other assets pro-rata to their amounts — without taking any asset below its own highest known individual value.",
+  "An impairment loss on the unit allocates in a strict order: goodwill allocated to the unit absorbs the loss first, up to its carrying amount, then the remainder is allocated to the other assets pro-rata to their amounts — without taking any asset below its own highest known individual value.",
   "Goodwill and intangible assets with indefinite lives, or not yet ready for use, carry a special rule: they are tested for impairment annually, mandatorily, whether or not an indication appears.",
   "Let us see a quick example joining the concepts:",
   "A production line for an electronic product whose market collapsed because of a new technology. That is an external and an internal impairment indicator together.",
-  "The line does not sell on its own, so it is a cash-generating unit: its value in use was computed from its product's declining flows, discounted, and came out materially below its carrying amount — so an impairment loss was recorded and allocated over the unit's assets, after first reducing any goodwill allocated to it.",
+  "The line does not sell on its own, so it is a cash-generating unit: its value in use was computed from its product's declining flows, discounted, and its fair value less costs of disposal was estimated too, with recoverable amount being the higher of the two measures — and that came out materially below its carrying amount, so an impairment loss was recorded and allocated over the unit's assets, after first charging any goodwill allocated to it up to its carrying amount.",
   "The takeaway: an asset is not left in the books above its recoverable amount: the higher of fair value less disposal costs and value in use — and if the asset generates no cash alone, the test descends to the cash-generating unit."
  ]
 }
