@@ -1,0 +1,9 @@
+{
+ "key": "42-ar",
+ "note": "AV-sync ASR-aligned; Scene1 bullets lag content by one segment: b1 single statement/element spoken ASR قائمة@8.4/عنصر@11.8 but shipped14.6 (seg2 start), b2 framework general/special spoken اطار@15.0/عام@16.6/خاص@17.5 but shipped24.3 (seg3 full-responsibility, already head) -> retime to content points 8.4/15.0. s2_b3 shipped85.9 vs seg7 وقبل قبول@81.8 (start_est82.39, anchor verified in words, not false) LAG4.1 ->81.8.",
+ "states": {
+  "s1_b1": 8.4,
+  "s1_b2": 15.0,
+  "s2_b3": 81.8
+ }
+}

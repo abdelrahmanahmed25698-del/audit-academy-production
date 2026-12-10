@@ -1,0 +1,8 @@
+{
+ "key": "49-ar",
+ "note": "AV-sync ASR-aligned; Content-shift scene1 (analyze deltas misleading, bullets mapped one seg late): b1 definition أصول محتفظ بيها للبيع@5.2-6.7 inside seg1 but shipped 14.3 at seg2 measurement (lag 9.1) ->5.2; b2 measurement seg2 start 14.26 (وقاعدة قياسه@14.0-14.9, بالأقل من التكلفة@16.9-17.6) but shipped 19.4 at seg3 two-questions (lag 5.1) ->14.26; seg3 then plays with both bullets shown. All other seg deltas |delt",
+ "states": {
+  "s1_b1": 5.2,
+  "s1_b2": 14.26
+ }
+}

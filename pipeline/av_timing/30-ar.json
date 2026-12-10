@@ -1,0 +1,9 @@
+{
+ "key": "30-ar",
+ "note": "AV-sync ASR-aligned; Timing shipped/ASR: leads >=2 retimed: s3_b2 123.3 vs seg10 والتانية 126.82 (-3.5), s3_b3 139.7 vs seg11 والتالتة 142.88 (-3.2; start_est 143.73 is a late anchor on استند, first word والتالتة at 142.88 in asr.json words), s3_b4 153.3 vs seg12 ولو 155.52 (-2.2). False-anchor check clears s2_b2: shipped 50.9 vs وراجع 52.62 = -1.7 (start_est 53.17 anchored late on بأثر) keep; likewise seg3 وكلما 27.3",
+ "states": {
+  "s3_b2": 126.82,
+  "s3_b3": 142.88,
+  "s3_b4": 155.52
+ }
+}

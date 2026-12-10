@@ -1,0 +1,16 @@
+{
+ "key": "48-ar",
+ "note": "AV-sync ASR-aligned; Scene1: s1_b1 shipped 19.4 vs seg2 22.94 مجموعة القوائم الكاملة@22.9-24.6 lead3.5 ->22.94; s1_b2 comparatives spoken ومعهم أرقام مقارنة@35.4-36.5 inside seg2 but shipped 50.3 (third-statement tail/missing-component seg3, lag 14.9 vs phrase) ->35.4. Leads: s2_h 56.4 vs 59.06 فوق@59.1 lead2.7; s2_b1 60.4 vs 63.18 الأول@63.2 lead2.8; s2_b2 70.8 vs 74.06 والتاني@74.1 lead3.3; s2_b3 92.2 vs 94.74 lead2",
+ "states": {
+  "s1_b1": 22.94,
+  "s1_b2": 35.4,
+  "s2_h": 59.06,
+  "s2_b1": 63.18,
+  "s2_b2": 74.06,
+  "s2_b3": 94.74,
+  "s3_b3": 159.22,
+  "s3_b4": 169.78,
+  "s4_h": 183.04,
+  "s4_b1": 186.16
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "key": "40-en",
+ "note": "AV-sync ASR-aligned; Timing shipped/ASR seg-start, leads >=2 retimed to ASR start: s1_b2 22.8->25.34 (-2.5), s3_b2 96.7->99.78 (-3.1), s3_b3 107.1->109.40 (-2.3), s3_b4 116.3->119.68 (-3.4), s4_h 129.3->132.0 (-2.7), s4_b2 156.7->159.16 (-2.5), s4_b3 181.5->184.0 (-2.5). ASR anchors exact, matched ~100% words/seg (first words You/Second/A/Watch/If/An/In verified in asr.json), no false anchors. All other states |delta|",
+ "states": {
+  "s1_b2": 25.34,
+  "s3_b2": 99.78,
+  "s3_b3": 109.4,
+  "s3_b4": 119.68,
+  "s4_h": 132.0,
+  "s4_b2": 159.16,
+  "s4_b3": 184.0
+ }
+}

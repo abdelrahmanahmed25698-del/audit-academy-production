@@ -1,0 +1,13 @@
+{
+ "key": "48-en",
+ "note": "AV-sync ASR-aligned; Content-shift s1_b2: comparatives spoken together@34.6 comparatives@35.2 for at least one prior period@35.7-36.8 inside seg2 but shipped 52.6 at seg3 (missing component, lag 18.0 vs phrase) ->34.6. Timing vs ASR seg starts (word-verified, EN matched ~full, no false anchors): s2_h 60.0 vs 57.44 Above@57.4 lag2.6; s3_b2 134.8 vs 136.82 An asset@136.8 lead2.0; s3_b3 178.4 vs 174.88 The most dangerous",
+ "states": {
+  "s1_b2": 34.6,
+  "s2_h": 57.44,
+  "s3_b2": 136.82,
+  "s3_b3": 174.88,
+  "s3_b4": 186.6,
+  "s4_h": 201.22,
+  "s4_b1": 205.14
+ }
+}

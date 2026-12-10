@@ -1,0 +1,16 @@
+{
+ "key": "45-en",
+ "note": "AV-sync ASR-aligned; Leads >=2 vs high-match ASR anchors (matched 20-97/seg, verified in words) shipped/actual: s1_b1 15.2/18.52, s1_b2 27.3/32.52, s2_h 40.8/45.88, s2_b1 45.6/50.94, s2_b2 68.6/72.06, s3_b3 114.9/117.3, s3_b4 122.5/126.22, s4_h 139.1/144.64, s4_b1 159.0/163.0, s4_b2 174.5/177.32 -> retime to actuals. Remaining |delta|<=1.9 (s4_b3 -1.9, s2_b3 -1.4, s3_b2 -1.3). Bullets otherwise match spoken segments: ",
+ "states": {
+  "s1_b1": 18.52,
+  "s1_b2": 32.52,
+  "s2_h": 45.88,
+  "s2_b1": 50.94,
+  "s2_b2": 72.06,
+  "s3_b3": 117.3,
+  "s3_b4": 126.22,
+  "s4_h": 144.64,
+  "s4_b1": 163.0,
+  "s4_b2": 177.32
+ }
+}

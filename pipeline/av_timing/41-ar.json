@@ -1,0 +1,7 @@
+{
+ "key": "41-ar",
+ "note": "AV-sync ASR-aligned; Timing: only lead >=2 retimed: s3_b2 81.4 vs seg10 وركّز 83.56 (-2.2). All other states |delta|<2 (worst s3_b3 -1.8). False/low anchors verified in asr.json words: seg3 والقوائم 21.90 (est 22.0, matched 5/30, shipped 21.9), seg4 قبل 29.98 (est 30.26), seg7 واتفق 56.00 (est 56.73, shipped 56.6), seg9 كل 71.18 exact despite 7/31, seg12 وخلي بالك 103.32 (est 103.42), seg14 تقريرك 120.20 exact despite",
+ "states": {
+  "s3_b2": 83.56
+ }
+}

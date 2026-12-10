@@ -1,0 +1,9 @@
+{
+ "key": "45-ar",
+ "note": "AV-sync ASR-aligned; Live narration is an older/shorter variant than pipeline script (low seg word-match), judged vs ASR words; flagged anchors verified true, not false: seg11 وفي النوع التاني@90.42, seg15 وحدد الضوابط التكميلية@130.9, takeaway والخلاصة@179.9. Retimed >=2: s3_b3 shipped 92.57 lag2.1 ->90.42, s4_b2 128.63 lead2.3 ->130.9, takeaway 182.47 lag2.6 ->179.9. Remaining |delta|<=1.2 (s3_b2/s5_b2 +1.2, s3_b4 +",
+ "states": {
+  "s3_b3": 90.42,
+  "s4_b2": 130.9,
+  "takeaway": 179.9
+ }
+}

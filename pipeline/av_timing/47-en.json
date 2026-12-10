@@ -1,0 +1,13 @@
+{
+ "key": "47-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene1: b1 complexity spoken combine@24.6 structural complexity@24.9-25.3 valuation@26.2 but shipped 19.0 (lead 5.6) ->24.6; b2 volumes and@28.2 volumes@28.7 move with market@29.4-30.1 but shipped 30.4 ->28.2. Timing leads vs ASR seg starts (word-verified, EN matched ~full, no false anchors): s2_b1 40.4 vs 42.48 Understand@42.5 lead2.1; s2_b2 49.9 vs 52.12 Determine@52.1 lead2.2; s3_",
+ "states": {
+  "s1_b1": 24.6,
+  "s1_b2": 28.2,
+  "s2_b1": 42.48,
+  "s2_b2": 52.12,
+  "s3_b4": 131.0,
+  "s4_h": 142.34,
+  "s4_b1": 144.52
+ }
+}

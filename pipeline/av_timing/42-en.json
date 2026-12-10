@@ -1,0 +1,10 @@
+{
+ "key": "42-en",
+ "note": "AV-sync ASR-aligned; Scene1 bullets lag content by one segment: b1 single statement/element spoken opinion@8.6/single@9.2/element@14.0 but shipped16.1 (seg2), b2 framework general/special spoken framework@18.1/general@19.2/special@19.9 but shipped28.1 (seg3 full responsibility, already head) -> retime 8.6/18.1. LEADS (high-match ASR, anchors verified in words): s3_b3 shipped141.5 vs Understand@144.2 (-2.7), s3_b4 152.",
+ "states": {
+  "s1_b1": 8.6,
+  "s1_b2": 18.1,
+  "s3_b3": 144.2,
+  "s3_b4": 154.6
+ }
+}

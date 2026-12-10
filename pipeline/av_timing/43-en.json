@@ -1,0 +1,11 @@
+{
+ "key": "43-en",
+ "note": "AV-sync ASR-aligned; s1_b2 retimed 23.6->17.2 to less-detail content point (see bullet fix; seg3 audited-only/same-auditor plays over complete set, same-auditor repeated s2_b1). Scene4 LEADS, high-match ASR anchors verified in words: s4_h147.8 vs Then@150.3 (-2.5), s4_b1 152.3 vs Your opinion@154.7 (-2.4), s4_b2 168.6 vs If@170.7 (-2.1), s4_b3 197.3 vs Your report@200.9 (-3.6) -> retime to actuals. Kept |delta|<2: s1_",
+ "states": {
+  "s1_b2": 17.2,
+  "s4_h": 150.3,
+  "s4_b1": 154.7,
+  "s4_b2": 170.7,
+  "s4_b3": 200.9
+ }
+}

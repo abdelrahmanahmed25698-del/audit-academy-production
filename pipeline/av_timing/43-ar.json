@@ -1,0 +1,8 @@
+{
+ "key": "43-ar",
+ "note": "AV-sync ASR-aligned; s1_b2 retimed 22.6->15.3 to less-detail content point (see bullet fix; seg3 audited-only/same-auditor then plays over complete set, same-auditor repeated s2_b1). s3_b4 shipped125.7 vs seg12 وتأكد@127.9 (start_est128.57, anchor verified in words) LEAD2.2 ->127.9. Kept |delta|<2: s1_h2.4/2.6 b1 10.9/12.0 s2_h33.0/33.3 b1 36.1/36.6 b2 52.3/52.7 b3 74.3/75.3 s3_h93.7/92.9 b1 96.6/97.2 b2 111.2/111.9 b",
+ "states": {
+  "s1_b2": 15.3,
+  "s3_b4": 127.9
+ }
+}

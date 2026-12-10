@@ -1,0 +1,10 @@
+{
+ "key": "46-ar",
+ "note": "AV-sync ASR-aligned; Leads >=2 vs ASR anchors verified in words (low-ish match is dialect ASR, starts true: seg10 واختبر@101.54, seg12 وراجع الأحداث@125.53, seg15 والتقرير بيحذر@160.36, seg16 ولو افتراض@182.4) shipped/actual: s3_b2 99.5/101.54, s3_b4 123.4/125.53, s4_b2 157.5/160.36, s4_b3 179.1/182.4 -> retime. Remaining |delta|<=1.7 (s4_h -1.7, s4_b1 -1.3, s3_b3 -1.1). Bullets otherwise match spoken segments: foreca",
+ "states": {
+  "s3_b2": 101.54,
+  "s3_b4": 125.53,
+  "s4_b2": 160.36,
+  "s4_b3": 182.4
+ }
+}

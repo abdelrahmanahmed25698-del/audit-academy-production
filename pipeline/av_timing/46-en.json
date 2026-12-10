@@ -1,0 +1,18 @@
+{
+ "key": "46-en",
+ "note": "AV-sync ASR-aligned; Leads >=2 vs high-match ASR anchors (matched 22-102/seg, verified in words) shipped/actual: s1_b1 11.7/15.2, s1_b2 26.8/32.0, s2_h 43.0/45.28, s2_b1 48.0/51.08, s3_b1 100.1/102.22, s3_b2 108.9/113.84, s3_b3 126.0/133.1, s3_b4 133.8/142.06, s4_h 143.0/151.1, s4_b1 147.3/155.34, s4_b2 171.5/177.24, s4_b3 193.8/196.34 -> retime to actuals. Remaining |delta|<=1.5 (takeaway -1.5, s5_b2 -1.1, s2_b2 -1.0",
+ "states": {
+  "s1_b1": 15.2,
+  "s1_b2": 32.0,
+  "s2_h": 45.28,
+  "s2_b1": 51.08,
+  "s3_b1": 102.22,
+  "s3_b2": 113.84,
+  "s3_b3": 133.1,
+  "s3_b4": 142.06,
+  "s4_h": 151.1,
+  "s4_b1": 155.34,
+  "s4_b2": 177.24,
+  "s4_b3": 196.34
+ }
+}

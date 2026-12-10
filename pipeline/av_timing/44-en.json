@@ -1,0 +1,14 @@
+{
+ "key": "44-en",
+ "note": "AV-sync ASR-aligned; Content-shift scene1 (analyze mapping b1->seg2/b2->seg3 is a false anchor): b1 'other than historical' is seg1 (neither@9.76, historical@11.74) but shipped 13.7; b2 fields are seg2 (Its fields@13.84) but shipped 44.4 during the ISSA 5000 transition, seg3 fixed elements (49.02) has no bullet -> retime b1=9.76, b2=13.84. Other leads >=2 vs high-match ASR anchors (matched 20-79/seg, verified in words",
+ "states": {
+  "s1_b1": 9.76,
+  "s1_b2": 13.84,
+  "s2_h": 58.14,
+  "s2_b1": 61.48,
+  "s2_b2": 70.6,
+  "s3_b2": 117.54,
+  "s3_b3": 129.6,
+  "s3_b4": 138.16
+ }
+}

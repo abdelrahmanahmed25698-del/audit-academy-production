@@ -1,0 +1,19 @@
+{
+ "key": "44-ar",
+ "note": "AV-sync ASR-aligned; Scene1 bullets lag content: b1 not audit/review of historical FS spoken مش@8.4/تاريخية@11.0 but shipped12.0; b2 areas spoken امتثال@13.2 but shipped46.2 after long ISSA-5000 transition passage -> retime 8.4/13.2 (seg2 transition+seg3 elements then play over complete set). LEADS vs ASR first words (anchors verified, not false): s2_h53.9 vs الارتباطات@58.7, s2_b1 57.8 vs الأول@62.7, s2_b2 68.4 vs وا",
+ "states": {
+  "s1_b1": 8.4,
+  "s1_b2": 13.2,
+  "s2_h": 58.7,
+  "s2_b1": 62.7,
+  "s2_b2": 72.0,
+  "s2_b3": 81.7,
+  "s3_b2": 117.0,
+  "s3_b3": 130.7,
+  "s3_b4": 140.5,
+  "s4_h": 169.5,
+  "s4_b1": 174.5,
+  "s4_b2": 187.8,
+  "s4_b3": 199.9
+ }
+}
