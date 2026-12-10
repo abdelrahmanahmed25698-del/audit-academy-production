@@ -188,17 +188,17 @@
   "وضيف مصادر بره فريقك: ملاحظات مراجعي المكونات، وشغل المراجعة الداخلية، وقصور الفترات السابقة اللي لسه ما اتصلحش. كل دي مدخلات لتقييم واحد.",
   "دلوقتي قيّم الخطورة، وهنا قلب المعيار.",
   "الخطورة بتتقاس بعاملين: احتمالية إن القصور يسمح بتحريف، والحجم المحتمل للتحريف ده لو حصل.",
-  "وخلي بالك من كلمة محتمل: إنت بتقيس اللي كان ممكن يحصل، مش التحريف الفعلي اللي لقيته. قصور سمح بملايين وما طلعش منه غير غلطة صغيرة، لسه قصور خطير.",
+  "وخلي بالك من كلمة محتمل: ما تقيسش الخطورة بالتحريف الفعلي اللي لقيته بس. قصور عرّض ملايين للتحريف ممكن يفضل قصور جوهري حتى لو ما طلعش منه غير غلطة صغيرة، حسب الاحتمالية والحجم المحتمل وباقي الظروف.",
   "وجمّع أوجه القصور اللي بتشارك نفس الحساب أو التأكيد أو السبب الجذري قبل ما تحكم: تلاتة صغيرين من نفس الجذر ممكن يبقوا قصور جوهري واحد.",
-  "وقبل ما تخفف الخطورة، افحص الضوابط المعوضة بجد: ضابط تاني بيغطي نفس الخطر واشتغل بفعالية مثبتة؟ لو أيوه، الخطورة بتنزل. لو مجرد موجود على الورق، لأ.",
+  "قبل ما تخفف الخطورة، قيّم الضوابط المعوضة وهات دليل على فعاليتها. لو بتغطي نفس الخطر بدقة ونطاق كافيين، ممكن تقلل الخطورة، بس القرار ده محتاج حكم مهني ومش تلقائي.",
   "بعد التقييم، بييجي دور المناقشة والتوصيل، وليهم ترتيب.",
-  "ناقش كل قصور مع الإدارة الأول وخد ردها وخطتها — إلا لو المناقشة نفسها هتكون مع شخص إنت شاكك في نزاهته بخصوص القصور ده.",
-  "والقصور الجوهرية بتتوصل كتابة للمكلفين بالحوكمة، لأن الكتابة بتثبت إن المعلومة وصلت وبتديها وزنها الرسمي.",
-  "وبتوصل كمان للإدارة بالمستوى المناسب، في توقيت يسمح بالتصحيح، وبتتوثق المناقشة والرد والأثر على شغلك في الملف.",
+  "لما يكون مناسب، ناقش أوجه القصور مع المستوى المناسب من الإدارة عشان تتأكد من الوقائع وتفهم ردها. المناقشة المباشرة ممكن تبقى غير مناسبة لو فيه شك في نزاهة الإدارة أو كفاءتها. وما تأخرش التواصل المطلوب عشان مستني خطة التصحيح.",
+  "بلّغ المكلفين بالحوكمة بأوجه القصور الجوهرية كتابة وفي الوقت المناسب. وضّح كل قصور وآثاره المحتملة، وإن هدف المراجعة إبداء رأي على القوائم مش على فعالية الرقابة، وإن الخطاب بيغطي أوجه القصور اللي اكتشفتها وقيّمتها على إنها جوهرية.",
+  "بلّغ المستوى المناسب من الإدارة بأوجه القصور الجوهرية كتابة وفي الوقت المناسب، إلا لو التواصل المباشر غير مناسب. وبلّغ كمان بأوجه القصور التانية اللي تستاهل انتباه الإدارة ومحدش تاني بلّغها بيها قبل كده. ووثّق التواصل وأثره على المراجعة.",
   "خلينا نشوف مثال سريع بيوقع ناس كتير:",
   "ضابط اعتماد شهادات دفع المقاولين وقف عن الشغل من نص السنة، وانت فحصت المدفوعات وما لقيتش أي تحريف فعلي. المغري إنك تقفل النقطة عند جملة مفيش تحريف.",
-  "بس الصح: احسب الحجم المحتمل — قيمة المدفوعات اللي عدت من غير اعتماد — وقيّم الاحتمالية، ووثّق تقييمك وبلّغه. غياب التحريف كان حظ، مش رقابة.",
-  "والخلاصة اللي تفتكرها: الخطورة بتتقاس بالاحتمالية والحجم المحتمل مش بالتحريف الفعلي — وقصور من غير تحريف ممكن يبقى جوهري برضه."
+  "حدد قيمة المدفوعات اللي اتعرضت للخطر، وقيّم طبيعة التحريفات الممكنة وحجمها المحتمل واحتمالية حدوثها، وخد الضوابط المعوضة في الاعتبار. وثّق استنتاجك وبلّغ بالقصور حسب متطلبات المعيار. إنك ما لقيتش تحريف مش دليل إن الضابط اللي وقف كان فعال.",
+  "والخلاصة اللي تفتكرها: الخطورة بتتقاس بالاحتمالية والحجم المحتمل وباقي الظروف، مش بالتحريف الفعلي لوحده — وقصور من غير تحريف ممكن يبقى جوهري برضه."
  ],
  "segs_en": [
   "International Standard on Auditing 265 asks a question that sounds simple and is not: is this deficiency you found in internal control serious enough to deserve the attention of those charged with governance?",
@@ -210,16 +210,16 @@
   "Add sources beyond your team: component auditors' findings, internal audit's work, and prior-period deficiencies still uncorrected. All of these feed one evaluation.",
   "Now evaluate severity — and this is the heart of the standard.",
   "Severity is measured by two factors: the likelihood that the deficiency could allow a misstatement, and the potential magnitude of that misstatement if it occurred.",
-  "And watch the word potential: you measure what could have happened, not the misstatement you actually found. A deficiency that exposed millions but produced one small error is still a serious deficiency.",
+  "And watch the word potential: do not assess severity solely by the misstatement you actually found. A deficiency exposing millions may still be significant even if it produced only one small error, depending on the likelihood, potential magnitude and other relevant circumstances.",
   "Aggregate the deficiencies that share the same account, assertion or root cause before you judge: three small ones from the same root can be one significant deficiency.",
-  "And before you soften the severity, examine compensating controls for real: another control covering the same risk, with proven operating effectiveness? If yes, severity comes down. If it merely exists on paper, it does not.",
+  "Before reducing the assessed severity, evaluate any compensating controls and obtain evidence of their effectiveness. If they adequately address the same risk with sufficient precision and coverage, they may reduce the assessed severity — but that conclusion requires professional judgement.",
   "After evaluation comes discussion and communication — and they have an order.",
-  "Discuss each deficiency with management first, and get their response and plan — unless the discussion would be with the very person whose integrity you doubt in relation to that deficiency.",
-  "Significant deficiencies are communicated in writing to those charged with governance, because writing proves the information arrived and gives it its formal weight.",
-  "They are also communicated to the appropriate level of management, in time to allow correction, and the discussion, the response and the effect on your work are documented in the file.",
+  "Where appropriate, discuss deficiencies with the relevant level of management to clarify the facts and understand its response. Direct discussion may be inappropriate where management's integrity or competence is in question. Do not delay required communication while waiting for a remediation plan.",
+  "Communicate significant deficiencies to those charged with governance in writing and on a timely basis. Describe each deficiency and its potential effects. Explain that the audit aims to express a financial statement opinion, not an opinion on control effectiveness, and that the communication covers only identified deficiencies judged significant.",
+  "Communicate significant deficiencies in writing and on a timely basis to the appropriate level of management, unless direct communication is inappropriate. Also communicate other identified deficiencies that merit management's attention and have not already been communicated by others. Document the relevant communications and audit implications.",
   "Let us see a quick example that catches many people:",
   "The control over approving contractor payment certificates stopped working halfway through the year — and you examined the payments and found no actual misstatement. The temptation is to close the point at the words 'no misstatement'.",
-  "But the right response: calculate the potential magnitude — the value of payments that passed unapproved — evaluate the likelihood, document your evaluation and communicate it. The absence of a misstatement was luck, not control.",
-  "The takeaway: severity is measured by likelihood and potential magnitude, not the actual misstatement — a deficiency with no misstatement can still be significant."
+  "Determine the value of payments exposed to the deficiency, assess the nature and potential magnitude of possible misstatements, evaluate their likelihood and consider compensating controls. Document the conclusion and communicate the deficiency as required. Finding no actual misstatement does not establish that the failed control was effective.",
+  "The takeaway: severity is measured by likelihood, potential magnitude and the circumstances, not by the actual misstatement alone — a deficiency with no misstatement can still be significant."
  ]
 }
