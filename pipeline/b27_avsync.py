@@ -120,7 +120,7 @@ def main(key, mp4):
         meta = seg_meta.get(seg, {})
         reliable = (asr is not None and meta.get("matched", 0) >= 3
                     and (meta.get("first_pos") or 0) <= 3
-                    and meta.get("matched", 0) >= 0.4 * meta.get("words", 1))
+                    and meta.get("matched", 0) >= 0.3 * meta.get("words", 1))
         delta = round(asr - ship, 2) if asr is not None else None
         applied = None
         if reliable and abs(delta) > 1.2:
