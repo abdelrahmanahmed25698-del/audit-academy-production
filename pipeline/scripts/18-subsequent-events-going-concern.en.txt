@@ -8,12 +8,12 @@
 8. In parallel, a bigger assumption must be evaluated in every audit: that the entity is a going concern.
 9. Hunt for the indicators: recurring operating losses, negative working capital, loan defaults, loss of a major customer or supplier, heavy litigation. One indicator can be explained; a cluster is hard to ignore.
 10. Evaluate management's response plans: asset sales, capital injections, debt restructuring — and assess each plan's feasibility: is it within their control? Is there evidence it can actually be executed?
-11. Management's going-concern assessment period must cover at least twelve months from the date of the statements; if it covers less, request that it be extended.
+11. Under ISA 570 (Revised 2024), for audits within its effective scope, management's assessment must cover at least twelve months from the date of approval of the financial statements; if it covers less, request an extension.
 12. Test that the forecast cash needs over that period are covered by the plans, the balances and the facilities actually available — not by facilities still under negotiation.
 13. The outcome of these two evaluations is what chooses the shape of your report.
-14. If a material uncertainty exists around going concern, the basis itself is still appropriate, and disclosure is adequate: an unmodified opinion with a separate dedicated section drawing attention to that uncertainty.
-15. If disclosure is inadequate or misleading despite the material uncertainty: a qualified or an adverse opinion, depending on pervasiveness.
-16. And if the going-concern basis itself is inappropriate — the entity is heading for liquidation regardless, yet the statements are prepared on a going-concern basis — the opinion is adverse, however good the disclosure.
+14. Under ISA 570 (Revised 2024), the auditor's report includes a separate Going Concern section even when no material uncertainty exists. If a material uncertainty exists, the basis remains appropriate and disclosure is adequate, the opinion is unmodified and the report includes a separate Material Uncertainty Related to Going Concern section.
+15. If disclosure of the material uncertainty is inadequate, express a qualified or adverse opinion, as appropriate, and include the going-concern reporting section explaining the basis for the modification.
+16. If the going-concern basis is inappropriate because management intends to liquidate the entity or cease operations, or has no realistic alternative but to do so, the auditor expresses an adverse opinion even if the financial statements contain full disclosure.
 17. Let us see a quick example joining both standards:
 18. Your client lost its largest customer after the balance sheet date and before you sign your report. First step, classification: the loss is a new condition, so it is not an adjustment — but its effect on going concern may be radical.
 19. Your work: determine whether a material uncertainty has arisen, evaluate management's plans — asset sale, capital injection, restructuring — by testing evidence of their execution, then test the proposed disclosure. Only from that outcome do you choose your report paragraph.
