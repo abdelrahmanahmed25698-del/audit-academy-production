@@ -1,14 +1,14 @@
 1. International Standard on Quality Management 2 governs engagement quality reviews: a layer of objective review over the engagement team's work, before the report goes out to the world.
 2. This review is an objective evaluation of the significant judgements the team made and the conclusions it reached, performed by a person appointed specifically as the quality reviewer.
-3. It is mandatory for audits of listed entities' statements, and for any other engagements the firm specifies by risk criteria in its quality management system.
+3. It is mandatory for audits of listed entities' financial statements, for any engagement requiring an engagement quality review under applicable law or regulation, and for other engagements where the firm determines that an engagement quality review is an appropriate response to one or more quality risks.
 4. First practical question: who is even eligible to be a quality reviewer?
-5. An obvious condition: the reviewer is not a member of the engagement team, and is not the one who made the judgements he will review — nobody reviews himself.
+5. An essential condition is that the reviewer is not a member of the engagement team and does not make decisions or judgments that are the responsibility of the engagement team. The reviewer must also comply with relevant ethical requirements, including those relating to independence and objectivity.
 6. He must have the competence, capabilities, time and authority to genuinely challenge the engagement partner: a reviewer weaker than the team in influence and experience becomes a rubber stamp.
-7. There is an important cooling-off rule: the former engagement partner cannot become the quality reviewer for the same engagement immediately after leaving it — the standard requires a cooling-off period, ordinarily two years, so objectivity is real.
+7. There is an important cooling-off rule: the former engagement partner cannot become the quality reviewer for the same engagement immediately after leaving it — the standard requires a cooling-off period of two years, or longer if required by relevant ethical requirements, so objectivity is real.
 8. After appointment, the reviewer's work has its own discipline of nature and timing.
 9. The review is performed at appropriate points during the engagement, not all on the last day: discovering a significant problem hours before issuance leaves correction time narrow and costly.
 10. He discusses the significant matters with the engagement partner: the major risks, the sensitive judgements, and the points of disagreement with management.
-11. He reviews selected engagement documentation related to the team's significant judgements, and evaluates the basis for the conclusions and for the wording of the proposed report.
+11. The reviewer examines selected engagement documentation relating to the team's significant judgments and evaluates the basis for the conclusions. The reviewer also reviews the financial statements and proposed auditor's report, including the description of key audit matters where applicable. For review engagements, the reviewer examines the financial information and engagement report.
 12. His heaviest focus is on difficult or contentious matters: complex estimates, going-concern positions, unusual transactions — wherever a wrong judgement is expensive.
 13. At the review's end, there are strict rules on differences and completion.
 14. If the reviewer disagrees with the team on a significant judgement, the difference is resolved under the firm's policies and procedures — possibly reaching consultation or escalation — and the report does not go out with the disagreement open.

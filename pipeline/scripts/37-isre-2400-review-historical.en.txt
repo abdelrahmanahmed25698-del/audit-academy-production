@@ -2,9 +2,9 @@
 2. The revised form organised the engagement as a disciplined journey: preconditions, an understanding that designs the procedures, evaluation and communication requirements, and defined conclusion forms.
 3. Follow it and you will find that the difference between a strong review and a formal one is not the number of procedures — it is the order and discipline of the decisions.
 4. The journey begins before any procedure: with acceptance conditions and agreement.
-5. Confirm there are no ethical or professional bars to acceptance, and that management understands and accepts the basis of preparation of the statements and its responsibility for them.
+5. Confirm that the applicable financial reporting framework is acceptable and that management acknowledges and understands its responsibilities for preparing the financial statements, maintaining the necessary internal control, providing access to all relevant records and information, supplying any additional information requested, and providing unrestricted access to relevant personnel. Also confirm compliance with relevant ethical requirements, including independence.
 6. Agree the engagement terms in writing: the review's nature and its limited assurance, each party's responsibilities, and the expected form of the report.
-7. Make clear from the start — a point that causes many expectation problems — that a review is not an audit, and is not designed to detect every material misstatement the way an audit is.
+7. Make clear from the start that a review is not an audit. A review is a limited assurance engagement, primarily involving inquiries and analytical procedures, with substantially less work than an audit. An audit provides reasonable assurance, while a review provides limited assurance. Neither engagement provides an absolute guarantee of detecting every material misstatement.
 8. After acceptance, your understanding of the entity designs all your work.
 9. Understand the entity and its environment: its business and sector, its accounting policies, and the areas where your experience says misstatements usually appear.
 10. Set materiality for the review, and distribute your effort to the higher-risk areas instead of the even distribution that wastes effort on quiet balances.
@@ -13,7 +13,7 @@
 13. At the journey's end, evaluation and conclusion follow strict rules.
 14. Evaluate whether the evidence you gathered — enquiries, analytics and documented answers — is sufficient and appropriate as a basis for your conclusion. A general feeling is not a basis.
 15. If you become aware of a material misstatement and management does not correct it: your conclusion is modified — qualified or adverse by pervasiveness — on the same logic as modifying an audit opinion.
-16. If you cannot complete the work for any reason — information withheld or a material scope restriction — do not issue a clean conclusion: issue no conclusion, or withdraw from the engagement, as the case requires.
+16. If you cannot obtain sufficient appropriate evidence because of a scope limitation, evaluate the possible effects. If they could be material but not pervasive, express a qualified conclusion. If they could be both material and pervasive, disclaim a conclusion. Withdrawal applies when management imposes the scope limitation after acceptance, the possible effects are material and pervasive, and withdrawal is permitted by applicable law or regulation.
 17. Let us see a quick example of a well-designed review:
 18. Reviewing the annual statements of a distribution company, your analytics showed sixty per cent of revenue coming from a single customer, and your enquiry revealed that customer is in announced financial difficulty.
 19. Focus shifted at once: deeper enquiries about contract terms and collection, and an examination of the concentration and risk disclosure in the notes. Management amended the disclosure, and your conclusion was issued on statements telling the complete picture.
