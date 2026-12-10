@@ -770,12 +770,25 @@ def encode(timing):
                   np.clip(np.round(xf * 32768), -32768,
                           32767).astype(np.int16))
 
+    # Encode optimization adopted 10 Dec 2026 (measured on a
+    # representative static slide, 10s, CRF18, 1080p, threads=2,
+    # under load): medium30 101.6s/272862B; veryfast10+stillimage
+    # 26.6s/173051B, SSIM All 0.998025 vs medium30 reference.
+    # Slides are static; 10fps quantizes slide changes to 0.1s,
+    # inside the 0.3s sync tolerance. Cumulative rounding keeps
+    # total duration identical to the 30fps timing map.
     inputs, filters, labels = [], [], []
+    cum30 = 0
+    prev10 = 0
     for i, st in enumerate(timing["states"]):
-        inputs += ["-loop", "1", "-framerate", "30", "-i",
+        cum30 += st["frames"]
+        end10 = round(cum30 / 3)
+        frames10 = max(1, end10 - prev10)
+        prev10 = end10
+        inputs += ["-loop", "1", "-framerate", "10", "-i",
                    os.path.join(frames_dir, st["state"] + ".png")]
         filters.append(f"[{i}:v]scale=1920:1080,setsar=1,"
-                       f"trim=end_frame={st['frames']},"
+                       f"trim=end_frame={frames10},"
                        f"setpts=PTS-STARTPTS[v{i}]")
         labels.append(f"[v{i}]")
     filters.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0[outv]")
@@ -785,7 +798,8 @@ def encode(timing):
             "-filter_complex", ";".join(filters),
             "-map", "[outv]", "-map", f"{len(labels)}:a",
             "-af", f"apad=whole_dur={total_dur:.3f}",
-            "-c:v", "libx264", "-crf", "18", "-preset", "medium",
+            "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
+            "-tune", "stillimage",
             "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
             "-ar", "48000", "-movflags", "+faststart", OUT_MP4])
     run(cmd)
