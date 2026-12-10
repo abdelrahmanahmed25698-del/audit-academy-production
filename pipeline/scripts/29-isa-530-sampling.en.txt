@@ -1,9 +1,9 @@
 1. International Standard on Auditing 530 governs audit sampling: how to select part of a population and conclude on the whole of it with calculated confidence.
-2. Sampling is not a random shortcut of the work: it is a method designed so that every unit in the population has a known chance of selection — and on that basis, projection has meaning.
+2. Sampling is not a random shortcut of the work: sampling may be statistical — every unit has a known chance of selection, so results can be projected and sampling risk measured — or non-statistical, where selection and evaluation rest on judgement. The standard governs both.
 3. Its central concept is sampling risk: the risk that your conclusion from the sample differs from the conclusion you would reach examining the whole population. Good design aims to reduce that risk to an acceptable level.
 4. All of this begins before performance, in the design stage.
 5. Define the population precisely and confirm its completeness and suitability for the test's objective: a payments test needs a complete payments population, and the sampling unit may be the entry, the invoice, or the monetary unit.
-6. Set tolerable misstatement — which links to performance materiality — and expected misstatement, based on your knowledge of the account and last year's results.
+6. Set tolerable misstatement — which links to performance materiality — and expected misstatement, based on your knowledge of the account and last year's results. For a test of controls the equivalents are the tolerable rate of deviation — the maximum deviation rate you can accept and still rely on the control — and the expected deviation rate.
 7. Choose the fitting selection method: random, systematic with a fixed interval, monetary unit sampling for substantive tests of details, or block selection with caution in limited circumstances.
 8. After design comes the question: how large is the sample? And that is not a guessed number.
 9. Size grows as the risk of material misstatement is higher and performance materiality is lower, because you need greater precision in the conclusion.
@@ -13,7 +13,7 @@
 13. After performance, the evaluation stage turns results into a conclusion.
 14. Perform the planned procedure on every selected item; if an item cannot be examined, treat it specially: a suitable alternative, or treating it as a misstatement, according to the test's nature and the reason.
 15. Project the misstatements found onto the population on the same basis as the design: the sample's rate generalises to its share of the population, and a documented anomaly is dealt with on its own, without generalising.
-16. Compare total projected misstatement with tolerable misstatement, allowing for sampling risk: if the projection is close to or above tolerable, the conclusion that the population is materially misstated is strongly on the table — extend the work or request correction.
+16. Compare total projected misstatement with tolerable misstatement, allowing for sampling risk: if the projection approaches or exceeds tolerable, sampling risk may no longer be acceptably low — evaluate that risk, extend the work, or request correction before concluding.
 17. Let us see a quick example:
 18. A sample of supplier payments produced two errors, both from the same cause: payments approved without a goods-received match, in one particular branch.
 19. The mistake would be to project the two errors arithmetically and walk away: a systematic error says the problem is in the process, not in the two entries. Expand the sample over the problem branch, project on a sound basis — and only then conclude on the population.

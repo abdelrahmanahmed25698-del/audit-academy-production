@@ -3,7 +3,7 @@
 3. Although the subject is part of the picture, your professional responsibility for it is complete: a real opinion, under full auditing standards adapted to the scope.
 4. The first distinguishing feature of this engagement is that its acceptance decision is particularly sensitive.
 5. Ask first: do local law and the expected form of report permit an engagement on a part? Some jurisdictions and circumstances do not accept fragmented reports.
-6. Watch for a serious conflict: if you issued a modified opinion or a disclaimer on the complete statements for the same period, accepting a clean opinion on one of their elements may be contradictory and misleading — and the standard warns against it expressly.
+6. Watch for a serious conflict: watch for a hard prohibition: if your opinion on the complete statements is adverse, or you disclaim an opinion on them, you must not include an unmodified opinion on one of their elements in the same report — it would contradict it. A qualified opinion does not bar an element opinion, but its effect must be considered and referred to.
 7. Agree in writing the framework applied to the element, the purpose and the users, and that the accompanying disclosures will be sufficient to understand the element in its context.
 8. In planning, the biggest practical difference is materiality and the scope of interrelation.
 9. Set materiality for the single statement or element itself: it will ordinarily be lower than materiality for the complete statements, because your opinion stands on this part alone, and a small misstatement in it may be material to it.
@@ -17,4 +17,4 @@
 17. Let us see a quick example:
 18. A bank requested an audit report on a company's receivables schedule, for a financing secured on the receivables. The element here is the receivables account together with its allowance.
 19. Your work: materiality on the receivables alone, confirmations and examination of subsequent receipts, and evaluating the allowance as an inseparable interrelated item — and your opinion is issued on that schedule alone, in wording implying no assurance over the rest of the statements.
-20. The takeaway: when your opinion covers only part of the statements, your materiality is set on that part, its relationships with other items enter your work — and your earlier opinion on the complete statements may bar you from accepting the part at all.
+20. The takeaway: when your opinion covers only part of the statements, your materiality is set on that part, its relationships with other items enter your work — and an adverse opinion or disclaimer on the complete statements bars a clean element opinion in the same report.

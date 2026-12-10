@@ -184,7 +184,7 @@
   "ونقطة البداية اللي المعيار بيصر عليها: الملخص ما بيتبنيش غير على قوائم مراجعة، والمراجع اللي بيبدي الرأي على الملخص هو نفسه مراجع الأصل.",
   "قبل الشغل، فيه شروط تأسيسية لازم تتوفر.",
   "الأول: إنك تكون راجعت القوائم المالية الكاملة اللي الملخص مشتق منها، وأصدرت تقريرك عليها — من غير أصل مراجع مفيش ارتباط ملخص.",
-  "والتاني: الاتفاق على معايير التلخيص اللي الإدارة طبقتها: إيه بيتلخص وإزاي، وإيه بيتحذف، لأن حكمك على الملخص بيتبني على المعايير المعلنة دي.",
+  "والتاني: الاتفاق على معايير التلخيص اللي الإدارة طبقتها: إيه بيتلخص وإزاي، وإيه بيتحذف، لأن حكمك على الملخص بيتبني على المعايير المعلنة دي. ولازم الإدارة تتفق إنها مسؤولة عن الملخص، وإن المستخدمين يقدروا يوصلوا للقوائم المراجعة من غير صعوبة، وإن تقريرك على الملخص بيصاحبه في أي مكان بيظهر فيه.",
   "والتالت: تقييم مقبولية المعايير دي: هل ناتجها هيبقى مفهوم ومش مضلل للمستخدمين المقصودين بالملخص؟",
   "إجراءاتك على الملخص نفسه مركزة ومقارنة بطبيعتها.",
   "قارن القوائم الملخصة بالقوائم الأصلية المراجعة بندًا بند: كل رقم في الملخص لازم يرجع لمصدره في الأصل من غير تحريف.",
@@ -193,11 +193,11 @@
   "واتأكد إن الملخص بيحدد هويته بوضوح: إنه ملخص، وإنه مشتق من القوائم الكاملة المراجعة المتاحة في مكان محدد، وإن قراءته مش بديل عن قراءة الأصل.",
   "وبعدين بييجي رأيك، وصياغته مختلفة عن رأي المراجعة العادي.",
   "رأيك بيقول إن القوائم الملخصة متسقة — في جميع الجوانب الجوهرية — مع القوائم الكاملة المراجعة، وفق معايير التلخيص المتفق عليها. هو رأي اتساق مع أصل، مش رأي عرض عادل مستقل.",
-  "ولو رأيك على القوائم الأصلية كان معدل أو ممتنع، أو تقريرك كان مقيد التوزيع، فده بينعكس على ارتباط الملخص وتقريره — الملخص ما بيغسلش مشاكل أصله.",
+  "ولو رأيك على الأصل كان سلبي أو ممتنع، ما بتعبرش أصلًا عن رأي اتساق على الملخص — تقرير الملخص بيقول كده وبيوصف السبب. والرأي المتحفظ أو تقييد التوزيع على الأصل بيتوصف في تقرير الملخص برضه.",
   "وتقريرك بيصرح إن الملخص لا يحتوي كل الإفصاحات اللي الإطار بيطلبها، وإن قراءته لا تغني عن قراءة القوائم الكاملة وتقريرك عليها.",
   "خلينا نشوف مثال سريع على حذف مضلل:",
   "إدارة أعدت ملخص قوائم لنشرة توعية، وحذفت منه أي إشارة لدعوى قضائية جوهرية مفصح عنها في إيضاحات الأصل، فطلع الملخص بصورة وردية عن المركز المالي.",
-  "الحذف ده خلى الملخص مضلل رغم إن كل رقم فيه منقول صح: بتطلب تعديل الملخص بإشارة مناسبة للدعوى وتوفر الأصل — ولو اترفض، رأيك على الملخص بيبقى معدل.",
+  "الحذف ده خلى الملخص مضلل رغم إن كل رقم فيه منقول صح: بتطلب تعديل الملخص بإشارة مناسبة للدعوى وتوفر الأصل — ولو اترفض، رأيك على الملخص بيبقى سلبي.",
   "والخلاصة اللي تفتكرها: الملخصة مش قوائم جديدة: هي اشتقاق من قوائم مراجعة فعلًا، وشغلك إن الملخص أمين لأصله وما بيضللش بحذفه — ورأيك عليها بيقول بالظبط كده."
  ],
  "segs_en": [
@@ -206,7 +206,7 @@
   "The starting point the standard insists on: a summary is built only on audited statements, and the auditor opining on the summary is the same auditor of the source.",
   "Before the work, foundational conditions must be in place.",
   "First: that you audited the complete financial statements from which the summary is derived, and issued your report on them — without an audited source there is no summary engagement.",
-  "Second: agreement on the summarisation criteria management applied: what is summarised and how, and what is omitted — because your judgement on the summary is built on those stated criteria.",
+  "Second: agreement on the summarisation criteria management applied: what is summarised and how, and what is omitted — because your judgement on the summary is built on those stated criteria. Management must also agree that it is responsible for the summary, that users can obtain the audited statements without undue difficulty, and that your summary report travels with the summary wherever it appears.",
   "Third: evaluating the acceptability of those criteria: will their output be understandable and not misleading for the summary's intended users?",
   "Your procedures on the summary itself are focused and comparative by nature.",
   "Compare the summary statements with the audited source statements, item by item: every figure in the summary must trace back to its source without distortion.",
@@ -215,11 +215,11 @@
   "Confirm the summary identifies itself clearly: that it is a summary, derived from the complete audited statements available at a stated place, and that reading it is no substitute for reading the source.",
   "Then comes your opinion, whose wording differs from an ordinary audit opinion.",
   "Your opinion states that the summary statements are consistent, in all material respects, with the audited complete statements, in accordance with the agreed summarisation criteria. It is an opinion of consistency with a source, not an independent fair-presentation opinion.",
-  "If your opinion on the source statements was modified or a disclaimer, or your report was restricted in distribution, that reflects onto the summary engagement and its report — a summary does not wash away its source's problems.",
+  "If your opinion on the source was adverse, or you disclaimed an opinion on it, you do not express a consistency opinion on the summary at all — your summary report says so and describes why. A qualified opinion or restricted distribution on the source is described in the summary report too.",
   "Your report states that the summary does not contain all the disclosures the framework requires, and that reading it is not a substitute for reading the complete statements and your report on them.",
   "Let us see a quick example of a misleading omission:",
   "Management prepared summary statements for an awareness publication, omitting any reference to a material lawsuit disclosed in the source's notes, so the summary painted a rosy picture of the financial position.",
-  "That omission made the summary misleading even though every figure in it was copied correctly: you require amending the summary with an appropriate reference to the lawsuit and the source's availability — and if refused, your opinion on the summary is modified.",
+  "That omission made the summary misleading even though every figure in it was copied correctly: you require amending the summary with an appropriate reference to the lawsuit and the source's availability — and if refused, your opinion on the summary is adverse.",
   "The takeaway: summary statements are not new statements: they are derived from statements actually audited, and your work is that the summary is faithful to its source and does not mislead by what it omits — and your opinion on them says exactly that."
  ]
 }

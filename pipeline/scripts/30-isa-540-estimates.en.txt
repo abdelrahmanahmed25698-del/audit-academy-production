@@ -4,13 +4,13 @@
 4. The work begins with risk assessment procedures specific to estimates.
 5. Understand each material estimate: how management makes it, what controls they have over it, who reviews it, and how the method and assumptions are chosen.
 6. Review retrospectively the outcomes of last year's estimates: what did last year's estimate actually turn into? Repeated differences in one direction are risk information, not coincidence.
-7. For each estimate, identify the inherent risk factors and their degree: a complex model? Highly subjective assumptions? Weak data? On that basis, assess the risk of material misstatement.
+7. For each estimate, assess inherent risk from the three factors and where the estimate sits on the spectrum — and assess control risk separately, based on the controls you understood.
 8. After assessment comes the response, with three main tools to choose between — or combine.
 9. Tool one: test management's estimate itself — is the method appropriate and correctly applied? Are the assumptions reasonable, consistent with each other and with the market? Is the data complete and accurate?
 10. Tool two: build your own independent estimate or range and compare. Management's outcome outside your reasonable range is a misstatement to be dealt with, not a difference of opinion that passes.
 11. Tool three: rely on events after the reporting date that shed light on the estimate — an actual settlement or a later sale — while confirming the event reflects conditions at the reporting date, not new conditions.
 12. If the estimate is beyond your team's expertise — an actuarial model or a complex valuation — use an auditor's expert and evaluate his work with the same discipline as any other evidence.
-13. At the end, there is a step obligatory in spirit before you close the item: the stand-back step.
+13. At the end there is a required step before you close the item: the stand-back evaluation.
 14. Step back and look at the whole picture: is the estimate, in the context of the statements as a whole and everything you learned in the audit, reasonable? That step is designed to catch what detailed tests might miss.
 15. Look for indicators of management bias: assumptions all in the direction of improving the result, or points always chosen at the comfortable end of the reasonable range.
 16. Evaluate the disclosure: are the estimate's nature, its uncertainty and its sensitivity to assumptions disclosed enough for a user to understand the number's fragility?

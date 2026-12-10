@@ -8,11 +8,11 @@
 8. You hunt specifically for defined problems, and distinguish them because the response differs.
 9. First: a material inconsistency with the financial statements — a figure in the annual report differing from the statements' figure for the same item. Here you must determine where the error lies: in the statements or in the other information.
 10. Second: a material inconsistency with the knowledge you obtained in the audit — narrative contradicting facts you know from your work, even if they are not statement figures.
-11. Third: a material misstatement of fact unrelated to the statements and to your direct knowledge, but apparent to you as wrong from your reading and general experience.
+11. A material misstatement of the other information can also arise by omission or obscuring: information that is literally true but presented so as to mislead.
 12. Watch also the style of presentation itself: information literally true but selected by omitting the bad news in a way that misleads the reader about the whole picture — that is an other-information problem too.
 13. If you find a material problem and management refuses to correct it, there is a clear escalation ladder.
-14. Discuss the matter with management and request correction; if they insist, formally inform those charged with governance of the problem's nature and your position.
-15. If it remains uncorrected, describe the material misstatement of the other information in a dedicated section of your report titled 'Other Information' — telling the reader that this part of the annual report is not reliable.
+14. Discuss the matter with management and request correction; if they insist, formally inform those charged with governance of the problem's nature and your position. If instead the financial statements are the misstated side, that is a modified opinion matter, not an other-information description.
+15. If it remains uncorrected, describe the material misstatement of the other information in a dedicated section of your report titled 'Other Information' — telling the reader that this part of the annual report is not reliable. Your report carries an 'Other Information' section whenever other information is obtained or expected: it identifies it, states your opinion does not cover it, and describes your reading responsibility.
 16. In extreme cases of deliberate, widespread misleading: take legal advice, and consider withholding your report or withdrawing from the engagement under local law — because your name is attached to the whole document in the reader's eye.
 17. Let us see a quick example:
 18. Management's letter in the annual report tells of strong revenue growth this year, while the audited statements show revenue declined, and your file confirms the decline and its causes.

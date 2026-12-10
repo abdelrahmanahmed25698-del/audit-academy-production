@@ -3,7 +3,7 @@
 3. The starting point the standard insists on: a summary is built only on audited statements, and the auditor opining on the summary is the same auditor of the source.
 4. Before the work, foundational conditions must be in place.
 5. First: that you audited the complete financial statements from which the summary is derived, and issued your report on them — without an audited source there is no summary engagement.
-6. Second: agreement on the summarisation criteria management applied: what is summarised and how, and what is omitted — because your judgement on the summary is built on those stated criteria.
+6. Second: agreement on the summarisation criteria management applied: what is summarised and how, and what is omitted — because your judgement on the summary is built on those stated criteria. Management must also agree that it is responsible for the summary, that users can obtain the audited statements without undue difficulty, and that your summary report travels with the summary wherever it appears.
 7. Third: evaluating the acceptability of those criteria: will their output be understandable and not misleading for the summary's intended users?
 8. Your procedures on the summary itself are focused and comparative by nature.
 9. Compare the summary statements with the audited source statements, item by item: every figure in the summary must trace back to its source without distortion.
@@ -12,9 +12,9 @@
 12. Confirm the summary identifies itself clearly: that it is a summary, derived from the complete audited statements available at a stated place, and that reading it is no substitute for reading the source.
 13. Then comes your opinion, whose wording differs from an ordinary audit opinion.
 14. Your opinion states that the summary statements are consistent, in all material respects, with the audited complete statements, in accordance with the agreed summarisation criteria. It is an opinion of consistency with a source, not an independent fair-presentation opinion.
-15. If your opinion on the source statements was modified or a disclaimer, or your report was restricted in distribution, that reflects onto the summary engagement and its report — a summary does not wash away its source's problems.
+15. If your opinion on the source was adverse, or you disclaimed an opinion on it, you do not express a consistency opinion on the summary at all — your summary report says so and describes why. A qualified opinion or restricted distribution on the source is described in the summary report too.
 16. Your report states that the summary does not contain all the disclosures the framework requires, and that reading it is not a substitute for reading the complete statements and your report on them.
 17. Let us see a quick example of a misleading omission:
 18. Management prepared summary statements for an awareness publication, omitting any reference to a material lawsuit disclosed in the source's notes, so the summary painted a rosy picture of the financial position.
-19. That omission made the summary misleading even though every figure in it was copied correctly: you require amending the summary with an appropriate reference to the lawsuit and the source's availability — and if refused, your opinion on the summary is modified.
+19. That omission made the summary misleading even though every figure in it was copied correctly: you require amending the summary with an appropriate reference to the lawsuit and the source's availability — and if refused, your opinion on the summary is adverse.
 20. The takeaway: summary statements are not new statements: they are derived from statements actually audited, and your work is that the summary is faithful to its source and does not mislead by what it omits — and your opinion on them says exactly that.

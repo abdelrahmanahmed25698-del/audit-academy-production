@@ -3,7 +3,7 @@
 3. They differ in the matter's nature: one speaks about a matter inside the statements; the other about a matter outside them that concerns the audit itself.
 4. We start with emphasis of matter and its precise conditions.
 5. An emphasis of matter is used when a matter is appropriately presented or disclosed in the financial statements themselves — in a figure or in a note.
-6. Provided it is fundamental to users' understanding of the statements, to the degree that you judge it necessary to draw their attention to it specifically, rather than let it pass in the crowd of notes.
+6. Provided it is fundamental to users' understanding of the statements, to the degree that you judge it necessary to draw their attention to it specifically, rather than let it pass in the crowd of notes. And where key audit matters are reported, a matter determined to be a key audit matter goes there, not in an emphasis of matter paragraph.
 7. Its classic examples: exceptional uncertainty about the outcome of major litigation, a catastrophe that affected the financial position, or early application of a new standard with a wide effect — all already disclosed, needing emphasis.
 8. We move to the other matter paragraph, whose subject sits outside the statements.
 9. Other matter addresses a matter not presented or disclosed in the statements, but relevant to users' understanding of the audit, of your responsibilities, or of your report.
@@ -12,7 +12,7 @@
 12. The dividing line is simple: if the matter's natural place is inside the statements and it is disclosed, it is an emphasis of matter. If it concerns the audit and the report, it is other matter.
 13. Both paragraphs have fixed rules of form, placement and communication.
 14. They sit in a separate section of the report under a clear heading — 'Emphasis of Matter' or 'Other Matter' — in the position the report's ordering sets, after the opinion and its related sections.
-15. The wording must state explicitly that your opinion is not modified in respect of the matter referred to, and an emphasis of matter always refers to the existing disclosure in the statements rather than re-explaining it.
+15. An emphasis of matter must state explicitly that your opinion is not modified in respect of the matter, and it always refers to the existing disclosure rather than re-explaining it.
 16. You communicate beforehand with those charged with governance about your intention to include either paragraph and its expected wording, so it does not arrive as a last-minute surprise.
 17. Let us see a quick example separating highlighting from qualification:
 18. A company has a huge lawsuit, and management disclosed it fully and properly in the notes: its nature, the claim, and that the outcome cannot currently be estimated.

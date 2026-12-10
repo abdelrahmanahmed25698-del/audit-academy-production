@@ -184,7 +184,7 @@
   "ورغم إن الموضوع جزء من الصورة، مسؤوليتك المهنية عليه كاملة: رأي حقيقي بمعايير مراجعة كاملة متكيفة مع النطاق.",
   "أول ما يميز الارتباط ده إن قرار القبول فيه حساس بشكل خاص.",
   "اسأل الأول: هل القانون المحلي وشكل التقرير المتوقع بيسمحوا بارتباط على جزء؟ فيه دول وأحوال ما بتقبلش تقارير مجزأة.",
-  "وخلي بالك من تعارض خطير: لو كنت أصدرت رأي معدل أو ممتنع على القوائم الكاملة لنفس الفترة، قبول رأي نضيف على عنصر من عناصرها ممكن يبقى متناقض ومضلل — والمعيار بيحذر منه صراحة.",
+  "وخلي بالك من تعارض خطير: وخلي بالك من حظر صريح: لو رأيك على القوائم الكاملة سلبي أو ممتنع، ممنوع تحط رأي غير معدل على عنصر منها في نفس التقرير — هيبقى متناقض معاه. الرأي المتحفظ ما بيمنعش رأي على عنصر، بس أثره لازم يتراعى ويتشار له.",
   "واتفق كتابة على الإطار المطبق على العنصر والغرض والمستخدمين، وعلى إن الإفصاحات المصاحبة هتكون كافية لفهم العنصر في سياقه.",
   "في التخطيط، أكبر فرق عملي هو الأهمية النسبية ونطاق الترابط.",
   "حدد أهمية نسبية للقائمة أو العنصر نفسه: هتكون عادة أقل من أهمية القوائم الكاملة، لأن رأيك بيقف على الجزء ده لوحده وتحريف صغير فيه ممكن يبقى جوهري عليه.",
@@ -198,7 +198,7 @@
   "خلينا نشوف مثال سريع:",
   "بنك طلب تقرير مراجعة على جدول مديونيات شركة لغرض تمويل بضمان المديونيات. العنصر هنا هو حساب المديونيات بمخصصه.",
   "شغلك: أهمية نسبية على المديونيات لوحدها، ومصادقات وفحص تحصيلات لاحقة، وتقييم المخصص كبند مرتبط لا ينفصل — ورأيك بيطلع على الجدول ده بس، بصياغة ما توحيش بأي تأكيد على باقي القوائم.",
-  "والخلاصة اللي تفتكرها: لما رأيك على جزء بس من القوائم، أهميتك النسبية بتتحدد على الجزء ده، وعلاقاته ببقية البنود بتدخل في شغلك — ورأيك السابق على القوائم الكاملة ممكن يمنعك تقبل الجزء أصلًا."
+  "والخلاصة اللي تفتكرها: لما رأيك على جزء بس من القوائم، أهميتك النسبية بتتحدد على الجزء ده، وعلاقاته ببقية البنود بتدخل في شغلك — والرأي السلبي أو الامتناع على القوائم الكاملة بيمنع رأي نضيف على عنصر في نفس التقرير."
  ],
  "segs_en": [
   "International Standard on Auditing 805 governs engagements narrower than an audit of complete statements: an opinion on a single financial statement — such as a statement of financial position alone — or on a specific element or account.",
@@ -206,7 +206,7 @@
   "Although the subject is part of the picture, your professional responsibility for it is complete: a real opinion, under full auditing standards adapted to the scope.",
   "The first distinguishing feature of this engagement is that its acceptance decision is particularly sensitive.",
   "Ask first: do local law and the expected form of report permit an engagement on a part? Some jurisdictions and circumstances do not accept fragmented reports.",
-  "Watch for a serious conflict: if you issued a modified opinion or a disclaimer on the complete statements for the same period, accepting a clean opinion on one of their elements may be contradictory and misleading — and the standard warns against it expressly.",
+  "Watch for a serious conflict: watch for a hard prohibition: if your opinion on the complete statements is adverse, or you disclaim an opinion on them, you must not include an unmodified opinion on one of their elements in the same report — it would contradict it. A qualified opinion does not bar an element opinion, but its effect must be considered and referred to.",
   "Agree in writing the framework applied to the element, the purpose and the users, and that the accompanying disclosures will be sufficient to understand the element in its context.",
   "In planning, the biggest practical difference is materiality and the scope of interrelation.",
   "Set materiality for the single statement or element itself: it will ordinarily be lower than materiality for the complete statements, because your opinion stands on this part alone, and a small misstatement in it may be material to it.",
@@ -220,6 +220,6 @@
   "Let us see a quick example:",
   "A bank requested an audit report on a company's receivables schedule, for a financing secured on the receivables. The element here is the receivables account together with its allowance.",
   "Your work: materiality on the receivables alone, confirmations and examination of subsequent receipts, and evaluating the allowance as an inseparable interrelated item — and your opinion is issued on that schedule alone, in wording implying no assurance over the rest of the statements.",
-  "The takeaway: when your opinion covers only part of the statements, your materiality is set on that part, its relationships with other items enter your work — and your earlier opinion on the complete statements may bar you from accepting the part at all."
+  "The takeaway: when your opinion covers only part of the statements, your materiality is set on that part, its relationships with other items enter your work — and an adverse opinion or disclaimer on the complete statements bars a clean element opinion in the same report."
  ]
 }
