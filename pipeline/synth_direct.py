@@ -57,6 +57,17 @@ def key_pool():
         if m and val and val.strip():
             keys.append((int(m.group(1)), name, val.strip()))
     keys.sort()
+    # Shard the starting project by matrix slot (KEY_SLOT) so parallel
+    # jobs do not all hammer GEMINI_KEY_1 first and burn one project's
+    # quota while others sit idle. Rotation order after the start
+    # point is unchanged; quota errors still rotate through the pool.
+    try:
+        slot = int(os.environ.get("KEY_SLOT", "0"))
+    except ValueError:
+        slot = 0
+    if keys and slot:
+        off = slot % len(keys)
+        keys = keys[off:] + keys[:off]
     return keys
 
 
