@@ -3,17 +3,17 @@
 3. It is also what makes quality review possible, and what lets next year's planning build on documented work rather than on the team's memory.
 4. One golden rule summarises the whole required level of documentation — and it is your standard while writing any paper.
 5. Write your file so that an experienced auditor — who took no part in the engagement and knows none of its details — can understand from the file alone what happened and why.
-6. He understands the nature, timing and extent of the procedures, who performed them, who reviewed them, and when.
-7. He understands the evidence obtained, the results that came from it, and the conclusions reached on significant matters.
+6. He understands the nature, timing and extent of the procedures, who performed them, who reviewed them, when, and the extent of that review.
+7. The experienced auditor understands the evidence obtained, the results of procedures, the conclusions reached and significant professional judgments. If information is inconsistent with your final conclusion on a significant matter, document how you addressed that inconsistency.
 8. For that rule to be met, there are practical timing and form requirements.
-9. Document on a timely basis: the paper written while the work is performed is honest and precise; the one written from memory at the engagement's end is deficient however hard you try.
+9. Document work on a timely basis, because delayed documentation is likely to be less accurate, while timely documentation facilitates review of evidence and conclusions before the report is finalised.
 10. Record the identifying characteristics of the items you tested: the specific invoice numbers, dates and contracts — 'tested a sample of invoices' without identification is not documentation.
-11. Document significant discussions with management and those charged with governance: when they happened, who was present, and what was agreed.
+11. Document discussions of significant matters with management, those charged with governance and other relevant parties, including what was discussed, when and with whom, whether or not agreement was reached.
 12. Departing from a standard's requirement is allowed only in exceptional circumstances, where the requirement would not achieve its objective: then perform alternative procedures that do achieve it, and document the reason, the alternatives, and how they achieved the objective. A documented, justified departure is acceptable; a silent one is not.
 13. After the report, there is a final disciplined stage: assembling the final audit file.
 14. Assemble the file in its final form within the deadline set by firm policy and law — commonly a maximum of sixty days from the report date.
-15. After assembly is complete: no documentation may be deleted or discarded before the end of the retention period, and any later change must be documented with its reason, who made it, when, and its effect on the conclusions.
-16. Retain the complete file for the whole legally and professionally required retention period — because it may be demanded in a quality inspection or a dispute years after the report.
+15. After final assembly, do not delete documentation before the retention period ends. Document the specific reasons for subsequent additions or changes, who made and reviewed them, and when. If exceptional circumstances require new procedures or conclusions after the report date, document the circumstances, procedures, evidence, conclusions, their effect on the auditor's report, and who made and reviewed the resulting changes and when.
+16. Retain the file for the required period, ordinarily no less than five years from the auditor's report date or, where applicable and later, the group auditor's report date, subject to any longer local requirements.
 17. Let us see a quick example of documenting judgement:
 18. You wrote a memo saying you accepted management's fair value estimate because it 'seems reasonable' — that is not a judgement memo; that is a sentence.
 19. The proper memo adds: which alternatives you considered, why you rejected them, what evidence tipped the balance toward management's estimate, and the outcome's sensitivity to the assumptions. Then the experienced auditor can review your judgement instead of guessing it.
