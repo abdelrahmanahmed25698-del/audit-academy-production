@@ -1,0 +1,225 @@
+{
+ "ar": {
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "✓",
+      "مش مراجعة قوائم: إجراءات متفق عليها لحماية المشتري قبل الدفع"
+     ],
+     [
+      "✓",
+      "المخرج: نتائج وقائعية + رد في الصفقة — مش رأي تأكيد"
+     ]
+    ],
+    "head": "الفحص النافي للجهالة ده إيه؟"
+   },
+   {
+    "bullets": [
+     [
+      "؟",
+      "أنهي مجالات؟ وأنهي فترة؟ وأنهي إجراءات؟"
+     ],
+     [
+      "؟",
+      "اللي ما اتفحصش مش مغطى — اكتبه"
+     ]
+    ],
+    "head": "اتفق على النطاق أولًا"
+   },
+   {
+    "bullets": [
+     [
+      "١",
+      "المُبلَّغ عنه 12.0 — المستدام 8.2"
+     ],
+     [
+      "٢",
+      "الفجوة 18.2 مليون في السعر"
+     ],
+     [
+      "٣",
+      "تعديل سعر، أو ضمان، أو انسحاب"
+     ]
+    ],
+    "head": "جودة الأرباح: قلب الفحص المالي"
+   },
+   {
+    "bullets": [
+     [
+      "١",
+      "إيراد قبل التسليم ومديونيات بتتقادم"
+     ],
+     [
+      "٢",
+      "حسابات إتمام مش سعر مقفول — المخزون موسمي"
+     ],
+     [
+      "٣",
+      "كل نتيجة ليها رد: سعر أو ضمان أو انسحاب"
+     ]
+    ],
+    "head": "العلامات الحمراء ورد الصفقة"
+   },
+   {
+    "bullets": [
+     [
+      "١",
+      "سنابل: 52.2 مطلوب — 34.0 بعد الجسر"
+     ],
+     [
+      "٢",
+      "6.0 مليون تأرجح مخزون موسمي"
+     ],
+     [
+      "٣",
+      "جرّب بنفسك: منشئ النطاق على الموقع"
+     ],
+     [
+      "٤",
+      "الفحص النافي للجهالة إجراءات متفق عليها — مش مراجعة"
+     ]
+    ],
+    "head": "مثال سريع"
+   }
+  ],
+  "take_text": "الفحص النافي للجهالة إجراءات متفق عليها مش مراجعة: اتفق على النطاق بدقة، واختبر جودة الأرباح قبل ما تصدّق السعر، واكتب حدود شغلك — لأن اللي ما اتفحصش مش مغطى.",
+  "title": "الفحص النافي للجهالة — السعر ورا الأرقام"
+ },
+ "chip": "Due Diligence",
+ "code_full": "ISRS 4400 · ISAE 3000 (contrast) · Engagement terms",
+ "en": {
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "✓",
+      "Not a financial-statement audit: agreed-upon procedures that protect the buyer before paying"
+     ],
+     [
+      "✓",
+      "The output: factual findings + a deal response — not an assurance opinion"
+     ]
+    ],
+    "head": "What Is Due Diligence?"
+   },
+   {
+    "bullets": [
+     [
+      "?",
+      "Which areas? Which period? Which procedures?"
+     ],
+     [
+      "?",
+      "What was not examined is not covered — write it down"
+     ]
+    ],
+    "head": "Agree the Scope First"
+   },
+   {
+    "bullets": [
+     [
+      "1",
+      "Reported 12.0 — maintainable 8.2"
+     ],
+     [
+      "2",
+      "An 18.2 million gap in the price"
+     ],
+     [
+      "3",
+      "Price adjustment, warranty, or walk-away"
+     ]
+    ],
+    "head": "Quality of Earnings: The Heart of Financial Diligence"
+   },
+   {
+    "bullets": [
+     [
+      "1",
+      "Revenue ahead of delivery, receivables ageing"
+     ],
+     [
+      "2",
+      "Completion accounts, not a locked-box price — inventory is seasonal"
+     ],
+     [
+      "3",
+      "Every finding has a response: price, warranty, or walk-away"
+     ]
+    ],
+    "head": "Red Flags and the Deal Response"
+   },
+   {
+    "bullets": [
+     [
+      "1",
+      "Sanabel: 52.2 asked — 34.0 after the bridge"
+     ],
+     [
+      "2",
+      "SAR 6.0 million seasonal inventory swing"
+     ],
+     [
+      "3",
+      "Try it yourself: the Scope Builder on the site"
+     ],
+     [
+      "4",
+      "Due diligence is agreed-upon procedures, not an audit"
+     ]
+    ],
+    "head": "A Quick Example"
+   }
+  ],
+  "take_text": "Due diligence is agreed-upon procedures, not an audit: agree the scope precisely, test quality of earnings before you believe the price, and write down the limits of your work — because what was not examined is not covered.",
+  "title": "Due Diligence — The Price Behind the Numbers"
+ },
+ "file": "77-الفحص النافي للجهالة.mp4",
+ "num": 77,
+ "segs_ar": [
+  "تخيل إن عميلك بيشتري 60% من شركة تانية — والسعر اللي هيدفعه مبني على أرقام البائع هو اللي محضّرها.",
+  "هنا بييجي دور الفحص النافي للجهالة: مش مراجعة قوائم مالية، ومش بالضرورة ارتباط تأكيد — ممكن يكون خدمة استشارية، أو يتنفذ كإجراءات متفق عليها لو الأطراف حددت الإجراءات واتفقوا عليها وفق معيار الخدمات ذات العلاقة أربعة آلاف وأربعمية؛ وفي الحالة دي التقرير بيعرض نتائج واقعية من غير رأي أو تأكيد.",
+  "الفرق ده هو كل حاجة في الفيديو ده: المراجع بيدّي رأي على القوائم ككل، أما فريق الفحص فبيجاوب على أسئلة محددة اتفق عليها المشتري — والنتيجة حقائق، مش رأي.",
+  "وأول قاعدة قبل أي إجراء: اتفق على النطاق بدقة — أنهي مجالات، وأنهي فترة، وأنهي إجراءات.",
+  "مالي؟ ضريبي وزكوي؟ قانوني؟ تجاري؟ كل مجال ليه إجراءاته، وكل إجراء ليه سؤال بيجاوب عليه — ومن غير نطاق مكتوب، الفحص بيتحول لصيد عشوائي.",
+  "واللي ما اتفحصش مش مغطى: لو أوراق عمل مراجع البائع مش متاحة، ده بيتكتب في النطاق — مش بيتفترض.",
+  "وتاني قاعدة — ودي قلب الفحص المالي: جودة الأرباح.",
+  "السعر ممكن يتبني على مضاعف الأرباح قبل الفوايد والضرايب والإهلاك والاستهلاك المستدامة أو الأرباح قبل الفوايد والضرايب حسب المضاعف المستخدم، مش على ربح مُبلّغ عنه بشكل عام. وجود ربح متكرر وتحويل نقدي جيد بيساعد في تقييم الجودة، بعد استبعاد المكاسب غير المتكررة وتعديل بنود المالك ورأس المال العامل.",
+  "خلّينا نشوفها بأرقام: شركة سنابل للغلال والأعلاف — شركة افتراضية — مبلغة أرباح 12 مليون، والسعر المطلوب 52.2 مليون لحصة 60%.",
+  "الجسر بيقول: ناقص 1.8 مليون مكسب بيع أرض غير متكرر، وناقص 0.9 مليون إيراد متسحّب من السنة الجاية، وناقص 0.6 مليون فرق راتب المالك عن السوق، وناقص 0.5 مليون صيانة مُقلَّل احتسابها.",
+  "الأرباح قبل الفوايد والضرايب والإهلاك والاستهلاك المستدامة هنا تمانية واتنين من عشرة مليون — وعلى مضاعف قيمة المنشأة للأرباح دي قدره تمان مرات، قيمة المنشأة خمسة وستين وستة من عشرة مليون؛ ناقص صافي الدين تسعة ملايين تبقى قيمة حقوق الملكية ستة وخمسين وستة من عشرة، وحصة ستين في المية تساوي حوالي أربعة وتلاتين مليون.",
+  "الفجوة 18.2 مليون — ودي مش غلطة حسابية، دي قيمة الفحص: المشتري إما يعدّل السعر، أو يطلب ضمان أو تعويض محدد، أو ينسحب.",
+  "وتالت قاعدة: كل نتيجة ليها رد في الصفقة — تعديل سعر، أو ضمان، أو حسابات إتمام بدل سعر مقفول.",
+  "آلية السعر المقفول مش فخ بذاتها: بتحدد قيمة حقوق الملكية على ميزانية تاريخ سابق، مع حماية من التسربات. لو المخزون موسمي، لازم تاريخ القياس يعكس المستوى الطبيعي لرأس المال العامل؛ أما حسابات الإتمام فبتعدّل السعر على صافي الدين والنقد ورأس المال العامل عند الإقفال مقارنة بالمستويات المتفق عليها.",
+  "والفريق بيصطاد العلامات الحمراء: إيراد معترف بيه قبل التسليم، ومديونيات بتتقادم من 45 لـ110 يوم، والتزامات غير معلنة، وتركز عملاء واعتماد على أشخاص بعينهم.",
+  "وحدود الشغل بتتكتب زي النطاق بالظبط: لا رأي تأكيد، ولا مقابلات إدارة قبل التوقيع، وغرفة بيانات من إعداد البائع، والتقرير مقيّد بالمشتري والمقرضين المسمّين بس.",
+  "وبنك مش مسمّى في التقرير؟ ما يقدرش يعتمد عليه من غير ترتيب اعتماد منفصل — الاعتماد حق بيُمنح، مش بيتفترض.",
+  "ولو عايز تطبّق ده بنفسك، منشئ نطاق الفحص النافي للجهالة على الموقع بيدّيك الصفقة دي كاملة بقوائم تحقق تفاعلية — ابنِ النطاق قبل ما تقرأ الملخص.",
+  "والخلاصة اللي تفتكرها: الفحص النافي للجهالة مش مرادف للإجراءات المتفق عليها؛ ممكن يتنفذ كإجراءات متفق عليها أو كخدمة استشارية، حسب طبيعة التكليف وشروطه.",
+  "اتفق على النطاق بدقة، واختبر جودة الأرباح قبل ما تصدّق السعر، واكتب حدود شغلك — لأن اللي ما اتفحصش مش مغطى."
+ ],
+ "segs_en": [
+  "Imagine your client is buying 60% of another company — and the price they will pay is built on numbers the seller prepared.",
+  "That is where due diligence comes in: it is not a financial-statement audit and is not necessarily an assurance engagement. It may be advisory work, or it may be structured as agreed-upon procedures when the parties agree the specific procedures under ISRS 4400; in that case, the report presents factual findings, not an opinion or assurance conclusion.",
+  "That difference is everything in this video: the auditor gives an opinion on the statements as a whole, while the diligence team answers specific questions the buyer agreed — and the output is findings, not an opinion.",
+  "And the first rule before any procedure: agree the scope precisely — which areas, which period, which procedures.",
+  "Financial? Tax and zakat? Legal? Commercial? Each area has its procedures, and each procedure answers a question — and without a written scope, diligence turns into a random hunt.",
+  "And what was not examined is not covered: if the vendor auditor's working papers are unavailable, that is written into the scope — not assumed.",
+  "And the second rule — the heart of financial diligence: quality of earnings.",
+  "The valuation may be based on a multiple of maintainable EBITDA or EBIT, depending on the selected multiple, rather than an undefined profit figure. Recurring earnings and good cash conversion help assess earnings quality, after adjusting for non-recurring gains, owner-related items and working-capital effects.",
+  "Let us see it in figures: Sanabel Grains & Feed Co. — a fictional company — reports earnings of SAR 12 million, and the asking price is SAR 52.2 million for a 60% share.",
+  "The bridge says: less SAR 1.8 million of non-recurring land-sale gain, less SAR 0.9 million of revenue pulled forward from next year, less SAR 0.6 million of owner salary below the market rate, and less SAR 0.5 million of maintenance under-accrued.",
+  "Maintainable EBITDA is SAR 8.2 million. Applying an EV/EBITDA multiple of 8 times gives an enterprise value of SAR 65.6 million. Less net debt of SAR 9 million leaves equity value of SAR 56.6 million. The 60% interest is therefore worth SAR 33.96 million, approximately SAR 34 million.",
+  "The gap is SAR 18.2 million — and that is not an arithmetic error, it is the value of diligence: the buyer either adjusts the price, or asks for a specific warranty or indemnity, or walks away.",
+  "And the third rule: every finding has a deal response — a price adjustment, a warranty, or completion accounts instead of a locked-box price.",
+  "A locked-box mechanism is not inherently a trap. It fixes the equity value using an agreed historical balance sheet date, with protections against value leakage. Where inventory is seasonal, the selected date must reflect an appropriate normal working-capital level. Completion accounts adjust the price for closing net debt, cash and working capital against agreed benchmarks.",
+  "And the team hunts red flags: revenue recognised ahead of delivery, receivables ageing from 45 to 110 days, undisclosed liabilities, customer concentration and key-person dependence.",
+  "And the limits of the work are written down just like the scope: no assurance opinion, no management interviews before signing, a vendor-prepared data room, and a report restricted to the buyer and the named lenders only.",
+  "And a bank that is not named in the report? It cannot rely on it without a separate reliance arrangement — reliance is a right that is granted, not assumed.",
+  "And if you want to practise this yourself, the Due Diligence Scope Builder on the site gives you this whole deal with interactive checklists — build the scope before you read the summary.",
+  "The takeaway: due diligence is not synonymous with agreed-upon procedures; it may be performed as an AUP engagement or as advisory work, depending on the engagement's agreed scope and terms.",
+  "Agree the scope precisely, test quality of earnings before you believe the price, and write down the limits of your work — because what was not examined is not covered."
+ ],
+ "slug": "due-diligence"
+}

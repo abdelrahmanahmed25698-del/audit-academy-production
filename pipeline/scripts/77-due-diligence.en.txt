@@ -1,0 +1,20 @@
+1. Imagine your client is buying 60% of another company — and the price they will pay is built on numbers the seller prepared.
+2. That is where due diligence comes in: it is not a financial-statement audit and is not necessarily an assurance engagement. It may be advisory work, or it may be structured as agreed-upon procedures when the parties agree the specific procedures under ISRS 4400; in that case, the report presents factual findings, not an opinion or assurance conclusion.
+3. That difference is everything in this video: the auditor gives an opinion on the statements as a whole, while the diligence team answers specific questions the buyer agreed — and the output is findings, not an opinion.
+4. And the first rule before any procedure: agree the scope precisely — which areas, which period, which procedures.
+5. Financial? Tax and zakat? Legal? Commercial? Each area has its procedures, and each procedure answers a question — and without a written scope, diligence turns into a random hunt.
+6. And what was not examined is not covered: if the vendor auditor's working papers are unavailable, that is written into the scope — not assumed.
+7. And the second rule — the heart of financial diligence: quality of earnings.
+8. The valuation may be based on a multiple of maintainable EBITDA or EBIT, depending on the selected multiple, rather than an undefined profit figure. Recurring earnings and good cash conversion help assess earnings quality, after adjusting for non-recurring gains, owner-related items and working-capital effects.
+9. Let us see it in figures: Sanabel Grains & Feed Co. — a fictional company — reports earnings of SAR 12 million, and the asking price is SAR 52.2 million for a 60% share.
+10. The bridge says: less SAR 1.8 million of non-recurring land-sale gain, less SAR 0.9 million of revenue pulled forward from next year, less SAR 0.6 million of owner salary below the market rate, and less SAR 0.5 million of maintenance under-accrued.
+11. Maintainable EBITDA is SAR 8.2 million. Applying an EV/EBITDA multiple of 8 times gives an enterprise value of SAR 65.6 million. Less net debt of SAR 9 million leaves equity value of SAR 56.6 million. The 60% interest is therefore worth SAR 33.96 million, approximately SAR 34 million.
+12. The gap is SAR 18.2 million — and that is not an arithmetic error, it is the value of diligence: the buyer either adjusts the price, or asks for a specific warranty or indemnity, or walks away.
+13. And the third rule: every finding has a deal response — a price adjustment, a warranty, or completion accounts instead of a locked-box price.
+14. A locked-box mechanism is not inherently a trap. It fixes the equity value using an agreed historical balance sheet date, with protections against value leakage. Where inventory is seasonal, the selected date must reflect an appropriate normal working-capital level. Completion accounts adjust the price for closing net debt, cash and working capital against agreed benchmarks.
+15. And the team hunts red flags: revenue recognised ahead of delivery, receivables ageing from 45 to 110 days, undisclosed liabilities, customer concentration and key-person dependence.
+16. And the limits of the work are written down just like the scope: no assurance opinion, no management interviews before signing, a vendor-prepared data room, and a report restricted to the buyer and the named lenders only.
+17. And a bank that is not named in the report? It cannot rely on it without a separate reliance arrangement — reliance is a right that is granted, not assumed.
+18. And if you want to practise this yourself, the Due Diligence Scope Builder on the site gives you this whole deal with interactive checklists — build the scope before you read the summary.
+19. The takeaway: due diligence is not synonymous with agreed-upon procedures; it may be performed as an AUP engagement or as advisory work, depending on the engagement's agreed scope and terms.
+20. Agree the scope precisely, test quality of earnings before you believe the price, and write down the limits of your work — because what was not examined is not covered.

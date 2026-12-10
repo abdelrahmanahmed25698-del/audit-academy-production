@@ -1,0 +1,225 @@
+{
+ "num": 79,
+ "slug": "money-laundering",
+ "chip": "Money Laundering",
+ "code_full": "Saudi AML Law · ISA 250 · IESBA NOCLAR §360",
+ "file": "79-غسل الأموال.mp4",
+ "ar": {
+  "title": "غسل الأموال — من الاشتباه للإبلاغ",
+  "take_text": "مكافحة الغسل بتبدأ قبل القبول: اعرف عميلك ومستفيده الحقيقي، وصعّد أي اشتباه فورًا لمسؤول الإبلاغ، وبلّغ خارجيًا بالقناة القانونية — ومن غير ما تنبّه العميل.",
+  "scenes": [
+   {
+    "head": "المراحل الثلاث — من القذارة للنظافة",
+    "bullets": [
+     [
+      "✓",
+      "الإيداع: فلوس الجريمة تدخل النظام المالي"
+     ],
+     [
+      "✓",
+      "التمويه: معاملات تخفي المصدر"
+     ],
+     [
+      "✓",
+      "الدمج: ثروة شكلها مشروع"
+     ]
+    ]
+   },
+   {
+    "head": "برنامج المكتب قبل القبول",
+    "bullets": [
+     [
+      "١",
+      "تقييم مخاطر الغسل في المكتب نفسه"
+     ],
+     [
+      "٢",
+      "عناية واجبة ومشددة: العميل والمستفيد الحقيقي"
+     ],
+     [
+      "٣",
+      "فحص عقوبات وأشخاص ذوي مناصب سياسية"
+     ]
+    ]
+   },
+   {
+    "head": "المثال العددي: متاجر السدرة",
+    "bullets": [
+     [
+      "١",
+      "40 إيداع × 45,000 = 1,800,000 ريال"
+     ],
+     [
+      "٢",
+      "3 أضعاف المبيعات النقدية المعتادة (600,000)"
+     ],
+     [
+      "٣",
+      "12 دفعة × 80,000 = 960,000 لمورّد جديد"
+     ]
+    ]
+   },
+   {
+    "head": "من الاشتباه للإبلاغ",
+    "bullets": [
+     [
+      "١",
+      "بلاغ داخلي فوري لمسؤول الإبلاغ"
+     ],
+     [
+      "٢",
+      "بلاغ خارجي بالقناة القانونية"
+     ],
+     [
+      "!",
+      "ممنوع تنبيه العميل — جريمة في حد ذاته"
+     ]
+    ]
+   },
+   {
+    "head": "الفخاخ وزاوية المراجع",
+    "bullets": [
+     [
+      "!",
+      "«الغسل شغل البنوك» — غلط؛ والاشتباه ≠ إثبات جريمة"
+     ],
+     [
+      "✓",
+      "أعد تقييم الغش والنزاهة — ووثّق بمذكرة NOCLAR"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Money Laundering — From Suspicion to Reporting",
+  "take_text": "AML starts before acceptance: know your client and its beneficial owner, escalate any suspicion at once to the reporting officer, and report externally through the legal channel — without ever tipping the client off.",
+  "scenes": [
+   {
+    "head": "The Three Stages — From Dirty to Clean",
+    "bullets": [
+     [
+      "✓",
+      "Placement: crime money enters the financial system"
+     ],
+     [
+      "✓",
+      "Layering: transactions hide the origin"
+     ],
+     [
+      "✓",
+      "Integration: apparently legitimate wealth"
+     ]
+    ]
+   },
+   {
+    "head": "The Firm's Programme Before Acceptance",
+    "bullets": [
+     [
+      "1",
+      "Assess the firm's own laundering risks"
+     ],
+     [
+      "2",
+      "Due diligence and enhanced diligence: client and beneficial owner"
+     ],
+     [
+      "3",
+      "Screen sanctions and politically exposed persons"
+     ]
+    ]
+   },
+   {
+    "head": "The Worked Example: Sidra Retail Stores",
+    "bullets": [
+     [
+      "1",
+      "40 deposits × 45,000 = SAR 1,800,000"
+     ],
+     [
+      "2",
+      "3× the usual monthly cash sales (600,000)"
+     ],
+     [
+      "3",
+      "12 payments × 80,000 = 960,000 to a new supplier"
+     ]
+    ]
+   },
+   {
+    "head": "From Suspicion to Reporting",
+    "bullets": [
+     [
+      "1",
+      "Immediate internal report to the reporting officer"
+     ],
+     [
+      "2",
+      "External report through the legal channel"
+     ],
+     [
+      "!",
+      "Never tip the client off — an offence in itself"
+     ]
+    ]
+   },
+   {
+    "head": "Traps and the Auditor's Angle",
+    "bullets": [
+     [
+      "!",
+      "\"AML is the banks' problem\" — wrong; suspicion ≠ proof"
+     ],
+     [
+      "✓",
+      "Reassess fraud and integrity — document in a NOCLAR memo"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "فلوس جاية من جريمة عايزة تدخل البنك وتطلع نضيفة — والمراجع واقف على البوابة دي من غير ما ياخد باله أحيانًا. الفيديو ده عن واجبات المراجع في غسل الأموال: من الاشتباه للإبلاغ.",
+  "غسل الأموال تلات مراحل: الإيداع — الفلوس القذرة تدخل النظام المالي؛ والتمويه — معاملات كتير تخفي مصدرها؛ والدمج — الفلوس ترجع كثروة شكلها مشروع.",
+  "الإيداع ممكن يبقى إيداعات نقدية صغيرة متكررة، أو شرا أصول نقدًا، أو خلط فلوس الجريمة بإيراد نشاط حقيقي — المهم إن الفلوس تدخل النظام من غير ما حد يسأل عن مصدرها.",
+  "التمويه بيحوّل الفلوس بين حسابات وشركات ودول، بعقود وفواتير شكلها سليم — الهدف إن تتبع المصدر يبقى مستحيل عمليًا.",
+  "والدمج هو النهاية: الفلوس ترجع تشتري عقار أو تستثمر في شركة — وتبان كأنها ثروة مشروعة من أول يوم.",
+  "ليه ده شغل المراجع؟ لأن النظام السعودي بيفرض الإبلاغ عن الاشتباه على الجهات الخاضعة، وكمان على الأشخاص اللي بيقدموا خدمات قانونية أو محاسبية وفق نطاق النظام. لكن التزامات برنامج مكافحة غسل الأموال الكامل بتتطبق على المحاسبين ومقدمي الخدمات المحاسبية لما يمارسوا الأنشطة المحددة، زي إدارة أموال العملاء أو تأسيس وإدارة الكيانات أو شراء وبيع الشركات — مش لمجرد إن المكتب بيعمل مراجعة قوائم مالية.",
+  "برنامج المكتب بيبدأ قبل القبول: تقييم لمخاطر الغسل في المكتب نفسه — أنهي عملاء وأنهي خدمات وأنهي دول بترفع الخطر — وبعدين سياسات وإجراءات مكتوبة ومسؤول التزام معيَّن.",
+  "العناية الواجبة بالعميل: حدّد العميل، واعرف المستفيدين الحقيقيين اللي ورا الشركة، وافهم طبيعة نشاطه والغرض من العلاقة — ولو الخطر أعلى، عناية مشددة بإجراءات أعمق.",
+  "وافحص قوائم العقوبات والأشخاص ذوي المناصب السياسية. التطابق المحتمل مع قوائم العقوبات لازم يتراجع ويتأكد قبل اعتباره تطابقًا حقيقيًا، وبعد التأكد تتطبق الإجراءات القانونية المطلوبة. أما الشخص ذو المنصب السياسي فمش معناه رفض تلقائي؛ الأجنبي يحتاج موافقة الإدارة العليا والتحقق من مصدر الثروة والأموال والمتابعة المعززة، والمحلي تُطبق عليه الإجراءات الإضافية عند ارتفاع المخاطر.",
+  "ناخد مثال: متاجر السدرة — شركة افتراضية لأغراض تعليمية — سلسلة متاجر تجزئة، مبيعاتها النقدية الشهرية المعتادة حوالي 600 ألف ريال.",
+  "في شهر واحد، ظهر 40 إيداع نقدي بـ45 ألف ريال للواحد — يعني مليون و800 ألف ريال، تلات أضعاف المبيعات النقدية المعتادة، ومن غير ما إيراد الشهر يتحرك بنفس النسبة.",
+  "وفي نفس الشهر، 12 دفعة بـ80 ألف ريال — 960 ألف إجمالي — لمورّد اتأسس من تلات أسابيع بس، ومن غير بضاعة مستلمة ولا مستندات شحن.",
+  "والأتعاب نفسها جاية من طرف تالت في دولة تانية، وسلسلة الملكية فيها تلات طبقات والمستفيد الحقيقي مش واضح — تلات علامات حمرا في عميل واحد.",
+  "دي مش أدلة على جريمة — دي اشتباه. والاشتباه ما يتحلّش بالتحقيق الشخصي ولا بمواجهة العميل، ولوحده ما يبررش أي استنتاج عن القوائم.",
+  "الخطوة الأولى: بلاغ داخلي فوري وموثق لمسؤول الإبلاغ عن غسل الأموال في المكتب، وفق إجراءات المكتب — من غير ما الإحالة الداخلية تأخر أو تستبدل واجب الإبلاغ الخارجي المباشر.",
+  "ومتى توافرت شبهة أو أسباب معقولة للاشتباه، الجهة أو الشخص الخاضع لازم يرفع بلاغًا مباشرًا وفوريًا للإدارة العامة للتحريات المالية، من غير انتظار ثبوت الجريمة أو استمرار الاشتباه بعد مراجعة داخلية، ومن غير تنبيه العميل.",
+  "تنبيه العميل لوجود بلاغ — التلميح أو التلميح غير المباشر — جريمة في حد ذاته في أنظمة كتير، ومنها النظام السعودي. السرية هنا مش مجاملة، دي حماية للتحقيق.",
+  "وأثر الاشتباه على المراجعة نفسها: إعادة تقييم خطر الغش، ونزاهة الإدارة، وكفاية الإقرارات المكتوبة. ولو العميل حجب أدلة، المراجع ينفذ إجراءات بديلة الأول؛ ولو ماقدرش يحصل على أدلة مراجعة كافية ومناسبة، يقيّم أثر القيد على الرأي حسب جوهرية وانتشار الأثر المحتمل وفق معيار المراجعة سبعمية وخمسة، مع مراعاة التزاماته تحت معيار متين وخمسين بخصوص عدم الالتزام بالقوانين والأنظمة.",
+  "والتوثيق لازم يخلي طرف تالت معقول ومطّلع يفهم الأمر والإجراءات والأحكام والقرارات والمسارات اللي اتدرست، ومناقشات الإدارة وردها، وإزاي المراجع استوفى مسؤولياته — ده توثيق استجابة لعدم الالتزام بالقوانين والأنظمة، مش نموذج إلزامي باسم محدد.",
+  "الخلاصة: مكافحة الغسل انضباط قبول واستمرارية أولًا، وإجراء مراجعة ثانيًا — ولو عايز تشوف الواجبات دي وهي بتتفحص، الحالات 40 ل44 في عيادة ملاحظات فحص الجودة على الموقع بتعرض خمس ملاحظات تفتيش على برامج المكاتب."
+ ],
+ "segs_en": [
+  "Money from a crime wants to enter the bank and come out clean — and the auditor stands at that gate, sometimes without realising it. This video is about the auditor's duties on money laundering: from suspicion to reporting.",
+  "Money laundering has three stages: placement — dirty money enters the financial system; layering — many transactions hide its origin; and integration — the money returns as apparently legitimate wealth.",
+  "Placement can be repeated small cash deposits, buying assets for cash, or mixing crime proceeds into a real business's revenue — the point is that the money enters the system without anyone asking where it came from.",
+  "Layering moves the money between accounts, companies and countries, through contracts and invoices that look sound — the aim is to make tracing the source practically impossible.",
+  "And integration is the end: the money returns to buy property or invest in a company — and looks like legitimate wealth from day one.",
+  "Why is this the auditor's work? Saudi law requires reporting by the relevant regulated entities and persons providing legal or accounting services within the scope of the Law. However, the full DNFBP AML programme applies to accountants and accounting service providers undertaking specified activities, such as managing client funds, establishing or managing legal entities, or buying and selling companies. It does not automatically apply to every audit firm solely because it performs statutory audits.",
+  "The firm's programme starts before acceptance: an assessment of the firm's own laundering risks — which clients, services and countries raise the risk — then written policies and procedures and an appointed compliance officer.",
+  "Customer due diligence: identify the client, know the beneficial owners behind the company, and understand the nature of its business and the purpose of the relationship — and where the risk is higher, enhanced due diligence with deeper procedures.",
+  "Screen sanctions lists and politically exposed persons separately. Potential sanctions matches must be verified before being treated as confirmed matches, with the applicable legal actions taken where a true match exists. PEP status does not automatically require rejection: foreign PEPs require senior-management approval, source-of-wealth and source-of-funds checks, and enhanced ongoing monitoring; equivalent additional measures apply to domestic PEPs where risk is higher.",
+  "Take an example: Sidra Retail Stores — a fictional company used for teaching purposes — a retail chain whose usual monthly cash sales are about SAR 600,000.",
+  "In a single month, 40 cash deposits of SAR 45,000 each appeared — SAR 1,800,000 in total, three times the usual monthly cash sales, while the month's revenue did not move by anything like the same proportion.",
+  "And in the same month, 12 payments of SAR 80,000 each — SAR 960,000 in total — to a supplier formed only three weeks earlier, with no goods received and no shipping documents.",
+  "And the fees themselves came from a third party in another country, while the ownership chain has three layers and the beneficial owner is unclear — three red flags in a single client.",
+  "None of this is evidence of a crime — it is suspicion. And suspicion is not resolved by a private investigation or by confronting the client, and on its own it justifies no conclusion about the financial statements.",
+  "The first step is an immediate, documented internal report to the firm's MLRO under its procedures. However, internal escalation must not delay or replace the applicable statutory external reporting obligation.",
+  "Once there is suspicion or reasonable grounds to suspect money laundering, the reporting person or entity must promptly and directly report to the General Directorate of Financial Intelligence, without waiting for the suspicion to be proven or to persist following an internal review, and without tipping off the client.",
+  "Tipping the client off about a report — a hint, even an indirect one — is itself an offence in many jurisdictions, including under the Saudi law. The secrecy here is not courtesy; it protects the investigation.",
+  "The effect of the suspicion on the audit itself includes reassessing fraud risk, management's integrity and the adequacy of written representations. If the client withholds evidence, the auditor first considers alternative procedures. If sufficient appropriate audit evidence still cannot be obtained, the auditor evaluates the effect on the opinion based on the materiality and pervasiveness of the possible effects under ISA 705, while also considering the responsibilities under ISA 250 regarding non-compliance with laws and regulations.",
+  "Documentation should enable a reasonable and informed third party to understand the matter, procedures, judgements, decisions and courses of action considered, discussions with management, management's response and how the professional accountant fulfilled their responsibilities. This is NOCLAR documentation; the Code does not prescribe a document formally called a NOCLAR memorandum.",
+  "The takeaway: AML is an acceptance and continuance discipline first, and an audit procedure second — and if you want to see these duties examined, Cases 40 to 44 in the SOCPA Clinic on the site present five inspection findings on firms' programmes."
+ ]
+}

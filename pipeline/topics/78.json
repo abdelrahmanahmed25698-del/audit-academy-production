@@ -1,0 +1,225 @@
+{
+ "num": 78,
+ "slug": "joint-arrangements-ifrs-11",
+ "chip": "IFRS 11",
+ "code_full": "IFRS 11 · IAS 28 · IFRS 12",
+ "file": "78-الترتيبات المشتركة.mp4",
+ "ar": {
+  "title": "الترتيبات المشتركة — عملية مشتركة ولا مشروع مشترك؟",
+  "take_text": "اسأل عن الحقوق مش عن الشكل: حقوق في الأصول والتزامات تجاه الالتزامات تبقى عملية مشتركة، وحق في صافي الأصول بس يبقى مشروع مشترك — وامشِ بالترتيب: هيكل، فشكل قانوني، فشروط تعاقدية، فوقائع أخرى.",
+  "scenes": [
+   {
+    "head": "نوعان بس — والفرق في الحقوق",
+    "bullets": [
+     [
+      "✓",
+      "سيطرة مشتركة = إجماع على الأنشطة ذات الصلة"
+     ],
+     [
+      "✓",
+      "عملية مشتركة: حقوق في الأصول والتزامات"
+     ],
+     [
+      "✓",
+      "مشروع مشترك: حق في صافي الأصول فقط"
+     ]
+    ]
+   },
+   {
+    "head": "الخطوات ١–٢: الهيكل والشكل القانوني",
+    "bullets": [
+     [
+      "١",
+      "بلا كيان منفصل = عملية مشتركة فورًا"
+     ],
+     [
+      "٢",
+      "شكل قانوني لا يفصل = عملية مشتركة"
+     ]
+    ]
+   },
+   {
+    "head": "الخطوات ٣–٤: الشروط والوقائع",
+    "bullets": [
+     [
+      "٣",
+      "شروط تمنح حقوقًا مباشرة تتغلب على الشكل"
+     ],
+     [
+      "٤",
+      "إنتاج للأطراف + نقد من الأطراف = عملية مشتركة"
+     ]
+    ]
+   },
+   {
+    "head": "المثال العددي: حصة 60%",
+    "bullets": [
+     [
+      "١",
+      "عملية: أصول 60.0 · التزامات 24.0 · إيراد 48.0"
+     ],
+     [
+      "٢",
+      "مشروع: استثمار واحد 36.0 + 15.0 − 6.0 = 45.0"
+     ],
+     [
+      "٣",
+      "الربح 15.0 في الحالتين — العرض هو اللي اختلف"
+     ]
+    ]
+   },
+   {
+    "head": "الفخاخ وزاوية المراجع",
+    "bullets": [
+     [
+      "!",
+      "كيان منفصل ≠ مشروع مشترك تلقائيًا"
+     ],
+     [
+      "!",
+      "الإجماع يُثبت السيطرة المشتركة ولا يصنّف"
+     ],
+     [
+      "✓",
+      "افحص العقد نفسه — وإفصاح IFRS 12"
+     ],
+     [
+      "✓",
+      "اسأل عن الحقوق مش الشكل: أصول والتزامات أو صافي أصول"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Joint Arrangements — Joint Operation or Joint Venture?",
+  "take_text": "Ask about rights, not form: rights to assets and obligations for liabilities mean a joint operation; a right to net assets only means a joint venture — and walk in order: structure, legal form, contractual terms, other facts.",
+  "scenes": [
+   {
+    "head": "Only Two Types — the Difference Is Rights",
+    "bullets": [
+     [
+      "✓",
+      "Joint control = unanimous consent on relevant activities"
+     ],
+     [
+      "✓",
+      "Joint operation: rights to assets, obligations for liabilities"
+     ],
+     [
+      "✓",
+      "Joint venture: a right to net assets only"
+     ]
+    ]
+   },
+   {
+    "head": "Steps 1–2: Structure and Legal Form",
+    "bullets": [
+     [
+      "1",
+      "No separate vehicle = a joint operation at once"
+     ],
+     [
+      "2",
+      "A non-separating legal form = a joint operation"
+     ]
+    ]
+   },
+   {
+    "head": "Steps 3–4: Terms and Facts",
+    "bullets": [
+     [
+      "3",
+      "Terms granting direct rights override the form"
+     ],
+     [
+      "4",
+      "Output to the parties + cash from the parties = a joint operation"
+     ]
+    ]
+   },
+   {
+    "head": "The Worked Example: a 60% Interest",
+    "bullets": [
+     [
+      "1",
+      "Operation: assets 60.0 · liabilities 24.0 · revenue 48.0"
+     ],
+     [
+      "2",
+      "Venture: one investment 36.0 + 15.0 − 6.0 = 45.0"
+     ],
+     [
+      "3",
+      "Profit is 15.0 in both — the presentation differs"
+     ]
+    ]
+   },
+   {
+    "head": "Traps and the Auditor's Angle",
+    "bullets": [
+     [
+      "!",
+      "Separate vehicle ≠ automatically a joint venture"
+     ],
+     [
+      "!",
+      "Unanimous consent proves joint control; it does not classify"
+     ],
+     [
+      "✓",
+      "Inspect the contract itself — and the IFRS 12 disclosure"
+     ],
+     [
+      "✓",
+      "Ask about rights, not form: assets/liabilities or net assets"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "شركتين اتفقوا يشتغلوا مع بعض في نشاط واحد — بس واحدة فيهم هتعرّض حصتها من كل أصل والتزام سطر بسطر، والتانية هتحط الاستثمار كله في سطر واحد. الفرق بين الاتنين هو موضوع الفيديو ده: تصنيف الترتيبات المشتركة.",
+  "الترتيب المشترك اتفاق تعاقدي فيه طرفين أو أكتر بيتقاسموا السيطرة المشتركة: يعني القرارات عن الأنشطة ذات الصلة لازم تتوافق عليها الأطراف المتقاسمة بالإجماع — محدش يقدر يقرر لوحده.",
+  "ومن البوابة دي بيطلع نوعين بس: عملية مشتركة، وحقوق الطرف فيها في الأصول نفسها والتزاماته تجاه الالتزامات نفسها؛ ومشروع مشترك، وحق الطرف فيه في صافي الأصول وبس.",
+  "وأول خطوة في التصنيف هي الهيكل: الترتيب معمول عبر كيان منفصل ولا لأ؟ لو مفيش كيان منفصل — لا شركة ولا شراكة مستقلة — التصنيف اتحسم فورًا: عملية مشتركة.",
+  "لأن من غير كيان منفصل مفيش حاجز بين الأطراف والترتيب: الأصل أصلهم، والدين دينهم، بشكل مباشر.",
+  "لو فيه كيان منفصل، نروح للخطوة التانية: الشكل القانوني. هل الشكل ده بيدّي انفصال حقيقي — الكيان يملك الأصول باسمه وبيتحمل الالتزامات باسمه؟ لو الشكل نفسه شراكة ما بتفصلش بين الشركاء والكيان، يبقى عملية مشتركة.",
+  "الخطوة التالتة: الشروط التعاقدية. حتى لو الشكل القانوني بيفصل، لو العقد كاتب إن أصول معينة مملوكة للأطراف بحصصهم وإنهم مسؤولين عن قروض الترتيب بنسبهم — العقد بيتغلب على الشكل، والتصنيف عملية مشتركة.",
+  "والخطوة الرابعة: الوقائع والظروف الأخرى. لو الكيان مصمم أساسًا لتوريد ناتجه للأطراف، وكان عندهم حق في معظم المنافع الاقتصادية للأصول والتزام فعلي بشراء أو استلام الناتج وتحمل مخاطره، وكانت التدفقات النقدية من مشترياتهم هي المصدر شبه الوحيد لاستمرار سداد التزامات الكيان، فده يدعم تصنيف الترتيب كعملية مشتركة. مجرد إن الناتج يروح للأطراف وحده مش كفاية.",
+  "نحسبها بأرقام: شركة الأفق القابضة — شركة افتراضية لأغراض تعليمية — حصتها 60% في ترتيب أصوله 100 مليون، والتزاماته 40، وإيراده 80، ومصروفاته 55، وربحه 25 مليون ريال.",
+  "لو الترتيب عملية مشتركة، الأفق بتعترف بالأصول والالتزامات والإيرادات والمصروفات اللي ليها حقوق فيها أو التزامات تجاهها، وفق التوزيع اللي محدده العقد. ولو العقد بيديها ستين في المية من كل بند، يبقى الأرقام ستين وأربعة وعشرين وتمانية وأربعين وتلاتة وتلاتين — ومساهمتها في الربح خمستاشر.",
+  "ولو الترتيب مشروع مشترك، الاستثمار بيتعترف بيه أول مرة بالتكلفة الفعلية للمقابل المدفوع، مش تلقائيًا بنسبة ستين في المية من صافي الأصول. نفترض هنا إن المقابل المدفوع ستة وتلاتين مليون؛ وبعد إضافة حصة الربح خمستاشر وخصم التوزيعات ستة، القيمة الدفترية خمسة وأربعين مليون، بافتراض عدم وجود بنود دخل شامل آخر أو تعديلات تانية.",
+  "لاحظ إن الربح 15 مليون في الحالتين — اللي اتغير هو العرض: العملية المشتركة بتكبّر الإيراد والمديونية الظاهرة، والمشروع المشترك بيخفيهم في سطر واحد. عشان كده التصنيف بيهم المقرض ومحلل النسب زي ما بيهم المحاسب.",
+  "أكبر فخ في الموضوع: «فيه شركة منفصلة يبقى مشروع مشترك». غلط — الكيان المنفصل سؤال أول بس، والشكل والشروط والوقائع ممكن يقلبوا النتيجة لعملية مشتركة.",
+  "وفخ تاني: الإجماع بيُثبت السيطرة المشتركة، ودي بوابة الدخول للمعيار — بس الإجماع نفسه ما بيصنّفش حاجة. التصنيف بيتعمل بالحقوق: أصول والتزامات، ولا صافي أصول؟",
+  "ومن زاوية المراجع: التصنيف حكم مبني على عقد، فافحص العقد نفسه وأي اتفاق جانبي ومحاضر الإجماع — مش ملخص الإدارة. وتحدَّ الافتراض الأسهل، وتأكد إن إفصاحات المعيار الخاص بالإفصاح عن الحصص في المنشآت الأخرى مغطية طبيعة الترتيب والحكم اللي ورا تصنيفه.",
+  "ولو الوقائع اتغيرت — نشاط الكيان اتغير أو مصدر نقده اتغير — التصنيف بيتعاد تقييمه، مش بيتورث من السنة اللي فاتت من غير فحص.",
+  "وعايز تدرّب نفسك؟ مصنّف الترتيبات المشتركة على الموقع بيدّيك تمن سيناريوهات تصنّفها بنفسك بالخطوات الأربع، قبل ما تشوف الإجابة.",
+  "غلطات بتتكرر: التصنيف من النسبة أو الاسم، ونسيان خطوة الوقائع الأخرى، وعرض المشروع المشترك سطر بسطر كأنه عملية — دي اسمها التجميع النسبي، والمعيار الحالي ما يعرفهاش للمشروعات المشتركة.",
+  "الخلاصة اللي تفتكرها: اسأل عن الحقوق مش عن الشكل — حقوق في الأصول والتزامات تجاه الالتزامات تبقى عملية مشتركة، وحق في صافي الأصول بس يبقى مشروع مشترك.",
+  "وامشِ بالترتيب: هيكل، فشكل قانوني، فشروط تعاقدية، فوقائع أخرى — أول خطوة تحسم، هي التصنيف."
+ ],
+ "segs_en": [
+  "Two companies agree to work together in a single activity — but one of them will present its share of every asset and liability line by line, and the other will put the whole investment in a single line. The difference between the two is the subject of this video: classifying joint arrangements.",
+  "A joint arrangement is a contractual arrangement in which two or more parties share joint control: decisions about the relevant activities require the unanimous consent of the parties sharing control — no one can decide alone.",
+  "And from that gateway only two types emerge: a joint operation, where a party has rights to the assets themselves and obligations for the liabilities themselves; and a joint venture, where a party's right is to net assets only.",
+  "The first classification step is the structure: is the arrangement made through a separate vehicle or not? If there is no separate vehicle — no company, no separate partnership — the classification is settled at once: a joint operation.",
+  "Because without a separate vehicle there is no barrier between the parties and the arrangement: the asset is theirs, and the debt is theirs, directly.",
+  "If there is a separate vehicle, we move to the second step: the legal form. Does that form give real separation — the vehicle owns the assets in its own name and bears the liabilities in its own name? If the form itself is a partnership that does not separate the partners from the vehicle, it is a joint operation.",
+  "The third step: the contractual terms. Even if the legal form separates, if the contract states that specified assets are owned by the parties in their shares and that they are liable for the arrangement's loans in proportion, the contract overrides the form — and the classification is a joint operation.",
+  "And the fourth step: other facts and circumstances. If the vehicle is primarily designed to provide output to the parties, the parties have rights to substantially all the economic benefits of its assets and obligations to acquire that output and assume the related risks, and their purchases are substantially the only source of cash flows supporting the vehicle's continuing liability settlement, this supports classification as a joint operation. Directing output to the parties alone is not sufficient.",
+  "Let us compute it: Al Ofoq Holding Co. — a fictional company used for teaching purposes — has a 60% interest in an arrangement with assets of SAR 100 million, liabilities of 40, revenue of 80, expenses of 55, and a profit of SAR 25 million.",
+  "If the arrangement is a joint operation, Al Ofoq recognises the assets, liabilities, revenues and expenses to which it has rights or obligations under the contractual arrangement. If the contract allocates 60% of each of these items to Al Ofoq, the amounts are assets of 60, liabilities of 24, revenue of 48 and expenses of 33, with profit of 15.",
+  "If the arrangement is a joint venture, the investment is initially recognised at its actual cost, not automatically at 60% of net assets. For this example, assume the consideration paid was SAR 36 million. After adding the share of profit of SAR 15 million and deducting dividends of SAR 6 million, the carrying amount is SAR 45 million, assuming no other comprehensive income or other relevant adjustments.",
+  "Notice that profit is SAR 15 million in both cases — what changed is the presentation: a joint operation grosses up revenue and reported debt, while a joint venture hides them in one line. That is why classification matters to a lender and a ratio analyst as much as to the accountant.",
+  "The biggest trap in this topic: 'there is a separate company, so it is a joint venture.' Wrong — a separate vehicle is only the first question, and the form, the terms and the facts can turn the answer into a joint operation.",
+  "And a second trap: unanimous consent establishes joint control, which is the gateway into the standard — but consent itself classifies nothing. Classification is done by rights: assets and liabilities, or net assets?",
+  "And from the auditor's angle: classification is a judgement built on a contract, so inspect the contract itself, any side agreement and the unanimous-consent minutes — not management's summary. Challenge the easiest assumption, and make sure the disclosures about interests in other entities cover the arrangement's nature and the judgement behind its classification.",
+  "And if the facts change — the vehicle's activity changes or its source of cash changes — the classification is reassessed, not inherited from last year unexamined.",
+  "And if you want to train yourself, the Joint Arrangements Classifier on the site gives you eight scenarios to classify yourself using the four steps, before you see the answer.",
+  "Repeated mistakes: classifying from the percentage or the name, forgetting the other-facts step, and presenting a joint venture line by line as if it were an operation — that is called proportionate consolidation, and the current standard does not know it for joint ventures.",
+  "The takeaway to remember: ask about rights, not form — rights to assets and obligations for liabilities mean a joint operation; a right to net assets only means a joint venture.",
+  "And walk in order: structure, then legal form, then contractual terms, then other facts — the first step that decides is the classification."
+ ]
+}
