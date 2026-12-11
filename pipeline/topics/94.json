@@ -1,0 +1,225 @@
+{
+ "num": 94,
+ "slug": "regulation-governance",
+ "chip": "CMA · SOCPA",
+ "code_full": "CMA Governance · ISA 700",
+ "file": "94-التنظيم والحوكمة.mp4",
+ "ar": {
+  "title": "التنظيم والحوكمة — خمس طبقات ومسؤولية كل طبقة",
+  "take_text": "التنظيم مبنى من خمسة أدوار؛ حدّد الطبقة قبل ما تلوم.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "الوجود على الورق لا يكفي"
+     ],
+     [
+      "✓",
+      "خمس طبقات من المعيار للحوكمة"
+     ],
+     [
+      "✓",
+      "كل طبقة لها مسؤولية مختلفة"
+     ]
+    ],
+    "head": "المدير المالي في لجنة المراجعة؟"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "مجالس مستقلة تضع المعايير"
+     ],
+     [
+      "✓",
+      "SOCPA تعتمد كما صدرت وإضافات محدودة"
+     ],
+     [
+      "!",
+      "الدولي لا يلزم محليًا تلقائيًا"
+     ]
+    ],
+    "head": "وضع المعايير والاعتماد الوطني"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "ISQM 1 داخل المكتب"
+     ],
+     [
+      "✓",
+      "فحص وإنفاذ من الجهات الرقابية"
+     ],
+     [
+      "✓",
+      "مجلس ولجنة مراجعة عند الشركة"
+     ]
+    ],
+    "head": "تطبيق وفحص وحوكمة"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "51(ب): عضو مجلس إدارة مستقل إلزامي"
+     ],
+     [
+      "!",
+      "خبير خارجي وحده لا يكفي"
+     ],
+     [
+      "✓",
+      "غش 3 ملايين: إبلاغ في الوقت المناسب"
+     ]
+    ],
+    "head": "مثال افتراضي: لجنة وغش"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "تأكيد معقول غير الرأي غير المعدّل"
+     ],
+     [
+      "✓",
+      "ISA 701 شفافية لا ضمان اكتشاف"
+     ]
+    ],
+    "head": "فجوة توقعات وخلاصة"
+   }
+  ]
+ },
+ "en": {
+  "title": "Regulation and Governance — Five Layers, Each Accountable",
+  "take_text": "Regulation is a five-storey building; name the floor before blaming.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "Existing on paper is not enough"
+     ],
+     [
+      "✓",
+      "Five layers, standards to governance"
+     ],
+     [
+      "✓",
+      "Each layer owns a different duty"
+     ]
+    ],
+    "head": "CFO on the audit committee?"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Independent boards set standards"
+     ],
+     [
+      "✓",
+      "SOCPA: as issued, limited additions"
+     ],
+     [
+      "!",
+      "International is not automatically local law"
+     ]
+    ],
+    "head": "Standard-setting and adoption"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "ISQM 1 inside the firm"
+     ],
+     [
+      "✓",
+      "Regulators inspect and enforce"
+     ],
+     [
+      "✓",
+      "Board and audit committee at the company"
+     ]
+    ],
+    "head": "Application, inspection, governance"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "51(b): an Independent Director is mandatory"
+     ],
+     [
+      "!",
+      "An external expert alone does not satisfy"
+     ],
+     [
+      "✓",
+      "SAR 3m fraud: timely communication"
+     ]
+    ],
+    "head": "Fictional example: committee, fraud"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Reasonable assurance is not the opinion"
+     ],
+     [
+      "✓",
+      "ISA 701 adds transparency, not a guarantee"
+     ]
+    ],
+    "head": "Expectation gap and takeaway"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل شركة مدرجة بتقترح المدير المالي نفسه عضو في لجنة المراجعة اللي المفروض تراقب أرقامه، وبعدها مساهم يسأل: إزاي الرأي غير معدل رغم اكتشاف غش؟ المشكلتين شكلهم مختلف، لكن حلهم يبدأ بسؤال واحد: أي طبقة في منظومة التنظيم مسؤولة، وحدودها إيه؟",
+  "التنظيم مش جهة واحدة ولا كتاب معايير وخلاص؛ دي منظومة خمس طبقات بتشتغل مع بعض: وضع المعايير، واعتمادها وطنيًا، وتطبيقها في المكتب والارتباط، والفحص والإنفاذ، وحوكمة الشركة نفسها. لو طبقة وقعت، المشكلة بتظهر في مكان تاني خالص.",
+  "وحدود المنظومة مهمة من الأول: المعيار الدولي مش ملزم في بلد لمجرد صدوره، ولجنة المراجعة بتشرف وما بتنفذش شغل الإدارة أو المراجع، والمراجعة بتدي تأكيدًا معقولًا عاليًا لا مطلقًا، مش ضمان اكتشاف كل خطأ أو غش.",
+  "الطبقة الأولى وضع المعايير: مجالس مستقلة بتحط معايير المراجعة والتأكيد والأخلاقيات بعد مشاورات علنية ودراسة أثر، وهي نفسها خاضعة لرقابة على المصلحة العامة، وجهات رقابية دولية بتتابع حوكمة المنظومة وتمويلها واستقلالها، عشان المعايير ما تخدمش المهنة لوحدها.",
+  "الطبقة التانية الاعتماد الوطني: جهة وطنية تعتمد المعيار كما هو أو بتعديلات. وفي الوضع اللي الدرس بيشرحه في السعودية، الهيئة السعودية للمراجعين والمحاسبين بتعتمد المعايير كما صدرت، مع إضافات محلية محدودة عند الحاجة، وهيئة السوق المالية بتنظم الشركات المدرجة ومراجعيها في نطاقها. وقبل التطبيق العملي، اتأكد دايمًا من الاعتماد والتعديلات السارية وقتها.",
+  "الطبقة التالتة التطبيق: المكتب بيبني نظام إدارة جودة وفق ISQM 1، وفريق الارتباط بيدير الجودة وفق ISA 220، والاتنين ملتزمين بمدونة الأخلاقيات والاستقلالية. يعني القاعدة المكتوبة لازم تتحول لنظام وشغل يومي، مش تفضل نص محفوظ في ملف.",
+  "الطبقة الرابعة الفحص والإنفاذ: جهات رقابية ومهنية بتفحص ملفات وأنظمة جودة، وبتنشر ملاحظات متكررة، وبتفرض إجراءات تصحيحية أو جزاءات عند الحاجة. من غير الطبقة دي، المعايير بتتحول لنصائح اختيارية، وقصور الأداء ممكن يعدي من غير ما يتصلح.",
+  "الطبقة الخامسة حوكمة الشركة: مجلس الإدارة ولجنة المراجعة بيشرفوا على الإدارة والتقارير والرقابة الداخلية، والمراجع الخارجي بيتواصل مع المكلفين بالحوكمة وفق ISA 260. اللجنة بتحلل القوائم المرحلية والسنوية قبل عرضها على المجلس، وبتشرف على الرقابة والمراجعة الداخلية، وبتوصي بتعيين المراجع الخارجي وأتعابه وبتراقب استقلاليته، لكنها لا بتعد القوائم ولا بتنفذ المراجعة.",
+  "وفي لائحة حوكمة الشركات السعودية للسوق الرئيسية، زي ما الدرس بيشرحها، المادة 51 بتشترط لجنة من تلاتة لخمسة أعضاء، من غير عضو مجلس إدارة تنفيذي، وفيها وفق الفقرة (ب) عضو مجلس إدارة مستقل واحد على الأقل، ومتخصص في الشؤون المالية والمحاسبية. وممنوع عضوية اللي بيشتغل أو اشتغل خلال السنتين اللي فاتوا في الإدارة التنفيذية أو المالية أو لدى المراجع الخارجي، وممنوع العضو يكون في لجان مراجعة أكتر من خمس شركات مساهمة مدرجة في وقت واحد. والمادة 52 بتحدد مهامها في التقارير المالية والرقابة الداخلية والمراجعة الداخلية والمراجع الخارجي والالتزام، والمادة 54 بتشترط أربع اجتماعات على الأقل في السنة المالية واجتماعات دورية مع المراجعين الخارجي والداخلي، ورئيس مجلس الإدارة ما ينفعش يكون عضوًا فيها وفق المادة 48(ج).",
+  "فجوة التوقعات هي المسافة بين اللي الجمهور فاكره واجب المراجع واللي المعايير بتطلبه فعلًا. أسبابها تلاتة: توقعات غير معقولة زي طلب ضمان مطلق باكتشاف كل غش رغم التزوير والتواطؤ وحدود الأدلة؛ وقصور في المعايير أو الإبلاغ لما الإطار ما يطلبش اللي المستخدمين محتاجينه فعلًا؛ وقصور في الأداء لما المراجع ما ينفذش اللي المعايير بتطلبه أصلًا. وعلاج كل سبب مختلف: الشرح بيخفف سوء الفهم، وتطوير المعايير بيعالج قصور الإطار، والفحص والإنفاذ والتدريب بيعالجوا قصور الأداء.",
+  "مثالنا: شركة دروب العقارية، وهي شركة افتراضية لأغراض تعليمية، مدرجة بالسوق الرئيسية وإيراداتها ألفان وأربعمائة مليون ريال. المراجع حدد الأهمية النسبية عند نصف بالمئة من الإيرادات، يعني ألفان وأربعمائة في نصف بالمئة يساوي اثني عشر مليون ريال، ودي نسبة تخطيطية للمثال لا قاعدة ثابتة. المجلس اقترح لجنة من أربعة، وده داخل حد التلاتة للخمسة: رئيس هو صراحة عضو مجلس إدارة مستقل ومتخصص ماليًا ومحاسبيًا، وعضو غير تنفيذي، وخبير خارجي مستقل، والمدير المالي. والخبير الخارجي لوحده ما يحققش الفقرة (ب) لأنه مش عضو مجلس إدارة؛ اللي بيحققها الرئيس بصفته عضو مجلس إدارة مستقل. لكن المدير المالي بيشتغل في الإدارة التنفيذية والمالية، فالمادة 51(و) بتمنع عضويته، فاستُبدل بعضو مجلس إدارة مستقل آخر.",
+  "وبعدين اقترحوا شريكًا سابقًا في مكتب المراجع الخارجي ترك المكتب قبل أربعة عشر شهرًا بس. فترة السنتين يعني أربعة وعشرين شهرًا، وأربعة وعشرين ناقص أربعة عشر يساوي عشرة، فهو غير مؤهل دلوقتي ويبقى مؤهلًا من حيث الشرط ده بعد عشرة شهور أخرى على الأقل. وكانت اللجنة بتجتمع مرتين بس في السنة، فرفعت اجتماعاتها لأربع مرتبطة بالنتائج الربعية، واجتمعت دوريًا مع المراجعين الخارجي والداخلي، وجعلت لقاءً منفصلًا مع المراجع الخارجي من غير الإدارة ترتيبًا عمليًا اختياريًا يراعي المادة 50، لا شرطًا مستقلًا في المادة 54.",
+  "وفي السنة نفسها اكتشف المراجع غشًا بتلاتة ملايين ريال. تلاتة على اتناشر يعني خمسة وعشرين بالمئة من الأهمية النسبية، وأقل منها بتسعة ملايين ريال، لكن المراجع ما اكتفاش بالمقارنة الرقمية: قيّم الأثر النوعي ودلالة الغش على نزاهة الإدارة واتساعه. والغش اتبلّغ في وقت مناسب للمستوى المناسب من الإدارة، ما لم يمنع القانون أو اللائحة، وللمكلفين بالحوكمة لما تتحقق شروط إصدار ISA 240 المنطبق، زي تورط الإدارة أو موظفين ليهم أدوار مهمة في الرقابة الداخلية، أو كون الأمر جوهريًا أو مش تافه بوضوح؛ ولو اشتبهت في تورط الإدارة، ناقش مع المكلفين بالحوكمة الإجراءات اللازمة لإكمال المراجعة. والمبلغ اتصحح، وبعد المتابعة ما تبقاش تحريف جوهري غير مصحح ناشئ عن الواقعة، ولا ظهرت مؤشرات على غش أوسع أو تجاوز الإدارة للضوابط. عشان كده الرأي غير المعدل مش تناقض: المراجعة هدفها تأكيد معقول، عالي لكن مش مطلق، إن القوائم ككل خالية من تحريف جوهري، والرأي غير المعدل بيصدر لما المراجع يستنتج إن القوائم مُعدة في جميع الجوانب الجوهرية وفق الإطار بموجب ISA 700، لا ضمان خلوها من كل تحريف جوهري ولا اكتشاف كل غش. ولو دل الغش على تجاوز أوسع، المراجع يعيد تقييم مخاطر الغش وموثوقية إفادات الإدارة ويوسّع إجراءاته؛ والرأي ما بيتغيرش لمجرد مؤشر التجاوز، بل لو فضل تحريف جوهري غير مصحح، أو تعذّر الحصول على أدلة كافية ومناسبة وكان من الممكن أن تكون آثار التحريفات غير المكتشفة جوهرية، وفق ISA 705.",
+  "طبّقها كده: قبل ما تلوم المراجع أو اللجنة أو المعيار، حدد الطبقة: المشكلة في نص المعيار، ولا اعتماده الوطني، ولا تطبيقه في المكتب والارتباط، ولا الفحص والإنفاذ، ولا حوكمة الشركة؟ التشخيص الغلط بيوديك لعلاج غلط، حتى لو العلاج نفسه شكله قوي.",
+  "ولما تقيّم لجنة مراجعة، ما تكتفيش بوجودها على الورق: بص على استقلالها وخبرتها المالية ووقتها ووصولها للمعلومات وقدرتها الحقيقية على تحدي الإدارة، واجتماعاتها وإشرافها على المراجعين الداخلي والخارجي. لجنة مستقلة شكليًا لكن ما بتسألش ولا بتوصل للمعلومة مش حوكمة فعالة.",
+  "فخ مهم: مش كل حكم في اللائحة بنفس القوة. الفقرتان (ج) و(د) من المادة 51 استرشاديتان: إن الرئيس يكون عضو مجلس إدارة مستقل، وإن نص الأعضاء على الأقل يكونوا أعضاء مجلس إدارة مستقلين أو ممن لا تنطبق عليهم حالات الإخلال بالاستقلال في المادة 19؛ أما شرط عضو مجلس إدارة مستقل واحد على الأقل في الفقرة (ب) فهو الملزم. ومتطلبات السوق الرئيسية مش هي نفسها في نمو، ففي نمو لا تُلزم إلا المواد 13(ج) و50(ب) و51(أ) و52 و56 و88، والباقي استرشادي ما لم يجعل نظام أو لائحة أخرى أو قرار من الهيئة حكمًا منه ملزمًا وفق المادة 2(ج). فاسأل دايمًا: السوق إيه، والحكم ملزم ولا استرشادي؟",
+  "وفخ تاني: الأمور الرئيسية للمراجعة وفق ISA 701 بتزود شفافية التقرير عن أهم ما واجه المراجعة، لكنها لا بتشرح حدود المراجعة عمومًا ولا بتحل محل رأي معدل عند الحاجة. وافصل بين الاستنتاجين: التأكيد المعقول هو مستوى التأكيد اللي المراجعة بتحصل عليه إن القوائم ككل خالية من تحريف جوهري، أما الرأي غير المعدل بموجب ISA 700 فهو استنتاج إنها مُعدة في جميع الجوانب الجوهرية وفق الإطار المطبق، مش شهادة خلو تام من أي خطأ أو غش.",
+  "أخطاء الامتحان المتكررة: تقول المعيار الدولي ملزم تلقائيًا في أي بلد؛ تحط مديرًا تنفيذيًا أو ماليًا في لجنة المراجعة؛ تنسى شرط السنتين أو حد الخمس شركات أو الأربع اجتماعات؛ تخلط الملزم بالاسترشادي وبين السوق الرئيسية ونمو؛ أو تفسّر الرأي غير المعدل كضمان مطلق. كل خطأ من دول بيوقع طبقة كاملة من المنظومة.",
+  "رتّب قرارك في سلّم واضح: حدد الطبقة المسؤولة، وافحص استقلال لجنة المراجعة وخبرتها واجتماعاتها وإشرافها، وميّز الملزم من الاسترشادي، وشخّص سبب فجوة التوقعات قبل اختيار العلاج، وبعدين اشرح حدود التأكيد المعقول بدقة من غير مبالغة ولا تقليل.",
+  "الخلاصة في صورة ذهنية واحدة: التنظيم مبنى من خمسة أدوار، وكل دور ليه سكان ومسؤولية وحدود. لو عرفت المشكلة في أي دور، هتعرف مين يصلحها وإزاي؛ ولو خلطت الأدوار، هتطلب من المراجع ضمانًا مطلقًا، ومن اللجنة تنفيذًا مش شغلها، ومن المعيار قوة ما عندوش لوحده."
+ ],
+ "segs_en": [
+  "Imagine a listed company proposing its own chief financial officer as a member of the audit committee that is supposed to oversee his figures, and then a shareholder asking: how can the opinion be unmodified when fraud was found? The two problems look different, but solving both starts with one question: which layer of the regulatory system is responsible, and where do its limits lie?",
+  "Regulation is not a single body, and it is not just a book of standards. It is a system of five layers working together: standard-setting, national adoption, application in the firm and on the engagement, inspection and enforcement, and the company's own governance. If one layer fails, the problem surfaces somewhere else entirely.",
+  "The system's boundaries matter from the start: an international standard does not bind in a country merely because it was issued, the audit committee oversees rather than doing management's or the auditor's work, and an audit gives reasonable assurance — high, not absolute — not a guarantee of detecting every error or fraud.",
+  "The first layer is standard-setting: independent boards set auditing, assurance and ethics standards after public consultation and impact analysis, and are themselves subject to public-interest oversight, while international regulators monitor the system's governance, funding and independence, so that standards do not serve the profession alone.",
+  "The second layer is national adoption: a national body adopts a standard as issued or with amendments. In the position the lesson describes for Saudi Arabia, SOCPA adopts the standards as issued, with limited local additions where needed, while the Capital Market Authority regulates listed companies and their auditors within its remit. Before applying this in practice, always confirm the adoption and amendments in force at the time.",
+  "The third layer is application: the firm builds a system of quality management under ISQM 1, the engagement team manages quality under ISA 220, and both follow the ethics and independence code. A written rule has to become a system and daily work, not remain a text memorised in a file.",
+  "The fourth layer is inspection and enforcement: regulatory and professional bodies inspect files and quality systems, publish recurring findings, and impose corrective action or sanctions where needed. Without this layer, standards become optional advice, and deficient performance can pass without being put right.",
+  "The fifth layer is company governance: the board and the audit committee oversee management, reporting and internal control, and the external auditor communicates with those charged with governance under ISA 260. The committee analyses interim and annual statements before they are presented to the Board, oversees internal control and internal audit, and recommends the external auditor's appointment and fees while monitoring independence — but it neither prepares the statements nor performs the audit.",
+  "Under the Saudi Corporate Governance Regulations for the Main Market, as the lesson describes them, Article 51 requires a committee of three to five members with no executive director among them, including, under paragraph (b), at least one Independent Director, and a specialist in financial and accounting matters. Anyone who works, or has worked during the past two years, in the company's executive or financial management or for its external auditor may not be a member, and a member may not sit on the audit committees of more than five listed joint-stock companies at once. Article 52 sets the committee's duties over financial reports, internal control, internal audit, the external auditor and compliance; Article 54 requires at least four meetings in the financial year and periodic meetings with the external and internal auditors; and the board chair may not be a member of the committee, under Article 48(c).",
+  "The expectation gap is the distance between what the public believes the auditor's duty to be and what the standards actually require. It has three causes: unreasonable expectations, such as demanding an absolute guarantee of detecting all fraud despite forgery, collusion and the limits of evidence; deficient standards or reporting, where the current framework does not require what users genuinely need; and deficient performance, where the auditor does not do what the standards already require. Each cause has a different remedy: explanation eases misunderstanding, developing standards addresses a deficient framework, and inspection, enforcement and training address deficient performance.",
+  "Our example: Duroob Real Estate Co., a fictional company used for teaching purposes, listed on the Main Market with revenue of SAR 2,400 million. Its auditor set materiality at 0.5% of revenue, so 2,400 multiplied by 0.5% equals SAR 12 million — a planning assumption for this example, not a fixed rule. The board proposed a four-member committee, inside the three-to-five limit: a chair who is expressly an Independent Director and a specialist in finance and accounting, a non-executive member, an independent external expert, and the chief financial officer. The external expert alone would not satisfy paragraph (b), because the expert is not a director; the chair does, as an Independent Director. But the CFO works in executive and financial management, so Article 51(f) bars his membership, and another Independent Director replaces him.",
+  "They then proposed a former partner of the external audit firm who had left that firm only fourteen months earlier. The two-year period is twenty-four months, and twenty-four minus fourteen equals ten, so he is not eligible now and becomes eligible on this condition after at least ten more months. The committee had been meeting only twice a year, so it raised its meetings to four tied to quarterly results, met periodically with both the external and internal auditors, and treated a separate session with the external auditor without management as an optional practical arrangement respecting Article 50, not a standalone requirement in Article 54.",
+  "In the same year the auditor found fraud of SAR 3 million. Three over twelve is twenty-five per cent of materiality, SAR 9 million below it, but the auditor did not rely on the numerical comparison alone: he evaluated its qualitative effect, what it indicated about management integrity, and whether it was wider. The fraud was communicated on a timely basis to the appropriate level of management, unless prohibited by law or regulation, and to those charged with governance where the conditions in the applicable edition of ISA 240 are met — for example where it involves management or employees with significant internal-control roles, or is material or not clearly inconsequential; if management involvement is suspected, discuss with those charged with governance the procedures needed to complete the audit. The amount was corrected, and after following up the matter no material uncorrected misstatement arising from it remained, and no indication of wider fraud or management override of controls was identified. That is why the unmodified opinion is not a contradiction: the audit aims to obtain reasonable assurance, a high but not absolute level, that the statements as a whole are free from material misstatement, and an unmodified opinion is expressed when the auditor concludes the statements are prepared, in all material respects, in accordance with the framework under ISA 700 — not a guarantee of freedom from every material misstatement, nor of detecting every fraud. If the fraud pointed to wider management override, the auditor would reassess fraud risks and the reliability of management representations and extend procedures; the opinion does not change for an override indicator alone, but it changes where a material misstatement stays uncorrected, or the auditor cannot obtain sufficient appropriate evidence and the possible effects of undetected misstatements could be material, under ISA 705.",
+  "Apply it this way: before blaming the auditor, the committee or the standard, identify the layer. Is the problem in the text of the standard, its national adoption, its application in the firm and on the engagement, inspection and enforcement, or the company's governance? A wrong diagnosis leads to the wrong remedy, however strong that remedy looks.",
+  "And when you assess an audit committee, do not stop at its existence on paper: look at its independence, financial expertise, time, access to information and real ability to challenge management, together with its meetings and its oversight of the internal and external auditors. A committee that is formally independent but asks nothing and cannot reach the information is not effective governance.",
+  "An important trap: not every provision in the Regulations carries the same force. Paragraphs (c) and (d) of Article 51 are guiding: the chair being an Independent Director, and at least half the members being Independent Directors or persons to whom the Article 19 independence-impairing matters do not apply; the at-least-one Independent Director requirement in paragraph (b) is the mandatory one. Nor are the Main Market requirements the same on Nomu, where only Articles 13(c), 50(b), 51(a), 52, 56 and 88 are mandatory and the rest is guiding, unless another law, regulation or Authority decision makes a provision mandatory, under Article 2(c). So always ask: which market, and is the provision mandatory or guiding?",
+  "A second trap: key audit matters under ISA 701 add transparency about what mattered most in the audit, but they do not explain the limits of an audit in general, and they do not replace a modified opinion where one is needed. And keep the two conclusions apart: reasonable assurance is the level of assurance the audit obtains that the statements as a whole are free from material misstatement, while the unmodified opinion under ISA 700 is the conclusion that they are prepared, in all material respects, in accordance with the applicable framework — not a certificate that they are entirely free of any error or fraud.",
+  "Recurring exam errors: saying an international standard binds automatically in any country; putting an executive or finance manager on the audit committee; forgetting the two-year condition, the five-company limit or the four meetings; confusing mandatory with guiding, and the Main Market with Nomu; or reading an unmodified opinion as an absolute guarantee. Each of these knocks out a whole layer of the system.",
+  "Organise your decision as a clear ladder: identify the responsible layer, check the audit committee's independence, expertise, meetings and oversight, distinguish mandatory from guiding, diagnose the cause of the expectation gap before choosing the remedy, and then explain the limits of reasonable assurance precisely, without exaggerating or understating them.",
+  "The takeaway in one mental image: regulation is a building of five floors, and each floor has its own occupants, responsibility and limits. Know which floor the problem sits on and you will know who fixes it and how; mix the floors up and you will demand an absolute guarantee from the auditor, execution from the committee that is not its work, and a force from the standard that it does not have on its own."
+ ]
+}

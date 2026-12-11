@@ -1,0 +1,225 @@
+{
+ "num": 92,
+ "slug": "briefing-note",
+ "chip": "ISA 230",
+ "code_full": "ISA 230 · IAS 2 · IAS 10",
+ "file": "92-مذكرة الإحاطة.mp4",
+ "ar": {
+  "title": "مذكرة الإحاطة — الحس التجاري في صفحة واحدة",
+  "take_text": "المذكرة بوصلة في إيد الشريك: غرض وحقائق وتحليل وتوصية.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "مش ملخص ملف ولا رواية الإدارة"
+     ],
+     [
+      "✓",
+      "صفحة أو صفحتين لقرار محدد"
+     ],
+     [
+      "✓",
+      "ستة أقسام: غرض حتى خطوات تالية"
+     ]
+    ],
+    "head": "أقصر ورقة وأخطرها"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "كل رقم بمصدره وتاريخه"
+     ],
+     [
+      "✓",
+      "التحليل في ضوء المعيار المنطبق"
+     ],
+     [
+      "✓",
+      "توصية واحدة واضحة وسببها"
+     ]
+    ],
+    "head": "حقائق موثقة ثم تحليل"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "ليه الرقم ده دلوقتي؟ ومين المستفيد؟"
+     ],
+     [
+      "✓",
+      "ACCA AAA: مهارات مهنية 20 من 100"
+     ],
+     [
+      "✓",
+      "توثيق ISA 230 مش رسالة عابرة"
+     ]
+    ],
+    "head": "حس تجاري ومهارات مهنية"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "6% × 40 = 2.4 مليون، كله مباع افتراضًا"
+     ],
+     [
+      "✓",
+      "أهمية 0.9 افتراضية — صافي 2.16 = 2.4 ضعف"
+     ],
+     [
+      "!",
+      "IAS 2: يخصم من تكلفة المشتريات لا دخل"
+     ]
+    ],
+    "head": "مثال افتراضي: خصم مشتريات"
+   },
+   {
+    "bullets": [
+     [
+      "!",
+      "حقيقي لا يعني في السنة الصحيحة"
+     ],
+     [
+      "✓",
+      "IAS 10: ملحق يناير حدث غير معدّل"
+     ]
+    ],
+    "head": "فخاخ وخلاصة"
+   }
+  ]
+ },
+ "en": {
+  "title": "The Briefing Note — Commercial Acumen on One Page",
+  "take_text": "A briefing note is a compass: purpose, facts, analysis, recommendation.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "Not a file summary or management's story"
+     ],
+     [
+      "✓",
+      "One or two pages for a named decision"
+     ],
+     [
+      "✓",
+      "Six sections: purpose to next steps"
+     ]
+    ],
+    "head": "The shortest, riskiest paper"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Every number with source and date"
+     ],
+     [
+      "✓",
+      "Analysis under the applicable standard"
+     ],
+     [
+      "✓",
+      "One clear recommendation, with why"
+     ]
+    ],
+    "head": "Sourced facts, then analysis"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Why this number now? Who benefits?"
+     ],
+     [
+      "✓",
+      "ACCA AAA: 20 professional-skills marks"
+     ],
+     [
+      "✓",
+      "ISA 230 documentation, not a casual note"
+     ]
+    ],
+    "head": "Commercial acumen and skills"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "6% x 40 = 2.4m, all sold by assumption"
+     ],
+     [
+      "✓",
+      "Materiality 0.9 assumed; net 2.16 = 2.4x"
+     ],
+     [
+      "!",
+      "IAS 2: deduct from purchase cost, not income"
+     ]
+    ],
+    "head": "Fictional example: supplier rebate"
+   },
+   {
+    "bullets": [
+     [
+      "!",
+      "Real does not mean the right year"
+     ],
+     [
+      "✓",
+      "IAS 10: January amendment, non-adjusting"
+     ]
+    ],
+    "head": "Traps and takeaway"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل الشريك بيقولك قبل اجتماع الإقفال: «اكتبلي مذكرة إحاطة، صفحة واحدة، عن خصم المشتريات من المورّد ده». فتبعتله ست صفحات سرد للإجراءات اللي عملتها. هيرد عليك بسؤال واحد: «طيب، أنا أقرر إيه؟» هنا بالظبط بتقع أغلب المذكرات.",
+  "مذكرة الإحاطة هي أقصر ورقة في الملف وأخطرها: صفحة أو صفحتين بيقراهم شريك الارتباط قبل الإقفال، وعلى أساسهم بيقرر يقبل البند، ولا يطلب تصحيحه، ولا يعدّل الرأي. هي ورقة قرار لا عرض: الشريك محتاج يعرف هيقرر إيه، وعلى أي دليل، وبأي تمن.",
+  "وحدودها واضحة: مش ملخص ملف، ومش رواية الإدارة منقولة زي ما اتقالت، ومش بديل عن مراجعة الشريك نفسه. المذكرة بتحيل لأوراق العمل الداعمة، وبتخلي المراجعة اللي لازم الشريك يعملها زي ما هي، لكنها بتوصّله للقرار من قراءة واحدة مركزة: حقائق، ثم تقييمك، ثم توصيتك.",
+  "البنية اللي هنتدرب عليها ستة أقسام بالترتيب: الغرض، ثم الحقائق، ثم التحليل، ثم التقييم، ثم التوصية، ثم الخطوات التالية. صفحة واحدة إن أمكن، والقرار المطلوب يبان من أول فقرة، لأن أخطر عادة إنك تدفن الاستنتاج في آخر الصفحة التانية وتسيب القارئ يدور عليه.",
+  "الغرض سطر واحد بيقول المطلوب من القارئ: قرار، ولا موافقة، ولا توجيه. والحقائق محايدة ومصدرها مكتوب: كل رقم له مستنده وتاريخه ومرجع ورقة العمل، من غير رأي مختلط بيها. والرأي لما ييجي يتسمّى رأيًا، مش حقيقة متنكرة في صياغة واثقة.",
+  "التحليل بيقول الحقائق دي معناها إيه في ضوء المعيار المنطبق، وفين مواضع الاختلاف في التفسير. أما التقييم فهو اللي بيحرّك قرار الشريك فعلًا: ترتّب المسائل بالأهمية، وتوازن الأدلة مع وضد، وتسمّي الأثر الكمي والنوعي والتجاري لكل بديل. ولو الإطار بيسمح بمعالجة واحدة بس على الوقائع دي، قولها مباشرة واشرح أثرها التجاري وأثرها على المراجعة، بدل ما تعرض بدائل متساوية وهي مش متساوية.",
+  "التوصية جملة واحدة واضحة: إيه اللي لازم يتعمل وليه. والخطوات التالية بتقول مين هيعمل إيه وإمتى. توصية من غير دليل رأي شخصي، وسرد إجراءات من غير تقييم لمعناها تقرير عمل مش مذكرة إحاطة. كده الشريك يفهم القرار ودليله والخطوة الجاية من غير ما يرجع يسألك.",
+  "والحس التجاري حكم في النشاط، مش في المحاسبة بس: ليه الرقم ده مهم للعميل أصلًا؟ تعهّد بنكي ممكن يتكسر، ولا مكافأة مرتبطة بالربح، ولا موعد إدراج، ولا علاقة مورّد استراتيجية؟ اللي يفهم العميل عايز الرقم ده في السنة دي ليه، بيفهم يدور على التحريف فين، ومين المستفيد منه، والعميل هيخسر إيه لو صحّح. بس الفهم ده عشان تحكم أدق، مش عشان تليّن المحاسبة لخدمة النشاط.",
+  "وفي ACCA AAA، يعني Advanced Audit and Assurance، درجات المهارات المهنية عشرين من مية على أربع مجالات: التحليل والتقييم معًا، والحس التجاري، والتواصل، والشك المهني والحكم. الدرجة مش على الطول: التحليل على تفكيك المسألة وربط كل عنصر بدليله، والتقييم على حكم مبرر، والتواصل على وضوح واختصار، فكل جملة زايدة بتتعب القارئ. والشك المهني تقييم ناقد لكل ادعاء مهم وطلب تأييد أقوى، ومنه الدليل المستقل لما يناسب، خصوصًا مع خطر أو حافز أو معلومة مناقضة.",
+  "والمذكرة جزء من توثيق المراجعة بموجب ISA 230، مش رسالة عابرة: الملف، بالمذكرة وأوراق العمل المحال ليها، لازم يخلي مراجعًا ذا خبرة بلا صلة سابقة يفهم طبيعة العمل وتوقيته ومداه ونتائجه وأدلته، والمسائل والأحكام المهمة، وإيه اللي اتقرر وليه، حتى بعد سنين. ووثّق البنود المختبرة، ومين نفّذ وإمتى، ومين راجع ومدى مراجعته، وإزاي عالجت أي معلومة بتناقض استنتاجك النهائي في مسألة مهمة.",
+  "مثالنا: متاجر السدرة، شركة افتراضية لأغراض تعليمية، سنتها المنتهية في 31 ديسمبر 2026. المدير المالي سجّل خصم مشتريات من المورّد قدره 2.4 مليون ريال في دخل 2026، وهو ستة بالمئة من أساس تعاقدي قدره 40 مليون ريال، بيستحق لو المشتريات المؤهلة وصلت 40 مليون على الأقل. لكن مشتريات 2026 المؤهلة كانت 38.6 مليون بس، يعني أقل من الهدف بـ1.4 مليون، فالبرنامج انتهى من غير ما يتحقق الهدف، ومكانش فيه حق في الخصم يوم 31 ديسمبر. وافترض في المثال ده إن كل المشتريات المؤهلة في 2026 اتباعت قبل نهاية السنة ومفيش منها حاجة في مخزون آخر المدة، فالخصم لو كان مستحقًا كان هيخفّض تكلفة المبيعات بالكامل؛ ولو جزء فضل ما اتباعش، الجزء ده كان هيخفّض القيمة الدفترية لمخزون آخر المدة.",
+  "وفي 8 يناير 2027 وقّع الطرفان ملحق جديد يسري من التاريخ ده بس، احتسب مشتريات 2026 ومشتريات بـ2 مليون ريال استُلمت وقُبلت في اليوم ده، فالمجموع بقى 40.6 مليون والهدف اتحقق بموجب الملحق، والحق نشأ في يناير 2027 مش في 2026. وخطاب المورّد اللي في الملف مسودة غير موقعة وصلت من الإدارة، مش رد مباشر من المورّد. والأهمية النسبية عند التخطيط 0.9 مليون ريال، خمسة بالمئة من ربح متوقع 18 مليون، والنسبة دي افتراض تخطيطي توضيحي للمثال مش نسبة ثابتة، فخصم المشتريات 2.4 مليون يساوي 2.7 ضعفها تقريبًا، وبتتعاد مراجعتها على النتائج الفعلية قبل التقييم النهائي.",
+  "وهنا الحس التجاري بيكشف الحافز: مكافأة المدير المالي عشرة بالمئة من الربح المؤهل قبل المكافأة فوق 16 مليون. بخصم المشتريات الربح 20 مليون والمكافأة 0.40 مليون، ومن غيره الربح 17.6 مليون والمكافأة 0.16 مليون، يعني الاعتراف المبكر بيخلي المكافأة ضعفين ونص. وبعد أثر المكافأة البالغ 0.24 مليون، الربح مضخّم بـ2.16 مليون، لسه 2.4 ضعف الأهمية النسبية عند التخطيط. فالتوصية: عكس خصم المشتريات من 2026، وتقييم ملحق يناير لوحده وفق IAS 10، ولو كان حدثًا لاحقًا غير معدِّل وجوهريًا يُفصح عن طبيعته وتقدير أثره أو تعذّر تقديره. ولو استخدمت التأكيد الخارجي، اطلب الشروط وتاريخ الاستحقاق مباشرة من ممثل معتمد للمورّد وتحت سيطرتك، ولو مفيش رد نفّذ إجراءات بديلة.",
+  "ونفس الأقسام الستة تنفع لمذكرة للمكلفين بالحوكمة: سمّي المسألة الجوهرية والأثر المحتمل على الرأي لو فضلت من غير تصحيح، واطلب التصحيح، وحدد المهلة. والنتائج المهمة بتتبلغ للحوكمة كتابة لما التواصل الشفهي ميكونش كافيًا. ولو الإدارة رفضت التصحيح، وثّق السبب وبلّغ الحوكمة بالتحريف غير المصحح. وعمومًا التحريف الجوهري غير المنتشر بيؤدي لرأي متحفظ، والمنتشر لرأي معارض، لكن متحددش نوع الرأي في حالة بعينها قبل ما تثبت درجة الانتشار بالأدلة.",
+  "ودرّب حسك التجاري: عميل عايز يعترف بإيراد بدري عشان ميكسرش تعهّد بنكي بيستدعي القرض. العمى إنك تجادل في المحاسبة وحدها، والفهم إنك تدرك إن الكسر وجودي للعميل، ومع ذلك متليّنش المحاسبة، بل تقترح حوارًا صادقًا مع البنك وطلب إعفاء مؤقت بالأرقام الحقيقية. ومورّد يعرض خصم اتنين بالمئة للدفع في عشرة أيام بدل ستين: متقبلش لأنه توفير وخلاص، احسبها: تدفع 98 في اليوم العاشر أو 100 في اليوم الستين، يعني 2 مقابل 98 ملتزم بيها خمسين يوم، نحو 14.90 بالمئة سنويًا على أساس بسيط، وقارنها بتكلفة تمويل العميل ووضعه النقدي على نفس الأساس قبل ما تنصح، والقرار قرار الإدارة.",
+  "وخلي بالك من فخ الصياغة: الإدارة هتقول خصم المشتريات حقيقي تجاريًا، المشتريات وصلت فعلًا، بعد تمانية أيام بس من نهاية السنة، والمورّد شريك استراتيجي. بس التمانية أيام لوحدها مبتغيّرش حاجة: الاستحقاق مبيقومش إلا بتحقق الهدف وفق شروط سارية، ووفق الفقرة 11 من IAS 2 الخصومات بتتخصم عند تحديد تكلفة الشراء: الجزء اللي يخص مخزون اتباع بيخفّض تكلفة المبيعات، والجزء اللي يخص مخزون لسه موجود بيخفّض قيمته الدفترية، ومش بيُعترف بيه دخلًا. وكلمات زي «حقيقي تجاريًا» و«تقريبًا اتحقق» لو دخلت مذكرتك من غير تقييم، بقيت بتنقل روايتهم مش حكمك. ولو مستند يناير أكّد شرطًا موجودًا أصلًا في نهاية السنة لتغيّر التحليل، لكن هنا الحق نفسه نشأ بالملحق.",
+  "أخطاء الامتحان المتكررة أربعة: تسرد الإجراءات من غير ما تقيّم معناها، أو توصي من غير دليل، أو تدفن الاستنتاج في آخر الصفحة التانية، أو تنقل كلام الإدارة زي ما قالته. وخطأ خامس بيضيّع الحس التجاري: تذكر إن فيه مكافأة مرتبطة بالربح وبعدين متستخدمهاش في تقييم خطر التحيز ولا في تصميم إجراءاتك. المكافأة حافز لازم يتختبر، مش دليل على نية حد.",
+  "وخطأ سادس في الأدلة: تعامل مسودة خطاب غير موقعة جاية من الإدارة كأنها تأكيد من المورّد. دي معلومة من الإدارة لحد ما يثبت العكس، والفرق بينها وبين رد مباشر من ممثل معتمد تحت سيطرة المراجع هو الفرق بين ادعاء ودليل مستقل. وقيّم خصم المشتريات وأثر المكافأة كل واحد لوحده ومجتمعين، بما فيه طبيعتهم وأي أثر على التعهّدات، وخد أدلة كافية ومناسبة قبل تأريخ التقرير.",
+  "رتّب شغلك في سلّم واضح: غرض في سطر، حقائق موثقة بمصادرها وتواريخها، تحليل في ضوء المعيار، تقييم مرتّب يوازن الأدلة والأثر التجاري، توصية واحدة واضحة، وخطوات تالية بمسؤول وموعد. واكتب للقرار مش للملف.",
+  "الخلاصة في صورة ذهنية واحدة: المذكرة زي بوصلة في إيد الشريك قبل ما يدخل اجتماع الإقفال، مش خريطة لكل الطرق اللي مشيتها. إبرتها بتشاور على قرار واحد، وحواليها الدليل والحافز التجاري والخطوة الجاية. لو الإبرة مش واضحة من أول سطر، المذكرة فقدت وظيفتها مهما طالت."
+ ],
+ "segs_en": [
+  "Imagine the partner saying to you before the closing meeting: \"Write me a briefing note, one page, on this supplier rebate.\" So you send six pages listing the procedures you performed. He replies with one question: \"So what am I supposed to decide?\" That is exactly where most briefing notes fail.",
+  "A briefing note is the shortest paper in the file and the most consequential: one or two pages the engagement partner reads before closing, on which they decide whether to accept an item, require a correction, or modify the opinion. It is a decision paper, not a presentation paper: the partner needs to know what they must decide, on what evidence, and at what cost.",
+  "And its boundaries are clear: it is not a file summary, not management's account repeated as it was told, and not a substitute for the partner's own review. The note cross-refers to the supporting workpapers and leaves the review the partner must still do intact, but it gets them to the decision in one focused read: facts, then your evaluation, then your recommendation.",
+  "The structure we will train on has six sections in order: purpose, facts, analysis, evaluation, recommendation, and next steps. One page if you can, and the decision required should be visible from the first paragraph, because the most dangerous habit is burying the conclusion at the end of page two and leaving the reader to hunt for it.",
+  "The purpose is one line saying what is asked of the reader: a decision, an approval, or a direction. The facts are neutral and sourced: every number carries its document, its date and its workpaper reference, with no opinion mixed in. And when an opinion does come, it is labelled an opinion, never dressed up as a fact in confident wording.",
+  "Analysis says what those facts mean under the applicable standard, and where the room for a different reading sits. Evaluation is what actually moves the partner's decision: rank the issues by importance, weigh the evidence for and against, and name the quantitative, qualitative and commercial effect of each option. And where the framework permits only one treatment on these facts, say so directly and explain the commercial and audit implications, instead of presenting equal alternatives that are not equal.",
+  "The recommendation is one clear sentence: what should be done, and why. Next steps say who does what and by when. A recommendation without evidence is a personal opinion, and a list of procedures without evaluating what they mean is a work report, not a briefing note. That is how the partner grasps the decision, its evidence and the next step without coming back to ask you.",
+  "Commercial acumen is judgement about the business, not only about the accounting: why does this number matter to the client at all? A bank covenant that might break, a profit-linked bonus, a listing date, a strategic supplier relationship? The auditor who understands why the client wants this number in this year understands where to look for the misstatement, who benefits from it, and what the client loses if it is corrected. But that understanding is for judging more sharply, never for softening the accounting to serve the business.",
+  "In ACCA AAA, Advanced Audit and Assurance, the professional-skills marks are twenty out of one hundred across four areas: analysis and evaluation together, commercial acumen, communication, and professional scepticism and judgement. The marks are not for length: analysis is for breaking the matter into its elements and tying each to its evidence, evaluation for a reasoned judgement, and communication for clarity and brevity, because every extra sentence taxes the reader. Professional scepticism means critically assessing each significant claim and seeking stronger corroboration, including independent evidence where appropriate, especially when there is risk, an incentive, or contradictory information.",
+  "And the note is part of the audit documentation under ISA 230, not a passing internal message: the file, the note together with the workpapers it cross-refers to, must let an experienced auditor with no previous connection to the audit understand the nature, timing and extent of the work, the results and the evidence, the significant matters and judgements, and what was decided and why, even years later. Identify the items tested, who performed the work and when, who reviewed it and the extent of that review, and how you addressed any information inconsistent with your final conclusion on a significant matter.",
+  "Our example: Sidra Retail Stores, a fictional company for teaching purposes, for the year ended 31 December 2026. The finance director recognised a supplier rebate of SAR 2.4 million in 2026 income, being six per cent of a SAR 40 million contractual base, payable once eligible purchases reached at least SAR 40 million. But eligible 2026 purchases were only SAR 38.6 million, SAR 1.4 million short of the threshold, so the programme expired unmet and no right to a rebate existed at 31 December. For this example, assume all the eligible 2026 purchases had been sold by the year end, with none left in closing inventory, so a valid rebate would have reduced cost of sales in full; had some remained unsold, that part would instead have reduced the carrying amount of closing inventory.",
+  "On 8 January 2027 the parties signed a new amendment, effective only from that date, which counted the 2026 purchases plus SAR 2 million of purchases received and accepted that day, taking the total to SAR 40.6 million, so the threshold was met under the amendment and the right arose in January 2027, not in 2026. And the supplier letter on file is an unsigned draft passed to the team by management, not a direct reply from the supplier. Overall materiality at planning is SAR 0.9 million, five per cent of forecast profit of SAR 18 million — an illustrative planning assumption for this example, not a fixed rate — so the SAR 2.4 million rebate is about 2.7 times planning materiality, which is reassessed against actual results before the final evaluation.",
+  "This is where commercial acumen exposes the incentive: the finance director's bonus is ten per cent of eligible profit before the bonus above SAR 16 million. With the rebate, profit is SAR 20 million and the bonus SAR 0.40 million; without it, profit is SAR 17.6 million and the bonus SAR 0.16 million, so recognising it early makes the bonus two and a half times as large. After the SAR 0.24 million bonus effect, profit is overstated by SAR 2.16 million, still 2.4 times planning materiality. So the recommendation is: reverse the rebate from 2026, and assess the January amendment separately under IAS 10; if it is a material non-adjusting event after the reporting period, disclose its nature and an estimate of its financial effect, or state that an estimate cannot be made. If you use external confirmation, request the terms and entitlement date directly from an authorised supplier representative, under your control; with no reply, perform alternative procedures.",
+  "The same six sections adapt to a note for those charged with governance: name the material issue and the likely effect on the opinion if it stays uncorrected, request the correction, and set the deadline. Significant findings go to governance in writing when oral communication would be inadequate. If management refuses to correct, document the reason and communicate the uncorrected misstatement to governance. In general, a material but not pervasive misstatement leads to a qualified opinion and a pervasive one to an adverse opinion, but do not fix the opinion type in a particular case before the degree of pervasiveness is established on evidence.",
+  "Train your commercial acumen on other situations too. A client wants to recognise revenue early to avoid breaching a bank covenant that would trigger repayment of the loan. Commercial blindness argues the accounting alone; understanding grasps that the breach is existential, still does not soften the accounting, and proposes an honest conversation with the bank and a temporary waiver on the real numbers. And a supplier offers a two per cent discount for payment in ten days instead of sixty: do not accept it just because it is a \"saving\" — calculate it. You pay 98 on day ten or 100 on day sixty, that is 2 for 98 committed for fifty days, about 14.90 per cent a year on a simple basis; compare that with the client's cost of finance and cash position, on the same basis, before advising, and the decision is management's.",
+  "And watch the wording trap. Management will say the rebate is commercially real, the purchases really were received, only eight days after the year end, and the supplier is a strategic partner. But eight days alone change nothing: the entitlement only arises when the target is met under terms in force, and under IAS 2, paragraph 11, rebates are deducted in determining the cost of purchase: the part relating to inventory sold reduces cost of sales, the part relating to inventory still held reduces its carrying amount, and it is not recognised as income. Words like \"commercially real\" and \"almost met\", if they enter your note unevaluated, mean you are repeating their account, not giving your judgement. And if a January document had confirmed a condition that already existed at the year end, the analysis could change — but here the right itself was created by the amendment.",
+  "The recurring exam errors are four: listing the procedures without evaluating what they mean, recommending without evidence, burying the conclusion at the end of page two, and repeating management's words as they were said. A fifth error wastes the commercial acumen: mentioning that there is a profit-linked bonus and then never using it to assess the risk of bias or to design your procedures. The bonus is an incentive to be tested, not evidence of anyone's intention.",
+  "A sixth error is about evidence: treating an unsigned draft letter that came through management as if it were a confirmation from the supplier. That is information from management until proven otherwise, and the difference between it and a direct reply from an authorised representative under the auditor's control is the difference between a claim and independent evidence. Evaluate the rebate and bonus effect individually and in aggregate, including nature and any covenant effect, and obtain sufficient appropriate evidence before dating the report.",
+  "Put your work on a clear ladder: a purpose in one line, facts documented with their sources and dates, analysis under the standard, a ranked evaluation weighing the evidence and the commercial effect, one clear recommendation, and next steps with an owner and a date. Write for the decision, not for the file.",
+  "The conclusion in one mental image: the note is a compass in the partner's hand before they walk into the closing meeting, not a map of every road you travelled. Its needle points to one decision, with the evidence, the commercial incentive and the next step around it. If the needle is not clear from the first line, the note has lost its function, however long it is."
+ ]
+}
