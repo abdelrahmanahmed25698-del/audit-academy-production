@@ -1,0 +1,225 @@
+{
+ "num": 90,
+ "slug": "auditor-liability",
+ "chip": "Companies Law",
+ "code_full": "Companies Law Art. 20(7)",
+ "file": "90-المسؤولية القانونية للمراجع.mp4",
+ "ar": {
+  "title": "المسؤولية القانونية للمراجع — نظام الشركات السعودي",
+  "take_text": "افصل التعرّضات، وابنِ دفاعك من القبول والجودة والتوثيق قبل أي مطالبة.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "لا جملة البنك ولا رد الشريك يحسم وحده"
+     ],
+     [
+      "✓",
+      "ثلاثة تعرّضات: عقد · طرف ثالث · جنائي/تأديبي"
+     ],
+     [
+      "✓",
+      "شرح تعليمي بتاريخ ديسمبر 2026 — مش رأي قانوني"
+     ]
+    ],
+    "head": "البنك بيطالب… مين الصح؟"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "خطأ + ضرر + سببية — بلا شرط قرب اجتهادي"
+     ],
+     [
+      "✓",
+      "أكثر من مراجع: مسؤولية بالتضامن إلا من لم يشارك"
+     ],
+     [
+      "!",
+      "خطاب الارتباط لا يلغي حقًّا منحه النظام للغير"
+     ]
+    ],
+    "head": "القاعدة السعودية: مادة 20(7)"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "مادة 260: بيانات مضللة أو إغفال جوهري متعمّد"
+     ],
+     [
+      "✓",
+      "مادة 261 جرائم أخرى · مادة 262 مخالفات تنظيمية"
+     ],
+     [
+      "✓",
+      "التأديب يبحث صلاحية المزاولة والسلوك المهني"
+     ]
+    ],
+    "head": "جنائي وتنظيمي وتأديبي"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "30 − 18 = 12 مليون مطالبة، نحو 26.7 ضعف الأتعاب"
+     ],
+     [
+      "✓",
+      "لو القرض الحقيقي 22: التعرّض الإضافي 8 ملايين"
+     ],
+     [
+      "!",
+      "الخسارة وحدها لا تثبت إهمال المراجعة"
+     ]
+    ],
+    "head": "مثال افتراضي: قرض 30 مليون"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "قبول عميل صارم وشروط واضحة وجودة موثقة"
+     ],
+     [
+      "✓",
+      "حتى الشغل السليم لا يمنع كل مطالبة"
+     ]
+    ],
+    "head": "دفاع يُبنى قبل المطالبة"
+   }
+  ]
+ },
+ "en": {
+  "title": "The Auditor's Legal Liability — Saudi Companies Law",
+  "take_text": "Separate the exposures; build the defence from acceptance, quality and documentation.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "Neither the bank nor the partner settles it alone"
+     ],
+     [
+      "✓",
+      "Contract · third-party · criminal/disciplinary"
+     ],
+     [
+      "✓",
+      "Teaching map, December 2026 — not legal advice"
+     ]
+    ],
+    "head": "The bank claims — who is right?"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Error + harm + causation — no proximity test"
+     ],
+     [
+      "✓",
+      "Several auditors: joint liability, non-participant out"
+     ],
+     [
+      "!",
+      "Engagement letter cannot cancel statutory rights"
+     ]
+    ],
+    "head": "Saudi rule: Article 20(7)"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Art. 260: false data or deliberate material omission"
+     ],
+     [
+      "✓",
+      "Art. 261 other offences · Art. 262 violations"
+     ],
+     [
+      "✓",
+      "Discipline tests fitness to practise and conduct"
+     ]
+    ],
+    "head": "Criminal, regulatory, disciplinary"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "30 − 18 = SAR 12m claimed, about 26.7× the fee"
+     ],
+     [
+      "✓",
+      "True-figures loan 22: incremental exposure SAR 8m"
+     ],
+     [
+      "!",
+      "A large loss alone does not prove negligence"
+     ]
+    ],
+    "head": "Fictional example: SAR 30m loan"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Rigorous acceptance, clear terms, documented quality"
+     ],
+     [
+      "✓",
+      "Even sound work cannot prevent every claim"
+     ]
+    ],
+    "head": "A defence built before any claim"
+   }
+  ]
+ },
+ "segs_ar": [
+  "بنك بيقول للمكتب: «أقرضنا اعتمادًا على قوائم راجعتوها، وطلع فيها احتيال ما اكتشفتوهوش، فالخسارة عليكم». والشريك يرد: «تقريرنا كان موجّه للمساهمين، مش ليكم». مين كلامه بيحسم الموضوع في السعودية؟ الإجابة مش بجملة واحدة، لأن المسؤولية القانونية للمراجع تلات تعرّضات مختلفة، وكل واحدة ليها قواعدها.",
+  "التعريف العملي: المسؤولية القانونية بتسأل مين يقدر يطالب المكتب لو أخطأ، وبأي أساس، وإيه اللي لازم يثبته. افصل من الأول بين عقدك مع العميل، ومطالبات الإهمال من أطراف ثالثة زي البنوك والمستثمرين والمشترين، والجزاءات الجنائية أو التنظيمية أو التأديبية. خلط التلاتة في سلة واحدة هو أول طريق لاستنتاج غلط.",
+  "وحط حدود الكلام: اللي هنقوله بيشرح الأحكام النظامية السعودية ذات الصلة وفق النصوص المتاحة وقت إعداد الدرس في ديسمبر ألفين وستة وعشرين، والقانون بيتغيّر، فأي موقف حقيقي محتاج تحقق من النص الساري ومشورة قانونية. إحنا بنعلّم خريطة التعرّض وإزاي تديره، مش بنفصل في قضية ولا بنقدّم رأيًا قانونيًا.",
+  "التعرّض الأول تعاقدي: العميل كلّف المكتب بشروط متفق عليها في خطاب الارتباط، والتقصير في الأداء بعناية ومهارة معقولة إخلال يقدر العميل يطالب على أساسه. عشان كده خطاب الارتباط مش ورقة شكلية: بيحدد مين العميل، والغرض من الشغل، ونطاقه وحدوده، ومسؤوليات كل طرف، وده بيفرق جدًا لما يبدأ النزاع على «إنتو وعدتونا بإيه أصلًا».",
+  "التعرّض التاني هو مطالبات الأطراف الثالثة، وفي السعودية قاعدته نظامية مش اجتهادية: النظام بيحمّل المراجع مسؤولية محتوى تقريره، وبيتيح المطالبة بالتعويض لو خطأ في شغله سبّب ضررًا للشركة أو شركائها أو مساهميها أو طرف تالت. ولو فيه أكتر من مراجع، فالأصل مسؤوليتهم بالتضامن إلا اللي يثبت إنه ما شاركش في الخطأ، وده في المادة عشرين فقرة سبعة من نظام الشركات. فالمطالبة بتلف حوالين تلات عناصر لازم تثبت: خطأ في أداء العمل، وضرر وقع فعلًا، وسببية بين الخطأ والضرر.",
+  "وهنا نقطة بتتلخبط كتير: اختبار القرب، يعني إن المطالِب يثبت إن المراجع كان عارف إن القوائم هيُعتمد عليها من الطرف ده بالذات في المعاملة دي بالذات، ده اختبار بتستخدمه بعض أنظمة القانون العام للحد من مطالبات الغير. هو مش الاختبار النظامي السعودي، والمادة عشرين فقرة سبعة ما حطّتش شرط قرب ولا شرط إن التقرير يكون موجّهًا للطرف الثالث. كون التقرير للمساهمين حجة ممكن المكتب يثيرها، مش قاعدة بتحسم لوحدها.",
+  "وخطاب الارتباط، رغم أهميته، ليه سقف: بيعرّف العميل والغرض وشروط الشغل، لكنه ما يقدرش يلغي حق منحه النظام للغير، ولا يعفي من مسؤولية الفعل الضار؛ فالمادة مئة تلاتة وسبعين من نظام المعاملات المدنية بتقرر إنه لا يجوز الاتفاق على الإعفاء من المسؤولية الناشئة عن الفعل الضار. يعني بند الإعفاء الشامل اللي شكله بيحميك ممكن يكون بلا أثر في الجزء الأهم.",
+  "التعرّض التالت ممكن يشمل جرائم ومخالفات تنظيمية وإجراءات تأديبية، وكل مسار ليه أساسه. من أمثلة المسؤولية الجنائية تعمّد إدخال معلومات كاذبة أو مضللة في القوائم أو التقارير المعنية، أو إغفال واقعة جوهرية عمدًا بقصد إظهار المركز المالي بصورة غير حقيقية، وفق المادة مئتين وستين من نظام الشركات. والنظام كمان بيفرّق بين جرائم تانية، زي عدم الإبلاغ عن مخالفات ظاهرها جنائي وفق شروط المادة مئتين وواحد وستين، وبين مخالفات تنظيمية يعاقب عليها وفق المادة مئتين واتنين وستين؛ وإجراء تأديبي أمام اللجنة المختصة بإحالة من الإدارة المعنية في SOCPA وفق نظام مهنة المحاسبة والمراجعة، وممكن يوصل لإلغاء الترخيص بشروطه النظامية؛ وقواعد السلوك والاستقلالية في ميثاق IESBA ممكن تكون أساس لمساءلة مهنية، لكنها مش محكمة مستقلة بحد ذاتها:، مبادئه الأساسية وإطاره المفاهيمي في القسمين مئة وعشرة ومئة وعشرين، ومتطلبات الاستقلالية لارتباطات المراجعة والفحص في الجزء أربعة (أ).",
+  "لاحظ الفرق في المنطق: الدعوى المدنية بتدوّر على تعويض عن ضرر، والجنائية بتبحث هل حصل فعل أو امتناع بيجرّمه النظام، وهل عناصر الجريمة متحققة، والتأديبية على صلاحية مزاولة المهنة وسلوكها. عشان كده إخلال بالاستقلالية ممكن يجيب تأديب حتى لو ما نجحتش أي مطالبة مدنية، وخطأ مهني من غير تعمّد ممكن يرتب تعويض من غير ما يكون جريمة. ما تستعيرش نتيجة مسار وتحطها على مسار تاني.",
+  "مثالنا افتراضي بالكامل لأغراض تعليمية، وكل أرقامه وأشخاصه مخترعون: بنك افتراضي أقرض شركة افتراضية تلاتين مليون ريال بعد ما وصلته قوائمها المراجعة من الشركة نفسها، وبعدين انكشف احتيال فات المراجعة، والبنك استرد من الضمانات تمنتاشر مليون ريال، فطالب المكتب بالفرق. وأتعاب المراجعة كانت أربعمئة وخمسين ألف ريال بس.",
+  "الحساب الأول بسيط ومضلّل في نفس الوقت: تلاتين مليونًا ناقص تمنتاشر مليونًا يساوي اتناشر مليون ريال، وده مبلغ المطالبة، وهو حوالي ستة وعشرين ضعفًا وسبعة أعشار ضعف الأتعاب. بس الرقم ده مش تعويضًا مستحقًا تلقائيًا؛ هو سقف ادعاء البنك، ولسه لازم يثبت خطأ المراجع وضرره والسببية. الخسارة الكبيرة لوحدها ما تثبتش إن المراجعة كانت مهملة، لأن المراجعة بتدي تأكيدًا معقولًا مش ضمانًا مطلقًا باكتشاف كل احتيال.",
+  "والحساب التاني بيفتح باب السببية: افترض إن البنك، لو عرف الأرقام الحقيقية، كان هيدي الشركة قرض اتنين وعشرين مليون ريال فعلًا. ساعتها النقاش بيبقى حوالين التعرّض الإضافي: تلاتين ناقص اتنين وعشرين يساوي تمانية ملايين ريال، مش الاتناشر كلهم بالضرورة. الفرق في أصل التمويل تمانية ملايين، لكن الضرر الإضافي القابل للتعويض محتاج كمان تقييم الاستردادات والضمانات والسببية. وده مش قاعدة حساب تعويض ثابتة، ده توضيح تعليمي إن السببية بتسأل: أي جزء من الضرر حصل بسبب الخطأ فعلًا، وأي جزء كان هيحصل كده كده؟",
+  "ودفاع المكتب الحقيقي في المثال ده مش جملة «التقرير للمساهمين»، لكن ملف الارتباط: إجراءات الغش اللي اتنفذت فعلًا واتوّثقت، والاستجابة لمؤشرات الخطر اللي ظهرت، وأدلة كفاية الشغل. لو الملف بيبيّن شغلًا سليمًا موثقًا، عناصر المطالبة بتضعف؛ ولو الملف ناقص أو الإجراءات شكلية، موقف المكتب في الدفاع عن نفسه بيضعف، لكن المسؤولية لسه بتتحدد حسب عناصر المطالبة والأدلة. الدفاع بيتبني قبل ما المطالبة توجد، مش بعدها.",
+  "على مستوى إدارة الخطر عمليًا: قبول عميل صارم بيقيّم نزاهة الإدارة والمخاطر قبل ما توقّع، وشروط ارتباط واضحة، ونظام إدارة جودة شغّال، وتوثيق يبيّن الحكم المهني وسببه. واتفاقيات تحديد المسؤولية والتأمين ممكن تساعد حيث يسمح النظام، لكن ولا واحدة فيهم بتصلّح شغلًا ضعيفًا. ترتيب الحماية بيبدأ من القبول، مش من بوليصة التأمين.",
+  "وفرّق بين تلات جمل بتتسمع في المكاتب: «الإدارة المسؤولة وقّعت الإقرارات المطلوبة» وده دليل لازم لكنه مش بديل عن إجراءاتك ولا إعفاء من خطأك. و«ما كناش نعرف إن البنك هيعتمد» ودي حجة قرب مش هي الاختبار السعودي. و«الاحتيال كان متقنًا» وده ممكن يكون دفاعًا حقيقيًا لو إجراءاتك كانت سليمة وموثقة، لأن المعيار عناية ومهارة معقولة، مش اكتشاف مضمون.",
+  "فخ الصياغة: تكتب في خطاب الارتباط أو في تقريرك جملة توحي بضمان مطلق أو بنفي مسؤولية شامل، فتخلق توقعًا أو وهم حماية. الصياغة السليمة بتوصف طبيعة المراجعة وحدودها بصدق، وتحدد الغرض والمستخدمين المقصودين حيث يناسب، من غير ما تدّعي إلغاء حق منحه النظام. الوضوح بيحمي، والمبالغة في الاتجاهين بتضر.",
+  "أخطاء الامتحان المتكررة: تستورد اختبار القرب وتحطه كأنه القاعدة السعودية؛ تقول إن خطاب الارتباط يعفي من مطالبات الغير؛ تخلط الجنائي بالتأديبي بالمدني في نتيجة واحدة؛ أو تفترض إن كل خسارة بعد تقرير نظيف معناها إهمال تلقائيًا. وفي المقابل، ما تقولش إن أي طرف ثالث بيكسب بمجرد الضرر؛ الخطأ والسببية لازم يثبتوا.",
+  "وفي الامتحان، رتّب إجابتك بمسارات: مين المطالِب؟ وبأي أساس، عقد ولا نظام ولا تأديب؟ وإيه عناصر الإثبات؟ وإيه دفاع الملف؟ واذكر أرقام المواد بس لما تكون واثق منها من مصدرها، زي المادة عشرين فقرة سبعة هنا، وما تخترعش رقم مادة عشان الإجابة تبان دقيقة. رقم غلط أسوأ من وصف صحيح من غير رقم.",
+  "سلّم الخلاصة: افصل التعرّضات التلاتة، وافتكر القاعدة السعودية خطأ وضرر وسببية من غير شرط قرب، واعرف سقف خطاب الارتباط، وابنِ دفاعك من القبول والشروط والجودة والتوثيق قبل أي مطالبة. إدارة مخاطر المسؤولية بتبدأ قبل قبول الارتباط وبتستمر طول المراجعة، وحتى الشغل السليم ما يمنعش احتمال وجود مطالبة تحتاج تدافع عنها.",
+  "الصورة الذهنية: تقريرك زي جسر بنيته ووقّعت عليه؛ العقد بيقول بنيته لمين وبأي مواصفات، والنظام بيحمّلك لو خطأ في بنائك ضرّ اللي عدّوا عليه، والجنائي والتأديبي بيسألوا عن تعمّدك وصلاحيتك للبناء أصلًا. ما تقدرش تحمي الجسر بلافتة «مش مسؤول»، بتحميه بتصميم سليم وسجل بناء يثبت إنك بنيت صح."
+ ],
+ "segs_en": [
+  "A bank tells the firm: \"We lent relying on accounts you audited, they contained a fraud you missed, so the loss is yours.\" The partner replies: \"Our report was addressed to the shareholders, not to you.\" Whose sentence settles the matter in Saudi Arabia? Neither, on its own, because the auditor's legal liability is three different exposures, each with its own rules.",
+  "The practical definition: legal liability asks who can claim against the firm if it errs, on what basis, and what they must prove. Separate from the start your contract with the client, negligence claims by third parties such as banks, investors and buyers, and criminal, regulatory or disciplinary sanctions. Mixing the three into one basket is the first road to a wrong conclusion.",
+  "And keep the boundary of this lesson straight: This lesson explains the relevant Saudi legal provisions available at the time of preparation in December 2026, and law changes, so any real situation needs the current text checked and legal advice taken. We are teaching the map of exposure and how to manage it, not deciding a case or giving a legal opinion.",
+  "The first exposure is contractual: the client engaged the firm on agreed terms in the engagement letter, and failing to perform with reasonable care and skill is a breach the client can claim on. That is why the engagement letter is not a formality: it defines who the client is, the purpose of the work, its scope and limits, and each party's responsibilities — which matters greatly when a dispute starts over \"what exactly did you promise us?\"",
+  "The second exposure is third-party claims, and in Saudi Arabia its rule is statutory, not judge-made: the law holds auditors accountable for their reports and allows the company, its partners, shareholders or third parties to seek compensation for harm caused by audit errors. Where several auditors are appointed, joint liability applies unless an auditor establishes that they did not participate in the relevant error — Article Twenty, paragraph 7, of the Companies Law. So a claim turns on three elements that must be proved: an error in performing the work, harm actually suffered, and causation between the error and the harm.",
+  "Here is a point that gets confused often: the proximity test — the claimant showing the auditor knew the statements would be relied on by that particular party for that particular transaction — is a test some common-law systems use to limit third-party recovery. It is not the Saudi statutory test, and Article 20(7) imposes no proximity condition and no condition that the report was addressed to the third party. That the report was addressed to shareholders is an argument the firm would raise, not a rule that decides the matter alone.",
+  "And the engagement letter, for all its importance, has a ceiling: it defines the client, the purpose and the terms of the work, but it cannot remove a right the statute grants to third parties, nor exempt liability for a harmful act; Article 173 of the Civil Transactions Law provides that no agreement may exempt a person from liability arising from a harmful act. A sweeping exemption clause that looks protective may be without effect exactly where it matters most.",
+  "The third exposure includes criminal offences, regulatory violations and disciplinary proceedings. Criminal exposure includes deliberately introducing false or misleading information into the relevant financial statements or reports, or intentionally omitting a material fact to misrepresent the company's financial position, under Article 260 of the Companies Law. The law also distinguishes other criminal offences, such as specified failures to report apparent criminal violations under Article 261, from regulatory violations penalised under Article 262; disciplinary action before the competent committee on referral by the relevant SOCPA department under the Law of the Accounting and Auditing Profession, with licence cancellation possible under the statutory conditions; Professional ethics and independence breaches under the IESBA Code may form the basis of disciplinary action; they are not a separate court process in themselves — its fundamental principles and conceptual framework in sections 110 and 120, and the independence requirements for audit and review engagements in Part 4A.",
+  "Notice the difference in logic: a civil claim looks for compensation for harm, a criminal process examines whether conduct or a failure to act constitutes an offence and whether its legal elements are established, and discipline for fitness to practise and professional conduct. So a breach of independence can bring discipline even where no civil claim succeeds, and a professional error without intent can sound in compensation without being a crime. Do not borrow one track's outcome and paste it onto another.",
+  "Our example is entirely fictional, for teaching purposes, with invented figures and parties: a fictional bank lent a fictional company SAR 30 million after receiving its audited accounts from the company itself; a fraud the audit had missed then came to light, the bank recovered SAR 18 million from collateral, and it claimed the difference from the firm. The audit fee had been only SAR 450,000.",
+  "The first calculation is simple and misleading at once: SAR 30 million minus SAR 18 million equals SAR 12 million, the amount claimed, about 26.7 times the fee. But that figure is not compensation automatically due; it is the ceiling of the bank's allegation, and it still must prove the auditor's error, its harm and causation. A large loss alone does not prove the audit was negligent, because an audit gives reasonable assurance, not an absolute guarantee of detecting every fraud.",
+  "The second calculation opens the causation question: suppose that, had the bank known the true figures, it would actually have resulted in a loan of SAR 22 million. Then the argument centres on the incremental exposure: 30 minus 22 equals SAR 8 million, not necessarily the whole 12. The SAR 8 million represents additional lending exposure, while incremental compensable loss also depends on recoveries, collateral and causation. That is not a fixed damages formula; it is a teaching illustration that causation asks which part of the harm actually happened because of the error, and which part would have happened anyway.",
+  "And the firm's real defence in this example is not the sentence \"the report was for the shareholders,\" but the engagement file: the fraud procedures actually performed and documented, the response to the risk indicators that appeared, and evidence the work was sufficient. If the file shows sound, documented work, the claim's elements weaken; If the file is incomplete or the procedures were merely formalistic, the firm's defence is weakened, although liability still depends on the applicable legal elements and evidence. The defence is built before the claim exists, not after it.",
+  "In practical risk management: rigorous client acceptance that assesses management integrity and risk before you sign, clear engagement terms, a working system of quality management, and documentation that shows the professional judgement and its reasoning. Limitation agreements and insurance may help where the law permits them, but neither fixes poor work. The order of protection starts at acceptance, not with the insurance policy.",
+  "Distinguish three sentences heard in firms: \"The responsible members of management signed the required written representations\" — necessary evidence, but no substitute for your procedures and no exemption from your own error. \"We did not know the bank would rely\" — a proximity argument, which is not the Saudi test. And \"the fraud was sophisticated\" — potentially a real defence if your procedures were sound and documented, because the standard is reasonable care and skill, not guaranteed detection.",
+  "The wording trap is writing, in the engagement letter or your report, a sentence implying an absolute guarantee or a blanket denial of liability, creating an expectation or an illusion of protection. Sound wording describes the nature and limits of an audit honestly and identifies the purpose and intended users where appropriate, without claiming to cancel a right the statute grants. Clarity protects; exaggeration in either direction harms.",
+  "Recurring exam errors: importing the proximity test as if it were the Saudi rule; saying the engagement letter exempts the firm from third-party claims; merging criminal, disciplinary and civil tracks into one outcome; or assuming every loss after a clean report automatically means negligence. Conversely, do not say any third party wins merely by showing harm — error and causation must still be proved.",
+  "In the exam, structure your answer by tracks: who is claiming, on what basis — contract, statute or discipline — what must be proved, and what the file's defence is. Cite article numbers only when you are sure of them from their source, as with Article 20(7) here, and never invent an article number to make an answer look precise. A wrong number is worse than a correct description without one.",
+  "The takeaway ladder: separate the three exposures, remember the Saudi rule of fault, harm and causation with no proximity condition, know the engagement letter's ceiling, and build your defence from acceptance, terms, quality and documentation before any claim. Liability risk is managed from before engagement acceptance and throughout the audit. Even sound audit work cannot prevent every claim from being brought.",
+  "The mental image: your report is a bridge you built and signed. The contract says for whom and to what specification you built it, the statute holds you if an error in your building harms those who crossed it, and the criminal and disciplinary tracks ask about your intent and your fitness to build at all. You cannot protect the bridge with a \"not responsible\" sign; you protect it with sound design and a construction record proving you built it properly."
+ ]
+}

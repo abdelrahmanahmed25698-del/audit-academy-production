@@ -1,0 +1,225 @@
+{
+ "num": 91,
+ "slug": "exam-technique",
+ "chip": "ISA 315 · 330",
+ "code_full": "ISA 315 · ISA 330 · ISA 240",
+ "file": "91-تقنية الامتحان وترتيب المخاطر.mp4",
+ "ar": {
+  "title": "تقنية الامتحان — ترتيب المخاطر في سؤال تخطيط كبير",
+  "take_text": "رتّب قبل ما تكتب، وادّي كل خطر مساحة على قد أهميته.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "صفحة عن إيجار صغير قبل الوصول للعقد"
+     ],
+     [
+      "✓",
+      "رتّب مخاطر التحريف الجوهري قبل الكتابة"
+     ],
+     [
+      "✓",
+      "ترتيب عرض للإجابة — لا يحدد نطاق مراجعة حقيقية"
+     ]
+    ],
+    "head": "المشكلة ترتيب ووقت، مش معرفة"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "الحجم مقابل الأهمية النسبية"
+     ],
+     [
+      "✓",
+      "الاحتمالية والوقائع التي تدعمها"
+     ],
+     [
+      "✓",
+      "قوة عوامل الخطر الحتمي قبل اعتبار الضوابط"
+     ]
+    ],
+    "head": "ثلاثة أسئلة لكل خطر"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "خطر مهم: قرب الطرف الأعلى لطيف الخطر الحتمي"
+     ],
+     [
+      "✓",
+      "مستوى الإقرارات: إجراءات جوهرية مستجيبة تحديدًا"
+     ],
+     [
+      "!",
+      "مخاطر الغش المقيّمة تُعامل كمخاطر مهمة"
+     ]
+    ],
+    "head": "خطر مهم وغش الإيراد"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "90 ÷ 120 = 75% — إيراد تراكمي 150 مليونًا"
+     ],
+     [
+      "✓",
+      "90 ÷ 125 = 72% — إيراد 144، حساسية 6 ملايين"
+     ],
+     [
+      "✓",
+      "الأهمية 2 مليون — الحساسية ثلاثة أضعافها"
+     ]
+    ],
+    "head": "مثال افتراضي: عقد 200 مليون"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "180 ÷ 100 = 1.8 دقيقة لكل درجة"
+     ],
+     [
+      "✓",
+      "سؤال 40 درجة = 72 دقيقة: 10 + 55 + 7"
+     ]
+    ],
+    "head": "وقت وخلاصة"
+   }
+  ]
+ },
+ "en": {
+  "title": "Exam Technique — Prioritising Risks in a Large Planning Question",
+  "take_text": "Rank before you write, and give each risk space matching its importance.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "A page on small rent before reaching the contract"
+     ],
+     [
+      "✓",
+      "Rank risks of material misstatement first"
+     ],
+     [
+      "✓",
+      "Answer order only — never real audit scope"
+     ]
+    ],
+    "head": "Ordering and time, not knowledge"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Magnitude against materiality"
+     ],
+     [
+      "✓",
+      "Likelihood, and the facts supporting it"
+     ],
+     [
+      "✓",
+      "Inherent risk factors, before controls"
+     ]
+    ],
+    "head": "Three questions for every risk"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Significant: near upper end of inherent spectrum"
+     ],
+     [
+      "✓",
+      "Assertion level: specifically responsive procedures"
+     ],
+     [
+      "!",
+      "Assessed fraud risks are significant risks"
+     ]
+    ],
+    "head": "Significant risk and revenue fraud"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "90 ÷ 120 = 75% — cumulative revenue SAR 150m"
+     ],
+     [
+      "✓",
+      "90 ÷ 125 = 72% — SAR 144m, sensitivity SAR 6m"
+     ],
+     [
+      "✓",
+      "Materiality SAR 2m — sensitivity is 3× it"
+     ]
+    ],
+    "head": "Fictional example: SAR 200m contract"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "180 ÷ 100 = 1.8 minutes per mark"
+     ],
+     [
+      "✓",
+      "40 marks = 72 minutes: 10 + 55 + 7"
+     ]
+    ],
+    "head": "Time and takeaway"
+   }
+  ]
+ },
+ "segs_ar": [
+  "قدامك سيناريو تخطيط طويل: عقد كبير، ومديونيات متأخرة، ومكافأة مربوطة بهدف ربح، ونظام جديد، وإيجار مدفوع مقدمًا صغير في أول فقرة. زميلك بدأ يكتب بترتيب ظهور الوقائع، فكتب صفحة عن الإيجار ولسه ما وصلش للعقد. المشكلة هنا مش نقص معرفة؛ المشكلة ترتيب ووقت، ودي مهارة بتتعلّم وبتتدرّب.",
+  "تقنية الامتحان في سؤال التخطيط الكبير معناها إنك ترتّب مخاطر التحريف الجوهري قبل ما تكتب، وتدي كل خطر مساحة على قد أهميته للمطلوب. سؤالك الأساسي: إيه اللي ممكن يخلّي رقمًا أو إفصاحًا في القوائم غلط غلطة مهمة؟ مش أي مشكلة عند الشركة، ولا كل واقعة لفتت نظرك في السيناريو تستاهل نفس المساحة.",
+  "وحط حدودها: الترتيب ده حكم مهني لعرض إجابتك في وقت محدود، مش قاعدة بتحدد نطاق مراجعة حقيقية، ولا ترتيب واحد محفوظ صح لكل سيناريو. ترتيب بديل مدعوم بتعليل ممكن يكون مقبولًا؛ اللي بيفرق هو جودة التعليل، مش مطابقة ترتيب نموذجي. واللي هتديه مساحة أقل ده قرار لازم يكون مبررًا، مش نسيانًا.",
+  "ابدأ من المطلوب قبل السيناريو: هو عايز مخاطر بس، ولا مخاطر واستجابات؟ وعلى مستوى القوائم ولا الإقرارات؟ وبعدين اقرأ السيناريو وعلّم على الوقائع اللي ليها أرقام أو حوافز أو تغيّرات. كتابة كل ما يخطر على بالك بترتيب الفقرات هي الفشل الأشهر: خطر صغير في أول فقرة ياخد صفحة، والخطر اللي بيقلب النتيجة توصله والوقت خلص.",
+  "قيّم كل خطر مرشح بتلات أسئلة: الحجم، لو الخطر اتحقق التحريف المحتمل قد إيه مقارنة بالأهمية النسبية؟ والاحتمالية، قد إيه وارد يحصل التحريف، وإيه الوقائع أو المؤشرات اللي بتدعم التقييم ده؟ وقوة عوامل الخطر الحتمي في ISA 315، التعقيد والذاتية والتغيّر وعدم التأكد والقابلية للتحريف بسبب تحيّز الإدارة أو عوامل خطر غش أخرى، وازاي بتأثر في مزيج الاحتمالية والحجم قبل اعتبار الضوابط.",
+  "وخد بالك إن الأهمية النسبية مش رقم بس: طبيعة البند والظروف النوعية وتجميع التحريفات مع غيرها وأهمية أقل لبند أو إفصاح معين، كلها بتفرق. رصيد مسجل صغير ممكن يخفي نقصًا أكبر في الاكتمال، ومبلغ ضعف الأهمية مش بيفرض المركز الأول تلقائيًا، ومبلغ تحتها مش معناه تجاهل تلقائي. الحكم على الحجم المحتمل وطبيعته، مش على الرصيد المطبوع بس.",
+  "خطر التحريف الجوهري اللي تقييم خطره الحتمي قريب من الطرف الأعلى للطيف، أو اللي معيار تاني بيطلب معاملته كخطر مهم، بيبقى خطرًا مهمًا، ولو الخطر المهم على مستوى الإقرارات، فمعيار ISA 330 بيطلب إجراءات جوهرية مستجيبة له تحديدًا، ومنها اختبارات تفاصيل لو الاستجابة جوهرية بس. ولو هتعتمد على ضوابط فوق خطر مهم، فعالية تشغيلها بتتختبر في الفترة الحالية؛ وفهم تصميم الضابط وتنفيذه مش هو اختبار إنه اشتغل بفعالية.",
+  "والفرق اللي بيفصل الإجابات: خطر العمل مش تلقائيًا خطر تحريف جوهري. سوق بيصغر أو منافس جديد أو تكلفة خامات بتزيد، دي تهديدات للشركة، وبتبقى مخاطر تحريف بس لما تترجم لغلطة محتملة محددة: مخزون ممكن ما يتباعش ويحتاج تخفيضًا، أو عقد ممكن يبقى خاسرًا ويحتاج تقييمًا، أو استمرارية بقت مشكوكًا فيها. وفي مخاطر على مستوى القوائم بتأثر في إقرارات كتير وبتحتاج استجابة عامة، ما تفرضش عليها إقرارًا واحدًا بالعافية.",
+  "اكتب كل نقطة بأربع خطوات على قد المطلوب: واقعة محددة من السيناريو برقمها لو موجود، وليه الواقعة دي خطر، والحساب والإقرار المتأثر واتجاه التحريف المحتمل زيادة ولا نقص، واستجابة محددة لو المطلوب طلبها، مش «راجع المستندات». وخطر منتشر مالوش تقدير نقدي مدعوم، اشرح آليته بدل ما تخترع له رقمًا. وطبّق افتراض خطر الغش في الاعتراف بالإيراد تحت ISA 240 على أنواع الإيراد ومعاملاته والإقرارات المرتبطة بيها، واشرح آلية الغش وحوافزه، ما تكتبهوش جملة محفوظة. وأي خطر تحريف جوهري بسبب الغش تم تقييمه، لازم تتعامل معاه كخطر مهم.",
+  "مثالنا افتراضي بالكامل لأغراض تعليمية، وكل أرقامه مخترعة: شركة مقاولات افتراضية ربحها قبل الضريبة أربعون مليون ريال، والأهمية النسبية التوضيحية مليونان، يعني خمسة في المئة من الربح. عندها عقد إنشاء واحد التزام أداء واحد بيُعترف بإيراده على مدى الوقت، سعره مئتا مليون ريال، والتكاليف المتكبدة اللي بتصوّر التقدم بصدق تسعون مليونًا، وإجمالي التكاليف المتوقعة مئة وعشرون مليونًا.",
+  "احسب العقد الأول: تسعون على مئة وعشرين يعني تقدم خمسة وسبعين في المئة، والإيراد التراكمي خمسة وسبعون في المئة من مئتين يساوي مئة وخمسين مليون ريال. لكن تكاليف الإتمام تقدير إدارة؛ لو إجمالي التكاليف الحقيقي مئة وخمسة وعشرون مليونًا مع ثبات المتكبد، التقدم تسعون على مئة وخمسة وعشرين يعني اتنين وسبعين في المئة، والإيراد مئة وأربعة وأربعون مليونًا. الفرق ستة ملايين ريال، تلاتة أضعاف الأهمية النسبية، وده تعرّض توضيحي مش إثبات إن الرقم غلط.",
+  "وبعده المدينون والمكافأة: مدينون متأخرة كبيرة ومخصص خسائر ائتمانية صغير قصادها بيخلق سؤال تقييم، بس التأخر لوحده ما يثبتش معدل خسارة؛ اختبر التحصيلات والتجزئة ودليل المعدل. ومكافأة الإدارة مربوطة بهدف ربح قريب من المعلن، فهي حافز تحيّز بيقوّي خطر العقد نفسه، مش تحريف منفصل يتحسب مرتين. والنظام الجديد ممكن يخلق خطر نقص أو أخطاء في البيانات المنقولة، وكثرة القيود اليدوية آخر السنة ممكن تزود فرص تجاوز الضوابط، وده بيأثر في طبيعة إجراءاتك وتوقيتها ومداها، حتى لو مالهمش رقم تحريف مباشر لسه.",
+  "فالترتيب المدعوم هنا: العقد الأول لأكبر تعرّض موضّح وذاتية تكاليف الإتمام وحافز المكافأة وراه، وبعده المدينون بمؤشرات تأخر فعلية، وبعده في ترتيب الإجابة تجاوز الإدارة ومخاطر ترحيل النظام، لأنهم بيأثروا في الاستجابة كلها. لكن ترتيب العرض ده ما يغيّرش إن تجاوز الإدارة له إجراءات إلزامية في كل مراجعة مهما كان تقييم الخطر. والإيجار المقدم الصغير المذكور في السيناريو، لو مفيش مؤشرات شاذة مرتبطة بيه، بيروح تحت، بعد اعتبار طبيعته وتجميعه، مش لمجرد إن رصيده تحت الأهمية. وترتيب بديل بيقدّم خطرًا منتشرًا ممكن يكون مدعومًا لو علّلت.",
+  "والوقت حساب بسيط وبيتنسي كتير: ميزانية أي سؤال التناسبية تساوي درجاته مضروبة في إجمالي دقائق الامتحان مقسومة على إجمالي الدرجات. مثال توضيحي: امتحان مئة وثمانين دقيقة ومئة درجة يعني دقيقة وثمانية أعشار الدقيقة لكل درجة، وسؤال أربعين درجة ميزانيته اتنين وسبعين دقيقة. خطة ممكنة: عشر دقائق قراءة وفرز، وخمسة وخمسين كتابة، وسبع مراجعة أخيرة، ومجموعهم اتنين وسبعين بالظبط.",
+  "وفرّق بين تلات حاجات بتتلخبط تحت ضغط الوقت: واقعة مثيرة مش بالضرورة خطرًا مهمًا لو ما ترجمتش لتحريف محتمل. وخطر بلا رقم مش بالضرورة صغيرًا لو كان منتشرًا وبيغيّر استجابتك كلها. وحفظ قائمة مخاطر عامة مش بديل عن قراءة أرقام الشركة دي وحوافزها. القائمة الطويلة العامة أضعف من مخاطر محددة مرتبة بتعليل.",
+  "فخ الصياغة: تكتب «الإيراد ممكن يكون مضخمًا» وتقف، فدي جملة تنفع لأي شركة. الصياغة القوية بتحمل واقعة وقرارًا: إيراد تراكمي بمبلغ كذا على تقدم كذا، وتكاليف إتمام ذاتية، ومكافأة على هدف كذا، فحساسية كذا بتدي تحريفًا محتملًا كذا في إقرار الدقة، واستجابة بتتحدى الكميات والمعدلات المتبقية وتراجع الالتزامات وتعيد حساب التقدم. التحديد ده هو اللي بيقنع المصحح.",
+  "أخطاء الامتحان المتكررة: الكتابة بترتيب السيناريو؛ عدّ عوامل الخطر الحتمي بدل تقييم قوة أثرها؛ معاملة فهم الضابط كاختبار فعالية تشغيل؛ كتابة افتراض غش الإيراد من غير آلية؛ اختراع رقم لخطر مالوش تقدير مدعوم؛ وترك سؤال كامل من غير وقت لأن أول سؤال أكل ميزانيته. ولو خلصت إن افتراض غش الإيراد مش منطبق، الاستنتاج وأسبابه بيحتاجوا توثيقًا في الشغل الحقيقي وشرحًا في الإجابة.",
+  "وتدرّب على الفرز نفسه بره الامتحان: قدام أي مجموعة تفسيرات أو وقائع، اسأل أيها يقود وليه، بنفس أسئلة الحجم والاحتمالية وقوة العوامل. المهارة دي بتنفع في اجتماع تخطيط حقيقي زي ما بتنفع في قاعة الامتحان، بشرط تفتكر إن أولوية العرض في إجابة مش هي نطاق مراجعة فعلية، وإن الحكم النهائي دايمًا على أدلة الحالة اللي قدامك.",
+  "سلّم الخلاصة: اقرأ المطلوب، وافرز بالحجم والاحتمالية وقوة العوامل، واكتب واقعة فخطر فإقرار أو أثر منتشر فاستجابة لو مطلوبة، ووزّع وقتك بالدرجات مع حجز قراءة ومراجعة. الترتيب نفسه حكم مهني، مش مجرد طريق للمحتوى، وبيّن حكمك ده في كل سطر.",
+  "الصورة الذهنية: إجابتك زي فرز في طوارئ مستشفى؛ ما بتعالجش بترتيب الوصول، بتعالج بالأخطر والأرجح والأقوى أثرًا الأول، وبتدي الحالات المستقرة مساحتها الصغيرة من غير ما تنساها. المصحح، زي الطبيب المشرف، بيدوّر على حكم الفرز قبل ما يدوّر على طول الكلام."
+ ],
+ "segs_en": [
+  "In front of you is a long planning scenario: a large contract, overdue receivables, a bonus tied to a profit target, a new system, and a small prepaid rent in the first paragraph. Your colleague starts writing in the order the facts appear, spends a page on the rent, and has not yet reached the contract. The problem here is not lack of knowledge; it is ordering and time, and that is a skill that can be learned and practised.",
+  "Exam technique in the large planning question means ranking risks of material misstatement before you write, and giving each risk space matching its importance to the requirement. Your core question is: what could make a figure or disclosure in the statements materially wrong? Not every problem the company has, and not every fact that caught your eye in the scenario, deserves the same space.",
+  "Keep its boundary straight: this ranking is professional judgement for presenting your answer in limited time, not a rule that determines the scope of a real audit, and not one memorised order that is right for every scenario. A supported alternative order with reasoning can be acceptable; what matters is the quality of the reasoning, not matching a model order. And what you give less space is a decision that must be justified, not an oversight.",
+  "Start with the requirement before the scenario: does it want risks only, or risks and responses? At financial-statement level or assertion level? Then read the scenario and mark the facts carrying figures, incentives or change. Writing everything that comes to mind in paragraph order is the classic failure: a small risk in the first paragraph takes a page, and the risk that flips the result is reached with the time already gone.",
+  "Judge every candidate risk with three questions: magnitude — if this risk crystallises, how large is the possible misstatement against materiality? Likelihood — how likely is the misstatement to occur, and which scenario facts support that assessment? And how strongly the inherent risk factors in ISA 315 — complexity, subjectivity, change, uncertainty, and susceptibility to misstatement due to management bias or other fraud risk factors — affect the combination of likelihood and magnitude, before considering controls.",
+  "Remember materiality is not only a number: the nature of an item, qualitative circumstances, aggregation with other misstatements, and any lower materiality for a particular class, balance or disclosure all matter. A small booked balance can conceal a larger understatement, twice materiality does not automatically compel first place, and below materiality does not automatically mean ignore. Judge the possible magnitude and its nature, not merely the printed balance.",
+  "An identified risk of material misstatement whose inherent risk assessment is near the upper end of the spectrum, or one another standard requires to be treated as significant, is a significant risk; For a significant risk at the assertion level, ISA 330 requires specifically responsive substantive procedures, including tests of details where the response consists only of substantive procedures. And where you plan to rely on controls over a significant risk, their operating effectiveness is tested in the current period; understanding a control's design and implementation is not the same as testing that it operated effectively.",
+  "The distinction that separates answers: a business risk is not automatically a risk of material misstatement. A shrinking market, a new competitor or rising material costs threaten the company, and become misstatement risks only when they translate into a specific possible misstatement — inventory that may not sell and needs writing down, a contract that may have turned onerous and needs assessment, or going concern now in doubt. Some risks sit at financial-statement level and affect many assertions at once, needing an overall response; do not force a single assertion onto them.",
+  "Write each point in four steps, adapted to the requirement: the specific scenario fact with its figure if available, why that fact is a risk, the account and assertion affected with the direction of possible misstatement — overstatement or understatement — and a specific response if the requirement asks for one, not \"review the documents.\" A pervasive risk with no supportable monetary estimate gets its mechanism explained instead of an invented number. Apply the ISA 240 revenue-recognition fraud presumption to the relevant revenue types, transactions and assertions, explaining the mechanism and incentives, rather than writing it as a memorised sentence. Treat assessed risks of material misstatement due to fraud as significant risks.",
+  "Our example is entirely fictional, for teaching purposes, with invented figures: a fictional contracting company reports profit before tax of SAR 40 million, and illustrative materiality is SAR 2 million, that is 5% of profit. It has one construction contract with a single performance obligation recognised over time, a transaction price of SAR 200 million, costs incurred that faithfully depict progress of SAR 90 million, and total expected costs of SAR 120 million.",
+  "Calculate the contract first: 90 divided by 120 is 75% progress, and cumulative revenue is 75% of 200, which equals SAR 150 million. But costs to complete are management's estimate; if total costs were really SAR 125 million, holding costs incurred constant, progress would be 90 divided by 125, that is 72%, and revenue SAR 144 million. The difference is SAR 6 million, three times materiality — an illustrative exposure, not proof the figure is wrong.",
+  "Then receivables and the bonus: large overdue receivables with a small expected-credit-loss allowance against them raise a valuation question, but ageing alone does not establish a loss rate; test collections, segmentation and the evidence supporting the rate. Management's bonus tied to a profit target close to the reported figure is a bias incentive strengthening the contract risk itself, not a separate misstatement to count twice. A new system may introduce completeness or accuracy risks in migrated data, while heavy manual year-end journals may increase opportunities for override. These risks affect the nature, timing and extent of the audit response, even with no direct misstatement number yet.",
+  "So the supported order here is: the contract first, for the largest illustrated exposure, the subjectivity of costs to complete and the bonus incentive behind it; then receivables, with actual overdue indicators; then discuss management override and system-migration risks, because together they affect the whole response. This is an answer-presentation order: management override still requires mandatory audit procedures regardless of the assessed risk. The small prepaid rent identified in the scenario goes lower if there are no unusual indicators associated with it, after considering nature and aggregation, not merely because its balance is below materiality. An alternative placing a pervasive risk higher can also be supported if you reason it.",
+  "Time, finally, is simple arithmetic and widely ignored: any question's proportional budget equals its marks multiplied by total exam minutes divided by total marks. In an illustrative example, a 180-minute, 100-mark exam means 1.8 minutes per mark, so a 40-mark question has a proportional budget of 72 minutes. One possible plan is 10 minutes reading and sorting, 55 writing and 7 final review, summing exactly to 72.",
+  "Distinguish three things that get confused under time pressure: an interesting fact is not necessarily a significant risk if it does not translate into a possible misstatement. A risk with no number is not necessarily small if it is pervasive and changes your whole response. And a memorised list of generic risks is no substitute for reading this company's figures and incentives. A long generic list is weaker than specific, ranked risks with reasoning.",
+  "The wording trap is writing \"revenue may be overstated\" and stopping, a sentence that fits any company. Strong wording carries a fact and a decision: cumulative revenue of a stated amount on stated progress, subjective costs to complete, a bonus on a stated target, so a stated sensitivity gives a stated possible misstatement in the accuracy assertion, with a response challenging remaining quantities and rates, reviewing commitments and recalculating progress. That specificity is what convinces the marker.",
+  "Recurring exam errors: writing in scenario order; counting inherent risk factors instead of assessing how strongly they bite; treating understanding a control as testing its operating effectiveness; writing the revenue fraud presumption with no mechanism; inventing a number for a risk with no supportable estimate; and leaving a whole question with no time because the first question ate its budget. And if you conclude the revenue fraud presumption does not apply, that conclusion and its reasons need documentation in real work and explanation in the answer.",
+  "Practise the same sorting outside the exam: faced with any set of explanations or facts, ask which one leads and why, using the same questions of magnitude, likelihood and factor strength. The skill serves a real planning meeting as it serves the exam hall, provided you remember that presentation priority in an answer is not the scope of an actual audit, and final judgement always rests on the evidence in the case in front of you.",
+  "The takeaway ladder: read the requirement, sort by magnitude, likelihood and how strongly the factors bite, write fact then risk then assertion or pervasive effect then response where asked, and allocate time by marks while reserving reading and review. The ranking itself is professional judgement, not merely a route to the content — show that judgement in every line.",
+  "The mental image: your answer is triage in a hospital emergency room. You do not treat in order of arrival; you treat the most dangerous, most likely and strongest in effect first, and give stable cases their small space without forgetting them. The marker, like the supervising doctor, looks for triage judgement before looking at length of words."
+ ]
+}
