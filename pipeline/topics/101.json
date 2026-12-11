@@ -1,0 +1,225 @@
+{
+ "num": 101,
+ "slug": "kpi-lab",
+ "chip": "KPI Lab",
+ "code_full": "ISAE 3000",
+ "file": "101-معمل مؤشرات الأداء.mp4",
+ "ar": {
+  "title": "معمل KPI — نسبة إشغال تحت الفحص",
+  "take_text": "المعايير أولًا، ثم إعادة الحساب، ثم الدليل، ثم الاستنتاج.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "مشغول بإيه ومن أي قاعدة؟"
+     ],
+     [
+      "✓",
+      "مؤشر واحد، تأكيد محدود"
+     ],
+     [
+      "!",
+      "الحد قبل أي إجراء"
+     ]
+    ],
+    "head": "التطابق مع الإيراد مش إعادة حساب"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "خمس خصائص، والإتاحة منفصلة"
+     ],
+     [
+      "!",
+      "الموثوقية تفشل كما طُبّقت"
+     ],
+     [
+      "✓",
+      "تعريف موضّح مفترض معلن"
+     ]
+    ],
+    "head": "الملاءمة والإتاحة اختباران"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "المجانية بره البسط، التجديد بره المقام"
+     ],
+     [
+      "!",
+      "استفسار وإيراد نفس السجلات لا يكفيان"
+     ],
+     [
+      "✓",
+      "الدليل تراكمي، حتى المخالف"
+     ]
+    ],
+    "head": "أعد الحساب واجمع الدليل"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "146 ألفًا ناقص 4 = 142 ألفًا"
+     ],
+     [
+      "✓",
+      "126,144 ناقص 8,000 = 118,144"
+     ],
+     [
+      "✓",
+      "83.2% مقابل 86.4%: فرق 3.2 نقطة"
+     ]
+    ],
+    "head": "مثال افتراضي بالأرقام"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "معايير وتصحيح ودليل وانتشار"
+     ],
+     [
+      "!",
+      "تصحيح الرقم لا يعالج المعايير"
+     ]
+    ],
+    "head": "قرارات مرتبة قبل الاستنتاج"
+   }
+  ]
+ },
+ "en": {
+  "title": "KPI Lab — One Occupancy Rate Under Examination",
+  "take_text": "Criteria first, then recomputation, then evidence, then the conclusion.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "Occupied by what, out of what base?"
+     ],
+     [
+      "✓",
+      "One indicator, limited assurance"
+     ],
+     [
+      "!",
+      "The boundary comes first"
+     ]
+    ],
+    "head": "Agreement with revenue is not recomputation"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Five characteristics, availability separate"
+     ],
+     [
+      "!",
+      "Reliability fails as applied"
+     ],
+     [
+      "✓",
+      "State the assumed clarified definition"
+     ]
+    ],
+    "head": "Suitability and availability differ"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Complimentary out, renovation out"
+     ],
+     [
+      "!",
+      "Enquiry and same-record revenue fall short"
+     ],
+     [
+      "✓",
+      "Evidence is cumulative, even contrary"
+     ]
+    ],
+    "head": "Recompute, then gather evidence"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "146,000 minus 4,000 = 142,000"
+     ],
+     [
+      "✓",
+      "126,144 minus 8,000 = 118,144"
+     ],
+     [
+      "✓",
+      "83.2% vs 86.4%: 3.2-point gap"
+     ]
+    ],
+    "head": "Fictional example in numbers"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Criteria, correction, evidence, pervasiveness"
+     ],
+     [
+      "!",
+      "Correcting the number cures no criteria"
+     ]
+    ],
+    "head": "Ordered decisions, then conclusion"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل مدير فندق بيقولك: «نسبة الإشغال عندنا ستة وثمانين وأربعة أعشار بالمئة، وإيراد الغرف متطابق مع النظام، فالمؤشر مدعوم». فتسأله: «إيه اللي بيتحسب مشغول، وإيه كان متاح للبيع، ومين أعاد حساب العدد من المصدر؟» التطابق مع الإيراد مش إعادة حساب.",
+  "في جرعة مراجعة، معمل تأكيد مؤشرات الأداء بيطلب منك تأكّد مؤشر غير مالي واحد بنفسك: نسبة إشغال فندق افتراضية، في ارتباط تأكيد محدود وفق ISAE 3000، والمعايير هي تعريف الفندق نفسه للمؤشر. والشركة والأرقام افتراضية بالكامل.",
+  "والحد بييجي قبل أي إجراء: قبل القبول، الممارس بيقيّم هل المعايير ملائمة، بخمس خصائص، وبشكل منفصل هل هتكون متاحة للمستخدمين المقصودين. الملاءمة والإتاحة اختبارين مختلفين: تعريف سليم المستخدمين ما يقدروش يشوفوه بيفشل برضه، وتعريف منشور ما بيحددش الحساب بإحكام بيفشل برضه. ولو التعريف كما هو مكتوب غير ملائم، تصحيح الرقم بعدين ما بيعالجش ده. وفي الحالة دي، افترض إن الإدارة وضّحت التعريف واعتمدته وأفصحت عنه للمستخدمين المقصودين؛ التعريف بتاع الإدارة، والممارس بيقيّمه — الممارس ما بيعتمدوش نيابة عن الإدارة.",
+  "الخطوة الأولى في المعمل بتطلب منك تختبر خصائص الملاءمة الخمس: ملائمة وكاملة وموثوقة ومحايدة ومفهومة. وبجانب الفحوصات الخمسة دي — مش كخاصية سادسة — قيّم هل المعايير هتكون متاحة للمستخدمين المقصودين. في المعمل الموثوقية بتفشل كما طُبّقت، ونفس الصمت بيضعف كمان الاكتمال والقابلية للفهم، لأن المستخدمين ما يعرفوش المؤشر شامل إيه. ودوّن ملاحظة عن كل خاصية على حدة، لأن تعريف ممكن يكون ملائم ومفهوم وهو بيفشل بهدوء في الموثوقية. انطباع عام واحد بيخلي الخصائص القوية تحمل الفاشلة.",
+  "والخاصية الفاشلة هي الموثوقية. التعريف عمره ما بيقول هل الليالي المجانية بتتحسب مشغولة، فممارسين اتنين بيقيسوا نفس البيانات ممكن يوصلوا لأرقام مختلفة. والمعايير الموثوقة بتسمح بقياس متسق بشكل معقول لموضوع الارتباط؛ ومعيار حسابه مش محدد بإحكام كفاية لده ما يقدرش يحمل تأكيد، مهما بان معقول. فالمعمل ما يقدرش يكمل إلا على افتراض معلن، قبل أي إعادة حساب: تعريف موضّح مفترض، المشغول فيه يعني ليالي اتباعت بمقابل، من غير الليالي المجانية، والمتاح يعني الطاقة الإجمالية من غير الليالي غير المتاحة للبيع. التعريف الأصلي بيفشل في الموثوقية؛ والتعريف الموضّح ممكن يكون ملائم في مضمونه، لكن ما ينفعش يصدر استنتاج عليه إلا لو الإدارة اعتمدته وبقى متاح للمستخدمين المقصودين — عدم الإفصاح فشل في الإتاحة، ومش بيخلي تعريف ملائم غير ملائم لوحده.",
+  "والخطوة التانية، بس تحت التعريف الموضّح المفترض ده، إعادة الحساب من البيانات الأساسية، بتصحيح طرفي القسمة. الليالي غير المتاحة للبيع بتخرج من المقام، والليالي المجانية اللي ما كانتش مبيعات بتخرج من البسط، قبل حساب أي نسبة. وتصحيح طرف واحد بس إعادة حساب نصفية وممكن تضلّل في أي اتجاه. شيل الليالي المجانية مع إبقاء ليالي التجديد في القاعدة بيقلّل؛ وشيل التجديد مع إبقاء المجانية بيزوّد.",
+  "والخطوة التالتة اختيار أدلة بتدعم العدد فعلًا. إعادة تنفيذ عملية حصر عدد الليالي من سجلات الحجز، وفحص سجل الغرف المجانية وقائمة التجديد بتواريخ الإغلاق، وملاحظة إقفال تدقيق الليل، ممكن يدعموا أجزاء من المؤشر من المصدر. وطابق كل إجراء مع جزء الكسر اللي بيدعمه: سجل المجانية تعديل البسط، وقائمة التجديد تعديل المقام، وإعادة الحساب العدد نفسه؛ ولا واحد بيحل محل التاني.",
+  "وإجراءين مش كافيين لوحدهم. الاستفسار من مدير الإيرادات بيساعد يشرح التعريف، لكنه لوحده مش دليل كافٍ ومناسب على إزاي اتطبق. ومطابقة إيراد الغرف مع نظام المنشأة دائرية، لأن الإيراد وعدد الإشغال جايين من نفس السجلات الأساسية، فاتفاقهم ما بيدعمش العدد من مصدر منفصل. والدائرية سهلة تفوت لأن الأرقام متفقة فعلًا. اتفاق مخرجين من نفس السجلات بيدعم اتساق الحساب، مش صدق العدد، والاتساق عمره ما كان الإقرار المشكوك فيه.",
+  "والخطة لوحدها مش دليل، وتخطيط إجراء ما بيخليهوش كافي. الكفاية بتتحكم عليها من النتائج اللي الإجراءات بتنتجها فعلًا، فخانة متعلّم عليها ورجعت بنتيجة ضعيفة أو دائرية ما بقيتش دليل لأنها اتخططت بنية كويسة. وقيّم كل المعلومات اللي حصلت عليها، بما فيها اللي بتتعارض مع المؤشر، مش بس اللي بتدعمه. فسجل النتائج، مش النوايا، في ملف التأكيد: كل إجراء رجع بإيه، ودعم إيه، وإيه لسه غير مدعوم — دليل كافٍ ومناسب، بيتحكم عليه بالكم والجودة معًا. الخطة وعد بجمع دليل؛ والدليل تراكمي — بيشمل كل المعلومات ذات الصلة اللي حصلت عليها، حتى اللي بتعارض العدد المُبلّغ عنه، والدليل الضعيف لسه دليل، بس غير كافٍ أو غير مناسب.",
+  "والخطوة الرابعة بتوصل للاستنتاج بقرارات مرتبة، مش من الحجم لوحده. الأول، هل المعايير ملائمة وهتكون متاحة للمستخدمين المقصودين — هل الإدارة اعتمدت التعريف الموضّح وأفصحت عنه؟ التاني، هل معلومات الموضوع اتصححت، والدليل كافٍ ومناسب؟ التالت، لو تحريف جوهري فضل، هل آثاره منتشرة، بتتقاس بأثرها على النسبة نفسها وعلى الإفصاحات المرتبطة بتعريفها وقاعدتها، ولا هي جوهرية وغير منتشرة؟ ونفس الترتيب بينطبق على دليل ما قدرتش تحصل عليه: احكم على الآثار المحتملة على النسبة وإفصاحاتها.",
+  "مثال افتراضي بأرقام مخترعة للتعليم فقط، على حالة المعمل: فندق أربعمئة غرفة لسنة كاملة طاقته الإجمالية مئة وستة وأربعون ألف ليلة غرفة، لأن أربعمئة في ثلاثمئة وخمسة وستين يساوي مئة وستة وأربعين ألفًا. منها أربعة آلاف ليلة غرف تحت التجديد وغير متاحة للبيع، فالليالي المتاحة للبيع مئة واثنان وأربعون ألفًا، لأن مئة وستة وأربعين ألفًا ناقص أربعة آلاف يساوي مئة واثنين وأربعين ألفًا.",
+  "وتحت التعريف الموضّح المفترض ده، أعد الحساب: والليالي المشغولة المُبلّغ عنها مئة وستة وعشرون ألفًا ومئة وأربعة وأربعون، شاملة ثمانية آلاف ليلة مجانية للموظفين والضيوف، فالليالي المباعة فعلًا مئة وثمانية عشر ألفًا ومئة وأربعة وأربعون، لأن مئة وستة وعشرين ألفًا ومئة وأربعة وأربعين ناقص ثمانية آلاف يساوي مئة وثمانية عشر ألفًا ومئة وأربعة وأربعين. ونسبة الإشغال المعاد حسابها تحت التعريف المفترض مئة وثمانية عشر ألفًا ومئة وأربعة وأربعون مقسومة على مئة واثنين وأربعين ألفًا، تساوي ثلاثة وثمانين واثنين من عشرة بالمئة، مقابل ستة وثمانين وأربعة أعشار بالمئة مُبلّغ عنها.",
+  "وتحت التعريف المفترض، المبالغة ثلاثة واثنان من عشرة نقطة مئوية، لأن ستة وثمانين وأربعة أعشار ناقص ثلاثة وثمانين واثنين من عشرة يساوي ثلاثة واثنين من عشرة، وده أعلى من الأهمية النسبية اللي حدّدها الممارس للحالة دي، وهي نقطتين مئويتين، بناءً على احتياجات المستخدمين المقصودين. وبنراعي طبيعة التحريف كمان، مش حجمه بس. وقيّم التحريفات غير المصححة مجمّعة، غير اللي تافهة بوضوح، مش كل واحد لوحده.",
+  "وفي التطبيق، استنتاج تأكيد محدود غير معدّل محتاج كل ده: معايير ملائمة متاحة للمستخدمين المقصودين، والمؤشر المصحح، ودليل كافٍ ومناسب — تصحيح الرقم لوحده ما بيعالجش لا معايير غير ملائمة ولا قيد على النطاق — وقبل ما تعتبره قيد على النطاق، جرّب إجراءات بديلة. وإجراءات التأكيد المحدود أقل اتساعًا من إجراءات التأكيد المعقول، لكن الدليل اللي حصلت عليه لازم يفضل كافٍ ومناسب، وصيغة الاستنتاج بالنفي ما بتقلّلش الحاجة دي. ولو آثار تحريف جوهري غير منتشرة، الاستنتاج متحفظ، بالصيغة المنفية الكاملة، مثلًا: «بناءً على الإجراءات المنفذة والأدلة التي حصلنا عليها، وباستثناء أثر المبالغة بمقدار ثلاثة واثنين من عشرة نقطة مئوية الموضّحة في أساس الاستنتاج المتحفظ، لم يلفت انتباهنا شيء يجعلنا نعتقد أن نسبة الإشغال تبتعد جوهريًا عن التعريف المفصح عنه». ولو الآثار جوهرية ومنتشرة، الاستنتاج معارض، مش متحفظ. ولو ما قدرتش تحصل على دليل كافٍ ومناسب، تحفّظ لو الآثار المحتملة جوهرية وغير منتشرة، وامتنع عن إبداء استنتاج لو الآثار المحتملة جوهرية ومنتشرة. وطمأنة غامضة فوق تحريف مقاس بتضلّل المستخدمين؛ ما بتعالجش التحريف.",
+  "وفخ الصياغة إنك تقول «الإشغال طالع» وخلاص، من غير ما توضّح: مشغول بمين؟ ومن أي قاعدة متاحة؟ وبأي تعريف؟ لأن النسبة ممكن تطلع حتى لو المبيعات الحقيقية ما اتحسنتش، لو البسط مش معرّف والمقام مش موضّح. عرّف الطرفين الأول، وبعدين احتفل بالنسبة.",
+  "وفي بيئة سعودية، لما تتولى ارتباط تأكيد على مؤشر زي ده، نفس الانضباط بينطبق بره الفنادق على قطاعات تانية: مؤشر إشغال أو استخدام أو خدمة منشور لمستخدمين هيعتمدوا عليه محتاج معايير ملائمة ومجتمع معرّف ودليل كافٍ ومناسب، سواء الموضوع غرف أو أسرّة أو مقاعد أو طلبات مكتملة. التسمية والقطاع بيتغيروا؛ منطق التأكيد لأ. وحيث مؤشر بيغذّي تعهد أو ترخيص أو تقرير عام، اتأكد إن الإدارة عرّفت المجتمع في المعايير، شامل إيه مستبعد وليه. المستخدمين ما يقدروش يعدّلوا لاستبعادات عمرهم ما اتقالهم عنها.",
+  "وقبل ما تأكّد أي مؤشر، اسأل: هل المعايير ملائمة وكاملة وموثوقة ومحايدة ومفهومة، وهتكون متاحة للمستخدمين المقصودين؟ وبالنسبة لنسبة الإشغال دي تحديدًا، أعدت حسابها من المصدر، مصحح البسط والمقام؟ دليلي كافٍ ومناسب مش دائري؟ وقررت ملاءمة المعايير وإتاحتها والتصحيح وكفاية الدليل والانتشار قبل اختيار شكل الاستنتاج؟ ولو المعايير فشلت في الموثوقية، اطلب من الإدارة توضّح التعريف وتعتمده وتفصح عنه، وبعدين أعد تقييم الملاءمة والإتاحة قبل جمع دليل أكتر. إجراءات أكتر فوق بسط غير معرّف بس بتقيس الغموض بدقة أكبر.",
+  "وأخطاء متكررة: تقبل معايير لأن الإدارة أصدرتها، أو تقسم على طاقة إجمالية شاملة ليالي غير متاحة، أو تحسب ليالي مجانية مبيعات، أو تدعم عدد بإيراد جاي من نفس السجلات الأساسية، أو تعامل الاستفسار لوحده ككافٍ، أو تختار استنتاج من الحجم لوحده.",
+  "رتّب الشغل في سلّم: اختبر ملاءمة المعايير وإتاحتها للمستخدمين المقصودين الأول واعلن أي تعريف موضّح مفترض، ثم، في حالة الإشغال دي، أعد الحساب من البيانات الأساسية، ثم اجمع دليل كافٍ ومناسب واحكم على نتائجه، ثم قرر التصحيح وكفاية الدليل وانتشار أي آثار أو آثار محتملة، وبعدين بس اكتب الاستنتاج اللي القرارات دي بتوصله.",
+  "والصورة الذهنية لوحة نتائج. المعايير هي قوانين اللعبة، وإعادة الحساب هي إعادة عدّ الأهداف من سجل المباراة، والدليل الدائري هو سؤال لوحة النتائج هل لوحة النتائج صح. التأكيد بيبدأ لما تسيب اللوحة وتتحقق من السجل."
+ ],
+ "segs_en": [
+  "Imagine a hotel manager saying: \"Our occupancy rate is 86.4 percent, and rooms revenue agrees to the system, so the indicator is supported.\" You ask: \"What counts as occupied, what was available for sale, and who recomputed the count from source?\" Agreement with revenue is not recomputation.",
+  "On Audit Dose, the KPI Assurance Lab asks you to assure one non-financial indicator yourself: a fictional hotel occupancy rate, in a limited assurance engagement under ISAE 3000, where the criteria are the hotel's own definition of the indicator. The company and figures are entirely fictional.",
+  "The boundary comes before any procedure: before acceptance, the practitioner assesses whether the criteria are suitable, judged by five characteristics, and, separately, whether they will be available to intended users. Suitability and availability are different tests: a sound definition users cannot see still fails, and a published definition that does not pin down the calculation still fails. If the definition as written is unsuitable, correcting the number later does not cure that. In this case, assume management clarifies and adopts the definition and discloses it to intended users; management owns the definition, and the practitioner evaluates it — the practitioner does not adopt it for management.",
+  "Step one in the lab asks you to check the five suitability characteristics: relevant, complete, reliable, neutral and understandable. Alongside those five checks — not as a sixth characteristic — assess whether the criteria will be available to intended users. In the lab reliability fails as applied, and the same silence also undermines completeness and understandability, because users cannot tell what the indicator includes. Keep a note on each characteristic separately, because a definition can be relevant and understandable while quietly failing reliability. A single overall impression lets the strong characteristics carry the failing one.",
+  "The failing characteristic is reliability. The definition never says whether complimentary nights count as occupied, so two practitioners measuring the same data could reach different numbers. Reliable criteria allow reasonably consistent measurement of the subject matter; a criterion whose calculation is not defined tightly enough for that cannot carry assurance, however sensible it sounds. So the lab can only proceed on a stated assumption, made before any recomputation: an assumed clarified definition under which occupied means nights sold for consideration, excluding complimentary nights, and available means gross capacity excluding nights unavailable for sale. The original definition fails reliability; the clarified definition may be suitable in substance, but no conclusion can be issued against it unless management adopts it and it is available to intended users — non-disclosure is an availability failure, and does not by itself make a suitable definition unsuitable.",
+  "Step two, only under that assumed clarified definition, is recomputation from underlying data, correcting both sides of the division. Nights unavailable for sale leave the denominator, and complimentary nights that were not sales leave the numerator, before any percentage is calculated. Correcting only one side is a half-recomputation and can mislead in either direction. Removing complimentary nights while keeping renovation nights in the base understates; removing renovation while keeping complimentary overstates.",
+  "Step three is choosing evidence that actually supports the count. Reperforming the count from booking records, inspecting the complimentary-rooms log and the renovation list with closure dates, and observing the night-audit close can support parts of the indicator from source. Match each procedure to the part of the fraction it supports: the complimentary log the numerator adjustment, the renovation list the denominator adjustment, and reperformance the count itself; none substitutes for another.",
+  "Two procedures are not sufficient on their own. Enquiry of the revenue manager helps explain the definition, but on its own it is not sufficient appropriate evidence of how it was applied. And agreeing rooms revenue to the property system is circular, because the revenue and the occupancy count are drawn from the same underlying records, so their agreement does not corroborate the count from a separate source. Circularity is easy to miss because the numbers genuinely agree. Agreement between two outputs drawn from the same records supports consistency of arithmetic, not truth of the count, and consistency was never the assertion in doubt.",
+  "A plan on its own is not evidence, and planning a procedure does not make it sufficient. Sufficiency is judged on the results procedures actually produce, so a ticked box that returns a weak or circular result has not become evidence because it was planned with good intentions. Evaluate all the information obtained, including information that contradicts the indicator, not only the information that supports it. So record results, not intentions, in the assurance file: what each procedure returned, what it supported, and what remains unsupported — sufficient appropriate evidence, judged on quantity and quality together. A plan is a promise to gather evidence; evidence is cumulative — it includes all relevant information obtained, including information that contradicts the reported count, and weak evidence is still evidence, just insufficient or inappropriate.",
+  "Step four reaches the conclusion through decisions in order, not from size alone. First, are the criteria suitable and will they be available to intended users — has management adopted the clarified definition and disclosed it? Second, is the subject-matter information corrected, and is the evidence sufficient and appropriate? Third, if a material misstatement remains, are its effects pervasive, judged by their effect on the rate itself and on the related disclosures about its definition and base, or are they material but not pervasive? The same ordering applies to evidence you cannot obtain: judge the possible effects on the rate and its disclosures.",
+  "A fictional example, with invented figures for teaching only, following the lab case: a 400-room hotel for a full year has gross capacity of 146,000 room-nights, because 400 multiplied by 365 equals 146,000. Of those, 4,000 nights were rooms under renovation and unavailable for sale, so nights available for sale are 142,000, because 146,000 minus 4,000 equals 142,000.",
+  "Under that assumed clarified definition, recalculate: reported occupied nights are 126,144, including 8,000 complimentary nights for staff and guests, so nights actually sold are 118,144, because 126,144 minus 8,000 equals 118,144. The occupancy rate recalculated under the assumed definition is 118,144 divided by 142,000, which equals 83.2 percent, against 86.4 percent reported.",
+  "Under the assumed definition, the overstatement is 3.2 percentage points, because 86.4 minus 83.2 equals 3.2, and that exceeds the materiality of 2.0 points set by the practitioner in the case. That figure is the practitioner's judgement for intended users, and materiality is judged qualitatively as well as by size. And evaluate uncorrected misstatements in aggregate, other than those that are clearly trivial, not one by one in isolation.",
+  "In application, an unmodified limited-assurance conclusion needs all of these: suitable criteria that are available to intended users, the corrected indicator, and sufficient appropriate evidence — correcting the number alone cures neither unsuitable criteria nor a limitation on the evidence available — and before treating that as a scope limitation, try alternative procedures. Limited-assurance procedures are less extensive than those for reasonable assurance, but the evidence obtained must still be sufficient and appropriate, and the negative form of the conclusion does not lower that need. If the effects of a material misstatement are not pervasive, the conclusion is qualified, in full negative form, for example: \"Based on the procedures performed and the evidence obtained, except for the effect of the 3.2-point overstatement described in the Basis for Qualified Conclusion, nothing has come to our attention that causes us to believe the occupancy rate departs materially from the disclosed definition.\" If the effects are material and pervasive, the conclusion is adverse, not qualified. If sufficient appropriate evidence cannot be obtained, qualify when the possible effects are material but not pervasive, and disclaim a conclusion when the possible effects are material and pervasive. Vague reassurance over a measured misstatement misleads users; it does not cure the misstatement.",
+  "The wording trap is \"occupancy is up\" without saying occupied by whom, out of what available base, under whose definition. A percentage with an undefined numerator and a silent denominator can rise while nothing sold improves. Define both sides before you celebrate the rate.",
+  "In a Saudi setting, when you undertake an assurance engagement over such an indicator, the same discipline travels beyond hotels: an occupancy, utilisation or service indicator published for users who will rely on it needs suitable criteria, a defined population and sufficient appropriate evidence, whether the subject is rooms, beds, seats or completed requests. The label changes; the assurance logic does not. Where an indicator feeds a covenant, a licence or public reporting, check that management has defined the population in the criteria, including what is excluded and why. Users cannot adjust for exclusions they were never told about.",
+  "Before assuring any indicator, ask: are the criteria relevant, complete, reliable, neutral and understandable, and will they be available to intended users? For this occupancy rate, did I recompute it from source, correcting numerator and denominator? Is my evidence sufficient and appropriate rather than circular? And have I decided criteria suitability and availability, correction, evidence sufficiency and pervasiveness before choosing the conclusion form? If the criteria fail reliability, ask management to clarify and adopt the definition and disclose it, then reassess suitability and availability before gathering more evidence. More procedures over an undefined numerator only measure the ambiguity more precisely.",
+  "Recurring errors: accepting criteria because management issued them, dividing by gross capacity including unavailable nights, counting complimentary nights as sales, supporting a count with revenue drawn from the same underlying records, treating enquiry alone as sufficient, and choosing a conclusion from size alone.",
+  "Organise the work as a ladder: first test the suitability of the criteria and their availability to intended users, and state any assumed clarified definition; then, for this occupancy case, recompute from underlying data; then gather sufficient appropriate evidence and judge its results; then decide correction, evidence sufficiency and the pervasiveness of any effects or possible effects; and only then write the conclusion those decisions lead to.",
+  "The mental image is a scoreboard. The criteria are the rules of the game, recomputation is recounting the goals from the match record, and circular evidence is asking the scoreboard whether the scoreboard is right. Assurance starts when you leave the scoreboard and check the record."
+ ]
+}
