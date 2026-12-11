@@ -1,0 +1,225 @@
+{
+ "num": 99,
+ "slug": "judgement-cases",
+ "chip": "Judgement Cases",
+ "code_full": "Judgement Cases",
+ "file": "99-حالات الحكم المهني.mp4",
+ "ar": {
+  "title": "حالات الحكم المهني — ميزان بكفتين",
+  "take_text": "حمّل الكفتين، وفسّر ليه جهة أتقل، واكتب إيه يرجّعها.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "السيطرة انتقلت إمتى؟"
+     ],
+     [
+      "✓",
+      "سبع حالات بمستوى الخبراء"
+     ],
+     [
+      "!",
+      "مش اختبار حفظ بإجابة واحدة"
+     ]
+    ],
+    "head": "الفاتورة والدفع مش كفاية"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "استنتاج ودليل حاسم ومخالف"
+     ],
+     [
+      "✓",
+      "إيه الدليل اللي يغيّر قرارك؟"
+     ],
+     [
+      "✓",
+      "افصل الإيراد والذمة والضريبة"
+     ]
+    ],
+    "head": "التزم قبل الإجابة النموذجية"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "الحاسم بيجاوب السؤال بالظبط"
+     ],
+     [
+      "!",
+      "الفاتورة والدفع ما بيحسموش الفترة"
+     ],
+     [
+      "✓",
+      "فوترة واحتفاظ: كل الشروط معًا"
+     ]
+    ],
+    "head": "اوزن الدليل المخالف"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "480 ألفًا + ضريبة 72 = 552 ألفًا"
+     ],
+     [
+      "✓",
+      "إيراد يناير، وضريبة ديسمبر ممكنة"
+     ],
+     [
+      "✓",
+      "مخصص: 3.1م × 60% = 1.86م"
+     ]
+    ],
+    "head": "مثال افتراضي بالأرقام"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "كل نتيجة لوحدها، ثم التجميع"
+     ],
+     [
+      "!",
+      "ادعاء مش حقيقة ثابتة"
+     ]
+    ],
+    "head": "قبل ما تكشف الإجابة"
+   }
+  ]
+ },
+ "en": {
+  "title": "Judgement Cases — Evidence on Both Pans",
+  "take_text": "Load both pans, explain why one is heavier, write what would tip it back.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "When did control actually pass?"
+     ],
+     [
+      "✓",
+      "Seven senior-level cases"
+     ],
+     [
+      "!",
+      "Not a one-answer memory quiz"
+     ]
+    ],
+    "head": "Invoice and payment are not enough"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Conclusion, decisive, contrary"
+     ],
+     [
+      "✓",
+      "What would change your decision?"
+     ],
+     [
+      "✓",
+      "Separate revenue, receivable, VAT"
+     ]
+    ],
+    "head": "Commit before the model answer"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Decisive answers the exact question"
+     ],
+     [
+      "!",
+      "Invoice + payment do not settle period"
+     ],
+     [
+      "✓",
+      "Bill-and-hold: every condition"
+     ]
+    ],
+    "head": "Weigh the contrary evidence"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "480k + VAT 72k = 552k"
+     ],
+     [
+      "✓",
+      "January revenue, December VAT possible"
+     ],
+     [
+      "✓",
+      "Allowance: 3.1m x 60% = 1.86m"
+     ]
+    ],
+    "head": "Fictional example in numbers"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Each consequence, then aggregate"
+     ],
+     [
+      "!",
+      "An allegation is not established fact"
+     ]
+    ],
+    "head": "Before you reveal the answer"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل زميل بيقولك: «الفاتورة بتاريخ ديسمبر والعميل دفع بالكامل، يبقى البيع إيراد ديسمبر أكيد». فتسأله: «والسيطرة انتقلت إمتى، وإيه الدليل اللي بيشاور في الاتجاه التاني؟» الوقفة دي، قبل ما تفتح أي إجابة نموذجية، هي بالظبط اللي حالات الحكم المهني بتدرّبك عليها.",
+  "في جرعة مراجعة، صفحة تقييمات الحكم المهني فيها سبع حالات بمستوى المراجعين ذوي الخبرة: أدلة إيراد، وحالة تقديرات بمؤشرات تحيّز إدارة، ومراجعة ملف، وتحقيق جنائي في اختلاس نقدي مشتبه به، واستمرارية داخل مجموعة، وعيادة الشك المهني وتحيّز الإدارة، وحالة ادعاء غش مشتبه فيه تحت معيار الغش المعدّل. وكل الشركات والأرقام هناك افتراضية.",
+  "والحدود مهمة: ده مش اختبار حفظ بإجابة واحدة. في كل حالة الأدلة مش كلها بتشاور في نفس الاتجاه، فاستنتاج يتجاهل الدليل المخالف ما خلّصش شغله مهما بان واثق. إنت بتتدرّب على الحكم وسط تعارض، مش على التذكّر.",
+  "قبل ما تفتح الإجابة النموذجية، التزم كتابة بأربعة أمور: استنتاجك، والدليل الحاسم، والدليل المخالف اللي كان عليك وزنه، وما الدليل الإضافي الذي كان سيغيّر قرارك. والإجابة النموذجية ودليل التصحيح ما بيتفتحوش إلا بعد ما تكتب استنتاجك، وهو أول الأمور الأربعة. اكتب بجمل كاملة، مش كلمات مفتاحية، لأن الجملة بتكشف فجوة الكلمة بتخبيها. ولو ما قدرتش تكمّل الجملة، المكان الناقص ده هو بالظبط اللي الحالة بتختبره.",
+  "ابدأ بالاستنتاج، وخليه قابل للفصل. في حالة الإيراد، الإيراد والذمة المدينة وضريبة المخرجات ثلاث نتائج تُقرر كل على حدة، مش حكم واحد متجمّع. كلمة واحدة زي «اعكسها» بتخبي ثلاثة اختبارات مختلفة وغالبًا بتغلط في واحد منهم على الأقل. والفصل بيحمي كمان تفكير الأهمية النسبية، لأن كل نتيجة ممكن تكون جوهرية أو لأ لوحدها؛ وبعدين ارجع جمّع التحريفات غير المصححة وقيّمها فرديًا ومجمعة، كميًا ونوعيًا، قبل ما تستنتج على القوائم كلها.",
+  "بعدين سمِّ الدليل الحاسم، يعني الدليل اللي بيحسم السؤال فعلًا. شرط عقد إن السيطرة تنتقل عند التسليم، مقروء مع إشعار تسليم موقّع من العميل وسجل شحن الشركة نفسه، بيحسم الفترة. وتاريخ الفاتورة لوحده ما يقدرش يتجاوز شرط النقل ده. والحاسم مش معناه الأحدث، ولا الأعلى صوتًا، ولا الأكثر رسمية في الشكل. معناه الدليل اللي بيجاوب السؤال المطروح بالظبط، من مصدر عنده أقل سبب وفرصة يشكّل الإجابة.",
+  "وبعدين اوزن الدليل المخالف بصدق بدل ما تمسحه. فاتورة صدرت في ديسمبر ودفع كامل من غير شكوى بيدعموا إن بيع حقيقي وجد واتسدد، لكنهم ما بيثبتوش السيطرة انتقلت إمتى، فما بيحسموش الفترة. الدليل المخالف الكويس بيتجاوب عليه، مش بيتتجاهل. ووزن الدليل المخالف بيضبط كمان مؤشرات التحيّز. مكافأة مرتبطة بالربح أو تحرير مخصص محدد في السنة اللي فاتت ما بيثبتش إن رقم السنة دي غلط، لكنه بيرفع الخطر اللي بتخصصه والتأييد اللي بتطلبه.",
+  "والالتزام الرابع هو الانضباط اللي أغلب الناس بتعدّيه: قول إيه اللي يغيّر قرارك. إشعار استلام موقّع في ديسمبر، أو ترتيب فوترة واحتفاظ بالبضاعة مستوفي كل الشروط — سبب جوهري للاحتفاظ، وبضاعة محددة لوحدها كبتاعة العميل، وجاهزة للنقل الفعلي، والبائع ما يقدرش يستخدمها ولا يوجّهها لعميل تاني — ممكن يغيّر إجابة الإيراد، ولازم كمان يفسّر سجل الشحن. وخلي المحفّز قابل للملاحظة ومؤرخ، مش إحساس. «تسوية موقّعة بتتنفذ بعد نهاية السنة» تقدر تتحقق منها؛ «راحة أكتر» لأ، ومحفّزات غير قابلة للتحقق عمرها ما بتغيّر قرار فعلًا.",
+  "وعبر الحالات السبع نفس العادة بتتكرر بلبس مختلف: نسبة موحّدة على رصيد متنازع عليه، واستنتاج ملف أوسع من دليله، وإلغاءات مركّزة على ورديات شخص واحد، وخطاب دعم لا يُلزم، وثلاثة تفسيرات مريحة ولا دليل مستقل واحد، وادعاء ما ينفعش يبقى اتهام قبل حماية الأدلة. ولاحظ كم مرة العيب بيكون منهج قبل ما يكون حساب. استفسار مقبول لوحده كدليل كافٍ، أو استنتاج أوسع من ملفه، أو خطاب معامل كملزم، هينتج أرقام غلط بثبات، حتى مع حساب كامل.",
+  "واقرا دليل التصحيح كمراية، مش كدرجة. هو بيفصل الائتمان الكامل والجزئي ولسه لأ، وغالبًا بيبيّن إن الإجابة الجزئية جابت العنوان صح لكن جمّعت نتيجة، أو فاتها مؤشر تحيّز، أو عاملت الاستفسار لوحده كدليل كافٍ. الفجوة دي هي هدف تدريبك الجاي. واستخدم الائتمان الجزئي تشخيصيًا: أعد كتابة الطرف اللي فاتك بس، بصيغة الالتزامات الأربعة، قبل ما تنقل للحالة الجاية. إعادة قراءة الإجابة النموذجية كلها بتحسسك بالتعلّم؛ إعادة كتابة الطرف الناقص هي التعلّم.",
+  "مثال افتراضي بأسماء وأرقام مخترعة للتعليم فقط، بروح الحالة الأولى: موزّع سجّل بيعًا بمبلغ أربعمئة وثمانين ألف ريال مضافًا إليه الضريبة في تسعة وعشرين ديسمبر، والتسليم اتوقّع عليه في اثنين يناير، والعميل دفع بعدين خمسمئة واثنين وخمسين ألفًا بالكامل. عنصر الضريبة اثنان وسبعون ألفًا، لأن أربعمئة وثمانين ألفًا في خمسة عشر بالمئة يساوي اثنين وسبعين ألفًا، والمجموع خمسمئة واثنان وخمسون ألفًا.",
+  "اشتغل على النتائج الثلاث منفصلة. إيراد أربعمئة وثمانين ألفًا يخرج من سنة ديسمبر لأن السيطرة انتقلت عند تسليم يناير، والبضاعة ترجع للمخزون وتكلفة المبيعات تتعكس. والذمة المدينة تتوقف على شروط السداد: حق غير مشروط يعني ذمة والتزام تعاقدي، ومشروط بالتسليم يعني القيد المدين يتعكس؛ وعلى الوقائع دي مش أصل تعاقدي، لأن الأصل التعاقدي بيظهر بس بعد النقل، قبل ما الحق في السداد يبقى غير مشروط. وضريبة المخرجات تفضل في ديسمبر لو الفاتورة الضريبية هي أسبق نقطة ضريبية.",
+  "وكمل بمثال افتراضي تاني من حالة التقديرات: رصيد متنازع عليه بثلاثة ملايين ومئة ألف، مخصصه بنسبة موحّدة اثنين بالمئة يساوي اثنين وستين ألفًا، لأن ثلاثة ملايين ومئة ألف في اثنين بالمئة يساوي اثنين وستين ألفًا. ولو، لمجرد عرض الحساب، الاسترداد أربعين بالمئة، المخصص يبقى ثلاثة ملايين ومئة ألف في ستين بالمئة، يساوي مليونًا وثمانمئة وستين ألفًا. والأربعين بالمئة دي توضيح مبسّط فقط — بيتجاهل الاستردادات الجزئية والتوقيت والخصم وأي ضمانات — ومفيش نسبة قابلة للاستخدام قبل ما الدليل يدعم مدخلاتها.",
+  "وفي التطبيق، اكتب التزاماتك الأربعة قبل ما تبص على استنتاج أي حد تاني، في الصفحة وفي الملفات الحقيقية على حد سواء. أول ما تشوف إجابة نموذجية، ما تعودش تقدر تعرف هل كنت هتوصلها، وقيمة الحالة التدريبية بتختفي بهدوء. وفي ارتباط حقيقي، الالتزام المكتوب ده هو كمان أثر مراجعتك. المراجع يقدر يشوف استنتجت إيه، على أي دليل، وإيه كان يغيّره، بدل ما يعيد بناء منطقك من رقم نهائي.",
+  "وفخ الصياغة هو «الأدلة تدعم استنتاجي» وإنت سارد بس الأدلة اللي متفقة معاك. دعم عمره ما قابل الدليل المخالف ده انتقاء، مش حكم. قول بدل كده إيه الدليل الحاسم، وإيه اللي شاور بعيد، وليه الأول رجّح على التاني.",
+  "وفي بيئة سعودية، خلي النتيجة المحلية منفصلة بنفس الطريقة: فاتورة ضريبية في ديسمبر ممكن تثبّت فترة الضريبة بينما الإيراد بتاع يناير، وخطاب دعم مجموعة ممكن يوجد بينما التصنيف والإفصاح لسه فاشلين. الحقائق المحلية بتغيّر النتائج؛ مش بتعذر تجميعها. ونفس الفصل بينطبق على القانون والإفصاح: واجب بيتحفّز بالخسائر، وتنازل مؤرخ بعد نهاية الفترة، والتزام إفصاح، ثلاثة أسئلة. إجابة واحد بحماس ما بتجاوبش الاتنين التانيين.",
+  "وقبل ما تكشف أي إجابة نموذجية، اسأل: كتبت استنتاج بيقرر كل نتيجة لوحدها؟ سمّيت دليل حاسم، مش دليل مألوف بس؟ وزنت اللي بيشاور في الاتجاه التاني؟ وقلت بصراحة إيه الدليل الجديد اللي يغيّر رأيي؟ ولو أي إجابة لأ، خليك في الحالة شوية أطول؛ عدم الراحة ده هو التدريب شغال. الكشف بدري بيحوّل تمرين حكم لتمرين قراءة، والقراءة لوحدها نادرًا ما بتغيّر سلوك الملف.",
+  "وأخطاء متكررة: تفتح الإجابة النموذجية الأول، أو تستنتج من الفاتورة والدفع بس، أو تسمّي قيد مدين مفوتر أصل تعاقدي قبل النقل، أو تعكس الضريبة مع الإيراد تلقائيًا، أو تقبل نسبة موحّدة لرصيد متنازع عليه، أو تعامل ادعاء كحقيقة ثابتة عن مين عملها.",
+  "رتّب العادة في سلّم: اقرا كل الأدلة، وافصل النتائج، والتزم باستنتاج، وسمِّ الدليل الحاسم، واوزن الدليل المخالف، وقول إيه اللي يغيّر قرارك، وبعدين بس قارن نفسك بدليل التصحيح.",
+  "والصورة الذهنية ميزان بأدلة في الكفتين. حكم ضعيف بيحمّل كفة واحدة ويسمّي الميل استنتاج. وحكم خبير بيحمّل الكفتين، وبيفسّر ليه جهة أتقل، وبيكتب إيه الوزن اللي يرجّعها."
+ ],
+ "segs_en": [
+  "Imagine a colleague saying: \"The invoice is dated December and the customer paid in full, so the sale is clearly December revenue.\" You ask: \"And when did control pass, and what evidence points the other way?\" That pause, before you open any model answer, is exactly what the judgement cases train.",
+  "On Audit Dose, the Senior Judgement Assessments page holds seven senior-level cases: revenue evidence, an estimates case with management-bias indicators, a file review, a forensic investigation into suspected cash skimming, a group going-concern case, a professional-scepticism and management-bias clinic, and a suspected-fraud allegation under the revised fraud standard. Every company and figure there is fictional.",
+  "The boundary matters: this is not a quiz with one memorised answer. In each case the evidence does not all point the same way, so a conclusion that ignores the contrary evidence has not finished the job, however confident it sounds. You are practising judgement under conflict, not recall.",
+  "Before opening the model answer, you commit in writing to four things: your conclusion, the decisive evidence, the contrary evidence you had to weigh, and what additional evidence would change your decision. The model answer and marking guide unlock only after you have written your conclusion, the first of the four. Write in full sentences, not keywords, because a sentence exposes a gap that a keyword hides. If you cannot finish the sentence, that unfinished place is precisely what the case is testing.",
+  "Start with the conclusion, and make it separable. In the revenue case, revenue, the receivable and output VAT are three consequences decided separately, not one bundled verdict. A single word like \"reverse it\" hides three different tests and usually gets at least one of them wrong. Separation also protects materiality thinking, because each consequence can be material or not on its own; then bring the uncorrected misstatements back together and assess them individually and in aggregate, quantitatively and qualitatively, before concluding on the statements as a whole.",
+  "Next, name the decisive evidence, meaning the evidence that actually settles the question. A contract term that control passes on delivery, read with a customer-signed delivery note and the company's own dispatch log, decides the period. The invoice date alone cannot override that transfer term. Decisive does not mean most recent, loudest, or most official-looking. It means the evidence that answers the exact question asked, from a source with the least reason and opportunity to shape the answer.",
+  "Then weigh the contrary evidence honestly instead of deleting it. An invoice issued in December and full payment without complaint support that a genuine sale existed and was settled, but they do not prove when control transferred, so they do not settle the period. Good contrary evidence is answered, not ignored. Weighing contrary evidence also disciplines bias indicators. A profit-linked bonus or a prior-year release of a specific allowance does not prove this year's number wrong, but it raises the risk you assign and the corroboration you demand.",
+  "The fourth commitment is the discipline most people skip: state what would change your decision. A signed December goods-received note, or a bill-and-hold arrangement meeting every condition — a substantive reason for holding the goods, the goods identified separately as the customer's, ready for physical transfer, and the seller unable to use them or direct them to another customer — could change the revenue answer, and it would also have to explain away the dispatch log. Make the trigger observable and dated, not a feeling. 'A signed settlement being met after year end' can be checked; 'more comfort' cannot, and uncheckable triggers never actually change a decision.",
+  "Across the seven cases the same habit repeats in different clothing: a flat rate applied to a disputed balance, a file conclusion wider than its evidence, voids concentrated on one person's shifts, a support letter that does not bind, three comfortable explanations with no independent proof, and an allegation that must not become an accusation before evidence is protected. Notice how often the defect is method before it is arithmetic. Enquiry accepted alone as sufficient evidence, a conclusion wider than its file, or a letter treated as binding will produce wrong numbers reliably, even with perfect calculation.",
+  "Read the marking guide as a mirror, not a score. It separates full credit, partial credit and not yet, and it usually shows that the partial answer got the headline right but bundled a consequence, missed a bias indicator, or treated enquiry alone as sufficient evidence. That gap is your next training target. Use partial credit diagnostically: rewrite only the limb you missed, in the four-commitment form, before moving to the next case. Re-reading the whole model answer feels like learning; rewriting the missing limb is learning.",
+  "A fictional example, with invented names and numbers for teaching only, taken in the spirit of the first case: a distributor records a sale of SAR 480,000 plus VAT on 29 December, delivery is signed for on 2 January, and the customer later pays SAR 552,000 in full. The VAT element is SAR 72,000, because 480,000 multiplied by 15 percent equals 72,000, and 480,000 plus 72,000 equals 552,000.",
+  "Work the three consequences separately. Revenue of SAR 480,000 leaves the December year because control passed on January delivery, and the goods return to inventory with cost of sales reversed. The receivable depends on payment terms: unconditional right, receivable plus contract liability; conditional on delivery, the debit is reversed; on these facts it is not a contract asset, because a contract asset arises only after transfer, before the right to payment becomes unconditional. Output VAT stays in December if the tax invoice is the earliest tax point.",
+  "Continue with a second fictional illustration from the estimates case: a disputed balance of SAR 3.1 million provided at a flat 2 percent gives SAR 62,000, because 3,100,000 multiplied by 2 percent equals 62,000. If, purely to show the arithmetic, recovery were 40 percent, the allowance would be 3,100,000 multiplied by 60 percent, which equals SAR 1,860,000. That 40 percent is a simplified illustration only — it ignores partial recoveries, timing, discounting and any collateral — and no rate is usable until evidence supports its inputs.",
+  "In application, write your four commitments before you look at anyone else's conclusion, on the page and in real files alike. Once you have seen a model answer, you can no longer tell whether you would have reached it, and the training value of the case quietly disappears. On a real engagement, that written commitment is also your review trail. A reviewer can see what you concluded, on what evidence, and what would have changed it, instead of reconstructing your reasoning from a final number.",
+  "The wording trap is \"the evidence supports my conclusion\" when you have listed only the evidence that agrees with you. Support that has never met the contrary evidence is selection, not judgement. Say instead which evidence was decisive, which pointed away, and why the first outweighed the second.",
+  "In a Saudi setting, keep the local consequence separate in the same way: a December tax invoice can fix the VAT period while revenue belongs in January, and a group support letter can exist while classification and disclosure still fail. Local facts change the consequences; they do not excuse bundling them. The same separation applies to law and disclosure: a duty triggered by losses, a waiver dated after the period end, and a disclosure obligation are three questions. Answering one warmly does not answer the other two.",
+  "Before you reveal any model answer, ask: have I written a conclusion that decides each consequence separately? Have I named decisive evidence, not just familiar evidence? Have I weighed what points the other way? And have I stated, concretely, what new evidence would change my mind? If any answer is no, stay on the case a little longer; that discomfort is the training working. Revealing early converts a judgement exercise into a reading exercise, and reading alone rarely changes file behaviour.",
+  "Recurring errors: opening the model answer first, concluding from the invoice and payment alone, calling an invoiced debit a contract asset before transfer, reversing VAT with revenue automatically, accepting a flat rate for a disputed balance, and treating an allegation as established fact about who did it.",
+  "Organise the habit as a ladder: read all the evidence, separate the consequences, commit to a conclusion, name the decisive evidence, weigh the contrary evidence, state what would change your decision, and only then compare yourself with the marking guide.",
+  "The mental image is a balance with evidence on both pans. A weak judgement loads only one pan and calls the tilt a conclusion. A senior judgement loads both, explains why one side is heavier, and writes down what weight would tip it back."
+ ]
+}

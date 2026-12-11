@@ -1,0 +1,225 @@
+{
+ "num": 100,
+ "slug": "ipe-lab",
+ "chip": "IPE Lab",
+ "code_full": "IPE Lab",
+ "file": "100-مختبر معلومات المنشأة.mp4",
+ "ar": {
+  "title": "مختبر IPE — الخريطة ووسيلة إيضاحها",
+  "take_text": "المعايير هي حدود التقرير؛ من غيرها ما تعرفش بيغطي إيه.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "اتفاق الإجمالي مش اكتمال"
+     ],
+     [
+      "✓",
+      "IPE: تقرير أو جدول أو ملف"
+     ],
+     [
+      "!",
+      "قياسي بيوصف الشكل مش الصحة"
+     ]
+    ],
+    "head": "الإجمالي المطبوع مش اختبار"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "مجموعة وحالة وأساس وتاريخ قطع"
+     ],
+     [
+      "✓",
+      "اجمع وقارن: بنود وإجمالي وأستاذ"
+     ],
+     [
+      "✓",
+      "اكتمال وصلاحية في الاتجاهين"
+     ]
+    ],
+    "head": "المعايير تعريف المجتمع"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "مصدر ومعايير واتجاهان ودقة"
+     ],
+     [
+      "✓",
+      "أثر على التقدير ثم استنتاج"
+     ],
+     [
+      "!",
+      "لا استنتاج قبل قياس أثر التقدير"
+     ]
+    ],
+    "head": "قالب الست خطوات"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "87.1م أستاذ، بنود 86.2م"
+     ],
+     [
+      "✓",
+      "فجوة اكتمال 900 ألف منفصلة"
+     ],
+     [
+      "✓",
+      "خسارة ائتمان: 2.0895م إلى 4.5075م"
+     ]
+    ],
+    "head": "مثال افتراضي بالأرقام"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "مين شغّله وبأي معايير؟"
+     ],
+     [
+      "!",
+      "عينة أكبر من مجتمع مجهول"
+     ]
+    ],
+    "head": "قبل ما تستخدم التقرير"
+   }
+  ]
+ },
+ "en": {
+  "title": "IPE Lab — Read the Map Legend First",
+  "take_text": "Parameters are the report borders; without them you do not know its coverage.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "Total agreeing is not completeness"
+     ],
+     [
+      "✓",
+      "IPE: report, schedule or spreadsheet"
+     ],
+     [
+      "!",
+      "Standard describes form, not correctness"
+     ]
+    ],
+    "head": "A printed total is not a test"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Group, status, basis, cut-off"
+     ],
+     [
+      "✓",
+      "Foot: lines, printed total, ledger"
+     ],
+     [
+      "✓",
+      "Completeness and validity, both ways"
+     ]
+    ],
+    "head": "Parameters define the population"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Source, parameters, both directions"
+     ],
+     [
+      "✓",
+      "Estimate effect, then conclusion"
+     ],
+     [
+      "!",
+      "No conclusion before estimate effect"
+     ]
+    ],
+    "head": "The six-step template"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Ledger 87.1m, lines 86.2m"
+     ],
+     [
+      "✓",
+      "Separate 900k completeness gap"
+     ],
+     [
+      "✓",
+      "ECL rises 2.0895m to 4.5075m"
+     ]
+    ],
+    "head": "Fictional example in numbers"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Who ran it, with what parameters?"
+     ],
+     [
+      "!",
+      "Bigger sample, undefined population"
+     ]
+    ],
+    "head": "Before using any report"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل مساعد بيقولك: «إجمالي تقرير الأعمار متطابق مع الأستاذ بالظبط، فوثّقته كمختبَر وسليم». فتسأله: «جمعت السطور بنفسك، وإيه المعايير اللي طلّعت التقرير ده؟» إجمالي مطبوع متطابق ممكن يقعد فوق سطور ناقصة.",
+  "وIPE يعني معلومات من إنتاج المنشأة ناوي تستخدمها كدليل مراجعة: تقرير نظام، وكمان كشف أو مستخرج أو جدول أو ملف المنشأة جهزته. في جرعة مراجعة، معمل IPE ثلاث مراحل على تقرير أعمار ذمم افتراضي مبني عليه تقدير خسائر ائتمانية متوقعة، والشركة وكل الأرقام افتراضية بالكامل.",
+  "والحد بسيط: تقرير قياسي بيوصف شكله، مش صحته. مراجعة الإدارة واعتمادها للتقرير، أو كونه مولّد من النظام، ما بيحلّش محل اختبارك بنفسك هل هو موثوق وكامل ودقيق ومفصّل كفاية لغرضك.",
+  "في المرحلة الأولى بتراجع ورقة عمل مساعد من سبع خطوات وتلاقي عيب كل خطوة، من ملف قابل للتعديل جاي بالإيميل من مدير الائتمان، لاعتماد قديم على رقابة السنة اللي فاتت بعد ترقية نظام، لخانة مراجع فاضية في الآخر. وكل عيب مختار عشان يتعرف في ملفات حقيقية، مش غريب. جدول بالإيميل، واستنتاج رقابة السنة اللي فاتت، ومراجعة غير موقّعة، مناظر عادية، وعشان كده المعمل بيخليك تسمّيهم واحد واحد.",
+  "وأخطر فجوة هي المعايير الفاضية. المعايير هي تعريف المجتمع: أي مجموعة عملاء، أي حالة، أي أساس أعمار، أي تاريخ قطع. من غيرها ما تعرفش التقرير بيغطي إيه، فورقة من غير معايير ما بتثبتش حاجة عن الاكتمال. واقرا المعايير قبل ما تختبر أي حاجة، لأنها بتقولك إيه الغياب المتوقع. مجموعة مستبعدة مش خطأ لوحدها؛ مجموعة مستبعدة عمرك ما لاحظتها، جوه استنتاج اكتمال، هي الخطأ.",
+  "وفي المرحلة التانية بتثبت الخطأ بنفسك في أربع خطوات: اجمع السطور، واقرا معايير رأس التقرير، وأعد حساب الأعمار بتواريخ ما قبل الترحيل، وأعد حساب الخسائر الائتمانية المتوقعة. المراجعة الكويسة ما بتقولش «غلط»؛ بتثبته بالأرقام. والمعمل مرتّبهم من الرخيص للمؤثر — الجمع، والمعايير، وإعادة الأعمار، وإعادة الحساب — لكن ما تستنتجش من الجمع قبل ما تقرا المعايير؛ وفي القالب اللي جاي، المصدر والمعايير بييجوا الأول.",
+  "والجمع بييجي الأول لأن مطابقة إجمالي مطبوع جاهز مع الأستاذ مش اختبار اكتمال. لو المعايير مستبعدة مجموعة عملاء، الإجمالي المطبوع ممكن يفضل متطابق والسطور ناقصة؛ وجمع السطور، مقروء مع المعايير والمقارنة بالأستاذ، بيكشف الفجوة. وقارن بثلاث طرق كل مرة: مجموع السطور، والإجمالي المطبوع، والأستاذ. أي اتنين متفقين والتالت مختلف دي معلومة، والمعايير غالبًا بتفسّر أي فرق تصميم وأي فرق خطأ.",
+  "والدقة بتتختبر رجوعًا لسجلات المصدر: المبلغ والتاريخ والتصنيف، بانتباه خاص لبيانات اترحّلت بين أنظمة. في المعمل، فواتير مفتوحة مرحّلة كلها اتختمت بتاريخ الترحيل نفسه، فأرصدة قديمة بانت حالية مهما كان عمرها الحقيقي. والترحيل يستاهل سؤاله الخاص مع كل تغيير نظام: أي تواريخ وحالات وأرصدة اتنقلت أو اتحوّلت أو اتصفّرت؟ تقرير ممكن يُنتج بإتقان من بيانات مرحّلة بغير إتقان، والنصفين محتاجين اختبار.",
+  "واختبر في الاتجاهين، وسمّيهم صح. من المصدر للتقرير بيختبر الاكتمال: هل اللي المفروض يكون في التقرير دخله فعلًا. ومن التقرير للمصدر أو الأستاذ بيختبر الصحة والدقة: هل اللي في التقرير حقيقي ومسجل ومذكور صح. وعينة الاكتمال عشان كده بتبدأ بره التقرير، في سجلات المصدر، وتمشي لجوه. عينة جوه التقرير بس عمرها ما تلاقي اللي المعايير خلّته بره، مهما كبرت العينة.",
+  "وفي المرحلة التالتة بتاخد قالب الاختبار الصحيح ست خطوات بالترتيب: المصدر والتشغيل، والمعايير، والاكتمال والصحة في الاتجاهين، والدقة، والأثر على التقدير المرتبط، والاستنتاج. والترتيب مهم، لأن كل خطوة بتحمي اللي بعدها من بداية غلط. وخلي القالب باين وإنت شغال، مش محفوظ لبعدين. التسلسل بيمنع أقصر طريق شائع، الاستنتاج من التطابق، بفرض المصدر والمعايير والاتجاهين قبل ما أي خانة استنتاج توجد.",
+  "مثال افتراضي بأرقام مخترعة للتعليم فقط، على حالة المعمل: حساب الرقابة في الأستاذ سبعة وثمانون مليونًا ومئة ألف ريال لكل مجموعات العملاء، لكن سطور تقرير الأعمار مجموعها الفعلي ستة وثمانون مليونًا ومئتا ألف. الفرق تسعمئة ألف، لأن سبعة وثمانين مليونًا ومئة ألف ناقص ستة وثمانين مليونًا ومئتي ألف يساوي تسعمئة ألف، وبيفسّره معايير بتغطي مجموعة أسطول واحدة وحالة نشط فقط، بأعمار على أساس تاريخ الفاتورة.",
+  "وإعادة الأعمار بتواريخ الفواتير الأصلية بتنقل ستة ملايين ومئتي ألف لشريحة أكثر من ثلاثمئة وخمسة وستين يومًا، اللي كانت صفر في التقرير، وشريحة مئة وواحد وعشرين لثلاثمئة وخمسة وستين يومًا بتنزل من أربعة عشر مليونًا لسبعة ملايين وثمانمئة ألف. وإجمالي السطور ما بيتحركش: أربعة عشر مليونًا ناقص ستة ملايين ومئتي ألف يساوي سبعة ملايين وثمانمئة ألف. وخطأ التوزيع ده جوه الستة وثمانين مليونًا ومئتي ألف بتاعة السطور منفصل عن التسعمئة ألف المستبعدة، اللي هي فجوة اكتمال مقابل الأستاذ.",
+  "طبّق معدلات الإدارة نفسها من غير تغيير والخسائر الائتمانية المتوقعة بتطلع من مليونين وتسعة وثمانين ألفًا وخمسمئة على التقرير المعيب لأربعة ملايين وخمسمئة وسبعة آلاف وخمسمئة على الأعمار المصححة. والعجز مليونان وأربعمئة وثمانية عشر ألفًا، لأن أربعة ملايين وخمسمئة وسبعة آلاف وخمسمئة ناقص مليونين وتسعة وثمانين ألفًا وخمسمئة يساوي مليونين وأربعمئة وثمانية عشر ألفًا، فوق الأهمية النسبية المخططة في الحالة، مليون وثمانمئة ألف، وقبل أي خسارة على التسعمئة ألف المستبعدة.",
+  "وفي التطبيق، ما تكتبش الاستنتاج أبدًا قبل ما الاختبارات اللي تحته تكتمل، وخليه يتراجع ويتوقّع. الاستنتاج بقوة أضعف خطوة تحته بس، وخانة مراجع فاضية على ورقة غلط جوهريًا معناها المراجعة غير موثقة، فالملف ما يقدرش يثبت إن الإشراف اشتغل عند النقطة دي. والمراجعة جزء من الاختبار، مش زينة بعده. مراجع بيجمع إجمالي واحد ويقرا المعايير يقدر يلقط في دقائق اللي معدّ فاته في أيام، بس لو الورقة بتبيّن الاتنين.",
+  "وفخ الصياغة هو «تقرير نظام قياسي، متطابق مع الأستاذ، لا استثناءات». كل عبارة بتبان دليل ومفيش واحدة فيهم دليل: قياسي بيوصف الشكل، ومتطابق ممكن يعني رقم مطبوع اتنسخ، ولا استثناءات ممكن يعني محدش جمع ولا قرا معايير ولا تتبّع للمصدر.",
+  "وفي ارتباط سعودي نفس الفخ بيلبس لبس محلي: أعمار ذمم بتغذّي مخصص خسائر، أو تقرير مبيعات بيغذّي تحليلات إيراد، أو كشف رواتب بيغذّي اختبار مصروفات. أيًا كان التقرير، اسأل مين شغّله، وإمتى، وبأي معايير، وإيه اتغيّر في النظام السنة دي. واسأل نفس السؤال عن تقارير ورا تحليلات زكاة ورواتب ومخزون، حيث معيار زي الحالة أو المخزن أو الفترة بيعرّف المجتمع بهدوء. عنوان التقرير عمره ما بيعرّف المجتمع؛ المعايير هي اللي بتعرّفه.",
+  "وقبل ما تستخدم أي تقرير من إنتاج المنشأة، اسأل: جبته مباشرة أو شفته بيُعاد تشغيله؟ وثّقت كل معيار وإيه استُبعد؟ جمعت السطور واختبرت الاكتمال والصحة في الاتجاهين؟ طابقت سطور رجوعًا للمصدر، بما فيها البيانات المرحّلة؟ ولو تقدير مبني عليه، أعدت حسابه؟ والإجراءات بالظبط بتتبع غرض التقرير وخطره؛ خطوات الحالة دي مش قائمة عالمية لكل تقرير. ولو ما تقدرش تجاوب مين شغّله وبأي معايير، وقّف قبل العينة. عينة أكبر من مجتمع غير معرّف هي بس إجابة أدق لسؤال مجهول.",
+  "وأخطاء متكررة: تقبل ملف قابل للتعديل بالإيميل، أو تعتمد على تقييم رقابة السنة اللي فاتت بعد ترقية، أو تسيب المعايير فاضية، أو تطابق الإجمالي المطبوع من غير جمع، أو تفترض إن التقارير القياسية مش محتاجة اختبار دقة، أو تستنتج قبل قياس الأثر على التقدير.",
+  "رتّب اختبارك في سلّم: المصدر والتشغيل، ثم المعايير، ثم الاكتمال والصحة في الاتجاهين، ثم الدقة رجوعًا للمصدر، ثم الأثر على التقدير المرتبط مقابل الأهمية النسبية، وبعدين بس استنتاج متراجع.",
+  "والصورة الذهنية خريطة حد تاني سلّمهالك. المعايير هي مفتاح الخريطة وحدودها، والجمع بيتحقق إن المسافات بتتجمع، والتتبّع للمصدر بيمشي على الأرض نفسها. الملاحة بخريطة عمرك ما قريت مفتاحها مش اختبار؛ دي ثقة."
+ ],
+ "segs_en": [
+  "Imagine a junior saying: \"The ageing report total agrees to the ledger exactly, so I documented it as tested and fine.\" You ask: \"Did you foot the lines, and what parameters produced that report?\" A printed total that agrees can still sit on incomplete lines.",
+  "IPE means information produced by the entity that you plan to use as audit evidence: a system report, but also a listing, extract, schedule or spreadsheet the entity prepared. On Audit Dose, the IPE Lab is a three-stage lab on a fictional receivables ageing report on which an expected credit loss estimate is built, and the company and all figures are entirely fictional.",
+  "The boundary is simple: a standard report describes its form, not its correctness. Management reviewing and approving a report, or a report being system-generated, does not replace your own testing of whether it is reliable, complete, accurate and detailed enough for your purpose.",
+  "In stage one you review a junior's seven-step working paper and find the flaw in each step, from an editable file emailed by the credit manager, through stale reliance on last year's controls after a system upgrade, to a blank reviewer box at the end. Each flaw is chosen to be recognisable in real files, not exotic. An emailed spreadsheet, last year's control conclusion, and an unsigned review are ordinary sights, which is why the lab makes you name them one by one.",
+  "The most dangerous gap is blank parameters. Parameters are the definition of the population: which customer group, which status, what ageing basis, what cut-off date. Without them you do not know what the report covers, so a paper with no parameters proves nothing about completeness. Read parameters before you test anything, because they tell you what absence to expect. An excluded group is not an error by itself; an excluded group you never noticed, inside a conclusion of completeness, is.",
+  "In stage two you prove the error yourself in four steps: foot the lines, read the report header parameters, re-age the balances on pre-migration dates, and recompute the expected credit loss. Good review does not say \"wrong\"; it proves it with numbers. The lab orders them from cheap to consequential — footing, parameters, re-ageing, recomputation — but draw no conclusion from footing until the parameters are read; in the template that follows, source and parameters come first.",
+  "Footing comes first because agreeing a ready-printed total to the ledger is not a completeness test. If the parameters exclude a customer group, the printed total can still agree while the lines are incomplete; footing the lines, read with the parameters and the ledger comparison, exposes the gap. Compare three ways every time: sum of lines, printed total, and ledger. Any two agreeing while the third differs is information, and the parameters usually explain which difference is design and which is error.",
+  "Accuracy is tested back to source records: amount, date and classification, with particular attention to data migrated between systems. In the lab, migrated open invoices were all stamped with the migration date itself, so old balances looked current however old they really were. Migration deserves its own question on every system change: what dates, statuses and balances were carried, transformed or reset? A report can be perfectly produced from imperfectly migrated data, and both halves need testing.",
+  "Test in both directions, and name them correctly. Source to report tests completeness: whether what should be in the report actually got in. Report to source or ledger tests validity and accuracy: whether what is in the report is real, recorded and correctly stated. Sampling for completeness therefore starts outside the report, in source records, and walks in. Sampling only inside the report can never find what the parameters kept out, however large the sample becomes.",
+  "In stage three you take away the correct six-step template in order: source and run, parameters, completeness and validity in both directions, accuracy, effect on the related estimate, and conclusion. The order matters, because each step protects the next one from a false start. Keep the template visible while you work, not memorised for later. The sequence prevents the commonest shortcut, concluding from agreement, by forcing source, parameters and both directions before any conclusion box exists.",
+  "A fictional example, with invented figures for teaching only, following the lab case: the ledger control account is SAR 87,100,000 for all customer groups, but the ageing report lines actually sum to SAR 86,200,000. The difference is SAR 900,000, because 87,100,000 minus 86,200,000 equals 900,000, explained by parameters covering one fleet group and active status only, aged on an invoice-date basis.",
+  "Re-ageing on original invoice dates moves SAR 6,200,000 into the over-365-days band, which was zero in the report, and the 121-to-365-days band falls from SAR 14,000,000 to SAR 7,800,000. The lines total never moves: 14,000,000 minus 6,200,000 equals 7,800,000. That allocation error inside the 86,200,000 of lines is separate from the excluded 900,000, which is a completeness gap against the ledger.",
+  "Apply management's own unchanged rates and the expected credit loss rises from SAR 2,089,500 on the flawed report to SAR 4,507,500 on the corrected ageing. The shortfall is SAR 2,418,000, because 4,507,500 minus 2,089,500 equals 2,418,000, above the case's planning materiality of SAR 1,800,000, and before any loss on the excluded SAR 900,000.",
+  "In application, never write the conclusion before the tests beneath it are complete, and get it reviewed and signed. A conclusion is only as strong as the weakest step under it, and a blank reviewer box on a materially wrong paper means review is undocumented, so the file cannot evidence that supervision operated at that point. Review is part of the test, not decoration after it. A reviewer who foots one total and reads the parameters can catch in minutes what a preparer missed in days, but only if the paper shows both.",
+  "The wording trap is \"standard system report, agreed to the ledger, no exceptions.\" Each phrase sounds like evidence and none of them is: standard describes form, agreed may mean a printed number was copied, and no exceptions may mean nobody footed, read parameters, or traced to source.",
+  "In a Saudi engagement the same trap wears local clothes: a receivables ageing feeding a loss allowance, a sales report feeding revenue analytics, or a payroll listing feeding expense testing. Whatever the report, ask who ran it, when, with what parameters, and what changed in the system this year. Ask the same of reports behind zakat, payroll and inventory analytics, where a parameter such as status, warehouse or period quietly defines the population. The report title never defines the population; the parameters do.",
+  "Before using any entity-produced report, ask: did I obtain it directly or see it re-run? Have I documented every parameter and what was excluded? Did I foot the lines and test completeness and validity in both directions? Did I agree lines back to source, including migrated data? And, where an estimate is built on it, did I recompute that estimate? The exact procedures follow the report's purpose and risk; this case's steps are not a universal checklist for every report. If you cannot answer who ran it and with what parameters, pause before sampling. A larger sample from an undefined population is only a more precise answer to an unknown question.",
+  "Recurring errors: accepting an emailed editable file, relying on last year's control evaluation after an upgrade, leaving parameters blank, agreeing the printed total without footing, assuming standard reports need no accuracy testing, and concluding before the effect on the estimate is measured.",
+  "Organise your test as a ladder: source and run, then parameters, then completeness and validity in both directions, then accuracy back to source, then the effect on the related estimate against materiality, and only then a reviewed conclusion.",
+  "The mental image is a map handed to you by someone else. The parameters are the map's legend and borders, footing checks the distances add up, and tracing to source walks the ground itself. Navigating by a map whose legend you never read is not testing; it is trusting."
+ ]
+}

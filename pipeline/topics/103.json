@@ -1,0 +1,225 @@
+{
+ "num": 103,
+ "slug": "review-room",
+ "chip": "Review Room",
+ "code_full": "Review Room",
+ "file": "103-غرفة مراجعة الملف.mp4",
+ "ar": {
+  "title": "غرفة مراجعة الملف — ثلاثة عشر مصباحًا",
+  "take_text": "المصباح يخضر بس بدليل ومرجع واستنتاج متوصلين وراه.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "القفل الذاتي مش اعتماد مهني"
+     ],
+     [
+      "✓",
+      "ثلاث عشرة ملاحظة RV01–RV13"
+     ],
+     [
+      "!",
+      "نقرة حالة من غير دليل ما تقفلش"
+     ]
+    ],
+    "head": "قفلت ملاحظاتي بنفسي؟"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "مفتوح ومتابعة وتصعيد ومقفول بدليل"
+     ],
+     [
+      "✓",
+      "افصل اختبار الرسملة عن NRV"
+     ],
+     [
+      "✓",
+      "الاستمرارية خريطة نتائج"
+     ]
+    ],
+    "head": "قرارات تجبرك تختار"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "حدد التحريف وارفض بنطاقه أولًا"
+     ],
+     [
+      "✓",
+      "تحليلي نهائي وقيود يومية"
+     ],
+     [
+      "✓",
+      "توثيق لمراجع خبير جديد"
+     ]
+    ],
+    "head": "تسلسلات وقوائم بأسنان"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "25 من 905 ≈ 2.8% فقط"
+     ],
+     [
+      "✓",
+      "بعد 95 قيدًا: 25 من 1000 = 2.5%"
+     ],
+     [
+      "✓",
+      "مقفول 9 من 13 ≈ 69%"
+     ]
+    ],
+    "head": "مثال افتراضي بالأرقام"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "دليل ومرجع واستنتاج مراجع"
+     ],
+     [
+      "!",
+      "مراجعة بلا ملاحظات مش استنتاج"
+     ]
+    ],
+    "head": "قبل قفل أي ملاحظة"
+   }
+  ]
+ },
+ "en": {
+  "title": "File Review Room — Thirteen Lamps",
+  "take_text": "A lamp goes green only with evidence, reference and conclusion wired behind it.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "Self-closing is not sign-off"
+     ],
+     [
+      "✓",
+      "Thirteen notes, RV01 to RV13"
+     ],
+     [
+      "!",
+      "A status click closes nothing"
+     ]
+    ],
+    "head": "Closed my own notes?"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Open, follow-up, escalate, closed"
+     ],
+     [
+      "✓",
+      "Separate capitalisation and NRV"
+     ],
+     [
+      "✓",
+      "Going concern is an outcome map"
+     ]
+    ],
+    "head": "Statuses force a decision"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Scope refusal before disclaimer"
+     ],
+     [
+      "✓",
+      "Final analytics, journal entries"
+     ],
+     [
+      "✓",
+      "Document for a cold reviewer"
+     ]
+    ],
+    "head": "Sequences and checklists"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "25 of 905 is about 2.8%"
+     ],
+     [
+      "✓",
+      "After 95 more: 25 of 1,000 = 2.5%"
+     ],
+     [
+      "✓",
+      "Closed 9 of 13, about 69%"
+     ]
+    ],
+    "head": "Fictional example in numbers"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Evidence, reference, conclusion"
+     ],
+     [
+      "!",
+      "Reviewed, no issues is no conclusion"
+     ]
+    ],
+    "head": "Before closing any note"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل معدّ بيقولك: «قفلت كل ملاحظات المراجعة بتاعتي بنفسي، فالملف جاهز للتوقيع». فتسأله: «اتقفلت بأي دليل، واستنتاج مين، وإيه المرجع اللي مراجع خبير هيتبعه؟» قفل ملاحظة بنفسك مش اعتماد مهني.",
+  "في جرعة مراجعة، غرفة مراجعة الملف تمرين ملاحظات مراجع على حالة تدريبية افتراضية لتطوير عقاري. بتقرا الأدلة المطلوبة لكل ملاحظة، ثم تسجل قرارك كمراجع، والصفحة بتعدّ الملاحظات المقفولة بمرجع واستنتاج من ثلاثة عشر.",
+  "والحد مذكور في الصفحة نفسها: قفل ملاحظة بنفسك لا يشكّل اعتمادًا مهنيًا. الغرفة بتدرّب حكم المراجع وعادة التوثيق؛ مش بتخلّص ملف حقيقي، ونقرة حالة من غير دليل واستنتاج ما بتقفلش حاجة.",
+  "وكل ملاحظة من الثلاثة عشر، من RV01 لRV13، بتديك القضية، والمعايير اللي الصفحة بتستشهد بيها ليها، والأدلة اللي تحتاجها، وإرشاد تدريبي. بتسجل الحالة والمسؤول ومرجع الدليل وأي تعديل مقترح واستنتاج المراجع، وتقدر تصدّر سجل ملاحظات المراجعة. والخانات مهمة زي نص القضية. مسؤول من غير تاريخ بيتيه، ودليل من غير مرجع ما يتلاقاش، واستنتاج من غير قرار تعديل بيسيب الأرقام والكلمات بيحكوا قصص مختلفة.",
+  "وخيارات الحالة بتفرض قرار: مفتوحة، أو متابعة، أو تصعيد، أو مقفولة بدليل. التصعيد نتيجة حقيقية، مش فشل، لما أمر زي عدم التزام أو قصور رقابي أو إفادة مرفوضة يحتاج مستوى أعلى، أو تواصل مع الحوكمة، أو نتيجة على التقرير. ومتابعة وتصعيد مش كلمات ألطف لمفتوحة. متابعة معناها دليل جاي وليه مسؤول؛ تصعيد معناه مستوى القرار لازم يعلى. الاختيار بينهم حكم مراجعة في حد ذاته، وبيتسجل كده.",
+  "والملاحظات الأولى بتعلّم فصل الاختبارات. الإيراد بيتوقف على انتقال السيطرة، مش على دفعة مقدمة لوحدها. ومشروعات تحت التطوير محتفظ بيها للبيع في النشاط العادي مخزون، فالرسملة واختبار صافي القيمة القابلة للتحقق للمخزون المحتفظ بيه للبيع بيتمشّوا منفصلين، لأن نجاح واحد ما بيقولش حاجة عن التاني؛ واختبار القيمة ده ما بيتنقلش لعقار محتفظ بيه للاستخدام أو الاستثمار. والتمويل بيبدأ بحسم هل إخلال وجد فعلًا في نهاية الفترة. والفصل بيحميك من آثار الهالة جوه ملاحظة واحدة. جدول رسملة نظيف ما بيدفّيش اختبار صافي القيمة القابلة للتحقق، وعقد موقّع ما بيثبتش إن السيطرة انتقلت في تاريخ الاعتراف بالإيراد.",
+  "والملاحظات الوسطى بتعلّم رسم خريطة النتائج. الاستمرارية مش رأي واحد: إفصاح كافٍ مع عدم تأكد جوهري، وإفصاح غير كافٍ، وأساس غير مناسب، ولا عدم تأكد جوهري، وعدم قدرة على الحصول على دليل، كل واحدة بتوصّل لمكان مختلف، وافتراض رأي مقدمًا بيعدّي الخريطة. وارسم خريطة النتائج قبل ما تشوف إجابة الإدارة المفضلة. خريطة مرسومة بعدين غالبًا ليها طريق واحد، بيوصّل بالظبط لمكان ما مسودة الإفصاح واقفة، مهما قال الدليل.",
+  "والتحريفات والأحداث اللاحقة والإفادات المكتوبة والمعلومات الأخرى كل واحدة ليها تسلسل، والتسلسل هو الدرس. حدد الأول إيه المحرّف، وحدد نطاق رفض قبل ما تمد إيدك لامتناع، واتبع مسار ما بعد تاريخ التقرير بدل تمديد إجراءات روتينية عبر الفجوة. والتسلسلات بتمنع كمان أخطاء التصنيف: معلومات أخرى ما بتتصححش بتعديل قوائم صحيحة؛ ورفض الإفادات الجوهرية الأساسية — مسؤوليات الإدارة وإن كل المعلومات ذات الصلة اتقدمت واتسجلت — أو الشك في نزاهة الإدارة بيفرض الامتناع، بينما رفض إفادة تانية بيتقيّم أثره ومش امتناع تلقائيًا. أول سؤال في كل تسلسل بيقرر إنت على أي طريق.",
+  "والملاحظات الأخيرة قوائم فحص بأسنان. الإجراءات التحليلية الختامية بتتحدّث على الأرقام النهائية بقدر ما التعديلات غيّرتها، وإجراء تحليلي جوهري بيوثّق التوقع والبيانات والحد والنتيجة والتحقيق، واختبار قيود اليومية بيبدأ باكتمال المجتمع، مش عينة عشوائية من كشف مُعلَّم. وقوائم الفحص هنا قوائم أدلة، مش قوائم راحة. كل عنصر إما موجود في الملف، أو مُحال لمكان ما يعيش، أو فجوة بمسؤول؛ علامة من غير واحدة من الثلاثة زينة.",
+  "والتوثيق هو الخيط عبر الثلاثة عشر كلهم: كافٍ لمراجع خبير من غير ارتباط سابق يفهم طبيعة الإجراءات وتوقيتها ومداها، ونتائجها والأدلة المحصلة، والأمور والأحكام والاستنتاجات الجوهرية وإزاي اتوصل ليها، مع تحديد مين نفّذ ومين راجع الشغل وإمتى. واكتب للمراجع اللي هييجي بارد، لأن في يوم المراجع ده هيكون إنت، بعد شهور، والاجتماع منسي. الملف لازم يحمل المنطق اللي الذاكرة مش هتحمله.",
+  "مثال افتراضي بأرقام مخترعة للتعليم فقط، بروح ملاحظة قيود اليومية: كشف بيعلّم على تسعمئة وخمسة قيود بمعايير عامة، ومساعد بيختبر خمسة وعشرين مختارين عشوائيًا. ده حوالي اثنين وثمانية أعشار بالمئة من المجموعة المُعلَّمة — التسعمئة وخمسة مجموعة مُعلَّمة، مش مجتمع القيود كله — لأن خمسة وعشرين مقسومة على تسعمئة وخمسة تساوي حوالي اثنين وثمانية أعشار بالمئة، واختيار عشوائي من قائمة تعليم عامة مش اختيار مرجّح بالمخاطر.",
+  "والأسوأ، الكشف استُخرج في خمسة يناير، قبل قيود ما بعد الإقفال، فالمجتمع نفسه ناقص. لو قيود ما بعد الإقفال زوّدت بعدين خمسة وتسعين قيدًا، المجتمع على الاستخراج الأكمل ده يبقى ألفًا، لأن تسعمئة وخمسة زائد خمسة وتسعين يساوي ألفًا، والخمسة وعشرين المختبرين اثنين ونصف بالمئة من المقام ده، لأن خمسة وعشرين مقسومة على ألف تساوي اثنين ونصف بالمئة، من غير ما مخاطر ما بعد الإقفال تتلمس.",
+  "وعدّ القفل بصدق دلوقتي: افترض علّمت تسع ملاحظات مقفولة بدليل، واثنين متابعة واثنين تصعيد، من ثلاثة عشر. المقفول بدليل تسعة من ثلاثة عشر، حوالي تسعة وستين بالمئة، لأن تسعة مقسومة على ثلاثة عشر تساوي حوالي تسعة وستين بالمئة، والأربعة الباقيين، حوالي واحد وثلاثين بالمئة، هم مكان تركيز الخطر المفتوح — مع إن ملاحظة مقفولة لسه شايلة خطر لو دليلها ضعيف. ملف مش قابل للتوقيع بنسبة تسعة وستين بالمئة.",
+  "وفي التطبيق، اكتب نقاط مراجعتك قبل المقارنة بالإرشاد، وسجل مرجع دليل واستنتاج لكل قفل، وصدّر السجل أو احفظه عشان المراجع الجاي يقدر يتبعه. ملاحظة مقفولة في دماغك، من غير مرجع، بتتفتح أول ما حد يسأل ليه. وتصدير السجل بيقفل الحلقة بين الغرفة والملف. قرارات مسجلة بس على صفحة تدريب، أو بس في اجتماع، ما تقدرش تتفحص ولا تتتابع ولا يُدافع عنها لما الرأي يتحدى.",
+  "وفخ الصياغة هو «تمت المراجعة، لا قضايا» مكتوبة فوق ملف فيه أمور مفتوحة ومتابعة ومصعّدة. تمت المراجعة بيوصف نشاط؛ ما بيقولش استنتاج، ولا الدليل وراه، ولا إيه لسه غير محلول. سمِّ الحالة والمرجع والاستنتاج، ملاحظة ملاحظة.",
+  "وفي ملف عقاري أو مقاولات سعودي، نفس انضباط الغرفة بينطبق على مبيعات على الخارطة والترخيص، وشهادات الإنجاز، وتنازلات تعهدات مؤرخة بعد نهاية الفترة، ومراسلات زكاة أو ضريبة. الحقائق المحلية بتقرر أي ملاحظة بتعض؛ وعادة مرجع الدليل والاستنتاج بتقرر هل القفل يعني حاجة. وسمِّ المحفّز المحلي جوه الملاحظة: حالة الترخيص، وتاريخ التنازل، وتاريخ الشهادة، وقطع المراسلات. استنتاج عام ملزوق فوق حقائق محلية هو إزاي خطر سعودي خاص بيتراجع كأنه في أي مكان.",
+  "وقبل ما تقفل أي ملاحظة، اسأل: إيه الدليل اللي حصلت عليه فعلًا، ومرجعه فين؟ إيه استنتاجي، منفصل عن المعدّ؟ دي متابعة ولا تصعيد بدل قفل؟ وهل مراجع خبير من غير ارتباط سابق هيفهم الشغل والاستنتاجات من الملف لوحده — يفهم، مش بالضرورة يوافق؟ ولو القفل معتمد على محادثة، توثيق الاستفسار ده بيسجل اللي اتقال؛ ما بيعالجش نقص دليل ولا بيأيّد الإجابة، فاحصل على الدليل أو خلي الملاحظة مفتوحة.",
+  "وأخطاء متكررة: تقفل ملاحظات بنفسك، أو تقفل على دفع لوحده للإيراد، أو تشغّل اختبار وتفترض التاني، أو تفترض رأي استمرارية قبل تقييم الإفصاح، أو تمد إيدك لامتناع قبل تحديد نطاق رفض، أو تستنتج لا تجاوز من مجتمع قيود ناقص.",
+  "رتّب المراجعة في سلّم: اقرا القضية والأدلة المطلوبة، واحصل على الدليل وارجع ليه، وقرر الحالة بصدق بما فيها التصعيد، وسجل أي تعديل مقترح، واكتب استنتاج المراجع، وبعدين بس عدّ الملاحظة مقفولة.",
+  "والصورة الذهنية غرفة تحكم بثلاثة عشر مصباحًا. مصباح بيخضر بس لما دليل ومرجع واستنتاج متوصلين وراه؛ المتابعة كهرماني والتصعيد جرس، مش مخفّت. تخضير مصابيح بالإيد، من غير توصيل، بيسيب الغرفة ضلمة في مكان ما يهم."
+ ],
+ "segs_en": [
+  "Imagine a preparer saying: \"I closed all my review notes myself, so the file is ready to sign.\" You ask: \"Closed with what evidence, whose conclusion, and what reference would an experienced reviewer follow?\" Self-closing a note is not professional sign-off.",
+  "On Audit Dose, the File Review Room is a reviewer's-notes exercise on a fictional real-estate development training case. You read the evidence required for each note, then record your decision as the reviewer, and the page counts notes closed with a reference and a conclusion out of thirteen.",
+  "The boundary is stated on the page itself: self-closing a note does not constitute professional sign-off. The room trains the reviewer's judgement and documentation habit; it does not clear a real file, and a status click without evidence and conclusion does not close anything.",
+  "Each of the thirteen notes, RV01 to RV13, gives you the issue, the standards the page cites for it, the evidence you need, and training guidance. You record status, owner, evidence reference, any proposed adjustment, and the reviewer's conclusion, and you can export the review-notes log. The fields matter as much as the issue text. Owner without a date drifts, evidence without a reference cannot be found, and a conclusion without an adjustment decision leaves the numbers and the words telling different stories.",
+  "The status choices force a decision: open, follow-up, escalate, or closed with evidence. Escalate is a real outcome, not a failure, when a matter such as non-compliance, a control deficiency or a refused representation needs a higher level, governance communication, or a report consequence. Follow-up and escalate are not softer words for open. Follow-up means evidence is coming and owned; escalate means the decision level must rise. Choosing between them is itself a review judgement, recorded as such.",
+  "The early notes teach separation of tests. Revenue turns on transfer of control, not on an advance payment alone. Properties under development held for sale in the ordinary course are inventory, so capitalisation and the net-realisable-value test for inventory held for sale run separately, because passing one says nothing about the other; that value test does not transfer to property held for use or investment. Financing starts by settling whether a breach actually existed at the period end. Separation protects you from halo effects inside one note. A clean capitalisation schedule does not warm the net-realisable-value test, and a signed contract does not prove control transferred on the date revenue was recognised.",
+  "Middle notes teach consequence mapping. Going concern is not one opinion: adequate disclosure with a material uncertainty, inadequate disclosure, an inappropriate basis, no material uncertainty, and inability to obtain evidence each lead somewhere different, and assuming an opinion in advance skips the map. Draw the outcome map before you see management's preferred answer. A map drawn afterwards tends to have one road, leading exactly where the draft disclosure already stands, whatever the evidence says.",
+  "Misstatements, subsequent events, written representations and other information each have a sequence, and the sequence is the lesson. First establish what is misstated, scope a refusal before reaching for a disclaimer, and follow the post-report-date path instead of extending routine procedures across the gap. Sequences also prevent category errors: other information is not corrected by amending correct statements; refusal of the fundamental representations — management's responsibilities and that all relevant information was provided and recorded — or doubt about management's integrity compels a disclaimer, while refusal of another representation is evaluated for its effect and is not automatically a disclaimer. The first question in each sequence decides which road you are on.",
+  "The final notes are checklists with teeth. Final analytical procedures are updated on final figures to the extent adjustments changed them, a substantive analytical procedure documents expectation, data, threshold, result and investigation, and journal-entry testing starts with population completeness, not a random sample from a flagged listing. Checklists here are evidence lists, not comfort lists. Each element either exists in the file, is cross-referred to where it lives, or is a gap with an owner; a tick without one of those three is decoration.",
+  "Documentation is the thread through all thirteen: enough for an experienced auditor with no previous connection to understand the nature, timing and extent of procedures, their results and the evidence obtained, the significant matters, judgements and conclusions and how they were reached, and identifying who performed and who reviewed the work and when. Write for the reviewer who arrives cold, because one day that reviewer is you, months later, with the meeting forgotten. The file must carry the reasoning that memory will not.",
+  "A fictional example, with invented figures for teaching only, in the spirit of the journal-entries note: a listing flags 905 entries under generic criteria, and a junior tests 25 chosen at random. That is about 2.8 percent of the flagged subset — 905 is the flagged subset, not the whole journal population — because 25 divided by 905 is about 0.028, and random selection from a generic flag list is not risk-weighted selection.",
+  "Worse, the listing was extracted on 5 January, before post-closing entries, so the population itself is incomplete. If post-closing entries later add 95 journals, the population on that fuller extraction becomes 1,000, because 905 plus 95 equals 1,000, and the 25 tested are 2.5 percent of that denominator, because 25 divided by 1,000 equals 0.025, with none of the post-closing risk touched.",
+  "Now count closure honestly: suppose you mark nine notes closed with evidence, two follow-up and two escalate, out of thirteen. Closed with evidence is nine of thirteen, about 69 percent, because nine divided by thirteen is about 0.69, and the remaining four, about 31 percent, are where the open risk concentrates — though a closed note still carries risk if its evidence is weak. A file is not 69 percent signable.",
+  "In application, write your review points before comparing with guidance, record an evidence reference and a conclusion for every closure, and export or file the log so the next reviewer can follow it. A note closed in your head, with no reference, reopens the moment anyone asks why. Exporting the log closes the loop between the room and the file. Decisions recorded only on a training page, or only in a meeting, cannot be inspected, followed up, or defended when the opinion is challenged.",
+  "The wording trap is \"reviewed, no issues\" written over a file that contains open, follow-up and escalated matters. Reviewed describes an activity; it does not state a conclusion, the evidence behind it, or what remains unresolved. Name the status, the reference and the conclusion, note by note.",
+  "In a Saudi real-estate or contracting file, the same room discipline applies to off-plan sales and licensing, progress certificates, covenant waivers dated after the period end, and zakat or tax correspondence. Local facts decide which note bites; the evidence-reference-and-conclusion habit decides whether closure means anything. Name the local trigger inside the note: licence status, waiver date, certificate date, correspondence cut-off. A generic conclusion pasted over local facts is how a Saudi-specific risk gets reviewed as if it were anywhere.",
+  "Before closing any note, ask: what evidence did I actually obtain, and where is it referenced? What is my conclusion, separate from the preparer's? Is this follow-up or escalation rather than closure? And would an experienced reviewer with no previous connection understand the work and conclusions from the file alone — understand, not necessarily agree? If closure depends on a conversation, documenting that enquiry records what was said; it does not cure an evidence deficiency or corroborate the answer, so obtain the evidence or keep the note open.",
+  "Recurring errors: self-closing notes, closing on payment alone for revenue, running one test and assuming the other, assuming a going-concern opinion before disclosure is assessed, reaching for a disclaimer before scoping a refusal, and concluding no override from an incomplete journal population.",
+  "Organise review as a ladder: read the issue and evidence required, obtain and reference the evidence, decide status honestly including escalation, record any proposed adjustment, write the reviewer's conclusion, and only then count the note closed.",
+  "The mental image is a control room with thirteen lamps. A lamp goes green only when evidence, reference and conclusion are wired behind it; follow-up is amber and escalation is a bell, not a dimmer. Switching lamps green by hand, with no wiring, leaves the room dark where it matters."
+ ]
+}

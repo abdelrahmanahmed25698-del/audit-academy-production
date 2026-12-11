@@ -1,0 +1,225 @@
+{
+ "num": 102,
+ "slug": "pbc-builder",
+ "chip": "PBC Builder",
+ "code_full": "PBC Builder",
+ "file": "102-منشئ قائمة الطلبات.mp4",
+ "ar": {
+  "title": "منشئ PBC — لوحة مواعيد حية",
+  "take_text": "كل بند: مالك وتاريخ وحالة؛ والمستلم مش مقبول.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "مين المالك وإمتى والحالة؟"
+     ],
+     [
+      "✓",
+      "PBC: مستندات تعدّها الإدارة"
+     ],
+     [
+      "✓",
+      "متتبع للتحكم وخطاب بالبنود"
+     ]
+    ],
+    "head": "قائمة مبعوتة مش نظام"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "معلّق ومستلم وتحت المراجعة"
+     ],
+     [
+      "!",
+      "القبول استنتاج مراجعة بالتعليقات"
+     ],
+     [
+      "✓",
+      "بند شامل لطلبات لاحقة"
+     ]
+    ],
+    "head": "المتتبع بأربعة عشر بندًا"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "تسعة مركز مالي وسبعة دخل"
+     ],
+     [
+      "✓",
+      "المراجع يتحكم في المصادقة"
+     ],
+     [
+      "✓",
+      "العام أولًا، والمتأخر بعد الإقفال"
+     ]
+    ],
+    "head": "خطاب بالبنود ومصادقات"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "9 من 14 غير معلّقة ≈ 64%"
+     ],
+     [
+      "✓",
+      "مقبول 3 من 14 ≈ 21%"
+     ],
+     [
+      "✓",
+      "بعد 3 جديدة: 3 من 17 ≈ 18%"
+     ]
+    ],
+    "head": "مثال افتراضي بالأرقام"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "مالك وتاريخ وحالة لكل بند"
+     ],
+     [
+      "!",
+      "مستلم لوحده مش حالة اكتمال"
+     ]
+    ],
+    "head": "قبل ما تبعت القائمة"
+   }
+  ]
+ },
+ "en": {
+  "title": "PBC Builder — A Live Departure Board",
+  "take_text": "Every item: owner, date, status. Received is not accepted.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "!",
+      "Who owns it, by when, what status?"
+     ],
+     [
+      "✓",
+      "PBC: documents management prepares"
+     ],
+     [
+      "✓",
+      "Tracker controls, letter by caption"
+     ]
+    ],
+    "head": "A sent list is not a system"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Pending, received, under review"
+     ],
+     [
+      "!",
+      "Acceptance is a review conclusion"
+     ],
+     [
+      "✓",
+      "Catch-all for later requests"
+     ]
+    ],
+    "head": "The fourteen-item tracker"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Nine balance-sheet, seven income"
+     ],
+     [
+      "✓",
+      "Auditor controls confirmations"
+     ],
+     [
+      "✓",
+      "General first, late wave after close"
+     ]
+    ],
+    "head": "Caption letter and confirmations"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "9 of 14 not pending, about 64%"
+     ],
+     [
+      "✓",
+      "Accepted 3 of 14, about 21%"
+     ],
+     [
+      "✓",
+      "After 3 new: 3 of 17, about 18%"
+     ]
+    ],
+    "head": "Fictional example in numbers"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Owner, date and status per item"
+     ],
+     [
+      "!",
+      "Received alone is not completion"
+     ]
+    ],
+    "head": "Before sending the list"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل مساعد بيقولك: «بعت للإدارة بالإيميل قائمة طويلة بكل اللي ممكن نحتاجه، فالـPBC خلص». فتسأله: «مين مسؤول عن كل بند، وإمتى، وحالته إيه، والتأخيرات موثقة فين؟» قائمة عارية اتبعتت مرة مش نظام طلبات مُدار.",
+  "وPBC يعني مُعدّ بواسطة العميل: المستندات اللي الإدارة بتجهزها للمراجعة. في جرعة مراجعة، منشئ PBC بيعلّم أثر مساعد غالبًا بيساعد في تجهيزه بدري في الارتباط، لشركة مواد بناء افتراضية بالكامل، بصيغتيه الحقيقيتين، لأن كل صيغة ليها شغلها.",
+  "والحد إن ولا صيغة بتحل محل التانية. جدول المتابعة أداة الضبط اللي بتدير أي طلب — مسؤول وتواريخ وحالة وتعليقات — بينما خطاب الطلب بحسب البنود هو المحتوى، مترتّب بحيث كل بند ميزانية وقائمة دخل ليه قسمه المفصّل؛ والاتنين ممكن يمشوا معًا.",
+  "الصيغة الأولى جدول المتابعة: أربعة عشر بندًا عامًا في المعمل، كل بند بحالة قابلة للنقر، وتاريخ طلب وتاريخ متوقع، ومقدّم مسمّى، وعمودي تعليق متقابلين، واحد للمراجع وواحد للإدارة. والنقر بيبدّل الحالة من معلّق لمستلم لقيد المراجعة. والأعمدة هي نظام الإدارة: الحالة بتبيّن التقدم، والتواريخ بتبيّن التأخير قبل ما يوجع، والمقدّم بيبيّن تطارد مين، والتعليقات المتقابلة بتبيّن ليه. شيل أي عمود وحجة مألوفة بترجع.",
+  "ومستلم مش معناها خلص. في المعمل الحالات القابلة للنقر بتقف عند معلّق ومستلم وقيد المراجعة؛ والقبول استنتاج مراجعة الفريق بعد كده، بيتسجل في التعليقات، مش نقرة رابعة. ومستند مستلم بيفضل قيد المراجعة لحد ما الفريق يقبله لإجراء مسمّى. تعليم الاستلام كإكمال هو إزاي دليل غير متراجع بيبقى بهدوء دليل مفترض. والقبول لازم يسمّي الإجراء اللي المستند وفّاه. ميزان مراجعة مقبول للمطابقة ممكن يفضل غير مقبول لبند ما بيفصّلوش، والجدول ما ينفعش يدّعي إن قبول واحد بيغطي الاتنين.",
+  "وجدول المتابعة بيقفل بسطر جامع: أي متطلبات تنشأ أثناء المراجعة. المراجعة عملية اكتشاف، فطلبات لاحقة ما كانتش معروفة وقت صياغة القائمة بتدخل رسميًا برقم وتاريخ وحالة بدل ما تتشتت في رسائل جانبية. ورقّم بنود السطر الجامع في نفس التسلسل واديها مسؤولين وتواريخ فورًا. طلب لاحق مسجل باستخفاف طلب لاحق هيتتابع باستخفاف، مهما كان الإجراء وراه مهم.",
+  "والصيغة التانية خطاب الطلب بحسب البنود. في المعمل، الجزء الأول بيغطي تسعة أقسام ميزانية، من الممتلكات والمعدات للضريبة والزكاة، والجزء التاني بيغطي سبعة أقسام قائمة دخل، من الإيراد لفروق العملات الأجنبية، وكل قسم بيفتح يعرض طلباته المفصّلة. وافتح كل قسم قبل الإرسال واحذف اللي ما بينطبقش، مع بيان كده عند الحاجة. خطاب بحسب البنود منسوخ كله، شامل أقسام غير ذات صلة، بيعلّم الإدارة إن القائمة نفسها مش لازم تتاخد حرفيًا.",
+  "ومسودات خطابات المصادقة مرفقة للعملاء والبنوك والأطراف ذات العلاقة، عشان الإدارة تأذن بيها على ترويسة الشركة في المثال. ده ما بيسلّمش الإجراء للإدارة: المراجع بيختار الطرف، وبيصمم الطلب ويبعته، وبيستلم الرد مباشرة. وإذن الإدارة وسيطرة المراجع فعلين مختلفين، ومسودة الخطاب بتخليهم منفصلين. التوقيع بيأذن بالإصدار؛ والاختيار والتصميم والإرسال والاستلام المباشر بيفضلوا تحت سيطرة المراجع، والمراجع بيقيّم موثوقية الرد — سلطة المجيب وكفاءته والاستثناءات وعدم الرد — وإلا الدليل بيضعف.",
+  "والتسلسل واقعية. القائمة العامة بتروح الأول، أول ما الخطة تتقبل، لأن بنودها موجودة أصلًا: محاضر، وهيكل مساهمين، وموازين مراجعة، وتقارير إنتاج ومبيعات. طلب اللي موجود بدري بيبدأ العمل الميداني بأدلة واصلة في وقتها. والبنود المبكرة بتختبر كمان استجابة الإدارة ولسه فيه وقت تتصرف. صمت عن محاضر وموازين مراجعة في الأسبوع الأول بيتنبأ بموجة آخر الدورة أحسن من أي تأكيد في اجتماع.",
+  "وموجة آخر الدورة بتيجي بعد ما الإدارة تقفل دفاترها: تسويات بنكية في تاريخ الإقفال، واستفسار الأحداث اللاحقة لحد تاريخ التقرير أو أقرب ما يمكن عمليًا، وتحليل المخصصات النهائي، وتفسيرات لبنود طلعت من الإجراءات التحليلية. وإبلاغ بنود آخر الدورة وجدولتها بدري تخطيط كويس؛ لكن مطالبة تسليمها النهائي قبل ما تقدر توجد ما بيسرّعهاش، بيصنع مسودات. تسويات مسودة وتحليلات أولية بتملأ الجدول، وتتراجع، ثم تتبدل، والفريق بيدفع تمن نفس البند مرتين.",
+  "مثال افتراضي بأرقام مخترعة للتعليم فقط: جدول متابعتك فيه أربعة عشر بندًا عامًا. في متابعة أسبوعية، خمسة معلّقة وأربعة مستلمة وخمسة قيد المراجعة. البنود اللي ما عادتش معلّقة تسعة، لأن أربعة زائد خمسة يساوي تسعة، يعني حوالي أربعة وستين بالمئة من أربعة عشر، لأن تسعة مقسومة على أربعة عشر تساوي حوالي أربعة وستين بالمئة.",
+  "لكن البنود اللي الفريق قبلها بعد المراجعة لسه صفر في اللقطة دي، لأن مستلم وقيد المراجعة مش قبول. لو ثلاثة من الخمسة قيد المراجعة اتقبلوا بعدين واثنين رجعوا بتعليقات، المقبول يبقى ثلاثة من أربعة عشر، حوالي واحد وعشرين بالمئة، لأن ثلاثة مقسومة على أربعة عشر تساوي حوالي واحد وعشرين بالمئة، والبندين الراجعين محتاجين تواريخ متوقعة جديدة، مش أمل صامت.",
+  "وزوّد اكتشاف: إجراءات تحليلية طلّعت ثلاثة طلبات جديدة، دخلت تحت السطر الجامع كبنود خمسة عشر وستة عشر وسبعة عشر. إجمالي الجدول يبقى سبعة عشر، لأن أربعة عشر زائد ثلاثة يساوي سبعة عشر، وحصة المقبول تنزل لثلاثة من سبعة عشر، حوالي ثمانية عشر بالمئة، لأن ثلاثة مقسومة على سبعة عشر تساوي حوالي ثمانية عشر بالمئة. القائمة كبرت لأن المراجعة اتعلمت حاجة؛ دي صحة، مش فشل.",
+  "وفي التطبيق، اعمل اجتماع حالة أسبوعي قصير حوالين جدول المتابعة نفسه، مش حوالين الذاكرة. كل تأخير بيبان في عمود التاريخ المتوقع قبل ما يبقى أزمة، وبند بيحجب إجراء معتمد عليه بيتصعّد بدري مع بيان أثره على جدول التقرير. وصعّد بنتيجة، مش بشكوى: سمِّ الإجراء المحجوب، والتاريخ اللي هيتزحلق، وتاريخ التقرير في خطر. المديرين بيتصرفوا على نتائج جدول قائمة عارية ببنود متأخرة عمرها ما بتوصّلها.",
+  "وفخ الصياغة هو «PBC مستلم» كحالة واحدة لارتباط كامل. مستلم إيه، من مين، متراجع بواسطة مين، مقبول لأي إجراء، وإيه لسه معلّق على المسار الحرج؟ مستند متأخر واحد، زي تقرير اكتواري، ممكن يأخر الرأي كله والقائمة باينة خضرا في أغلبها.",
+  "وفي ارتباط سعودي، سمِّ البنود المحلية صراحة بدل ما تأمل قائمة عامة تلقطها: إقرارات زكاة وضريبة، وربوط واعتراضات مفتوحة، ومراسلات مع الجهة لحد تاريخ التقرير، ومحاضر مجلس لحد التاريخ ده. قائمة دقيقة معناها أدلة في وقتها؛ قائمة غامضة معناها مطاردة يومية. وبيّن تاريخ الإقفال وحد لحد تاريخ التقرير على الخطاب نفسه. محاضر ومراسلات ومواد أحداث لاحقة مطلوبة من غير حد بتوصل إما قديمة أو لا نهائية، والاتنين بيكلفوا وقت مراجعة.",
+  "وقبل ما تبعت أي قائمة PBC، اسأل: كل بند ليه مسؤول وتاريخ متوقع وحالة؟ تعليقات المراجع والإدارة متقابلة؟ فيه بيت جامع لطلبات لاحقة؟ مسودات المصادقة مرفقة من غير تسليم السيطرة؟ والتسليم متسلسل حوالين إمتى المستندات تقدر توجد فعلًا؟ وأخيرًا، اقرا القائمة زي ما الإدارة هتقراها: هل مقدّم مشغول يقدر يعرف، بند بند، بالظبط يجهز إيه، بأي صيغة، وإمتى؟ لو لأ، المطاردة اللي خايف منها مجدولة أصلًا.",
+  "وأخطاء متكررة: تبعت قائمة إيميل عارية واحدة وعمرك ما تحدّثها، أو تحذف المسؤولين والتواريخ، أو تعامل مستلم كمقبول، أو تطالب بمستندات آخر الدورة في اليوم الأول وتملأ الجدول بنسخ ناقصة، أو تطلب من الإدارة مصادقات جاهزة، أو تطارد التأخيرات من الذاكرة بدل الجدول.",
+  "رتّب القائمة في سلّم: بنود عامة الأول بمسؤولين وتواريخ وحالات وتعليقات ثنائية، ثم خطاب بحسب البنود للنطاق الكامل، ثم مسودات مصادقة تحت سيطرتك، ثم موجة آخر الدورة بعد الإقفال، ثم متابعة أسبوعية وتصعيد بدري.",
+  "والصورة الذهنية لوحة مغادرة قطارات. كل بند قطر برصيف ووقت مجدول وحالة حية، والسطر الجامع هو الخط الإضافي لخدمات تُعلن لاحقًا. قائمة من غير أوقات ولا حالات مش لوحة؛ دي كوم وجهات."
+ ],
+ "segs_en": [
+  "Imagine a junior saying: \"I emailed management a long list of everything we might need, so the PBC is done.\" You ask: \"Who owns each item, by when, what is its status, and where are delays documented?\" A bare list sent once is not a managed request system.",
+  "PBC means prepared by client: the documents management prepares for the audit. On Audit Dose, the PBC Builder teaches an artefact a junior often helps prepare early on an engagement, for an entirely fictional building-materials company, in its two real formats, because each format has its own job.",
+  "The boundary is that neither format replaces the other. The tracker is the control tool that manages any request — owner, dates, status, comments — while the request letter by caption is the content, organised so every balance-sheet and income-statement caption has its own detailed section; the two can run together.",
+  "Format one is the tracker: fourteen general items in the lab, each with a clickable status, requested and expected dates, a named provider, and two facing comment columns, one for the auditor and one for management. Clicking cycles status from pending to received to under review. The columns are the management system: status shows progress, dates show lateness before it hurts, the provider shows who to chase, and facing comments show why. Remove any column and a familiar argument returns.",
+  "Received does not mean done. In the lab the clickable statuses stop at pending, received and under review; acceptance is the team's review conclusion after that, recorded in the comments, not a fourth click. A received document stays under review until the team accepts it for a named procedure. Marking receipt as completion is how unreviewed evidence quietly becomes assumed evidence. Acceptance should name the procedure the document satisfied. A trial balance accepted for mapping may still be unaccepted for a caption it does not detail, and the tracker should not pretend one acceptance covers both.",
+  "The tracker closes with a catch-all line: any requirements arising during the audit. An audit is a process of discovery, so later requests that were unknowable when the list was drafted enter formally with a number, date and status instead of scattering into side messages. Number catch-all items in the same sequence and give them owners and dates immediately. A later request recorded casually is a later request followed up casually, however important the procedure behind it.",
+  "Format two is the request letter by caption. In the lab, Part A covers nine balance-sheet sections, from property and equipment through tax and zakat, and Part B covers seven income-statement sections, from revenue through foreign-exchange differences, each section opening to show its detailed requests. Open each section before sending and delete what does not apply, stating so where needed. A by-caption letter copied whole, including irrelevant sections, teaches management that the list itself need not be taken literally.",
+  "Draft confirmation letters are attached for customers, banks and related parties, for management to authorise on company letterhead in the example. That does not hand the procedure to management: the auditor selects the party, designs and sends the request, and receives the reply directly. Management authorisation and auditor control are different acts, and the draft letter keeps them separate. The signature authorises release; selection, design, dispatch and direct receipt remain under the auditor's control, and the auditor evaluates the reply's reliability — the respondent's authority and competence, exceptions and non-responses — or the evidence is compromised.",
+  "Sequencing is realism. The general list goes first, as soon as the plan is accepted, because its items already exist: minutes, shareholder structure, trial balances, production and sales reports. Asking early for what exists starts fieldwork with evidence arriving on time. Early items also test management's responsiveness while there is still time to react. Silence on minutes and trial balances in week one predicts the late-cycle wave better than any assurance given in a meeting.",
+  "The late-cycle wave follows after management closes its books: bank reconciliations at the closing date, the subsequent-events inquiry through the report date or as near to it as practicable, the final provisions analysis, and explanations for captions that emerged from analytical procedures. Communicating and scheduling late-cycle items early is good planning; demanding their final delivery before they can exist does not accelerate them, it manufactures drafts. Draft reconciliations and preliminary analyses fill the tracker, get reviewed, then get replaced, and the team pays for the same item twice.",
+  "A fictional example, with invented figures for teaching only: your tracker holds fourteen general items. At a weekly follow-up, five are pending, four are received and five are under review. Items no longer pending are nine, because four plus five equals nine, which is about 64 percent of fourteen, because nine divided by fourteen is about 0.64.",
+  "But items the team has accepted after review are still zero in that snapshot, because received and under review are not acceptance. If three of the five under review are then accepted and two are returned with comments, accepted becomes three of fourteen, about 21 percent, because three divided by fourteen is about 0.21, while the two returned items need new expected dates, not silent hope.",
+  "Now add discovery: analytical procedures raise three new requests, entered under the catch-all as items fifteen, sixteen and seventeen. The tracker total becomes seventeen, because fourteen plus three equals seventeen, and your accepted share falls to three of seventeen, about 18 percent, because three divided by seventeen is about 0.18. The list grew because the audit learned something; that is health, not failure.",
+  "In application, run a short weekly status meeting around the tracker itself, not around memory. Every delay shows in the expected-date column before it becomes a crisis, and an item blocking a dependent procedure is escalated early with its effect on the report timetable stated. Escalate with consequence, not complaint: name the blocked procedure, the date it slips, and the report date at risk. Managers act on timetable consequences that a bare list of late items never communicates.",
+  "The wording trap is \"PBC received\" as a single status for a whole engagement. Received what, from whom, reviewed by whom, accepted for which procedure, and what is still pending on the critical path? One late document, such as an actuarial report, can delay the whole opinion while the list looks mostly green.",
+  "In a Saudi engagement, name local items explicitly rather than hoping a generic list catches them: zakat and tax filings, assessments and open objections, correspondence with the authority up to the report date, and board minutes up to that date. A precise list means evidence on time; a vague list means daily chasing. State the closing date and the up-to-report-date boundary on the letter itself. Minutes, correspondence and subsequent-events material requested without a boundary arrive either stale or endless, and both cost review time.",
+  "Before sending any PBC list, ask: does every item have an owner, an expected date and a status? Are auditor and management comments facing each other? Is there a catch-all home for later requests? Are confirmation drafts attached without surrendering control? And is delivery sequenced around when documents can actually exist? Finally, read the list as management will: could a busy provider tell, item by item, exactly what to prepare, in what format, and by when? If not, the chasing you fear is already scheduled.",
+  "Recurring errors: sending one bare email list and never updating it, omitting owners and dates, treating received as accepted, demanding late-cycle documents on day one and filling the tracker with incomplete versions, asking management for ready confirmations, and chasing delays from memory instead of the tracker.",
+  "Organise the list as a ladder: general items first with owners, dates, statuses and two-way comments, then the by-caption letter for full scope, then confirmation drafts under your control, then the late-cycle wave after close, then weekly follow-up and early escalation.",
+  "The mental image is a railway departure board. Each item is a train with a platform, a scheduled time and a live status, and the catch-all is the extra line for services announced later. A list without times or statuses is not a board; it is a pile of destinations."
+ ]
+}
