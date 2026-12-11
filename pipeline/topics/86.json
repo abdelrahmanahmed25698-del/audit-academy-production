@@ -1,0 +1,225 @@
+{
+ "num": 86,
+ "slug": "ethics-independence",
+ "chip": "IESBA Code",
+ "code_full": "IESBA Code",
+ "file": "86-الأخلاقيات والاستقلالية.mp4",
+ "ar": {
+  "title": "الأخلاقيات والاستقلالية — مدونة IESBA",
+  "take_text": "صنّف صح، قيّم بعيون طرف ثالث معقول ومطّلع، عالج بضمانة حقيقية حيثما المدونة تسمح — ولو الموقف ممنوع، ارفض من غير تردد.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "✓",
+      "الإطار المفاهيمي: حدّد التهديد ← قيّمه ← عالجه لمستوى مقبول أو ارفض"
+     ],
+     [
+      "٥",
+      "المبادئ الخمسة: النزاهة، الموضوعية، الكفاءة والعناية، السرية، السلوك المهني"
+     ],
+     [
+      "!",
+      "الاستقلالية مش مبدأ سادس — متطلب منفصل: في الذهن وفي المظهر معًا"
+     ]
+    ],
+    "head": "ضغط تجاري ولا تهديد أخلاقي؟"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "التقييم بعيون طرف ثالث معقول ومطّلع — ده المستوى المقبول"
+     ],
+     [
+      "٣",
+      "المعالجة: إلغاء الظرف، أو ضمانات فعّالة، أو رفض النشاط/إنهاؤه"
+     ],
+     [
+      "✕",
+      "خطوط حمراء بلا ضمانة: مسؤوليات إدارة، مصلحة مالية مباشرة محظورة"
+     ]
+    ],
+    "head": "التصنيف الغلط = علاج غلط"
+   },
+   {
+    "bullets": [
+     [
+      "✕",
+      "لمنشأة ذات مصلحة عامة: أي خدمة تخلق تهديد مراجعة ذاتية ممنوعة"
+     ],
+     [
+      "!",
+      "السعودية: لا جمع بين المراجعة وخدمة أخرى إلا المستثنى صراحة في تعليمات SOCPA"
+     ],
+     [
+      "✓",
+      "مثال افتراضي: خدمات مستثناة محسوبة 400,000 ÷ أتعاب مراجعة 800,000 = 50% — أقل من 70%، وقيمة 70% (560,000) حدّ لازم النسبة تفضل تحته"
+     ]
+    ],
+    "head": "الخدمات غير التأكيدية والقاعدة السعودية"
+   },
+   {
+    "bullets": [
+     [
+      "!",
+      "1,200,000 ÷ 6,000,000 = 20% — فوق علامة 15% (900,000) بزيادة 300,000"
+     ],
+     [
+      "٧",
+      "شريك رئيسي سنة تامنة والحد 7 سنين: تنحٍّ وفترة تبريد 5 سنين لشريك الارتباط"
+     ],
+     [
+      "✕",
+      "إعداد القوائم الموحدة ثم مراجعتها: تهديد مراجعة ذاتية — الرفض هو الرد"
+     ]
+    ],
+    "head": "الاعتماد على الأتعاب والارتباط الطويل"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "تعارض مصالح بين عميلين غير مراجعة: إفصاح وموافقة وفرق منفصلة وحواجز معلومات"
+     ],
+     [
+      "✕",
+      "هدايا عميل المراجعة ممنوعة إلا التافهة غير المهمة — ونية التأثير تمنع حتى التافهة"
+     ]
+    ],
+    "head": "مش كل تهديد ممنوع — والهدايا خط أحمر"
+   }
+  ]
+ },
+ "en": {
+  "title": "Ethics and Independence — the IESBA Code",
+  "take_text": "Classify correctly, evaluate through a reasonable and informed third party's eyes, address with a real safeguard where the Code allows it — and where the situation is prohibited, refuse without hesitation.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "✓",
+      "Conceptual framework: identify the threat → evaluate it → address it to an acceptable level or decline"
+     ],
+     [
+      "5",
+      "Five principles: integrity, objectivity, competence and due care, confidentiality, professional behaviour"
+     ],
+     [
+      "!",
+      "Independence is not a sixth principle — a separate requirement: of mind and in appearance"
+     ]
+    ],
+    "head": "Commercial pressure or an ethical threat?"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Evaluate through a reasonable and informed third party's eyes — that is the acceptable level"
+     ],
+     [
+      "3",
+      "Address by: eliminating the circumstance, effective safeguards, or declining/ending the activity"
+     ],
+     [
+      "✕",
+      "Red lines no safeguard fixes: management responsibilities, prohibited direct financial interests"
+     ]
+    ],
+    "head": "Classify wrongly and you address wrongly"
+   },
+   {
+    "bullets": [
+     [
+      "✕",
+      "For a public interest entity: any service creating a self-review threat is prohibited"
+     ],
+     [
+      "!",
+      "Saudi Arabia: no combining audit with another service except SOCPA's explicitly exempted services"
+     ],
+     [
+      "✓",
+      "Fictional example: factored-in exempted services SAR 400,000 ÷ audit fee SAR 800,000 = 50% — less than 70%; the 70% value (SAR 560,000) is a level the proportion must stay below"
+     ]
+    ],
+    "head": "Non-assurance services and the Saudi rule"
+   },
+   {
+    "bullets": [
+     [
+      "!",
+      "1,200,000 ÷ 6,000,000 = 20% — above the 15% marker (900,000) by 300,000"
+     ],
+     [
+      "7",
+      "Key partner in year eight, limit seven: rotate off, five-year cooling-off for the engagement partner"
+     ],
+     [
+      "✕",
+      "Preparing the consolidated statements then auditing them: self-review threat — refusal is the answer"
+     ]
+    ],
+    "head": "Fee dependence and long association"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Conflict between two non-audit clients: disclosure, consent, separate teams, information barriers"
+     ],
+     [
+      "✕",
+      "Audit-client gifts prohibited unless trivial and inconsequential — intent to influence bars even trivial ones"
+     ]
+    ],
+    "head": "Not every threat is prohibited — gifts are a red line"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل مدير مالي بيقولك بهدوء: «لو الرأي طلع متحفّظ، مجلس الإدارة هيعيد طرح المراجعة في مناقصة». ده ضغط تجاري عادي، ولا تهديد أخلاقي لازم يتصنّف ويتعالج؟ الإجابة مش بالإحساس؛ الإجابة بآلة قرار واضحة هنمشي عليها خطوة خطوة.",
+  "الأخلاقيات في مدونة IESBA مش قائمة ممنوعات تحفظها وتسمّعها، دي إطار مفاهيمي بيشتغل في تلات خطوات: حدّد التهديدات اللي ممكن تأثر على التزامك بالمبادئ الأساسية — وعلى استقلاليتك لما الشغل يتطلبها — قيّم حجمها، وبعدين عالجها لحد ما تنزل لمستوى مقبول — أو ارفض النشاط أصلًا.",
+  "المبادئ الأساسية خمسة: النزاهة، والموضوعية، والكفاءة المهنية والعناية الواجبة، والسرية، والسلوك المهني. وخلي بالك: الاستقلالية مش مبدأ سادس؛ هي متطلب منفصل لشغل المراجعة والفحص والتأكيد، وبتجمع بين الاستقلالية في الذهن والاستقلالية في المظهر معًا.",
+  "التهديدات بتتصنّف خمس فئات: المصلحة الذاتية، لما مصلحة مالية أو غيرها تأثر على حكمك؛ والمراجعة الذاتية، لما تراجع شغل عملته أنت أو مكتبك؛ والمناصرة، لما تدافع عن موقف العميل لدرجة تضعف موضوعيتك؛ والألفة، لما العلاقة الطويلة أو القريبة تخلّيك متعاطف زيادة أو واثق من غير تحقق؛ والترهيب، لما ضغط حقيقي أو متصوَّر يمنعك تتصرف بموضوعية.",
+  "التصنيف مش تمرين نظري، لأن كل فئة ليها ضمانات مختلفة. وموقف واحد ممكن يولّد أكتر من فئة في نفس الوقت. لو صنّفت غلط، هتعالج غلط: هتحط ضمانة لتهديد مش موجود، وتسيب التهديد الحقيقي من غير علاج.",
+  "التقييم مش بسؤال «أنا شايف نفسي موضوعي؟» لكن بعيون طرف ثالث معقول ومطّلع: لو شاف الوقائع كلها، هل هيستنتج إن التزامك بالمبادئ واستقلاليتك مش متأثرين؟ ده هو المستوى المقبول. وبنبص للعوامل النوعية والكمية والأثر المجمّع للتهديدات، وبنعيد التقييم كل ما تظهر معلومة أو ظروف جديدة.",
+  "المعالجة ليها تلات صور بس: تلغي الظرف اللي خلق التهديد، أو تطبّق ضمانات تنزّله لمستوى مقبول، أو ترفض النشاط أو تنهيه. والضمانة لازم تكون فعّالة فعلًا ومتناسبة مع حجم التهديد، مش إجراء شكلي محطوط في الملف عشان يبان إننا عملنا حاجة.",
+  "وفيه خطوط حمراء مفيش ضمانة تصلّحها أصلًا، لأن المدونة حسمتها مسبقًا: ممنوع تمسك مسؤوليات إدارة عند عميل مراجعة، وممنوع يكون للمكتب أو الشبكة أو فريق المراجعة ومن تشملهم المدونة مصلحة مالية مباشرة محظورة في العميل. هنا الرفض مش اختيار، ده الرد الوحيد.",
+  "الخدمات غير التأكيدية محتاجة حذر خاص: لعميل منشأة ذات مصلحة عامة، أي خدمة ممكن تخلق تهديد مراجعة ذاتية ممنوعة أصلًا؛ مسك الدفاتر وإعداد القوائم ممنوعين، والمراجعة الداخلية والتقييم ممنوعين لما ممكن يخلقوا تهديد مراجعة ذاتية، مش حظر مطلق بغض النظر عن طبيعة الخدمة. وعمومًا قيّم أي خدمة قبل قبولها: بتخلق تهديد؟ العميل هيتحمل مسؤولية القرارات؟ وهي ممنوعة أصلًا لفئة العميل دي؟",
+  "وفي السعودية القاعدة أوسع وأوضح: المكتب أو شركة المراجعة أو الشبكة ممنوع يقدّموا المراجعة وخدمة تانية غير المراجعة لنفس عميل المراجعة في نفس الوقت، إلا خدمات مستثناة صراحة في تعليمات SOCPA، والقيد بيمتد لخدمات الشبكة للشركات التابعة الخاضعة لسيطرة عميل المراجعة داخل المملكة وخارجها. وحتى الخدمة المستثناة المسموحة ليها شروط، منها حساب النسبة: اللي بيدخل في الحساب هو أتعاب الخدمات المستثناة المسموحة غير المطلوبة بقانون أو لائحة أو طلب خاص من جهة مختصة، ونسبتها لأتعاب مراجعة نفس السنة لازم تكون أقل من سبعين بالمئة، مش سبعين بالضبط. فاسأل الأول: الخدمة مستثناة أصلًا؟ وبعدين طبّق تقييم التهديد.",
+  "مثالنا: شركة قابضة افتراضية لأغراض تعليمية، مدرجة يعني منشأة ذات مصلحة عامة. إجمالي أتعاب المكتب ستة ملايين ريال، وإجمالي الأتعاب من العميل ده مليون ومئتا ألف ريال: تمنمئة ألف أتعاب مراجعة، وأربعمئة ألف أتعاب خدمات مستثناة مسموحة داخلة في حساب النسبة، لأنها مش مطلوبة بقانون أو لائحة أو طلب خاص من جهة مختصة. لاحظ إن أربعمئة ألف على تمنمئة ألف يعني خمسين بالمئة، أقل من سبعين بالمئة، وقيمة السبعين بالمئة هنا خمسمئة وستين ألف ريال لازم النسبة تفضل تحتها.",
+  "بس الاعتماد على الأتعاب بيتحسب بإجمالي أتعاب العميل، مش أتعاب المراجعة بس: مليون ومئتا ألف على ستة ملايين يعني عشرين بالمئة، فوق علامة الخمسة عشر بالمئة اللي حدّها تسعمئة ألف ريال، بزيادة تلتمئة ألف. ده تهديد مصلحة ذاتية وترهيب معًا. المعالجة تبدأ بإبلاغ المكلّفين بالحوكمة بالنسبة واحتمال استمرارها والضمانات. ولو التجاوز حصل أو كان مرجّحًا في سنتين متتاليتين، المكتب يحدّد قبل تقرير السنة التانية هل مراجعة ما قبل الإصدار من محاسب مهني مش عضو في المكتب ضمانة مناسبة، ويطبّقها لو أيوه — دي مش تلقائية. ولو استمر الوضع خمس سنين متتالية، الأصل التوقف بعد رأي السنة الخامسة إلا في حدود استثناء المدونة الضيق.",
+  "وفي نفس المثال، شريك الارتباط داخل سنته التامنة كشريك رئيسي للمراجعة، والحد سبع سنين تراكمية، ومفيش في الوقائع ظروف استثنائية ولا موافقة حوكمة. النتيجة: الشريك يتنحّى ويدخل فترة تبريد خمس سنين بقيودها الكاملة: لا عضو في فريق الارتباط ولا مراجع جودة الارتباط، ولا يُستشار من الفريق أو العميل في مسائل فنية أو خاصة بالصناعة أو معاملات أو أحداث مؤثرة على المراجعة — باستثناء ضيّق: نقاش مع الفريق مقصور على شغل أو استنتاجات آخر سنة من فترة خدمته ولسه ذات صلة بالمراجعة. ولا يقود أو ينسّق خدمات المكتب أو الشبكة المهنية للعميل، ولا يشرف على علاقة المكتب أو الشبكة بيه، ولا ياخد أي دور تاني، بما فيه تقديم خدمات غير تأكيدية، يخلّيه على تفاعل مؤثر أو متكرر مع الإدارة العليا أو المكلّفين بالحوكمة أو يديه تأثير مباشر على نتيجة المراجعة. ومراجعة إضافية لوحدها مش ضمانة بديلة تصلّح تجاوز الحد.",
+  "الارتباط الطويل عمومًا: الشركاء الرئيسيون للمراجعة عند عميل منشأة ذات مصلحة عامة حدّهم عادة سبع سنين تراكمية، أو حد أقصر لو مطبّق، وبعدها فترة تبريد مدتها حسب الدور وأطولها لشريك الارتباط. المدونة بتسمح استثنائيًا بسنة إضافية واحدة في حالات نادرة: استمرارية مهمة جدًا لجودة المراجعة، وظروف غير متوقعة خارج سيطرة المكتب، وموافقة المكلّفين بالحوكمة، وتهديد يتلغي أو ينزل لمستوى مقبول. دي مش سنة تلقائية، والموقف المحلي المعتمد في السعودية لازم يتأكد قبل الاعتماد عليها عمليًا.",
+  "وبعدين الإدارة طلبت من المكتب يعدّ القوائم الموحّدة وبعدين يراجعها. ده مسك دفاتر بيخلق تهديد مراجعة ذاتية صريح، ممنوع لمنشأة ذات مصلحة عامة، وخارج المستثنى سعوديًا من قاعدة عدم الجمع؛ فالرفض هو الرد الوحيد. وخلي بالك من فرق دقيق: إعداد القوائم مش بالضرورة مسؤولية إدارة في حد ذاته؛ دي بتتحدد بمين بياخد الأحكام والقرارات وبيشرف وبيتحمل المسؤولية، والمكتب ممنوع يمسكها في كل الأحوال.",
+  "ومش كل تهديد ممنوع: تخيّل عميلين مش من عملاء المراجعة بيتنافسوا على الاستحواذ على نفس الهدف، والمكتب اتطلب منه ينصح الاتنين. ده تعارض مصالح بيهدد الموضوعية، لكنه مش ممنوع بذاته. بعد الإفصاح والموافقة الصريحة من الطرفين، اتعمل فريقان منفصلان وحواجز معلومات وسرية صارمة، فنزل التهديد لمستوى يقبله الطرف الثالث المعقول والمطّلع. دي ضمانة اشتغلت فعلًا. وعمومًا حدّد التعارض قبل قبول علاقة جديدة وراقبه أثناء الشغل، ولو الموافقة اللازمة اترفضت ارفض الخدمة أو انهيها أو الغي التعارض.",
+  "والهدايا والضيافة من عميل المراجعة مش مجرد تهديد يتقيّم وخلاص: ممنوع قبولها إلا لو قيمتها تافهة وغير مهمة. وحتى التافهة ممنوعة لو مقصود بيها التأثير غير السليم على السلوك، فنية اللي قدّمها جزء من التحليل، مش برّه الحساب.",
+  "أخطاء الامتحان المتكررة: تعتبر الاستقلالية مبدأ سادسًا؛ تحط ضمانة شكلية على موقف ممنوع أصلًا؛ تحسب الاعتماد على الأتعاب من أتعاب المراجعة بس وتنسى إجمالي أتعاب العميل؛ أو تبدأ بتقييم التهديد في السعودية قبل ما تسأل الخدمة مستثناة أصلًا ولا لأ. كل خطأ من دول بيكسّر ترتيب الآلة.",
+  "رتّب قرارك في سلّم واضح: صنّف التهديد من الفئات الخمس، قيّمه بعيون الطرف الثالث المعقول والمطّلع مع أثره المجمّع، وبعدين الغي الظرف أو طبّق ضمانة فعّالة أو ارفض — ووثّق التحليل وراقب أي معلومة أو علاقة أو خدمة جديدة ممكن تغيّر التقييم كله.",
+  "الخلاصة في صورة ذهنية واحدة: الأخلاقيات ميزان مش بيوزن نيتك، بيوزن شكلك قدام طرف ثالث مطّلع شايف الوقائع كلها. صنّف صح، قيّم بعيون غيرك، عالج بضمانة حقيقية حيثما المدونة تسمح — ولو الموقف ممنوع، ارفض من غير تردد."
+ ],
+ "segs_en": [
+  "Imagine a finance director telling you calmly: \"If the opinion comes out qualified, the board will put the audit back out to tender.\" Is that ordinary commercial pressure, or an ethical threat that must be classified and addressed? The answer does not come from instinct; it comes from a clear decision machine, and we will walk through it step by step.",
+  "Ethics in the IESBA Code is not a list of prohibitions to memorise and recite. It is a conceptual framework that works in three steps: identify the threats to compliance with the fundamental principles — and to independence where the work requires it — evaluate how significant they are, and then address them until they fall to an acceptable level — or decline the activity altogether.",
+  "The fundamental principles are five: integrity, objectivity, professional competence and due care, confidentiality, and professional behaviour. And note carefully: independence is not a sixth principle. It is a separate requirement for audit, review and other assurance work, and it combines independence of mind with independence in appearance.",
+  "Threats fall into five categories: self-interest, where a financial or other interest could influence your judgement; self-review, where you review work done by yourself or your firm; advocacy, where you promote a client's position to the point that objectivity is compromised; familiarity, where a long or close relationship makes you too sympathetic or trusting without verification; and intimidation, where actual or perceived pressure deters you from acting objectively.",
+  "Classification is not a theoretical exercise, because each category calls for different safeguards. And one situation can create more than one category at the same time. Classify wrongly and you will address wrongly: you will build a safeguard against a threat that is not there, and leave the real threat untreated.",
+  "Evaluation is not asking \"Do I feel objective?\" It is looking through the eyes of a reasonable and informed third party: if that party saw all the facts, would they conclude that your compliance with the principles and your independence are not compromised? That is the acceptable level. We weigh qualitative and quantitative factors and the combined effect of threats, and we re-evaluate whenever new information or circumstances appear.",
+  "There are only three ways to address a threat: eliminate the circumstance that created it, apply safeguards that reduce it to an acceptable level, or decline or end the activity. And a safeguard must be genuinely effective and proportionate to the threat — not a decorative procedure placed in the file so it looks as though something was done.",
+  "Some red lines no safeguard can fix, because the Code has settled them in advance: you must not assume management responsibilities for an audit client, and the firm, network firms, audit team members and others covered by the Code must not hold a prohibited direct financial interest in the client. Here refusal is not a choice; it is the only answer.",
+  "Non-assurance services need special care. For a public interest entity audit client, any service that might create a self-review threat is prohibited outright: bookkeeping and preparing the financial statements are prohibited, and internal audit and valuation services are prohibited where they might create a self-review threat — not an absolute ban regardless of the nature of the service. In general, assess any such service before accepting it: does it create a threat, will the client take responsibility for the decisions, and is the service prohibited for this category of client in the first place?",
+  "In Saudi Arabia the rule is broader and clearer: the firm, audit company or network must not provide both the audit and another non-audit service to the same audit client at the same time, except for services explicitly exempted in SOCPA's instructions, and the restriction extends to network services for subsidiaries controlled by the audit client inside or outside the Kingdom. Even a permitted exempted service carries conditions, including how the proportion is calculated: what is factored in is the fees for permitted exempted services that are not required by law or regulation or by a special request from a competent authority, and their proportion of the same year's audit fee must be less than seventy per cent, not seventy exactly. So ask first: is the service exempted at all? Only then apply the threat evaluation.",
+  "Our example: a fictional holding company used for teaching purposes, listed and therefore a public interest entity. The firm's total fees are SAR 6,000,000, and total fees from this client are SAR 1,200,000: SAR 800,000 of audit fees and SAR 400,000 of permitted exempted services that are factored into the proportion, because they are not required by law or regulation or by a special request from a competent authority. Note that SAR 400,000 over SAR 800,000 is fifty per cent, less than seventy per cent; the seventy per cent value here is SAR 560,000, and the proportion must stay below it.",
+  "But fee dependence is measured on total fees from the client, not the audit fee alone: SAR 1,200,000 over SAR 6,000,000 is twenty per cent, above the fifteen per cent marker, whose limit is SAR 900,000, by SAR 300,000. That is a self-interest and an intimidation threat together. Addressing it starts with telling those charged with governance the proportion, the likelihood of it continuing, and the safeguards. If the excess occurs, or is likely to occur, in two consecutive years, the firm must determine before the second year's report whether a pre-issuance review by a professional accountant who is not a member of the firm is an appropriate safeguard, and apply it if so — it is not automatic. And if the position continues for five consecutive years, the firm stops after the fifth year's opinion, except within the Code's narrow exception.",
+  "In the same example, the engagement partner is entering an eighth year as a key audit partner, the limit is seven cumulative years, and the facts contain no exceptional circumstances and no governance approval. The result: the partner rotates off and enters a five-year cooling-off period with its full restrictions — not a member of the engagement team and not the engagement quality reviewer; not consulted by the team or the client on technical or industry-specific issues, transactions or events affecting the audit — with one narrow exception: discussions with the team limited to work undertaken or conclusions reached in the last year of the time-on period, where that remains relevant to the audit. Nor leading or coordinating the professional services the firm or a network firm provides to the client, nor overseeing the firm's or network firm's relationship with the client, nor taking any other role, including providing non-assurance services, that would result in significant or frequent interaction with senior management or those charged with governance or in direct influence on the audit outcome. An extra review on its own is not an alternative safeguard that cures breaching the limit.",
+  "Long association in general: key audit partners for a public interest entity audit client are usually capped at seven cumulative years, or a shorter limit where one applies, followed by a cooling-off period whose length depends on the role and is longest for the engagement partner. The Code exceptionally permits one additional year in rare cases: continuity very important to audit quality, unforeseen circumstances outside the firm's control, approval by those charged with governance, and a threat that can be eliminated or reduced to an acceptable level. That year is never automatic, and the locally adopted position in Saudi Arabia must be confirmed before relying on it in practice.",
+  "Then management asks the firm to prepare the consolidated financial statements and then audit them. That is bookkeeping creating an explicit self-review threat, prohibited for a public interest entity and outside the Saudi exemption from the no-combination rule, so refusal is the only response. Note a fine distinction: preparing statements is not necessarily a management responsibility in itself; that depends on who makes the judgements and decisions, supervises the work and takes responsibility — and the firm must never assume that responsibility in any event.",
+  "Not every threat is prohibited, though. Imagine two clients who are not audit clients competing to acquire the same target, and the firm is asked to advise both. That is a conflict of interest threatening objectivity, but it is not prohibited in itself. After disclosure and explicit consent from both sides, separate teams, information barriers and strict confidentiality were put in place, and the remaining threat fell to a level a reasonable and informed third party would accept. That is a safeguard that genuinely worked. In general, identify conflicts before accepting a new relationship, monitor them during the work, and if necessary consent is refused, decline or end the service or eliminate the conflict.",
+  "Gifts and hospitality from an audit client are not merely a threat to evaluate: accepting them is prohibited unless the value is trivial and inconsequential. And even a trivial gift must not be accepted if it is intended to improperly influence behaviour, so the giver's intent is part of the analysis, not outside the calculation.",
+  "Recurring exam errors: treating independence as a sixth principle; placing a decorative safeguard on a situation that is prohibited outright; measuring fee dependence on the audit fee alone and forgetting total client fees; or starting the threat evaluation in Saudi Arabia before asking whether the service is exempted at all. Each of these breaks the order of the machine.",
+  "Organise your decision as a clear ladder: classify the threat within the five categories, evaluate it through the eyes of the reasonable and informed third party together with its combined effect, then eliminate the circumstance, apply an effective safeguard, or refuse — and document the analysis and monitor any new information, relationship or service that could change the whole evaluation.",
+  "The takeaway in one mental image: ethics is a scale that does not weigh your intention; it weighs how you look to an informed third party who can see all the facts. Classify correctly, evaluate through someone else's eyes, address with a real safeguard where the Code allows it — and where the situation is prohibited, refuse without hesitation."
+ ]
+}
