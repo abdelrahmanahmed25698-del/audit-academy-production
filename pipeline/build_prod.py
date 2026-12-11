@@ -799,12 +799,50 @@ def encode(timing):
             "-filter_complex", ";".join(filters),
             "-map", "[outv]", "-map", f"{len(labels)}:a",
             "-af", f"apad=whole_dur={total_dur:.3f}",
-            "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
+            "-c:v", "libx264", "-crf", ENCODE_CRF, "-preset", ENCODE_PRESET,
             "-tune", "stillimage",
-            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k",
+            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", ENCODE_AUDIO_BITRATE,
             "-ar", "48000", "-movflags", "+faststart", OUT_MP4])
     run(cmd)
     print("encoded:", OUT_MP4, os.path.getsize(OUT_MP4), "bytes", flush=True)
+
+
+
+# --- MAXIMUM VIDEO QUALITY standard (owner order 11 Dec 2026 10:24:
+# «انا عايز الفيديوهات باعلي جوده ممكنه»; BACKLOG B-QUAL-1) ---
+# Every new/replacement render: 1920x1080, CRF 16 (top of the 16-18
+# class), preset medium, NO bitrate cap, audio AAC 256k (>=192k floor).
+# Quality outranks file size. Never re-encode a compressed MP4 for
+# quality; library gains come only from re-renders at this standard.
+ENCODE_CRF = "16"
+ENCODE_PRESET = "medium"
+ENCODE_AUDIO_BITRATE = "256k"
+ENCODE_AUDIO_FLOOR_BPS = 180_000  # probe tolerance under the 192k floor
+
+
+def encode_standard_check(path):
+    """QA-gate item: shipped MP4 must meet the max-quality standard."""
+    r = subprocess.run(
+        ["ffprobe", "-v", "error", "-show_streams", "-of", "json", path],
+        capture_output=True, text=True)
+    try:
+        streams = json.loads(r.stdout)["streams"]
+    except Exception:
+        return {"ok": False, "reason": "ffprobe failed"}
+    v = next((x for x in streams if x["codec_type"] == "video"), {})
+    a = next((x for x in streams if x["codec_type"] == "audio"), {})
+    a_bps = int(a.get("bit_rate") or 0)
+    ok = (v.get("codec_name") == "h264"
+          and (v.get("width"), v.get("height")) == (1920, 1080)
+          and a.get("codec_name") == "aac"
+          and a_bps >= ENCODE_AUDIO_FLOOR_BPS)
+    info = {"ok": bool(ok), "width": v.get("width"),
+            "height": v.get("height"), "vcodec": v.get("codec_name"),
+            "acodec": a.get("codec_name"), "audio_bps": a_bps,
+            "crf": ENCODE_CRF, "preset": ENCODE_PRESET}
+    print(f"encode-standard (B-QUAL-1): {info} "
+          f"{'PASS' if ok else 'FAIL'}", flush=True)
+    return info
 
 
 # ---------------------------------------------------------------- QA
@@ -970,7 +1008,8 @@ def qa(timing):
           f"onset RMS15ms {onset_rms15:.4f} (PASS < 0.15); "
           f"title-card level {title_db:.1f} dBFS", flush=True)
 
-    passed = (not decode_err and not bad_sync and not overflow
+    enc_std = encode_standard_check(OUT_MP4)
+    passed = (enc_std["ok"] and not decode_err and not bad_sync and not overflow
               and states_changed == len(timing["states"]) - 1
               and max_jump < 0.06 and onset_rms15 < 0.15
               and not sting_bad
@@ -988,6 +1027,7 @@ def qa(timing):
                "sting_tail50_max": round(tail50_max, 3),
                "sting_bad": sting_bad,
                "rail_count_raw": rail,
+               "encode_standard": enc_std,
                "qa_pass": bool(passed)}
     json.dump(summary, open(os.path.join(WORK, "qa_summary.json"), "w"),
               ensure_ascii=False, indent=1)

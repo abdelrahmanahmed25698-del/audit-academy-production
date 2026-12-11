@@ -290,7 +290,8 @@ def encode_video_only(timing):
     out = os.path.join(RWORK, "video_only.mp4")
     run(["ffmpeg", "-y", "-v", "error"] + inputs +
         ["-filter_complex", ";".join(filters), "-map", "[outv]",
-         "-c:v", "libx264", "-crf", "18", "-preset", "veryfast",
+         "-c:v", "libx264", "-crf", bp.ENCODE_CRF,
+         "-preset", bp.ENCODE_PRESET,
          "-tune", "stillimage",
          "-pix_fmt", "yuv420p", out])
     print("video track encoded:", out, os.path.getsize(out), "bytes",
@@ -350,7 +351,8 @@ def qa_rerender(path, timing):
     print(f"loudness: integrated {loud.get('input_i')} LUFS, "
           f"true peak {loud.get('input_tp')} dBTP", flush=True)
 
-    passed = (not decode_err and not overflow
+    enc_std = bp.encode_standard_check(path)
+    passed = (enc_std["ok"] and not decode_err and not overflow
               and states_changed == len(timing["states"]) - 1
               and -17.0 <= float(loud.get("input_i", -99)) <= -15.0
               and float(loud.get("input_tp", 99)) <= -1.5)
@@ -359,7 +361,7 @@ def qa_rerender(path, timing):
                "decode_errors": decode_err[:300],
                "loudness": loud, "overflow": overflow,
                "states_changed": states_changed,
-               "qa_pass": bool(passed)}
+               "encode_standard": enc_std, "qa_pass": bool(passed)}
     json.dump(summary, open(os.path.join(RWORK, "qa_summary.json"), "w"),
               ensure_ascii=False, indent=1)
     print("QA:", "PASS" if passed else "FAIL", flush=True)
