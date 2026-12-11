@@ -1,0 +1,225 @@
+{
+ "num": 98,
+ "slug": "inventory-third-party",
+ "chip": "ISA 501",
+ "code_full": "ISA 501 · ISA 505 · IAS 2",
+ "file": "98-مخزون لدى الغير.mp4",
+ "ar": {
+  "title": "مخزون لدى الغير — صوت الحائز وعين المراجع",
+  "take_text": "المصادقة صوت مكتوب، والحضور عين؛ اختر بحسب الخطر.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "✓",
+      "وجود وحالة عند طرف ثالث"
+     ],
+     [
+      "✓",
+      "مصادقة مكتوبة مباشرة"
+     ],
+     [
+      "!",
+      "الكمية وحدها لا تثبت الحالة"
+     ]
+    ],
+    "head": "المخزون مش عند العميل"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "ISA 501: مصادقة أو فحص أو غيره"
+     ],
+     [
+      "✓",
+      "الاختيار بحسب الخطر لا العادة"
+     ],
+     [
+      "!",
+      "ما ينفعش سلبية لوحدها إلا بشروطها"
+     ]
+    ],
+    "head": "اختر الإجراء أولًا"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "IAS 2: الأقل من التكلفة وNRV"
+     ],
+     [
+      "✓",
+      "التخفيض بقدر تجاوز التكلفة فقط"
+     ],
+     [
+      "✓",
+      "السيطرة لا الملكية وحدها تحسم"
+     ]
+    ],
+    "head": "قيمة وحالة منفصلتان"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "أ فعليًا 11,700 × 450 = 5.265م"
+     ],
+     [
+      "✓",
+      "فعلي أ+ب 6.615م، عابر 135 ألفًا"
+     ],
+     [
+      "✓",
+      "تالف 400 × 330 = 132 ألفًا"
+     ]
+    ],
+    "head": "مثال افتراضي مُسوّى"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "حقق في الاستثناء قبل الحكم"
+     ],
+     [
+      "!",
+      "رد شفهي وحده لا يكفي"
+     ]
+    ],
+    "head": "استثناءات وخلاصة"
+   }
+  ]
+ },
+ "en": {
+  "title": "Inventory Held by Third Parties — Custodian Voice, Auditor Eyes",
+  "take_text": "Confirmation is a written voice; attendance is eyes. Choose by risk.",
+  "scenes": [
+   {
+    "bullets": [
+     [
+      "✓",
+      "Existence and condition, third party"
+     ],
+     [
+      "✓",
+      "Direct written confirmation"
+     ],
+     [
+      "!",
+      "Quantity alone proves no condition"
+     ]
+    ],
+    "head": "Stock is not at the client"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "ISA 501: confirm, inspect or other"
+     ],
+     [
+      "✓",
+      "Choice follows risk, not habit"
+     ],
+     [
+      "!",
+      "Negative alone only if all conditions"
+     ]
+    ],
+    "head": "Choose the procedure first"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "IAS 2: lower of cost and NRV"
+     ],
+     [
+      "✓",
+      "Write down only the excess over NRV"
+     ],
+     [
+      "✓",
+      "Control, not title alone, decides"
+     ]
+    ],
+    "head": "Value and condition apart"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "A actual 11,700 x 450 = 5.265m"
+     ],
+     [
+      "✓",
+      "Physical A+B 6.615m, transit 135k"
+     ],
+     [
+      "✓",
+      "Damaged 400 x 330 = 132k"
+     ]
+    ],
+    "head": "Fictional example, reconciled"
+   },
+   {
+    "bullets": [
+     [
+      "✓",
+      "Investigate before concluding"
+     ],
+     [
+      "!",
+      "An oral reply alone does not qualify"
+     ]
+    ],
+    "head": "Exceptions and takeaway"
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل مدير المخازن بيقولك: «أهم مخزون عندنا مش هنا، عند شركة لوجستيات بره، بس سجلاتنا مظبوطة». فتسأله: «ومين شافه، وحالته إيه، وحقنا فيه ثابت إزاي؟» سجلات العميل لوحدها مش دليل كافٍ على مخزون مش في مخزن العميل.",
+  "المخزون لدى طرف ثالث هو بضاعة المنشأة المحفوظة عند حائز خارجي، زي وحدات تامة عند شركة تخزين لوجستية. الحائز ماسك البضاعة فعليًا، والمصادقة الخارجية هي دليل مراجعة بييجي كرد مكتوب مباشر للمراجع من الطرف الثالث، ورقيًا أو إلكترونيًا أو بوسيلة تانية، وفق ISA 505.6(a)؛ والرد الشفهي لوحده مش هو المصادقة دي. والرد عن الكمية لوحده مش بيثبت الحالة إلا لو اتسأل عن الحالة وكان الرد عنها موثوقًا. الدرس ده بيعلّمك تثبت الوجود والحالة والحقوق من بره سجلات العميل.",
+  "وحدود المصادقة واضحة من الأول: المصادقة لوحدها مش بتثبت حقوق المنشأة، ولا غياب رهن أو حق حجز لصالح الحائز، ومش بتشيل الحاجة لفحص حالة المخزون وتقادمه لما التقييم في خطر. وكل موقع وكل حائز يتقيّم لوحده، وبعدين يتقيّم الكل مع بعضه. وعشان كده القرار بيتاخد حائزًا بحائز وإقرارًا بإقرار، مش مرة واحدة للمخزون لدى الغير كله.",
+  "لما المخزون لدى طرف ثالث جوهري للقوائم المالية، ISA 501.8 بيطلب دليلًا كافيًا ومناسبًا عن وجوده وحالته بإجراء أو بالإجراءين معًا: طلب مصادقة من الطرف الثالث عن الكميات المحتجزة وحالتها، وفحص المخزون أو تنفيذ إجراءات مراجعة تانية مناسبة في الظروف. اختار الأول، قبل تصميم أي طلب، هل المصادقة ولا الفحص ولا إجراءات مناسبة تانية ولا مزيج منهم يناسب الخطر المقيم والإقرارات، وفق ISA 501.8 وA16؛ وبعدين صمّم الإجراء المختار. والاختيار ده حكم مهني، مش عادة ثابتة.",
+  "الحكم ده بيتأثر بجوهرية الرصيد عند كل حائز، وخطر التحريف الجوهري المقيم، واستقلال الحائز وكفاءته، وقوة الرقابة عنده وعلى سجلات المنشأة، وهل المنشأة بتطابق سجلاتها دوريًا مع مصادقات الحائز أو تقاريره. وقيّم نزاهة الحائز وموضوعيته: علاقته بالمنشأة، كطرف ذي علاقة أو تحت سيطرة مشتركة أو معتمد ماليًا عليها، أو استثناءات سابقة في مصادقاته، ممكن تثير شكوك تحتاج دليلًا إضافيًا. وحجم الرصيد عند حائز واحد ممكن يخلي مصادقته وحده غير كافية مهما كان الرد نظيفًا، لأن الخطر هنا في التركّز نفسه مش في صياغة الرد.",
+  "وحسب الظروف، افحص مستندات المخزون، أو احضر الجرد بنفسك، أو رتّب حضور مراجع تاني لو عملي، أو استخدم إجراءات مناسبة تانية بدل المصادقة أو بالإضافة ليها، وفق ISA 501.A16. ولو استخدمت مراجعًا تاني، قيّم استقلاله وكفاءته وشغله واتفق مقدمًا على تعليماته ونطاقه وتقاريره؛ مسؤولية الاستنتاج بتفضل عليك.",
+  "طلب المصادقة نفسه خاضع لمتطلبات ISA 505: صمّمه حول الإقرار المستهدف، واحتفظ بالسيطرة على اختيار المجيب وإرسال الطلب واستلام الرد مباشرة، واختبر صحة عنوان الحائز بطريقة تختارها وتقدر توثقها، زي مطابقته مع مصدر مستقل عن الإدارة، وقيّم موثوقية الرد قبل ما تعتمد عليه. ولو الرد وصل بصورة غير مباشرة أو مصدره أو محتواه أثار شكًا، اتصل بالمصادِق للتحقق منهم أو اطلب ردًا مكتوبًا يتبعت ليك مباشرة وفق ISA 505.A14. مصادقة عدّت على إيد الإدارة في الطريق فقدت أهم قيمتها.",
+  "والمصادقة السلبية، يعني «رد بس لو مش موافق»، أقل إقناعًا، وما ينفعش تعتمد عليها لوحدها كإجراء جوهري وحيد إلا لو كل شروط ISA 505.15 اتحققت. ما تفترضش إن الشروط دي متحققة لمجرد إن المخزون عند طرف ثالث. ولو الرد الإيجابي ضروري لدليل كافٍ ومناسب، الإجراءات البديلة مش بتحل محله.",
+  "المصادقة عادة بتتكمل بفحص عقود الحفظ والتخزين، ومطابقة سجلات المنشأة مع تقارير الحائز، وفحص الحركات بعد تاريخ التقرير، والنظر في تقرير مراجع خدمة عند الحائز بس لما ISA 402 ينطبق، يعني لما خدمات الحائز ورقابته تكون جزءًا من نظام معلومات المنشأة، بما فيه العمليات المرتبطة، ذي الصلة بالتقارير المالية، أو رقابة تانية عنده ذات صلة بالمراجعة زي حماية المخزون؛ فوجود حائز مش بيدخل كل ترتيب تلقائيًا في ISA 402، وأي تقرير يستخدم لسه لازم يتقيّم من حيث الصلة والموثوقية. واحكم على الحقوق بالسيطرة، مش بالملكية القانونية لوحدها: وفق IFRS 15 الملكية والحيازة الفعلية مؤشران، أما السيطرة فهي القدرة على توجيه استخدام الأصل والحصول على كل منافعه المتبقية تقريبًا، وعشان كده بضاعة الأمانة ممكن تكون عند طرف تاني وتفضل مخزون المنشأة. وسمِّ البضاعة بالأمانة صراحة جنب الملكية والرهن وبضاعة الغير: مخزون المنشأة عند الحائز، وبضاعة غيرها في نفس الموقع، وبضاعة بالأمانة مرسلة للحائز أو منه، ولكل واحدة دليل وجود وحقوق مختلف. وافحص كمان فصل مخزون المنشأة عن مخزون الغير في نفس الموقع، لأن اختلاط البضاعة بيضعف دليل الوجود والحقوق معًا حتى لو العدد الإجمالي شكله مظبوط.",
+  "والتقييم قرار منفصل عن الوجود والحالة: اختبر المخزون بالتكلفة أو صافي القيمة القابلة للتحقق أيهما أقل وفق IAS 2.9، وخفّض المخزون بس لما التكلفة تزيد عن صافي القيمة القابلة للتحقق، وساعتها خفّضه لصافي القيمة دي وفق IAS 2.28–34؛ ولو صافي القيمة قد التكلفة أو أعلى مفيش تخفيض على المقارنة دي، واختبار الأقل عمره ما بيرفع المخزون فوق التكلفة، وطابق كل المواقع، بما فيها حيازات الطرف الثالث، مع إجمالي المخزون. إثبات إن البضاعة موجودة مش إثبات إن قيمتها صح.",
+  "مثال افتراضي بأسماء وأرقام مخترعة للتعليم فقط: أهمية نسبية مليوني ريال. سجلات المنشأة الدفترية مبينة إن حائز «أ» عنده اثنا عشر ألف وحدة تامة، تكلفة الوحدة أربعمئة وخمسون ريالًا، يعني خمسة ملايين وأربعمئة ألف، أي مرتين وسبعة أعشار ضعف الأهمية النسبية. وحائز «ب» عنده ثلاثة آلاف وحدة بنفس التكلفة، يعني مليونًا وثلاثمئة وخمسين ألفًا، أي سبعة وستين ونصف بالمئة من الأهمية النسبية. والإجمالي لدى الطرفين ستة ملايين وسبعمئة وخمسون ألفًا.",
+  "مصادقة حائز «أ» المكتوبة المباشرة، تحت سيطرتك، رجعت بأحد عشر ألفًا وسبعمئة وحدة موجودة فعليًا عند «أ»، فرق ثلاثمئة وحدة عن السجلات الدفترية قيمته مئة وخمسة وثلاثون ألف ريال. وبالمطابقة على الأساس ده، المخزون الموجود فعليًا عند «أ» أحد عشر ألفًا وسبعمئة مضروبة في أربعمئة وخمسين يساوي خمسة ملايين ومئتين وخمسة وستين ألفًا، أي 2.6325 ضعف الأهمية النسبية، والمخزون الموجود فعليًا عند «أ» و«ب» معًا أربعة عشر ألفًا وسبعمئة مضروبة في أربعمئة وخمسين يساوي ستة ملايين وستمئة وخمسة عشر ألفًا، قبل ما المئة وخمسة وثلاثون ألفًا اللي بالطريق ترجع عشان نوصل لإجمالي السجلات ستة ملايين وسبعمئة وخمسين ألفًا. قبل ما تقرر إجراءات إضافية، حقق الأول هل الفرق بيدل على تحريف وطبيعته وسببه وهل هو معزول ولا نظامي، وفق ISA 505.14. في المثال، الفرق اتتبع لإذن شحن بتاريخ ثلاثين ديسمبر واستلام عميل في يناير، وشروط العقد بتنقل الملكية عند التسليم، فعلى شروط العقد المعلنة دي وتحليل السيطرة اللي بتدعمه، الوحدات لسه مخزون المنشأة لكنها بضاعة بالطريق، مش عند الحائز؛ وصياغة الملكية لوحدها ما كانتش هتحسم ده.",
+  "وكمل المثال: الفحص أو تقرير الحالة بيّن أربعمئة وحدة تالفة عند حائز «أ»، صافي قيمتها القابلة للتحقق مئة وعشرون ريالًا للوحدة. التخفيض أربعمئة مضروبة في الفرق بين التكلفة أربعمئة وخمسين وصافي القيمة مئة وعشرين، يعني ثلاثمئة وثلاثين، فيساوي مئة واثنين وثلاثين ألف ريال. والتخفيض بينزّل القيمة الدفترية للمخزون الموجود فعليًا عند «أ» من خمسة ملايين ومئتين وخمسة وستين ألفًا لخمسة ملايين ومئة وثلاثة وثلاثين ألفًا. وبما إن المخزون المطابَق الموجود فعليًا عند «أ» وحده 2.6325 ضعف الأهمية النسبية، المصادقة لوحدها قد لا تكفي؛ قرر حسب الخطر حضور الجرد أو الفحص عند الحائز، وافحص عقد التخزين عن أي حق حجز لصالحه.",
+  "ولو الحائز ما ردش، نفّذ إجراءات بديلة للحصول على دليل ذي صلة وموثوق وفق ISA 505.12، زي فحص مستندات الشحن والاستلام والحركات اللاحقة ومطابقة تقارير الحائز. ولو الرد الإيجابي كان ضروريًا وما اتحصلش عليه، حدد الآثار على المراجعة والرأي وفق ISA 705، كما في ISA 505.13؛ ولو الدليل الكافي والمناسب ما اتجابش، الأمر قيد على النطاق وفق ISA 705. وعدم الرد مش نتيجة محايدة تتحط في الملف وتتنسي؛ هو معلومة لازم تغيّر إجراءاتك أو استنتاجك عن كفاية الدليل.",
+  "فخ الصياغة: «المصادقة أكدت المخزون» جملة ناقصة. أكدت إيه بالظبط؟ كميات، وحالة بس لو اتسأل عن الحالة، عند الحائز، لو الطلب والرد المكتوب المباشر تحت سيطرتك والرد موثوق؛ فالرد عن الكمية مش رد عن الحالة. ما أكدتش الملكية ولا غياب الرهن ولا صحة التقييم، وما غطتش بضاعة الغير أو الأمانة إلا لو سألت عنها وفحصت دليلها. حدد الإقرار قبل ما تحتفل بالرد.",
+  "ولو الحائز أو المخزون بره المملكة لمنشأة سعودية، ما تفترضش إن عقد التخزين أو حق الحجز أو إتاحة الحضور واحدة في كل دولة. اتأكد وقت الارتباط من شروط العقد المنطبقة ومن إمكانية الحضور أو ترتيب مراجع تاني عمليًا، ووثّق إزاي هتحقق السيطرة على المصادقة والرد المباشر رغم البعد.",
+  "قبل ما تعتمد على مصادقة لوحدها، اسأل: كم عند كل حائز مقارنة بالأهمية النسبية؟ هل الحائز مستقل وكفء وموثوق؟ هل الرقابة عنده وعند المنشأة قوية والمطابقات دورية؟ هل الحالة والتقادم والحقوق والرهن والأمانة اتفحصوا؟ وهل الخطر بيطلب حضور جرد أو فحص، بنفسك أو بمراجع تاني؟",
+  "أخطاء الامتحان المتكررة: تكتفي بسجلات العميل، أو تخلي الإدارة تبعت الطلب أو تستلم الرد، أو تعتبر المصادقة السلبية كافية تلقائيًا، أو تتجاهل عدم الرد، أو تعالج الفرق كتحريف قبل التحقيق في سببه، أو تنسى الحقوق والرهن والتقييم بعد إثبات الوجود. وخطأ أخير: تقيّم كل حائز صغير لوحده وتنسى الإجمالي.",
+  "رتّب قرارك في سلّم: حدد المواقع والكميات والقيم وجوهرية كل حائز، ثم اختار المصادقة أو الفحص أو إجراءات تانية أو مزيجًا منهم حسب الخطر والإقرار، ثم صمّم الإجراء المختار، وأي مصادقة تكون مباشرة ومكتوبة وتحت سيطرتك، بما فيه أي حضور أو فحص إضافي، ثم تابع عدم الرد والفروق، ثم افحص العقود والحقوق والرهن والأمانة، وأخيرًا التقييم بالتكلفة أو صافي القيمة القابلة للتحقق أيهما أقل.",
+  "الصورة الذهنية: مخزونك عند الحائز زي أمانة في خزنة غيرك. المصادقة صوت صاحب الخزنة بيقول العدد والحالة، والحضور عينك على الأمانة، والعقد ورقة حقك فيها. صوت من غير عين ولا ورقة قد يكفي أحيانًا حسب الخطر، لكن ما تسميهوش إثباتًا لكل شيء."
+ ],
+ "segs_en": [
+  "Imagine the warehouse manager saying: \"Our most important inventory is not here, it is with a logistics company outside, but our records are in order.\" You ask: \"And who has seen it, what condition is it in, and how are our rights to it established?\" The client's own records alone are not sufficient evidence for inventory that is not in the client's warehouse.",
+  "Inventory held by a third party is the entity's goods held by an external custodian, such as finished units stored by a logistics storage company. The custodian physically holds the goods, and an external confirmation is audit evidence obtained as a direct written response to the auditor from the third party, in paper, electronic or other medium (ISA 505.6(a)); an oral reply alone is not that confirmation. A reply about quantity does not by itself evidence condition unless condition was asked about and the response on condition is reliable. This lesson teaches you to evidence existence, condition and rights from beyond the client's records.",
+  "The limits of confirmation are clear from the start: confirmation alone does not prove the entity's rights, nor the absence of a pledge or a lien in favour of the custodian, and it does not remove the need to examine condition and obsolescence where valuation is at risk. Each location and each custodian is assessed separately, and then all of them are assessed in aggregate as well. That is why the decision is made custodian by custodian and assertion by assertion, rather than once for third-party inventory as a whole.",
+  "When inventory held by a third party is material to the financial statements, ISA 501.8 requires sufficient appropriate audit evidence regarding its existence and condition by performing one or both of two procedures: requesting confirmation from the third party regarding the quantities held and their condition, and inspecting the inventory or performing other audit procedures appropriate in the circumstances. Choose first, before designing any request, whether confirmation, inspection or other appropriate procedures, or a combination, fits the assessed risk and assertions (ISA 501.8 and A16); only then design the chosen procedure. That choice is a matter of judgement, not fixed habit.",
+  "That judgement turns on the materiality of the balance held by each custodian, the assessed risk of material misstatement, the custodian's independence and competence, the strength of controls at the custodian and over the entity's own records, and whether the entity periodically agrees its records to the custodian's confirmations or reports. Evaluate the custodian's integrity and objectivity: a relationship such as being a related party, under common control or financially dependent on the entity, or previous exceptions in its confirmations, may raise doubts requiring additional evidence. The size of the balance at a single custodian can make its confirmation alone insufficient however clean the reply looks, because the risk then lies in the concentration itself, not in the wording of the reply.",
+  "Depending on the circumstances, inspect inventory documentation, attend the count yourself, arrange for another auditor to attend if practicable, or use other appropriate procedures instead of or in addition to confirmation, under ISA 501.A16. If you use another auditor, evaluate their independence, competence and work, and agree their instructions, scope and reporting in advance; responsibility for the conclusion remains yours.",
+  "The confirmation request itself is subject to ISA 505: design it around the assertion being addressed, retain control over selecting the respondent, sending the request and receiving the response directly, test the validity of the custodian's address by a method you choose and can evidence, for example checking it against a source independent of management, and evaluate the reliability of the response before relying on it. If the response arrives indirectly or its source or contents raise doubt, contact the confirming party to verify them or request a written response sent directly to you (ISA 505.A14). A confirmation that passed through management's hands on the way has lost its most important value.",
+  "Negative confirmation, \"reply only if you disagree\", is less persuasive and must not be relied on alone as the sole substantive procedure unless all the ISA 505.15 conditions are met. Do not assume those conditions are met merely because the inventory is held by a third party. And where a positive confirmation response is necessary to obtain sufficient appropriate evidence, alternative procedures cannot substitute for it.",
+  "Confirmation is usually supplemented by inspecting custody and storage contracts, agreeing the entity's records to the custodian's reports, examining movements after the reporting date, and considering a service auditor's report at the custodian only where ISA 402 applies, that is where the custodian's services and controls are part of the entity's information system, including related business processes, relevant to financial reporting, or other controls there are relevant to the audit, such as safeguarding the inventory; a custodian does not automatically bring every arrangement inside ISA 402, and any report used still has to be evaluated for relevance and reliability. Judge rights by control, not by legal title alone: under IFRS 15, title and physical possession are indicators, while control is the ability to direct the use of the asset and obtain substantially all its remaining benefits, which is why consigned goods can sit with another party yet remain the entity's inventory. Name consignment explicitly alongside ownership, pledge and third-party stock: the entity's stock held by the custodian, stock belonging to others at the same location, and consigned goods sent to or by the custodian each have their own evidence for existence and rights. Also examine the segregation of the entity's inventory from third-party inventory at the same location, because commingled goods weaken the evidence for both existence and rights even if the total count looks right.",
+  "Valuation is a separate decision from existence and condition: test inventory at the lower of cost and net realisable value under IAS 2.9, write stock down only where cost exceeds net realisable value, and then to net realisable value, under IAS 2.28-34; if net realisable value is at or above cost there is no write-down on that comparison, and the lower-of test never writes inventory up above cost, and reconcile all locations, including third-party holdings, to total inventory. Proving the goods exist is not proving their value is right.",
+  "A fictional example, with invented names and numbers for teaching only: materiality is SAR 2 million. The entity's book records show custodian \"A\" holding 12,000 finished units at a cost of SAR 450 per unit, which is SAR 5.4 million, or 2.7 times materiality. Custodian \"B\" holds 3,000 units at the same cost, which is SAR 1.35 million, or 67.5% of materiality. The total held by the two custodians is SAR 6.75 million.",
+  "Custodian A's direct written confirmation, under your control, comes back at 11,700 units physically at A, a difference of 300 units from the book records, worth SAR 135,000. Reconciled on that basis, the inventory physically at A is 11,700 × SAR 450 = SAR 5.265 million, which is 2.6325 times materiality, and the inventory physically at A and B together is 14,700 × SAR 450 = SAR 6.615 million, before the SAR 135,000 in transit is added back to reach the SAR 6.75 million book total. Before deciding on further procedures, first investigate whether the difference indicates a misstatement, its nature and cause, and whether it is isolated or systemic, under ISA 505.14. In the example, the difference is traced to a despatch note dated 30 December and a customer receipt in January, and the contract terms transfer ownership on delivery, so, on those stated contract terms and the control analysis they support, the units remain the entity's inventory but are goods in transit, not held by the custodian; title wording alone would not have settled that.",
+  "Continue the example: inspection or a condition report shows 400 damaged units at custodian A, with a net realisable value of SAR 120 per unit. The write-down is 400 multiplied by the difference between cost of SAR 450 and net realisable value of SAR 120, which is SAR 330, giving SAR 132,000. The write-down reduces the carrying amount of the stock physically at A from SAR 5.265 million to SAR 5.133 million. Because the reconciled stock physically at A alone is 2.6325 times materiality, confirmation alone may not suffice; decide based on risk whether to attend a count or inspection at the custodian, and inspect the storage contract for any lien in the custodian's favour.",
+  "If the custodian does not respond, perform alternative procedures to obtain relevant and reliable evidence under ISA 505.12, such as inspecting despatch and receipt documents and subsequent movements and agreeing the custodian's reports. If a positive response was necessary and is not obtained, determine the implications for the audit and the opinion in accordance with ISA 705, as in ISA 505.13; if sufficient appropriate evidence cannot be obtained, the matter is a limitation on scope under ISA 705. A non-response is not a neutral result to file and forget; it is information that must change your procedures or your conclusion on the sufficiency of the evidence.",
+  "The wording trap: \"the confirmation confirmed the inventory\" is an incomplete sentence. Confirmed what, exactly? Quantities, and condition only if condition was asked about, at the custodian, if the request and the direct written response were under your control and the response is reliable; a quantity reply is not a condition reply. It did not confirm ownership, the absence of a pledge, or correct valuation, and it did not cover other parties' stock or consignment unless you asked about them and examined their evidence. Name the assertion before you celebrate the reply.",
+  "If the custodian or the inventory is outside the Kingdom for a Saudi entity, do not assume the storage contract, a lien, or access for attendance is the same in every jurisdiction. At the time of the engagement, confirm the applicable contract terms and whether attendance, or arranging another auditor, is practicable, and document how you will retain control over the confirmation and the direct response despite the distance.",
+  "Before relying on confirmation alone, ask: how much does each custodian hold compared with materiality? Is the custodian independent, competent and reliable? Are controls at the custodian and the entity strong, with periodic reconciliations? Have condition, obsolescence, rights, pledges and consignment been examined? And does the risk require attendance at a count or an inspection, by you or through another auditor?",
+  "Recurring exam errors: relying on the client's records alone, letting management send the request or receive the response, treating negative confirmation as automatically sufficient, ignoring a non-response, treating a difference as a misstatement before investigating its cause, or forgetting rights, pledges and valuation after proving existence. A final error: assessing each small custodian alone and forgetting the aggregate.",
+  "Organise your decision as a ladder: identify locations, quantities, values and the materiality of each custodian, then choose confirmation, inspection or other procedures, or a combination, based on risk and assertion, then design the chosen procedure, with any confirmation direct and written and under your control, including any additional attendance or inspection, then follow up non-responses and differences, then examine contracts, rights, pledges and consignment, and finally valuation at the lower of cost and net realisable value.",
+  "The mental image: your inventory at a custodian is like a deposit in someone else's safe. The confirmation is the safe-keeper's voice stating the quantity and condition, attendance is your own eyes on the deposit, and the contract is the paper evidencing your right to it. A voice without eyes or paper may sometimes suffice depending on risk, but do not call it proof of everything."
+ ]
+}
