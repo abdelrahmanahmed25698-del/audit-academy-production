@@ -1,0 +1,225 @@
+{
+ "num": 83,
+ "slug": "ifrs-s1-s2-bridge",
+ "chip": "IFRS S1/S2",
+ "code_full": "IFRS S1 · IFRS S2 · ISSA 5000",
+ "file": "83-جسر الإفصاح IFRS S1 وS2.mp4",
+ "ar": {
+  "title": "جسر الإفصاح: IFRS S1 وS2",
+  "take_text": "حدد الخطر الجوهري، واسأل مين بيشرف وإيه الاستراتيجية وإزاي بيتم إدارته، وحط رقمًا بحدود ومنهج وهدف واربطه بالقوائم.",
+  "scenes": [
+   {
+    "head": "من الكلام العام إلى رقم قابل للفحص",
+    "bullets": [
+     [
+      "✓",
+      "IFRS S1: الإطار العام — معلومات جوهرية عن مخاطر وفرص الاستدامة"
+     ],
+     [
+      "!",
+      "الجوهرية مش هي القابلية للقياس"
+     ],
+     [
+      "✓",
+      "IFRS S2: المناخ — مخاطر مادية ومخاطر تحول وفرص"
+     ]
+    ]
+   },
+   {
+    "head": "التواريخ والركائز الأربع",
+    "bullets": [
+     [
+      "١",
+      "صدرا يونيو 2023 — سريان دولي من 1 يناير 2024 وإعفاءات انتقالية"
+     ],
+     [
+      "٢",
+      "الحوكمة: مين بيشرف؟ مهارات ومعلومات ودور الإدارة"
+     ],
+     [
+      "٣",
+      "الاستراتيجية: الأثر المالي وسيناريوهات مناخية متنوعة — S2"
+     ]
+    ]
+   },
+   {
+    "head": "إدارة المخاطر والمقاييس والنطاقات",
+    "bullets": [
+     [
+      "✓",
+      "إدارة المخاطر مندمجة في إدارة المخاطر العامة ولا جزيرة لوحدها؟"
+     ],
+     [
+      "١",
+      "النطاق 1 مباشر · النطاق 2 كهرباء مشتراة · النطاق 3 سلسلة القيمة"
+     ],
+     [
+      "٢",
+      "رواسي (افتراضية): 48,000 + 9,600 + 22,400 = 80,000 طن — 60% / 12% / 28%"
+     ]
+    ]
+   },
+   {
+    "head": "المقارنة والهدف والترابط",
+    "bullets": [
+     [
+      "١",
+      "84,000 ← 80,000 طن: انخفاض 4.8% — وكثافة 200 طن لكل مليون ريال"
+     ],
+     [
+      "٢",
+      "هدف 2030: خفض 25% عن 2026 — سقف 60,000 طن قبل أرصدة الكربون"
+     ],
+     [
+      "!",
+      "سعر كربون افتراضي 75 ريالًا × 48,000 = 3,600,000 تعرّض — مش مخصص"
+     ]
+    ]
+   },
+   {
+    "head": "دور المراجع وفخ السعودية",
+    "bullets": [
+     [
+      "✓",
+      "ISA 720 للمعلومات الأخرى · ISSA 5000 من 15 ديسمبر 2026"
+     ],
+     [
+      "!",
+      "ترجمة S1 وS2 للعربية مش اعتماد تنظيمي — تحقق قبل ما تقول «إلزامي»"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "The Disclosure Bridge: IFRS S1 and S2",
+  "take_text": "Identify the material risk, ask who oversees it, what the strategy is and how it is managed — then put a number on it with a boundary, a method and a target, connected to the financial statements.",
+  "scenes": [
+   {
+    "head": "From General Language to an Examinable Number",
+    "bullets": [
+     [
+      "✓",
+      "IFRS S1: the general framework — material sustainability risks and opportunities"
+     ],
+     [
+      "!",
+      "Materiality is not measurability"
+     ],
+     [
+      "✓",
+      "IFRS S2: climate — physical risks, transition risks and opportunities"
+     ]
+    ]
+   },
+   {
+    "head": "Dates and the Four Pillars",
+    "bullets": [
+     [
+      "1",
+      "Issued June 2023 — effective internationally from 1 January 2024, with transition reliefs"
+     ],
+     [
+      "2",
+      "Governance: who oversees? Skills, information and management's role"
+     ],
+     [
+      "3",
+      "Strategy: financial effect and a diverse range of climate scenarios — S2"
+     ]
+    ]
+   },
+   {
+    "head": "Risk Management, Metrics and the Scopes",
+    "bullets": [
+     [
+      "✓",
+      "Risk management integrated into overall risk management — or an island?"
+     ],
+     [
+      "1",
+      "Scope 1 direct · Scope 2 purchased electricity · Scope 3 value chain"
+     ],
+     [
+      "2",
+      "Rawasi (fictional): 48,000 + 9,600 + 22,400 = 80,000 tonnes — 60% / 12% / 28%"
+     ]
+    ]
+   },
+   {
+    "head": "Comparison, Target and Connectivity",
+    "bullets": [
+     [
+      "1",
+      "84,000 → 80,000 tonnes: down 4.8% — intensity 200 tonnes per SAR million"
+     ],
+     [
+      "2",
+      "2030 target: 25% below 2026 — ceiling 60,000 tonnes before carbon credits"
+     ],
+     [
+      "!",
+      "Hypothetical SAR 75 × 48,000 = SAR 3,600,000 exposure — not a provision"
+     ]
+    ]
+   },
+   {
+    "head": "The Auditor's Role and the Saudi Trap",
+    "bullets": [
+     [
+      "✓",
+      "ISA 720 for other information · ISSA 5000 from 15 December 2026"
+     ],
+     [
+      "!",
+      "Translating S1 and S2 into Arabic is not regulatory adoption — check before saying \"mandatory\""
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيل تقرير بيقول: «المناخ مهم لينا»، وبعدين ما تلاقيش رقم، ولا حدود قياس، ولا ربط بالقوائم المالية. هل ده إفصاح يقدر مستثمر أو مقرض يعتمد عليه؟ النهاردة هنمشي الجسر من الكلام العام في IFRS S1 وS2 لحد أرقام ليها منهج وحدود، وتقدر تتفحص وتتراجع.",
+  "ابدأ بـ IFRS S1: ده الإطار العام. المنشأة بتفصح عن المعلومات الجوهرية عن مخاطر وفرص الاستدامة اللي ممكن بشكل معقول تأثر في تدفقاتها النقدية، أو وصولها للتمويل، أو تكلفة رأس المال، على المدى القصير والمتوسط والطويل. المستخدمون الأساسيون هم المستثمرون والمقرضون والدائنون الآخرون، الحاليون والمحتملون. فالسؤال مش: «إيه كل قضايا الاستدامة في العالم؟» السؤال: «إيه اللي يغيّر آفاق المنشأة دي وقرارات مموليها؟»",
+  "وهنا فرق بيتلخبط كتير: الجوهرية مش هي القابلية للقياس. خطر ممكن يكون جوهري حتى لو أثره المالي لسه ما يتقاسش بموثوقية النهاردة؛ ساعتها المعلومة النوعية، وشرح عدم التأكد، ممكن يكونوا مفيدين بقدر الرقم. والعكس: رقم سهل الحساب لكنه ما بيأثرش في الآفاق مش بيبقى جوهري لمجرد إنه متاح. لا تستبعد الخطر عشان صعب، ولا تكدّس أرقام ما ليهاش معنى.",
+  "IFRS S2 بياخد نفس المنطق ويطبقه على المناخ. المخاطر المادية زي موجات الحرارة والفيضانات وشح المياه؛ ومخاطر التحول زي تغير الأنظمة وأسعار الكربون والتقنية وتفضيلات العملاء؛ والفرص زي منتج أقل انبعاثًا أو كفاءة طاقة تخفض التكلفة. لمصنع أسمنت مثلًا، الحرارة خطر تشغيل، وسعر الكربون خطر تحول، وخلطة أقل كربونًا فرصة — وكل واحد ليه أثر مالي محتمل مختلف.",
+  "التواريخ: المعياران صدرا في يونيو 2023، ويسريان دوليًا على الفترات السنوية اللي تبدأ في 1 يناير 2024 أو بعده. التطبيق المبكر مسموح بشرط تطبيق S1 وS2 معًا والإفصاح عن كده. وفي أول سنة تطبيق توجد إعفاءات انتقالية اختيارية بشروطها، منها الاقتصار على معلومات المناخ، وعدم تقديم مقارنات، وتوقيت نشر مختلف، وفي S2 إعفاء مؤقت من النطاق 3 والاستمرار في طريقة قياس سابقة مستوفية للشروط. الإعفاء مرتبط بأول سنة تطبيق للمنشأة، مش بسنة 2024 وحدها.",
+  "المحتوى الأساسي أربع ركائز، وافتكرها كسلسلة أسئلة: الحوكمة — مين بيشرف؟ الاستراتيجية — هنعمل إيه وإيه الأثر المالي؟ إدارة المخاطر — بنحدد ونرتب ونراقب إزاي؟ والمقاييس والأهداف — الرقم كام وهدفنا نوصل لفين؟ لو ركيزة وقعت، الصورة بتتكسر: هدف من غير حوكمة وعد، ورقم من غير استراتيجية مجرد إحصائية.",
+  "الحوكمة مش أسماء في جدول وخلاص. الإفصاح بيشرح الجهة أو الأشخاص المسؤولين عن الإشراف على مخاطر وفرص الاستدامة، ومهاراتهم وكفاءاتهم وإزاي بتتطور، والمعلومات اللي بتوصلهم وبأي وتيرة، وإزاي بياخدوها في الاعتبار في القرارات، ودور الإدارة في التقييم والمتابعة. المراجع أو القارئ بيدور على دليل إن الموضوع واصل لمستوى القرار، مش محبوس في إدارة جانبية.",
+  "الاستراتيجية بتربط الخطر بنموذج الأعمال وسلسلة القيمة والخطط المالية: الأثر الحالي والمتوقع في المركز المالي والأداء المالي والتدفقات النقدية، على الآفاق القصيرة والمتوسطة والطويلة. المعلومات الكمية هي الأصل، وما تتحولش لوصف نوعي إلا لو شروط إعفاء محددة اتحققت، وساعتها لازم التوضيحات المطلوبة. وفي S2 تحديدًا، مرونة الاستراتيجية بتتقيّم بتحليل سيناريوهات مناخية بأسلوب متناسب مع ظروف المنشأة ومهاراتها ومواردها، والمنشأة بتفصح هل التحليل شمل نطاقًا متنوعًا من السيناريوهات ولا لأ — مش سيناريو واحد متفائل مصمم عشان ينجح وخلاص.",
+  "إدارة المخاطر بتجاوب: بنعرف الخطر منين؟ إزاي بنقيّم طبيعته واحتماله وحجم أثره، وبنرتب أولوياته قصاد باقي المخاطر، وبنراقبه بعد كده؟ والأهم: العملية دي مندمجة في إدارة المخاطر العامة للمنشأة ولا شغالة في جزيرة لوحدها؟ من غير إجابات واضحة، قائمة المخاطر في التقرير ممكن تبقى مجرد تجميع انطباعات، مش نتيجة عملية قابلة للفحص.",
+  "المقاييس والأهداف هي مكان الأرقام. وفي S2، الرقم المحوري هو انبعاثات غازات الاحتباس الحراري الإجمالية المطلقة، بالأطنان المترية من مكافئ ثاني أكسيد الكربون، ومقاسة بوجه عام وفق بروتوكول غازات الاحتباس الحراري المؤسسي لسنة 2004، مع مراعاة أي متطلبات محلية والإعفاءات الانتقالية. النطاق 1 انبعاثات مباشرة من مصادر تملكها المنشأة أو تسيطر عليها، والنطاق 2 من توليد الكهرباء والبخار والتدفئة والتبريد المشتراة والمستهلكة، والنطاق 3 انبعاثات غير مباشرة تانية في سلسلة القيمة قبل المنشأة وبعدها.",
+  "النطاق 3 هو أصعب جزء، وحدوده مش «اجمع انبعاثات كل اللي بتتعامل معاهم». المنشأة بتدرس فئات النطاق 3 الخمس عشرة كلها، وتحدد الفئات ذات الصلة بسلسلة قيمتها، وتطبق الجوهرية، وتفصح عن الفئات الداخلة في القياس. وبتستخدم المعلومات المعقولة والقابلة للدعم المتاحة من غير تكلفة أو جهد لا مبرر لهما، وممكن تعتمد على تقديرات وبيانات ثانوية لو الأفضل مش متاح، بشرط الإفصاح عن المنهج والمدخلات والافتراضات وعدم التأكد. صعوبة البيانات ما تبررش حذف فئة جوهرية وتقديم المجموع كأنه مكتمل.",
+  "مثالنا: شركة رواسي لمواد البناء — شركة افتراضية لأغراض تعليمية — بتنشر إفصاحًا مناخيًا عن 2026 ومش بتستخدم إعفاء النطاق 3. النطاق 1 من أفرانها وأسطولها 48,000 طن، والنطاق 2 من الكهرباء المشتراة بمنهج الموقع الجغرافي 9,600 طن، والنطاق 3 من فئات ذات صلة زي المواد المشتراة والنقل السابق والتخلص من النفايات 22,400 طن. المجموع 80,000 طن بالظبط. وبالنسب: النطاق 1 يمثل 60%، والنطاق 2 يمثل 12%، والنطاق 3 يمثل 28% — والمجموع 100%.",
+  "دلوقتي قارن واحسب بنفسك. في 2025 كانت النطاقات 50,000 و10,000 و24,000 طن، يعني الإجمالي 84,000 طن. في 2026 بقى 80,000، فالانخفاض 4,000 طن، يعني حوالي 4.8% من إجمالي السنة اللي فاتت. وإيرادات 2026 في المثال 400 مليون ريال، فكثافة الانبعاثات 80,000 على 400 تساوي 200 طن لكل مليون ريال إيرادات. وخد بالك: الكثافة ممكن تتحسن لمجرد إن الإيرادات كبرت، حتى لو الانبعاثات المطلقة زادت — عشان كده الرقمين بيتحطوا جنب بعض، مش واحد بدل التاني.",
+  "الهدف: خفض الانبعاثات الإجمالية المطلقة، قبل أي أرصدة كربون، بنسبة 25% بحلول 2030 عن سنة الأساس 2026. احسبها: 25% من 80,000 تساوي 20,000 طن خفض مطلوب، والسقف المستهدف 60,000 طن. ولو الخفض اتوزع بالتساوي على أربع سنين من 2027 ل2030، يبقى المتوسط 5,000 طن في السنة — ده مسار توضيحي للحساب، مش شرط إن الواقع يمشي خط مستقيم. والسؤال اللي بعده: هل خطة الإنفاق الرأسمالي والتشغيل بتدعم الهدف ده فعلًا، ولا الهدف معلق في الهوا؟",
+  "وهنا بييجي الترابط مع القوائم المالية. إفصاحات الاستدامة لنفس المنشأة ونفس فترة القوائم، وجزء من التقارير المالية ذات الغرض العام، وبتنشر مع القوائم — مع مراعاة إعفاء التوقيت الانتقالي — من غير ما يشترط وجودها داخل القوائم نفسها. والبيانات والافتراضات المتناظرة لازم تتسق على قد ما ينفع، وأي اختلاف مهم يتشرح. لو الاستراتيجية بتقول إن أقدم خط فرن هيتستبدل خلال خمس سنين، بينما القوائم لسه بتهلكه على عمر متبقي خمسة عشر سنة من غير تقييم موثق لمؤشرات الهبوط، فده تناقض محتاج تفسير وإعادة نظر، مش ملحوظة شكلية.",
+  "وجرّب جسرًا ماليًا بحذر: لو الإدارة استخدمت في سيناريو داخلي سعر كربون افتراضي 75 ريالًا للطن، فتطبيقه على النطاق 1 البالغ 48,000 طن يدي 3,600,000 ريال تعرضًا توضيحيًا في السنة، قبل أي خفض للانبعاثات أو تمرير للتكلفة للعملاء. الرقم ده بيساعد في فهم الحساسية، لكنه لوحده مش التزام حالي ومش مخصص يتعرف بيه في القوائم. الخلط بين «تعرض محتمل في سيناريو» و«التزام محاسبي» من أخطر أخطاء الربط بين الإفصاح والقوائم.",
+  "دور المراجع ليه حدود واضحة. لو إفصاحات الاستدامة جزء من التقرير السنوي وداخلة في المعلومات الأخرى، مراجع القوائم بيقراها وفق ISA 720 وينظر في أي تناقض جوهري مع القوائم أو معرفته من المراجعة — وده مش ارتباط تأكيد على الإفصاحات نفسها. ومخاطر المناخ ممكن تدخل في تقييم المخاطر وفق ISA 315 وفي فحص التقديرات وفق ISA 540، زي العمر الإنتاجي والهبوط والمخصصات. أما التأكيد المستقل على معلومات الاستدامة فليه ارتباطه الخاص: ISSA 5000 بيسري دوليًا على ارتباطات التأكيد بشأن معلومات استدامة مقرر عنها لفترات تبدأ في 15 ديسمبر 2026 أو بعده، أو كما هي في تاريخ محدد في التاريخ ده أو بعده، والتطبيق المبكر مسموح، بتأكيد محدود أو معقول حسب الارتباط. وفي السعودية، مجلس معايير المراجعة في الهيئة السعودية للمراجعين والمحاسبين اعتمد ISSA 5000، وهو مطلوب لارتباطات التأكيد الطوعية على معلومات الاستدامة اللي بينفذها أعضاء الهيئة — وده في حد ذاته مش بيخلي إفصاح S1 وS2 أو التأكيد عليه إلزاميًا على كل المنشآت.",
+  "وفي السعودية، خد بالك من الفخ الأشهر: الهيئة السعودية للمراجعين والمحاسبين ترجمت S1 وS2 للعربية، لكن الترجمة مش اعتماد تنظيمي، ومفيش تاريخ إلزامي عام ظهر في المصادر الرسمية المراجعة حتى 11 ديسمبر 2026. فقبل ما تقول «إلزامي من سنة كذا»، تحقق من أحدث متطلبات الهيئة وهيئة السوق المالية وتداول السعودية والجهات القطاعية ذات الصلة. وغياب تاريخ إلزامي مش معناه تستنى: بناء سلسلة بيانات وضوابط عليها بياخد دورات تقرير كاملة.",
+  "أخطاء الامتحان اللي بتتكرر: تعتبر S1 معيار مناخ بس، وهو إطار عام وS2 هو المناخي. تستبعد خطر جوهري عشان مش قابل للقياس. تجمع النطاق 3 من غير فئات وحدود ومنهج مفصح عنه. تعرض الكثافة وتخبي المطلق. تعامل سعر الكربون الافتراضي كمخصص. وتقول إن ترجمة SOCPA معناها إلزام سعودي. وكل غلطة من دول بتكسر حلقة في الجسر بين الإفصاح والرقم والقوائم.",
+  "الخلاصة العملية: حدد الخطر أو الفرصة الجوهرية، واسأل مين بيشرف، وإيه الاستراتيجية وأثرها المالي، وإزاي الخطر بيتم إدارته، وبعدين حط رقمًا بحدود ومنهج وهدف، واربطه بالقوائم واشرح أي اختلاف. كده الإفصاح بيبطل فقرة إنشائية وبيبقى معلومة يقدر القارئ يفحصها، والمراجع يختبر اتساقها. الجسر مش الرقم لوحده — الجسر هو السلسلة كلها من الحكم لحد الدليل."
+ ],
+ "segs_en": [
+  "Imagine a report that says \"climate matters to us\" — and then offers no number, no measurement boundary and no link to the financial statements. Is that disclosure an investor or a lender can rely on? Today we walk the bridge from the general language of IFRS S1 and S2 to numbers with a method and boundaries that can be examined and audited.",
+  "Start with IFRS S1: it is the general framework. The entity discloses material information about sustainability-related risks and opportunities that could reasonably be expected to affect its cash flows, its access to finance or its cost of capital over the short, medium and long term. The primary users are existing and potential investors, lenders and other creditors. So the question is not \"what are all the sustainability issues in the world?\" It is \"what could change this entity's prospects and its funders' decisions?\"",
+  "Here is a distinction that is often confused: materiality is not measurability. A risk can be material even if its financial effect cannot yet be measured reliably; in that case qualitative information, and an explanation of the uncertainty, can be as useful as a number. The reverse also holds: an easily calculated figure that does not affect prospects does not become material just because it is available. Do not exclude a risk because it is hard, and do not pile up numbers that mean nothing.",
+  "IFRS S2 takes the same logic and applies it to climate. Physical risks such as heatwaves, floods and water scarcity; transition risks such as changes in regulation, carbon prices, technology and customer preferences; and opportunities such as a lower-emission product or energy efficiency that cuts cost. For a cement plant, for example, heat is an operating risk, a carbon price is a transition risk, and a lower-carbon mix is an opportunity — and each has a different potential financial effect.",
+  "The dates: both standards were issued in June 2023 and are effective internationally for annual periods beginning on or after 1 January 2024. Early application is permitted only if S1 and S2 are applied together, with that fact disclosed. In the first year of application there are optional transition reliefs, subject to their conditions, including limiting disclosure to climate-related information, not presenting comparatives, different publication timing, and under S2 a temporary relief from Scope 3 and continuing a previous measurement method that meets the conditions. The reliefs attach to the entity's first year of application, not to 2024 alone.",
+  "The core content has four pillars, and it helps to remember them as a chain of questions: governance — who oversees this? Strategy — what will we do, and what is the financial effect? Risk management — how do we identify, prioritise and monitor? And metrics and targets — what is the number, and where do we aim to get to? If one pillar falls, the picture breaks: a target without governance is a promise, and a number without strategy is just a statistic.",
+  "Governance is not names in a table. The disclosure explains the body or individuals responsible for overseeing sustainability-related risks and opportunities, their skills and competencies and how these are developed, what information reaches them and how often, how they take it into account in decisions, and management's role in assessing and monitoring. The reader — or the auditor — is looking for evidence that the topic reaches decision level, rather than being locked inside a side department.",
+  "Strategy connects the risk to the business model, the value chain and financial planning: the current and anticipated effects on financial position, financial performance and cash flows over the short, medium and long term. Quantitative information is the default; it becomes qualitative only if specific exemption conditions are met, and then the required explanations must be given. Under S2 in particular, the resilience of the strategy is assessed using climate-related scenario analysis with an approach commensurate with the entity's circumstances, skills and resources, and the entity discloses whether the analysis included a diverse range of scenarios — not a single optimistic scenario designed to succeed.",
+  "Risk management answers: where do we identify the risk from? How do we assess its nature, likelihood and magnitude of effect, prioritise it against other risks, and monitor it afterwards? And most importantly: is this process integrated into the entity's overall risk management, or is it operating on an island of its own? Without clear answers, the list of risks in the report may be no more than a collection of impressions, not the output of a process that can be examined.",
+  "Metrics and targets are where the numbers live. Under S2, the central figure is gross absolute greenhouse gas emissions, in metric tonnes of carbon dioxide equivalent, measured generally in accordance with the 2004 GHG Protocol Corporate Standard, taking account of any local requirements and transition reliefs. Scope 1 is direct emissions from sources the entity owns or controls; Scope 2 is from the generation of purchased and consumed electricity, steam, heating and cooling; and Scope 3 is other indirect emissions in the value chain, upstream and downstream of the entity.",
+  "Scope 3 is the hardest part, and its boundary is not \"add up the emissions of everyone you deal with\". The entity studies all fifteen Scope 3 categories, identifies those relevant to its value chain, applies materiality, and discloses which categories are included in the measurement. It uses the reasonable and supportable information available without undue cost or effort, and may rely on estimates and secondary data where better data is not available, provided it discloses the method, inputs, assumptions and uncertainty. Difficult data does not justify omitting a material category and presenting the total as if it were complete.",
+  "Our example: Rawasi Building Materials Co. — a fictional company used for teaching purposes — publishes a climate disclosure for 2026 and does not use the Scope 3 relief. Scope 1 from its kilns and fleet is 48,000 tonnes, Scope 2 from purchased electricity on a location-based method is 9,600 tonnes, and Scope 3 from relevant categories such as purchased materials, upstream transport and waste disposal is 22,400 tonnes. The total is exactly 80,000 tonnes. In percentages: Scope 1 is 60%, Scope 2 is 12% and Scope 3 is 28% — and they sum to 100%.",
+  "Now compare, and do the arithmetic yourself. In 2025 the scopes were 50,000, 10,000 and 24,000 tonnes, so the total was 84,000 tonnes. In 2026 it is 80,000, a decrease of 4,000 tonnes, which is about 4.8% of the prior-year total. Revenue in 2026 in this example is SAR 400 million, so emissions intensity is 80,000 divided by 400, which equals 200 tonnes per SAR million of revenue. And note: intensity can improve simply because revenue grew, even if absolute emissions rose — which is why the two figures sit side by side, not one instead of the other.",
+  "The target: reduce gross absolute emissions, before any carbon credits, by 25% by 2030 against the 2026 base year. Work it out: 25% of 80,000 is a required reduction of 20,000 tonnes, and the target ceiling is 60,000 tonnes. If the reduction were spread evenly over the four years from 2027 to 2030, the average would be 5,000 tonnes a year — that is an illustrative path for the arithmetic, not a requirement that reality move in a straight line. The next question is whether the capital expenditure and operating plans actually support that target, or whether the target is hanging in the air.",
+  "This is where connectivity with the financial statements comes in. Sustainability disclosures are for the same entity and the same period as the financial statements, form part of general purpose financial reports, and are published with the financial statements — subject to the timing transition relief — without having to sit inside the financial statements themselves. Corresponding data and assumptions must be consistent to the extent possible, and any important difference must be explained. If the strategy says the oldest kiln line will be replaced within five years, while the financial statements still depreciate it over a remaining life of fifteen years with no documented assessment of impairment indicators, that is an inconsistency needing explanation and reconsideration, not a cosmetic note.",
+  "And try a financial bridge, carefully: if management used a hypothetical carbon price of SAR 75 per tonne in an internal scenario, applying it to Scope 1 of 48,000 tonnes gives SAR 3,600,000 of illustrative exposure for the year, before any emissions reduction or passing the cost on to customers. That figure helps explain sensitivity, but on its own it is not a present obligation and not a provision to recognise in the financial statements. Confusing \"potential exposure in a scenario\" with \"an accounting liability\" is one of the most dangerous errors in connecting disclosure to the financial statements.",
+  "The auditor's role has clear boundaries. If sustainability disclosures form part of the annual report and fall within other information, the financial statement auditor reads them under ISA 720 and considers any material inconsistency with the financial statements or with knowledge obtained in the audit — and that is not an assurance engagement on the disclosures themselves. Climate risks may also enter risk assessment under ISA 315 and the examination of estimates under ISA 540, such as useful lives, impairment and provisions. Independent assurance over sustainability information is its own engagement: ISSA 5000 applies internationally to assurance engagements on sustainability information reported for periods beginning on or after 15 December 2026, or as at a specific date on or after that date, with early application permitted, at limited or reasonable assurance depending on the engagement. In Saudi Arabia, the Auditing Standards Board of the Saudi Organization for Chartered and Professional Accountants has approved ISSA 5000, and it is required for voluntary sustainability assurance engagements conducted by its members — which by itself does not make S1 and S2 disclosure, or assurance over it, mandatory for all entities.",
+  "In Saudi Arabia, watch for the most common trap: the Saudi Organization for Chartered and Professional Accountants has translated S1 and S2 into Arabic, but a translation is not regulatory adoption, and no general mandatory date had appeared in the official sources checked as of 11 December 2026. So before saying \"mandatory from such-and-such a year\", check the latest requirements of SOCPA, the Capital Market Authority, Saudi Exchange (Tadawul) and the relevant sector regulators. And the absence of a mandatory date is no reason to wait: building a data chain with controls over it takes whole reporting cycles.",
+  "The exam mistakes that keep recurring: treating S1 as a climate-only standard, when it is the general framework and S2 is the climate one. Excluding a material risk because it is not measurable. Adding up Scope 3 with no disclosed categories, boundary or method. Showing intensity and hiding the absolute figure. Treating a hypothetical carbon price as a provision. And saying a SOCPA translation means a Saudi mandate. Every one of those breaks a link in the bridge between disclosure, number and financial statements.",
+  "The practical takeaway: identify the material risk or opportunity, ask who oversees it, what the strategy and its financial effect are, and how the risk is managed; then put a number on it with a boundary, a method and a target, connect it to the financial statements and explain any difference. That is how disclosure stops being a narrative paragraph and becomes information the reader can examine and the auditor can test for consistency. The bridge is not the number alone — the bridge is the whole chain from judgement to evidence."
+ ]
+}

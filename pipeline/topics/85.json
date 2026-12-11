@@ -1,0 +1,225 @@
+{
+ "num": 85,
+ "slug": "scope-limitation-isa705",
+ "chip": "ISA 705",
+ "code_full": "ISA 705 · ISA 210",
+ "file": "85-قيد النطاق وسلّم ISA 705.mp4",
+ "ar": {
+  "title": "قيد النطاق وسلّم ISA 705",
+  "take_text": "اطلب الإزالة، فإن رفضت الإدارة بلّغ الحوكمة وجرّب البدائل بالتوازي، فإن تعذرت الأدلة فرّع بالأهمية ثم الانتشار.",
+  "scenes": [
+   {
+    "head": "«الملف ده مش هتفتحه» — مش امتناع على طول",
+    "bullets": [
+     [
+      "✓",
+      "قيد نطاق مفروض من الإدارة: آثار محتملة مش تحريف معروف"
+     ],
+     [
+      "!",
+      "قبل القبول؟ ISA 210: ما تقبلش — إلا لو القانون فرض"
+     ],
+     [
+      "١",
+      "السلّم: إزالة ← حوكمة وبدائل ← تفرع بالأهمية والانتشار"
+     ]
+    ]
+   },
+   {
+    "head": "المثال والدرجتان الأولى والتانية",
+    "bullets": [
+     [
+      "١",
+      "روافد (افتراضية): أهمية 2 مليون — أصول عقود 6 مليون ممنوعة"
+     ],
+     [
+      "٢",
+      "اطلب الإزالة واسأل عن سبب المنع وسجّله"
+     ],
+     [
+      "٣",
+      "بلّغ الحوكمة (استثناء ISA 705.12) ودوّر على بدائل: غطّت 1.5 من 6"
+     ]
+    ]
+   },
+   {
+    "head": "التفرع: الأهمية ثم الانتشار",
+    "bullets": [
+     [
+      "✓",
+      "بدائل كاملة؟ لا تعديل — بس التوثيق والانعكاسات باقية"
+     ],
+     [
+      "١",
+      "800 ألف = 40% من الأهمية: غير جوهري فلا تعديل"
+     ],
+     [
+      "٢",
+      "4.5 مليون = 2.25× الأهمية و11.25% من الربح — جوهري غير منتشر: 2.25% أصول و3.2% إيراد"
+     ]
+    ]
+   },
+   {
+    "head": "الجوهري المنتشر: انسحاب ثم امتناع",
+    "bullets": [
+     [
+      "١",
+      "قسم كامل: 45% من الأصول و45% من الإيراد — جوهري ومنتشر"
+     ],
+     [
+      "٢",
+      "انسحب حيث أمكن وجاز (ISA 705.14) وإلا امتناع عن إبداء الرأي"
+     ],
+     [
+      "٣",
+      "«أساس الرأي المتحفظ» / «أساس الامتناع» — وصف واضح للقيد"
+     ]
+    ]
+   },
+   {
+    "head": "التوثيق وأخطاء الامتحان",
+    "bullets": [
+     [
+      "✓",
+      "وثّق الطلب والرفض والبدائل وحكم الأهمية والانتشار"
+     ],
+     [
+      "!",
+      "«باستثناء الآثار المحتملة» — كلمة «المحتملة» مش اختيارية"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Scope Limitation and the ISA 705 Ladder",
+  "take_text": "Ask for removal; if management refuses, inform governance and try alternatives in parallel; if evidence remains unobtainable, branch by materiality then pervasiveness.",
+  "scenes": [
+   {
+    "head": "\"That File Is Off Limits\" — Not an Instant Disclaimer",
+    "bullets": [
+     [
+      "✓",
+      "Management-imposed scope limitation: possible effects, not a known misstatement"
+     ],
+     [
+      "!",
+      "Before acceptance? ISA 210: do not accept — unless law requires"
+     ],
+     [
+      "1",
+      "The ladder: removal → governance and alternatives → materiality, then pervasiveness"
+     ]
+    ]
+   },
+   {
+    "head": "The Example and Rungs One and Two",
+    "bullets": [
+     [
+      "1",
+      "Rawafed (fictional): materiality SAR 2m — SAR 6m contract assets barred"
+     ],
+     [
+      "2",
+      "Ask for removal; ask for the reason and record it"
+     ],
+     [
+      "3",
+      "Inform governance (ISA 705.12 exception); alternatives covered 1.5 of 6"
+     ]
+    ]
+   },
+   {
+    "head": "Branching: Materiality, Then Pervasiveness",
+    "bullets": [
+     [
+      "✓",
+      "Alternatives succeed in full? No modification — documentation still stands"
+     ],
+     [
+      "1",
+      "SAR 800,000 = 40% of materiality: not material, no modification"
+     ],
+     [
+      "2",
+      "SAR 4.5m = 2.25× materiality, 11.25% of PBT — material, not pervasive: 2.25% assets, 3.2% revenue"
+     ]
+    ]
+   },
+   {
+    "head": "Material and Pervasive: Withdraw, Then Disclaim",
+    "bullets": [
+     [
+      "1",
+      "Whole division: 45% of assets and 45% of revenue — material and pervasive"
+     ],
+     [
+      "2",
+      "Withdraw where practicable and permitted (ISA 705.14), otherwise disclaim"
+     ],
+     [
+      "3",
+      "\"Basis for Qualified Opinion\" / \"Basis for Disclaimer\" — describe the limitation"
+     ]
+    ]
+   },
+   {
+    "head": "Documentation and Exam Errors",
+    "bullets": [
+     [
+      "✓",
+      "Document the request, refusal, alternatives and both judgements"
+     ],
+     [
+      "!",
+      "\"Except for the possible effects\" — \"possible\" is not optional"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "تخيّل إنك في نص المراجعة، وفجأة الإدارة تقولك: «ملف العقود ده مش هتفتحه». أول رد فعل عند ناس كتير: امتناع عن إبداء الرأي على طول. بس ISA 705 ما بيشتغلش كده — في سلّم تصعيد لازم تمشيه درجة درجة قبل ما توصل لأي تعديل في الرأي، وده موضوعنا النهاردة.",
+  "قيد النطاق المفروض من الإدارة يعني الإدارة بتمنعك من إجراء أو مستند أو مصدر أدلة كنت محتاجه، فممكن ما تقدرش تجمع أدلة كافية ومناسبة عن أمر معين. وخد بالك من كلمة «ممكن»: إحنا هنا مش قدام تحريف معروف بمبلغ محدد، إحنا قدام آثار محتملة لسه مش عارفين حجمها — والفرق ده هيفرق في صياغة الرأي نفسه بعدين.",
+  "أول تمييز لازم يثبت: القيد ظهر إمتى؟ لو قبل قبول الارتباط أصلًا، وكنت شايف إنه هيوصّلك للامتناع عن إبداء الرأي، فـ ISA 210 بيقول ما تقبلش الارتباط أصلًا — إلا لو القانون أو النظام بيفرض عليك القبول. أما لو القيد اتفرض بعد القبول، وانت شايف إنه غالبًا هيستلزم رأيًا متحفظًا أو امتناعًا، فهنا يبدأ مسار ISA 705.11 لحد 705.14.",
+  "خريطة السلّم باختصار: الدرجة الأولى تطلب من الإدارة إزالة القيد. الدرجة التانية لو رفضت: تبلّغ المكلفين بالحوكمة وتطلب تدخلهم، وبالتوازي تدوّر على إجراءات بديلة. الدرجة التالتة لو الأدلة لسه متعذرة: تفرّع بالأهمية الأول وبعدين الانتشار، والنتيجة ممكن تبقى لا تعديل، أو رأي متحفظ، أو انسحاب، أو امتناع. ما فيش درجة بتتخطى.",
+  "مثالنا: شركة روافد للصيانة الصناعية — شركة افتراضية لأغراض تعليمية — سنتها المنتهية في 31 ديسمبر 2026. الربح قبل الضريبة 40 مليون ريال، فحددنا الأهمية النسبية عند 2 مليون ريال، يعني 5% من الربح قبل الضريبة، ودي نسبة توضيحية للحالة. إجمالي الأصول 200 مليون ريال والإيراد 140 مليون ريال. وبعد ما قبلنا الارتباط وبدأنا الشغل، الإدارة منعتنا من الاطلاع على العقود وشهادات الإنجاز اللي بتدعم أصول عقود بقيمة 6 مليون ريال، بحجة الحساسية التجارية.",
+  "الدرجة الأولى: اطلب من الإدارة إزالة القيد، واشرح بهدوء إيه الإجراء المطلوب وليه، وإيه أثر المنع المحتمل على الأدلة وعلى التقرير. أوقات القيد بيبقى سوء فهم لطبيعة الفحص أو خوف على سرية معلومة، وبيتحل بترتيب عملي ما بيقللش الأدلة — زي الاطلاع في مكان آمن أو توقيت مناسب. واسأل عن سبب المنع نفسه وسجّله، لأن السبب جزء من تقييمك للإدارة.",
+  "لو الإدارة أصرّت ورفضت، الدرجة التانية: بلّغ المكلفين بالحوكمة واطلب تدخلهم لإزالة القيد. المنطق إن منع المراجع قرار أثره حوكمي مش إداري بس، فالجهة المسؤولة عن الإشراف لازم تعرف وتتحرك. الاستثناء الوحيد في ISA 705.12: لو كل المكلفين بالحوكمة مشاركين أصلًا في إدارة المنشأة، فما فيش جهة حوكمة مستقلة تبلّغها — وساعتها كمّل لباقي الدرجات من غير الخطوة دي.",
+  "وبالتوازي مع إبلاغ الحوكمة — مش بعد ما تخلّصه بالضرورة، المعيار بيجمعهم في خطوة واحدة — دوّر على إجراءات بديلة توصّلك لأدلة كافية ومناسبة عن نفس الأمر من مصدر تاني أو بتقنية تانية. في مثالنا جرّبنا الفواتير اللاحقة والتحصيلات النقدية بعد نهاية السنة والمراسلات المتاحة: غطّت بأدلة كافية 1.5 مليون ريال من الستة، وفضل 4.5 مليون ريال من غير أدلة كافية. البديل الناجح جزئيًا بيقلل حجم المشكلة، بس ما بيلغيهاش.",
+  "لو البدائل نجحت بالكامل وجبت الأدلة اللي محتاجها، فالقيد فقد أثره على الرأي وما فيش تعديل بسببه — بس الحكاية ما بتتمسحش: الرفض وسببه وطريقة التعامل معاه بيفضلوا موثقين، وممكن يكون ليهم انعكاسات على تقييمك لمخاطر الغش وعلى النظر في استمرار الارتباط، وضمن الصورة تقييمك لنزاهة الإدارة وبيئة الحوكمة — من غير ما تكون النتيجة محسومة تلقائيًا. أما لو البدائل ما كفّتش، زي حالتنا بباقي 4.5 مليون، فانزل للدرجة التالتة: التفرع.",
+  "التفرع بيتم بسؤالين بالترتيب: الأول، هل الآثار المحتملة للي ما قدرتش تفحصه ممكن تكون جوهرية؟ لو أيوه، السؤال التاني: هل ممكن تكون منتشرة؟ و«منتشرة» ليها تعريف محدد في ISA 705.5(a): أثر مش مقتصر على عناصر أو حسابات أو بنود معينة، أو مقتصر عليها بس بيمثل نسبة جوهرية من القوائم المالية، أو متعلق بإفصاح أساسي لفهم المستخدمين للقوائم. الانتشار مش مرادف لكلمة «كبير» وخلاص.",
+  "الفرع الأول: غيّر الرقم بس. لو الملف الممنوع كان بيخص مصروفات مدفوعة مقدمًا بقيمة 800 ألف ريال فقط، فالآثار المحتملة سقفها أقل من الأهمية النسبية البالغة 2 مليون — 800 ألف يعني 40% من الأهمية و0.4% بس من إجمالي الأصول. آثار محتملة غير جوهرية يعني لا تعديل في الرأي بسبب القيد ده، مع بقاء التوثيق والتواصل زي ما هما.",
+  "الفرع التاني هو حالتنا الفعلية: الباقي غير المفحوص 4.5 مليون ريال، يعني 2.25 مرة الأهمية النسبية و11.25% من الربح قبل الضريبة — فالآثار المحتملة جوهرية. بس خد بالك: مفيش نسبة ثابتة بتفصل المنتشر عن غير المنتشر. الحكم هنا مبني على وقائع الحالة: الأثر المحتمل محصور في أصول العقود والإيراد والربح المرتبطين بيها، وبيمثل 2.25% من إجمالي الأصول وحوالي 3.2% من الإيراد، فمش بيمثل جزءًا أساسيًا من القوائم ككل ولا بيتعلق بإفصاح أساسي لفهمها — ولو البنود أو الإفصاحات المتأثرة كانت أوسع، النتيجة كانت ممكن تتغير. جوهري غير منتشر يعني رأي متحفظ بصيغة «باستثناء الآثار المحتملة» — لاحظ كلمة «المحتملة» لأن المبلغ الحقيقي للتحريف، إن وجد، مش معروف. وفي الفرع ده ما فيش خطوة انسحاب أصلًا.",
+  "الفرع التالت: وسّع المنع. لو الإدارة منعتك من سجلات قسم تشغيلي كامل أصوله 90 مليون ريال من إجمالي 200 مليون، وإيراده 63 مليون من إجمالي 140 مليون — يعني 45% من الأصول و45% من الإيراد، والأصول غير المفحوصة لوحدها 45 مرة الأهمية النسبية. هنا الأثر المحتمل جوهري ومنتشر لأنه بيمثل نسبة جوهرية من القوائم، والرأي المتحفظ مش هيبقى كافيًا للتعبير عن حجم اللي ما اتفحصش.",
+  "في فرع الجوهري المنتشر، أول خيار مش الامتناع مباشرة: انسحب من الارتباط حيث كان الانسحاب ممكنًا عمليًا وجائزًا بموجب القانون أو النظام المنطبق. وقبل ما تنسحب، ISA 705.14 بيطلب تبلّغ المكلفين بالحوكمة بأي تحريفات حددتها فعلًا أثناء المراجعة وكانت هتؤدي لتعديل الرأي — عشان الانسحاب ما يبقاش ستارة تخفي وراها مشاكل معروفة.",
+  "لو الانسحاب مش ممكن عمليًا أو مش جائز قانونًا — زي ما القانون يلزمك بإصدار تقرير، أو الانسحاب قبل الإصدار ما عادش متاحًا — فالنتيجة هي الامتناع عن إبداء الرأي. وافهم طبيعته: الامتناع مش رأي متحفظ أشد، ده إعلان إنك ما قدرتش تجمع أساسًا كافيًا لتكوين رأي أصلًا، فما بتبديش رأيًا على القوائم.",
+  "أيًا كانت النتيجة المعدَّلة، قسم الأساس في التقرير بياخد عنوانه حسب النوع: «أساس الرأي المتحفظ» أو «أساس الامتناع عن إبداء رأي»، مش عنوان عام، ولازم يوصف القيد: إيه اللي اتمنع، وسببه المعلن، وإيه الحسابات والمبالغ اللي تعذر فحصها، والآثار المحتملة. وقبل إصدار التقرير بلّغ المكلفين بالحوكمة بالتعديل المتوقع وصياغته المقترحة وأسبابه، فما يتفاجئوش بالتقرير. الوصف الواضح هنا بيحمي القارئ من إنه يخمّن حجم الفجوة.",
+  "والتوثيق والتواصل بيصاحبوا السلّم كله: طلبك للإدارة وردها وسبب الرفض، إبلاغ الحوكمة وتدخلهم ونتيجته، البدائل اللي جربتها ونتايجها بالأرقام، وحكمك على الأهمية والانتشار وأسسه. ولو فكرت في الانسحاب، خد مشورة قانونية عن جوازه وآثاره. وملحوظة حدود: أي إبلاغ للجهات التنظيمية عند الانسحاب مصدره متطلبات الولاية القضائية أو معايير تانية، مش ISA 705 نفسه — ما تنسبهوش للمعيار الغلط.",
+  "أخطاء الامتحان المتكررة، الجزء الأول: القفز للامتناع أول ما الإدارة ترفض، من غير طلب الإزالة ولا إبلاغ الحوكمة ولا بدائل. والانسحاب في حالة الرأي المتحفظ — الانسحاب فرع الجوهري المنتشر بس. واعتبار أي مبلغ جوهري منتشرًا تلقائيًا — الانتشار اختبار مستقل بتلات صور، مش درجة تانية من الحجم.",
+  "الجزء التاني من الأخطاء: نسيان استثناء ISA 705.12 لما كل المكلفين بالحوكمة بيديروا المنشأة بنفسهم. وقبول ارتباط محدود من البداية وانت متوقع الامتناع، بحجة إنك هتمتنع وخلاص — ده ضد ISA 210 إلا لو القانون فرض القبول. وكتابة «باستثناء الآثار» من غير «المحتملة» في قيد النطاق، لأن الصيغة الأولى للتحريف المعروف. ونسبة إبلاغ الجهات التنظيمية لـ ISA 705.",
+  "الخلاصة اللي تحفظها كسلّم: اطلب الإزالة من الإدارة، فإن رفضت بلّغ الحوكمة وجرّب البدائل بالتوازي، فإن تعذرت الأدلة فرّع بالأهمية ثم الانتشار — غير جوهري فلا تعديل، وجوهري غير منتشر فرأي متحفظ بالآثار المحتملة، وجوهري منتشر فانسحاب حيث أمكن وجاز وإلا امتناع. الترتيب نفسه هو الدرس: ما تعدّلش رأيًا قبل ما تستنفد الدرجات اللي قبله."
+ ],
+ "segs_en": [
+  "Imagine you are halfway through an audit and management suddenly says: \"That contracts file is off limits.\" Many people's first instinct is to disclaim an opinion on the spot. But ISA 705 does not work that way — there is an escalation ladder you climb rung by rung before you reach any modification of the opinion, and that is our topic today.",
+  "A management-imposed scope limitation means management blocks a procedure, a document or a source of evidence you needed, so you may be unable to obtain sufficient appropriate evidence about a particular matter. Note the word \"may\": this is not a known misstatement of a definite amount; it is possible effects whose size you do not yet know — and that difference will matter in the very wording of the opinion later.",
+  "The first distinction to fix firmly: when did the limitation appear? If it was there before you even accepted the engagement, and you judged it would lead you to disclaim an opinion, ISA 210 says do not accept the engagement at all — unless law or regulation requires you to accept. But if the limitation is imposed after acceptance, and you judge it likely to require a qualified opinion or a disclaimer, then the ISA 705.11 to 705.14 path begins.",
+  "The ladder in outline: rung one, ask management to remove the limitation. Rung two, if they refuse, inform those charged with governance and ask them to intervene, and in parallel look for alternative procedures. Rung three, if evidence is still unobtainable, branch first by materiality and then by pervasiveness — the outcome may be no modification, a qualified opinion, withdrawal, or a disclaimer. No rung gets skipped.",
+  "Our example: Rawafed Industrial Maintenance Co. — a fictional company for teaching purposes — with a year ended 31 December 2026. Profit before tax is SAR 40 million, so we set materiality at SAR 2 million, that is 5% of profit before tax, an illustrative rate for this case. Total assets are SAR 200 million and revenue SAR 140 million. After we had accepted the engagement and started work, management barred us from inspecting the contracts and progress certificates supporting contract assets of SAR 6 million, citing commercial sensitivity.",
+  "Rung one: ask management to remove the limitation, and calmly explain what procedure you need, why, and the possible effect of the refusal on the evidence and on the report. Sometimes a limitation is a misunderstanding of what the test involves, or anxiety about a confidential item, and it dissolves with a practical arrangement that does not dilute the evidence — such as inspection in a secure setting or at a suitable time. And ask for the reason for the refusal itself and record it, because the reason is part of your assessment of management.",
+  "If management insists and refuses, rung two: inform those charged with governance and request their intervention to remove the limitation. The logic is that barring the auditor is a decision with governance consequences, not merely an administrative one, so the body responsible for oversight must know and act. The single exception is in ISA 705.12: if all of those charged with governance are themselves involved in managing the entity, there is no independent governance body to inform — and you then move on to the remaining rungs without that step.",
+  "In parallel with informing governance — not necessarily after finishing it, since the standard groups them in one step — look for alternative procedures that get you sufficient appropriate evidence about the same matter from another source or by another technique. In our example we tried subsequent invoices, cash receipts after the year end and the correspondence available: they covered SAR 1.5 million of the six million with sufficient evidence, leaving SAR 4.5 million without sufficient evidence. A partly successful alternative shrinks the problem; it does not eliminate it.",
+  "If the alternatives succeed in full and you obtain the evidence you need, the limitation loses its effect on the opinion and there is no modification because of it — but the episode is not erased: the refusal, its reason and how it was handled stay documented, and they may have implications for your assessment of fraud risks and for considering engagement continuance, with management's integrity and the governance environment part of that picture — without the outcome being automatic. If the alternatives fall short, as in our case with SAR 4.5 million remaining, go down to rung three: the branching.",
+  "The branching asks two questions in order: first, could the possible effects of what you could not examine be material? If yes, second: could they be pervasive? And \"pervasive\" has a defined meaning in ISA 705.5(a): effects that are not confined to specific elements, accounts or items; or that are confined but represent a substantial proportion of the financial statements; or that relate to a disclosure fundamental to users' understanding of the statements. Pervasive is not simply a synonym for \"big\".",
+  "Branch one: change only the number. If the barred file concerned prepaid expenses of just SAR 800,000, the possible effects are capped below materiality of SAR 2 million — SAR 800,000 is 40% of materiality and only 0.4% of total assets. Possible effects that are not material mean no modification of the opinion for this limitation, with the documentation and communication still standing as they are.",
+  "Branch two is our actual case: the unexamined remainder is SAR 4.5 million, that is 2.25 times materiality and 11.25% of profit before tax — so the possible effects are material. But note: no fixed percentage separates pervasive from not pervasive. The judgement here rests on the facts of the case: the possible effect is confined to contract assets and the related revenue and profit, and it represents 2.25% of total assets and about 3.2% of revenue, so it is neither a substantial proportion of the statements as a whole nor a disclosure fundamental to understanding them — and had the affected items or disclosures been wider, the answer could have changed. Material but not pervasive means a qualified opinion in the form \"except for the possible effects\" — note the word \"possible\", because the actual amount of any misstatement is unknown. And in this branch there is no withdrawal step at all.",
+  "Branch three: widen the ban. If management barred you from the records of an entire operating division with assets of SAR 90 million out of SAR 200 million in total, and revenue of SAR 63 million out of SAR 140 million — that is 45% of assets and 45% of revenue, with the unexamined assets alone at 45 times materiality. Here the possible effect is material and pervasive because it represents a substantial proportion of the financial statements, and a qualified opinion would not be adequate to express the scale of what went unexamined.",
+  "In the material-and-pervasive branch, the first option is not an immediate disclaimer: withdraw from the engagement where withdrawal is practicable and permitted under the applicable law or regulation. And before you withdraw, ISA 705.14 requires you to inform those charged with governance of any misstatements you actually identified during the audit that would have given rise to a modified opinion — so that withdrawal does not become a curtain hiding known problems behind it.",
+  "If withdrawal is not practicable or not legally permitted — for example where the law obliges you to issue a report, or withdrawal before issuance is no longer available — the outcome is a disclaimer of opinion. Understand its nature: a disclaimer is not a more severe qualified opinion; it is a statement that you could not obtain a sufficient basis to form an opinion at all, so you express no opinion on the financial statements.",
+  "Whatever the modified outcome, the basis section of the report takes its heading from the type: \"Basis for Qualified Opinion\" or \"Basis for Disclaimer of Opinion\", not a generic heading, and it must describe the limitation: what was barred, the reason given, which accounts and amounts could not be examined, and the possible effects. And before issuing the report, inform those charged with governance of the expected modification, its proposed wording and the reasons, so the report does not take them by surprise. A clear description here protects the reader from having to guess the size of the gap.",
+  "Documentation and communication accompany the whole ladder: your request to management and their reply and reason for refusing, the communication with governance and their intervention and its result, the alternatives you tried and their outcomes in numbers, and your judgement on materiality and pervasiveness and its basis. If you are considering withdrawal, take legal advice on whether it is permitted and on its consequences. And a boundary note: any reporting to regulators on withdrawal comes from the requirements of the jurisdiction or other standards, not from ISA 705 itself — do not attribute it to the wrong standard.",
+  "The recurring exam errors, part one: jumping to a disclaimer the moment management refuses, without requesting removal, informing governance or trying alternatives. Withdrawing in a qualified-opinion case — withdrawal belongs only to the material-and-pervasive branch. And treating every material amount as automatically pervasive — pervasiveness is a separate test with three forms, not a second degree of size.",
+  "Part two of the errors: forgetting the ISA 705.12 exception when all of those charged with governance manage the entity themselves. Accepting a limited engagement from the outset while expecting to disclaim, on the grounds that you will simply disclaim — that runs against ISA 210 unless the law required acceptance. Writing \"except for the effects\" without \"possible\" for a scope limitation, since the first form belongs to a known misstatement. And attributing regulator reporting to ISA 705.",
+  "The takeaway to remember as a ladder: ask management to remove the limitation; if they refuse, inform governance and try alternatives in parallel; if evidence remains unobtainable, branch by materiality then pervasiveness — not material, no modification; material but not pervasive, a qualified opinion for the possible effects; material and pervasive, withdrawal where practicable and permitted, otherwise a disclaimer. The order itself is the lesson: never modify an opinion before you have exhausted the rungs above it."
+ ]
+}
