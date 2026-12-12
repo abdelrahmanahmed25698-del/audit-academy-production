@@ -1,0 +1,225 @@
+{
+ "num": 104,
+ "slug": "saudi-bankruptcy",
+ "chip": "Bankruptcy",
+ "code_full": "ISA 570",
+ "file": "104-إجراءات الإفلاس.mp4",
+ "ar": {
+  "title": "إجراءات الإفلاس السعودية — سمّي الإجراء ومين بيدير",
+  "take_text": "سمّي الإجراء، وسمّي مين بيدير، وبعدين احكم.",
+  "scenes": [
+   {
+    "head": "«قدّمنا إفلاس» — مين بيدير النشاط؟",
+    "bullets": [
+     [
+      "✓",
+      "سبعة إجراءات: 3 + 3 صغار مدينين + إدارية"
+     ],
+     [
+      "✓",
+      "التسوية: المدين يدير؛ التنظيم: تحت إشراف أمين"
+     ],
+     [
+      "!",
+      "التصفية: أمين التصفية يدير (المادة 100)"
+     ]
+    ]
+   },
+   {
+    "head": "الاستمرارية وتصنيف IAS 1",
+    "bullets": [
+     [
+      "✓",
+      "ISA 570: الأساس مناسب؟ عدم تأكد جوهري؟"
+     ],
+     [
+      "!",
+      "قرض 6.0 مليون جارٍ عند الطلب بلا إعفاء مؤهل"
+     ],
+     [
+      "✓",
+      "نسبة التداول 2.25 ← 0.90 بعد إعادة التصنيف"
+     ]
+    ]
+   },
+   {
+    "head": "مدى: تغطية 70% والتوقيت IAS 10",
+    "bullets": [
+     [
+      "✓",
+      "13.5 − 0.9 = 12.6؛ التغطية 12.6 ÷ 18.0 = 70%"
+     ],
+     [
+      "!",
+      "الدفترية 21.0 أو نسيان المصروفات (75%) غلط"
+     ],
+     [
+      "✓",
+      "IAS 10: ظروف قائمة في تاريخ التقرير؟"
+     ]
+    ]
+   },
+   {
+    "head": "الدائن IFRS 9: ذمة 2.0 مليون",
+    "bullets": [
+     [
+      "✓",
+      "مبسط = مدى العمر؛ عام = 12 شهرًا ما لم زيادة جوهرية"
+     ],
+     [
+      "✓",
+      "2.0 × 70% = 1.4؛ عجز مبدئي 0.6 مليون"
+     ],
+     [
+      "!",
+      "1.4 نقطة بداية، مش قياس ECL النهائي"
+     ]
+    ]
+   },
+   {
+    "head": "الغش والتفضيل والخلاصة",
+    "bullets": [
+     [
+      "!",
+      "نظر للورا 12 شهرًا، و24 لذي العلاقة (المادة 210)"
+     ],
+     [
+      "✓",
+      "سمّي الإجراء ومين بيدير قبل أي حكم"
+     ]
+    ]
+   }
+  ]
+ },
+ "en": {
+  "title": "Saudi Bankruptcy Procedures — Name the Procedure, Who Manages",
+  "take_text": "Name the procedure, name who manages, then judge.",
+  "scenes": [
+   {
+    "head": "\"We filed for bankruptcy\" — who manages?",
+    "bullets": [
+     [
+      "✓",
+      "Seven procedures: 3 + 3 small-debtor + administrative"
+     ],
+     [
+      "✓",
+      "Settlement: debtor manages; restructuring: supervised"
+     ],
+     [
+      "!",
+      "Liquidation: the trustee manages (Article 100)"
+     ]
+    ]
+   },
+   {
+    "head": "Going concern and IAS 1 classification",
+    "bullets": [
+     [
+      "✓",
+      "ISA 570: basis appropriate? Material uncertainty?"
+     ],
+     [
+      "!",
+      "SAR 6.0m loan current on demand, no qualifying waiver"
+     ],
+     [
+      "✓",
+      "Current ratio 2.25 → 0.90 after reclassification"
+     ]
+    ]
+   },
+   {
+    "head": "Mada: 70% coverage and IAS 10 timing",
+    "bullets": [
+     [
+      "✓",
+      "13.5 − 0.9 = 12.6; coverage 12.6 ÷ 18.0 = 70%"
+     ],
+     [
+      "!",
+      "Book value 21.0 or forgetting costs (75%) is wrong"
+     ],
+     [
+      "✓",
+      "IAS 10: conditions existing at the reporting date?"
+     ]
+    ]
+   },
+   {
+    "head": "The creditor (IFRS 9): SAR 2.0m receivable",
+    "bullets": [
+     [
+      "✓",
+      "Simplified = lifetime; general = 12-month unless SICR"
+     ],
+     [
+      "✓",
+      "2.0 × 70% = 1.4; initial shortfall SAR 0.6m"
+     ],
+     [
+      "!",
+      "1.4 is a starting point, not final ECL"
+     ]
+    ]
+   },
+   {
+    "head": "Fraud, preference and the takeaway",
+    "bullets": [
+     [
+      "!",
+      "Look-back 12 months; 24 for related parties (Art. 210)"
+     ],
+     [
+      "✓",
+      "Name the procedure and who manages first"
+     ]
+    ]
+   }
+  ]
+ },
+ "segs_ar": [
+  "عميلين، وكل واحد فيهم بيقولك نفس الجملة: «قدّمنا إفلاس». الأول لسه شغال، إدارته هي اللي بتدير، وبيتفاوض مع الدائنين على خطة. والتاني نشاطه بيتباع، وفيه أمين تصفية ماسك الإدارة وبيوزّع الحصيلة. لو عاملت الاتنين بنفس الحكم عشان سمعت كلمة «إفلاس»، هتغلط في الاستمرارية، وفي تصنيف الالتزامات، وفي الإفصاح. النهاردة هنفك الكلمة دي لإجراء محدد، ومدير محدد للنشاط، واستنتاج مراجعة تقدر تدافع عنه.",
+  "نظام الإفلاس السعودي، في المادتين واحد واتنين، بيعرّف سبعة إجراءات. تلاتة رئيسيين: التسوية الوقائية، وإعادة التنظيم المالي، والتصفية. وتلاتة مقابلين لصغار المدينين: تسوية وقائية لصغار المدينين، وإعادة تنظيم مالي لصغار المدينين، وتصفية لصغار المدينين. والسابع هو التصفية الإدارية. وصغير المدينين دي فئة نظامية، معاييرها بتحددها لجنة الإفلاس بالتنسيق مع الهيئة العامة للمنشآت الصغيرة والمتوسطة، مش مجرد وصف لأي منشأة صغيرة. وإجراءات صغار المدينين لها أحكامها الخاصة؛ فلا تفترض إن الاختلاف مقتصر على التكلفة والبساطة، وارجع للنص المنطبق على الإجراء المفتوح فعلًا.",
+  "السؤال اللي بيحرّك كل حاجة: مين بيدير النشاط؟ في التسوية الوقائية، المدين بيحتفظ بحق إدارة نشاطه وهو بيسعى للاتفاق مع دائنيه. في إعادة التنظيم المالي، المدين بيظل عادةً هو اللي بيدير، بس تحت إشراف أمين إعادة التنظيم المالي، اللي بيشرف على النشاط ويراقب العمليات المالية، وده في المادتين سبعة وخمسين وتمانية وخمسين. وخلي بالك: المحكمة ممكن، في الحالات المحددة نظامًا، توقف إدارة المدين وتنقل صلاحيات الإدارة للأمين أو لشخص آخر، وفق المادة تسعة وستين. يعني حتى جوه نفس الإجراء، مين بيدير ممكن يتغير.",
+  "أما التصفية فطريقها مختلف: المطالبات بتتحصر، وأصول التفليسة بتتباع، والحصيلة بتتوزع على الدائنين، تحت إدارة أمين التصفية. والمادة مية بتقول إن يد المدين بتتغل عن إدارة نشاطه فور تعيين أمين التصفية، والأمين بيحل محله. والتصفية الإدارية هي الطريق المتبقي لما حصيلة البيع المتوقعة متغطيش مصروفات التصفية أو التصفية لصغار المدينين، وفق المادة مية سبعة وستين، وبتديرها لجنة الإفلاس وفق المادة مية واحد وسبعين. فقبل أي حكم، اسأل: أي إجراء مفتوح؟ مين بيدير؟ وإيه اللي اتوافق عليه أو صدر به قرار فعلًا، مقابل اللي لسه مجرد طلب؟ الطلب والافتتاح والخطة المعتمدة والتصفية المنتهية أربع حقائق مختلفة.",
+  "نبدأ بالاستمرارية، ساحة ISA 570: هل استخدام الإدارة لأساس الاستمرارية مناسب؟ وهل فيه عدم تأكد جوهري، يعني عدم تأكد مرتبط بظروف ممكن تثير شكًا كبيرًا حول قدرة المنشأة على الاستمرار، ويكون حجم أثره واحتماله، في حكم المراجع، بدرجة تستلزم الإفصاح عن طبيعته وآثاره؟ فتح تسوية وقائية أو إعادة تنظيم مالي لوحده ميثبتش إن الأساس غلط، فالنشاط ممكن يكمل بخطة معتمدة. بس هو دليل قوي على ظروف ممكن تثير شكًا كبيرًا، فالخطة وتصويت الدائنين وتمويلها وتشغيل ما بعد نهاية السنة أدلة أساسية، والإفصاح عن عدم التأكد غالبًا محوري.",
+  "في التصفية الصورة بتنعكس، بس برضه من غير قفز للاستنتاج. بدء التصفية مؤشر قوي على أن أساس الاستمرارية قد لا يكون مناسبًا، لكنه لا يغني عن تقييم الوقائع: هل الإدارة ناوية تصفّي أو توقف النشاط، أو مبقاش عندها بديل واقعي؟ لو ده اتحقق، القوائم متتعدش على أساس الاستمرارية، وبيتفصح عن أساس الإعداد المستخدم وسبب عدم اعتبار المنشأة مستمرة. ومتفترضش إن كل العمليات بتقف فورًا؛ عمليات محدودة ممكن تستمر لو لازمة لحماية الأصول أو زيادة حصيلة بيعها. والمصروفات اللازمة لاستمرار نشاط المدين أثناء الإجراء ليها أولوية كدين، وفق المادة مية ستة وتسعين. واوعى تنسخ استنتاج السنة اللي فاتت عبر تغيير في الإجراء.",
+  "دلوقتي مثالنا، وهنمشي معاه لآخر الفيديو. شركة مدى للخدمات اللوجستية، شركة افتراضية لأغراض تعليمية. عليها ديون تمنتاشر مليون ريال. أصولها قيمتها الدفترية واحد وعشرين مليون ريال، لكن قيمة بيعها الجبري التقديرية، يعني حصيلة بيع في ظروف ضاغطة مش بيع عادي، تلتاشر ونص مليون ريال. الفرق بين القيمة الدفترية وقيمة البيع الجبري سبعة ونص مليون ريال، يعني حوالي خمسة وتلاتين وسبعة من عشرة في المية من القيمة الدفترية. احفظ الرقمين دول، لأن كل سيناريو هيستخدم واحد فيهم.",
+  "السيناريو الأول: مدى فتحت تسوية وقائية، والنشاط كمّل بخطة ذات مصداقية ومدعومة من الدائنين. هنا أساس الاستمرارية ممكن يفضل مناسبًا. قيّم هل ما زال فيه عدم تأكد جوهري بعد دراسة الخطة وتمويلها والأدلة المتاحة؛ ولو ظل عدم تأكد جوهري، افصح عن طبيعته وآثاره. بس خد بالك، ده مش معناه إن كل حاجة رجعت طبيعية. لأن الإجراء غالبًا بييجي مع إخلال بتعهدات قروض، والتعهد التمويلي شرط في اتفاق القرض، والإعفاء هو موافقة المقرض على عدم المطالبة بالسداد بسبب الإخلال. وهنا بييجي سؤال التصنيف في IAS 1.",
+  "عند مدى قرض بستة مليون ريال مستحق تعاقديًا بعد تلات سنين، لكن الإخلال بالتعهد في نهاية السنة أعطى المقرض حق المطالبة بالسداد فورًا، ومفيش إعفاء مؤهل حتى تاريخ التقرير. القاعدة في IAS 1: لو الإخلال خلّى القرض مستحقًا عند الطلب في تاريخ التقرير، يُصنَّف جاريًا إذا كان للمقرض في ذلك التاريخ حق المطالبة بالسداد. اتفاق المقرض بعد تاريخ التقرير على عدم المطالبة ما يغيّرش التصنيف في تاريخ التقرير، وإن كان ممكن يلزم الإفصاح عنه لو جوهري. أما مهلة السماح، فلا تتجنب المنشأة التصنيف الجاري إلا إذا اتُّفق عليها بحلول تاريخ التقرير، وتنتهي بعد اتناشر شهرًا على الأقل من ذلك التاريخ، وتسمح للمنشأة بتصحيح الإخلال، ولا يحق للمقرض خلالها المطالبة بالسداد الفوري. وفي جميع الأحوال، لازم يكون للمنشأة حق تأجيل التسوية لمدة اتناشر شهرًا على الأقل في تاريخ التقرير. والغلط العكسي: تصنيف كل الديون جارية لمجرد فتح إجراء، من غير قراءة أي التزامات بقت مستحقة عند الطلب فعلًا.",
+  "تعالى نحسب أثر إعادة التصنيف على مدى. الأصول الجارية تسعة مليون ريال، والالتزامات الجارية قبل إعادة التصنيف أربعة مليون ريال، فنسبة التداول، وهي الأصول المتداولة على الالتزامات المتداولة، تسعة على أربعة بتساوي اتنين وربع. بعد نقل قرض الستة مليون للجاري، الالتزامات الجارية بتبقى عشرة مليون، والنسبة تسعة على عشرة بتساوي صفر وتسعين من مية. أقل من واحد، يعني الالتزامات المتداولة بقت أكبر من الأصول المتداولة. لاحظ إن النشاط لسه شغال والخطة مدعومة، ومع ذلك التصنيف اتغير، لأن التصنيف بيتبع الحقوق في تاريخ التقرير، مش التفاؤل بعديه.",
+  "السيناريو التاني: نفس شركة مدى، بس بدل التسوية اتفتحت تصفية. هنا حساب التغطية هو اللي بيأطّر قابلية الاسترداد، مش القيمة الدفترية. قيمة البيع الجبري تلتاشر ونص مليون، ناقص مصروفات البيع والإجراء تسعمية ألف ريال، يبقى صافي الحصيلة اتناشر وستة من عشرة مليون ريال. الديون تمنتاشر مليون، فالعجز تمنتاشر ناقص اتناشر وستة من عشرة بيساوي خمسة وأربعة من عشرة مليون ريال. والتغطية اتناشر وستة من عشرة على تمنتاشر بتساوي سبعين في المية بالضبط. يعني كل ريال دين، الحصيلة المتوقعة قدامه حوالي سبعين هللة، قبل ما نراعي الأولوية والتوقيت والخصم.",
+  "وخد بالك من غلطة شائعة في الحساب ده: لو حد استخدم القيمة الدفترية واحد وعشرين مليون بدل قيمة البيع الجبري، هيطلع بتغطية فوق المية في المية ويوهم نفسه إن الدائنين هياخدوا حقهم كامل. ولو نسي يخصم مصروفات البيع والإجراء، هيطلع تلتاشر ونص على تمنتاشر بتساوي خمسة وسبعين في المية، برضه غلط. الرقم الصح بيبدأ من الحصيلة الصافية، مش من الدفاتر. وبدء التصفية، زي ما قلنا، مؤشر قوي على أن أساس الاستمرارية قد لا يكون مناسبًا، والحكم النهائي على الوقائع: نية التصفية أو وقف النشاط، أو غياب أي بديل واقعي.",
+  "سؤال التوقيت في IAS 10: الإجراء حصل قبل تاريخ التقرير ولا بعده؟ لو الطلب اتقدم أو الإجراء بدأ بعد نهاية السنة، متفترضش تلقائيًا إنه معدِّل أو غير معدِّل. ميّز بين تاريخ الطلب وتاريخ بدء الإجراء، وافحص: هل الظروف اللي أدت للإجراء كانت قائمة في تاريخ التقرير؟ لو قائمة، الحدث ممكن يكون معدِّلًا؛ ولو نشأت بعد كده، غير معدِّل مع الإفصاح لو جوهري. وخطة تتعتمد بعد نهاية السنة متخلقش حقوقًا بأثر رجعي.",
+  "وفيه فرق مهم بين إنك تراجع المدين وإنك تراجع دائن ليه فلوس عنده. بالنسبة لذمم عميلك، إفلاس العميل المدين بعد نهاية السنة غالبًا بيؤكد إنه كان متأثرًا ائتمانيًا في تاريخ التقرير، وده مثال صريح في IAS 10. وبشكل منفصل، لو الإدارة قررت بعد نهاية السنة التصفية أو وقف النشاط، أو مبقاش عندها بديل واقعي، القوائم متتعدش على أساس الاستمرارية، مهما كان توقيت القرار بعد نهاية السنة.",
+  "وده يودينا لمراجعة الدائن في IFRS 9. عميلك ممكن يكون ليه فلوس عند مدين في إجراء. الإجراء المفتوح وخطة المدين والتوزيعات المتوقعة أدلة تدخل في قياس الخسائر الائتمانية المتوقعة، لكنها لا تعني تلقائيًا استخدام خسائر مدى العمر لكل نوع من الأصول. في الذمم التجارية المدينة اللي بتطبق المنهج المبسط، الخسائر بتتقاس على مدى العمر. أما الأصول المالية التانية اللي بتطبق المنهج العام، فبيستخدم مخصص اتناشر شهر ما لم تحصل زيادة جوهرية في مخاطر الائتمان منذ الاعتراف الأولي، وعندها بيقاس مخصص مدى العمر.",
+  "نطبق على مدى من ناحية الدائن. افترض عميلك ليه ذمة تجارية بمليونين ريال على مدى، من غير عنصر تمويل جوهري، ومدى دخلت التصفية بتغطية سبعين في المية. افترض هنا، لأغراض التوضيح فقط، إن الذمة غير مضمونة وفي نفس مرتبة الديون الداخلة في نسبة التغطية، وإن الحصيلة هتتوزع بالتناسب. على الافتراض ده، التوزيع الأولي مليونين في سبعين في المية بتساوي مليون وأربعمية ألف ريال، والعجز النقدي الأولي غير المخصوم ستمية ألف ريال. بس ده مش قياس الخسائر الائتمانية المتوقعة النهائي: القياس لازم يراعي السيناريوهات المرجحة احتماليًا، والأولوية والضمانات والتوقيت والقيمة الزمنية للنقود والمعلومات المستقبلية المعقولة والداعمة. ومتسيبش الرصيد بقيمته الاسمية عشان «المحكمة ماسكة الموضوع»، ومتشطبش مية في المية تلقائيًا برضه. أعد حساب التغطية من الحصيلة المتوقعة، ووثّق افتراضاتك.",
+  "آخر محطة: مخاطر الغش والتفضيل. التعثر ممكن يخلق حوافز أو ضغوط للغش، فافحص التحويلات غير المعتادة قبل بدء الإجراء، وفرّق بين بابين. الباب الأول مخالفات المادة ميتين، ومنها إبرام صفقات دون مقابل أو بمقابل غير عادل، وسداد ديون دائن بما يؤدي إلى الإضرار بدائنين آخرين، لو ارتُكبت قبل الافتتاح وأدت إليه، أو أثناء الإجراء وأضرت بأي من الأطراف بمن فيهم الدائنون. والدائن مخالف وفق المادة ميتين واتنين لو اتفق مع المدين على ترتيبات يعلم أنها تضر بالدائنين الآخرين أو تفضّله عليهم.",
+  "والباب التاني هو الاعتراض على التصرفات: يجوز لذي المصلحة الاعتراض على تصرفات محددة، منها تسوية ديون قبل مواعيد استحقاقها أو على نحو غير عادل، وتقديم ضمانات لديون قبل ثبوتها في الذمة، خلال الاتناشر شهر السابقة للافتتاح مع طرف غير ذي علاقة، أو الأربعة وعشرين شهر السابقة مع طرف ذي علاقة، وفق المادة ميتين وعشرة، ولا يُقبل الاعتراض بعد أربعة وعشرين شهر من الافتتاح. وتقضي المحكمة ببطلان التصرف وفق المادة ميتين وحداشر، إلا إذا كان بيحقق مصلحة المدين وكان غير متعثر أو مفلس وقت إجرائه. مثال توضيحي: افتتاح في تلاتين سبتمبر ألفين ستة وعشرين يعني نظرًا للورا حوالي سنة لغير ذي العلاقة وسنتين لذي العلاقة. وثّق اللي فحصته؛ سكوت الملف بيقرأ كإنك مبصيتش.",
+  "تنبيه إصدار قبل ما نقفل: استخدم نسخة ISA 570 وISA 240 المعتمدة محليًا والنافذة للفترة محل المراجعة. على المستوى الدولي، النسختان المعدّلتان بتسريا على مراجعة القوائم المالية للفترات التي تبدأ في أو بعد خمستاشر ديسمبر ألفين ستة وعشرين. ومتفترضش إن ده هو تاريخ النفاذ في المملكة من غير ما تتحقق من اعتماد SOCPA.",
+  "الخلاصة في جملة واحدة: سمّي الإجراء، وسمّي مين بيدير النشاط، وبعدين سيب كل معيار يجاوب سؤاله من الحقائق دي: ISA 570 للاستمرارية، وIAS 1 للتصنيف، وIAS 10 للتوقيت، وIFRS 9 لما تراجع الدائن. كلمة «إفلاس» لوحدها مبتجاوبش على أي سؤال فيهم. وفي الدرس المكتوب هتلاقي أسئلة تدريبية على نفس مثال مدى، جرّب تحلها قبل ما تشوف الإجابات."
+ ],
+ "segs_en": [
+  "Two clients, and each tells you the same sentence: \"We have filed for bankruptcy.\" The first is still trading, its own management is in charge, and it is negotiating a plan with creditors. The second is being sold off, with a liquidation trustee running the business and distributing the proceeds. If you give both the same conclusion because you heard the word \"bankruptcy,\" you will get going concern, liability classification, and disclosure wrong. Today we turn that one word into a specific procedure, a specific person managing the business, and an audit conclusion you can defend.",
+  "The Saudi Bankruptcy Law, in Articles 1 and 2, defines seven procedures. Three are the main ones: Protective Settlement, Financial Restructuring, and Liquidation. Three are the small-debtor counterparts: Protective Settlement for Small Debtors, Financial Restructuring for Small Debtors, and Liquidation for Small Debtors. The seventh is Administrative Liquidation. \"Small debtor\" is a statutory category whose criteria are set by the Bankruptcy Committee in coordination with the Small and Medium Enterprises General Authority; it is not just a description of any small business. The small-debtor procedures have their own rules, so do not assume their differences are limited to cost and simplicity; go back to the rules for the procedure actually open.",
+  "The question that drives everything is: who manages the business? In Protective Settlement, the debtor keeps the right to manage its business while seeking agreement with creditors. In Financial Restructuring, the debtor usually continues to manage, but under the supervision of the financial restructuring trustee, who supervises the business and monitors financial operations under Articles 57 and 58. And note this: in the circumstances specified by law, the court may suspend the debtor's management and transfer management powers to the trustee or another person, under Article 69. So even inside the same procedure, who manages can change.",
+  "Liquidation is a different road: claims are inventoried, the bankruptcy assets are sold, and the proceeds are distributed to creditors, all under the liquidation trustee. Article 100 says the debtor's hand is suspended from managing its business immediately upon the trustee's appointment, and the trustee replaces the debtor in management. Administrative Liquidation is the remaining route when expected sale proceeds would not cover the costs of liquidation or small-debtor liquidation, under Article 167, and the Bankruptcy Committee manages it under Article 171. So before any accounting conclusion, ask three questions in order: which of the seven procedures is open, who manages the business, and what has actually been agreed or ordered, as opposed to merely requested? A request, an opening, an approved plan, and a completed liquidation are four different facts, and each supports different accounting.",
+  "Start with going concern, the territory of ISA 570: is management's use of the going-concern basis appropriate, and is there a material uncertainty? A material uncertainty is an uncertainty related to conditions that may cast significant doubt on the entity's ability to continue as a going concern, where, in the auditor's judgement, the magnitude and likelihood of its impact make disclosure of its nature and implications necessary. Opening a Protective Settlement or Financial Restructuring does not by itself prove the basis is wrong, because the business may continue under an approved plan. But it is strong evidence of conditions that may cast significant doubt, so the plan, the creditor vote, its financing, and post-year-end trading become core audit evidence, and material-uncertainty disclosure is often central.",
+  "In liquidation the picture reverses, but still without jumping to a conclusion. Commencement of liquidation is a strong indicator that the going-concern basis may not be appropriate, yet it does not replace assessing the facts: does management intend to liquidate or cease operations, or does it have no realistic alternative? If so, the financial statements are not prepared on a going-concern basis, and the basis actually used and the reason the entity is not regarded as a going concern are disclosed. Do not assume all operations stop immediately; limited operations may continue if needed to protect assets or increase sale proceeds. Expenses necessary to continue the debtor's business during the procedure are a priority debt under Article 196. And never copy last year's conclusion across a change of procedure.",
+  "Now our example, which we will follow to the end of the video. Mada Logistics Company is a fictional company for teaching purposes. It owes SAR 18.0 million. Its assets have a book value of SAR 21.0 million, but their estimated forced-sale value, meaning proceeds from a sale under pressure rather than an ordinary sale, is SAR 13.5 million. The gap between book value and forced-sale value is SAR 7.5 million, about 35.7 percent of book value. Remember both numbers, because each scenario uses one of them.",
+  "Scenario one: Mada opens Protective Settlement and keeps trading under a credible, creditor-supported plan. The going-concern basis may remain appropriate. Assess whether a material uncertainty remains after considering the plan, its financing and the available evidence. If a material uncertainty remains, disclose its nature and implications. But that does not mean everything is back to normal, because a procedure often comes with a breach of loan covenants. A covenant is a condition in the loan agreement, and a waiver is the lender's agreement not to demand repayment because of the breach. That raises the classification question in IAS 1.",
+  "Mada has a SAR 6.0 million loan contractually due in three years, but the covenant breach at year end gave the lender the right to demand immediate repayment, and there was no qualifying waiver by the reporting date. The IAS 1 rule: if the breach made the loan payable on demand at the reporting date, classify it as current if the lender still had the right to demand repayment at that date. An agreement reached after the reporting date not to demand payment does not change the classification at that date, although it may need disclosure if material. A grace period avoids current classification only if it was agreed by the reporting date, ends at least 12 months after that date, allows the entity to rectify the breach, and prevents the lender from demanding immediate repayment during that period. In all cases, the entity must have the right to defer settlement for at least 12 months at the reporting date. The opposite error is just as common: classifying all debt as current merely because a procedure opened, without reading which liabilities actually became payable on demand.",
+  "Let us calculate the effect of reclassification on Mada. Current assets are SAR 9.0 million and current liabilities before reclassification are SAR 4.0 million, so the current ratio, current assets divided by current liabilities, is 9.0 divided by 4.0, which equals 2.25. After moving the SAR 6.0 million loan into current liabilities, they become SAR 10.0 million, and the ratio is 9.0 divided by 10.0, which equals 0.90. Below one means current liabilities now exceed current assets. Notice that the business is still trading and the plan is supported, yet classification changed, because classification follows rights at the reporting date, not optimism after it.",
+  "Scenario two: the same Mada, but instead of settlement, liquidation opens. Now the coverage calculation frames recoverability, not book value. Forced-sale value of SAR 13.5 million, less selling and procedure costs of SAR 0.9 million, gives net proceeds of SAR 12.6 million. Debts are SAR 18.0 million, so the shortfall is 18.0 minus 12.6, which equals SAR 5.4 million. Coverage is 12.6 divided by 18.0, which equals exactly 70.0 percent. For every riyal of debt, expected proceeds cover about seventy halalas, before considering priority, timing, and discounting.",
+  "Watch for a common error in this calculation. Using the SAR 21.0 million book value instead of forced-sale value produces coverage above 100 percent and the illusion that creditors will be paid in full. Forgetting to deduct selling and procedure costs gives 13.5 divided by 18.0, which equals 75 percent, also wrong. The right number starts from net proceeds, not from the books. And commencement of liquidation, as we said, is a strong indicator that the going-concern basis may not be appropriate; the final judgement rests on the facts: intention to liquidate or cease operations, or no realistic alternative.",
+  "The timing question in IAS 10: did the procedure happen before or after the reporting date? If the bankruptcy request was filed or the procedure began after year end, do not assume automatically that it is adjusting or non-adjusting. Distinguish the filing date from the date the procedure begins under the law, then examine whether the conditions that led to it existed at the reporting date. If they existed, the event may be adjusting; if they arose afterwards, it is non-adjusting, with disclosure if material. A plan approved after year end does not create rights retrospectively at year end.",
+  "There is an important difference between auditing the debtor and auditing a creditor owed money by the debtor. For your client's receivables, a customer's bankruptcy after year end usually confirms that the customer was credit-impaired at the reporting date; IAS 10 gives this as an explicit example. Separately, if management decides after year end to liquidate or cease operations, or has no realistic alternative, the financial statements are not prepared on a going-concern basis, however late that decision falls after year end.",
+  "That leads to auditing the creditor under IFRS 9. Your client may be owed money by a debtor in a procedure. The open procedure, the debtor's plan, and expected distributions are evidence in measuring expected credit losses, but they do not automatically mean lifetime losses for every asset type. Trade receivables applying the simplified approach measure losses over the lifetime. Other financial assets applying the general approach use a 12-month expected credit loss allowance unless credit risk has increased significantly since initial recognition, in which case lifetime losses are measured.",
+  "Apply this to Mada from the creditor's side. Suppose your client has a SAR 2.0 million trade receivable from Mada, with no significant financing component, and Mada enters liquidation with 70 percent coverage. For illustration, assume that the receivable is unsecured, ranks equally with the debts included in the coverage calculation, and receives a pro-rata distribution. On that assumption, the initial estimated distribution is SAR 2.0 million times 70 percent, which equals SAR 1.4 million, giving an initial undiscounted cash shortfall of SAR 0.6 million. But this is not the final expected credit loss measurement: the measurement must reflect probability-weighted scenarios, priority, collateral, timing, the time value of money, and reasonable and supportable forward-looking information. Do not leave the balance at face value because \"the court is handling it,\" and do not write off 100 percent automatically either. Recompute coverage from expected proceeds and document your assumptions.",
+  "The last stop is fraud and preference risk. Distress can create incentives or pressures for fraud, so examine unusual transfers before the procedure begins, and keep two doors separate. The first door is Article 200 violations, including entering into transactions for no or unfair consideration, and paying one creditor's debts in a way that harms other creditors, if committed before the opening and leading to it, or during the procedure harming any of the parties, including creditors. A creditor is itself in violation under Article 202 if it agrees arrangements with the debtor knowing they harm other creditors or prefer it over them.",
+  "The second door is the objection route against dispositions. An interested party may object in court to specified dispositions, including settling debts before their due dates or unfairly, and giving security for debts before they are established, made in the 12 months before opening with a non-related party, or the 24 months before opening with a related party, under Article 210, and no objection is accepted after 24 months from opening. The court invalidates the disposition under Article 211, unless it was in the debtor's interest and the debtor was neither distressed nor bankrupt at the time. An illustrative example: an opening on 30 September 2026 means a look-back of about one year for non-related parties and two years for related parties. Document what you examined; silence in the file reads as if you never looked.",
+  "An edition warning before we close: use the locally adopted versions of ISA 570 and ISA 240 effective for the period under audit. Internationally, the revised standards apply to audits of financial statements for periods beginning on or after 15 December 2026. Do not assume that is the effective date in Saudi Arabia without verifying SOCPA adoption.",
+  "The takeaway in one sentence: name the procedure, name who manages the business, then let each standard answer its own question from those facts: ISA 570 for going concern, IAS 1 for classification, IAS 10 for timing, and IFRS 9 when you audit the creditor. The word \"bankruptcy\" alone answers none of them. In the written lesson you will find practice questions on this same Mada example; try them before looking at the answers."
+ ]
+}
