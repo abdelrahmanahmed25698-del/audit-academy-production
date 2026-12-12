@@ -1,5 +1,5 @@
 {
- "generated_from": "RECALIBRATION 2026-12-10 12:28 Riyadh: pooled scene-chunk duration_gate evidence, 118 dedup videos/390 chunks (pipeline+regen+CI collect artifacts), trimmed chunk dev [-15%,+20%] vs prior table, standard-length videos <=750 words (excl 81/82 long-form); rate=sum(measured speech)/sum(words) per model+lang. Gate tolerances unchanged (+-5% agg, +-20% tripwire).",
+ "generated_from": "RECALIBRATION 2026-12-12 ~11:35 Riyadh (B-27 EN, owner-approved option a): EN cells recalibrated by the 2026-12-10 method on pooled scene-chunk duration_gate evidence available locally: pipeline/work-scene/*-en (43 videos, 10 Dec) + CI runs 48950029146/48950492486/48951377749 report artifacts (07/10/16/31/73-en draws, 12 Dec); trimmed chunk dev [-15%,+20%] vs prior table, standard-length videos <=750 words (73-en 788w excluded); rate=sum(measured speech)/sum(words) per model. Evidence draws used: 45. AR cells unchanged from 2026-12-10 recal. Gate tolerances unchanged (+-5% agg, +-20% tripwire). Backup: model_rates.json.bak-20261212-recal-en. Note: gemini-3.8-flash-tts EN cell rests on 5 draws (1 local + 4 CI) in this evidence set; local 62-en chunks and CI draws agree (~0.401-0.403).",
  "method": "rate = sum(conditioned chunk speech durations)/sum(chunk words) per serving model+language from duration_gate.json artifacts; see generated_from",
  "min_videos_per_rate": 3,
  "source_videos": [
@@ -31,12 +31,12 @@
     "status": "ok"
    },
    "en": {
-    "rate_s_per_word": 0.3505,
-    "wpm": 171.2,
-    "videos": 15,
+    "rate_s_per_word": 0.3599,
+    "wpm": 166.7,
+    "videos": 12,
     "segments": 34,
-    "words": 4770,
-    "speech_s": 1672.0,
+    "words": 7084,
+    "speech_s": 2549.4,
     "status": "ok"
    }
   },
@@ -52,14 +52,14 @@
     "note": "model served <3 ar videos in the done fleet; pooled ar rate used"
    },
    "en": {
-    "rate_s_per_word": 0.3645,
-    "wpm": 164.6,
+    "rate_s_per_word": 0.3741,
+    "wpm": 160.4,
     "videos": 7,
     "segments": 140,
     "words": 3610,
     "speech_s": 1369.6,
     "status": "fallback-pooled-lang",
-    "note": "model served <3 en videos in the done fleet; pooled en rate used"
+    "note": "no EN draws in 2026-12-12 evidence set; pooled EN rate used"
    }
   },
   "gemini-3.1-flash-tts-preview": {
@@ -73,12 +73,12 @@
     "status": "ok"
    },
    "en": {
-    "rate_s_per_word": 0.3735,
-    "wpm": 160.6,
-    "videos": 9,
-    "segments": 18,
-    "words": 2925,
-    "speech_s": 1092.4,
+    "rate_s_per_word": 0.3793,
+    "wpm": 158.2,
+    "videos": 18,
+    "segments": 45,
+    "words": 9762,
+    "speech_s": 3702.6,
     "status": "ok"
    }
   },
@@ -93,12 +93,12 @@
     "status": "ok"
    },
    "en": {
-    "rate_s_per_word": 0.363,
-    "wpm": 165.3,
-    "videos": 19,
-    "segments": 38,
-    "words": 6160,
-    "speech_s": 2235.8,
+    "rate_s_per_word": 0.3719,
+    "wpm": 161.3,
+    "videos": 15,
+    "segments": 41,
+    "words": 8859,
+    "speech_s": 3294.5,
     "status": "ok"
    }
   },
@@ -113,12 +113,12 @@
     "status": "ok"
    },
    "en": {
-    "rate_s_per_word": 0.3695,
-    "wpm": 162.4,
-    "videos": 17,
-    "segments": 50,
-    "words": 10104,
-    "speech_s": 3733.7,
+    "rate_s_per_word": 0.4013,
+    "wpm": 149.5,
+    "videos": 5,
+    "segments": 13,
+    "words": 2568,
+    "speech_s": 1030.5,
     "status": "ok"
    }
   }
@@ -133,12 +133,12 @@
    "speech_s": 1490.3
   },
   "en": {
-   "rate_s_per_word": 0.3645,
-   "wpm": 164.6,
-   "videos": 7,
-   "segments": 140,
-   "words": 3610,
-   "speech_s": 1369.6
+   "rate_s_per_word": 0.3741,
+   "wpm": 160.4,
+   "videos": 45,
+   "segments": 133,
+   "words": 28273,
+   "speech_s": 10576.9
   }
  },
  "pooled_by_model_mixed_lang_for_the_record": {
